@@ -1,0 +1,120 @@
+# Hoá Học 0 → ∞
+
+Ứng dụng học hoá học trên điện thoại, đi từ con số 0 đến bậc đại học. Kiến thức được trực quan hoá và có quiz kiểm tra cuối mỗi bài.
+Ứng dụng là một **PWA** (Progressive Web App): cài được lên màn hình chính iPhone/Android như app thật, **chạy offline**, không cần App Store, không có máy chủ và không thu thập dữ liệu (tiến độ học chỉ lưu trong máy, ở `localStorage`).
+
+## Nội dung
+
+| Phần | Chương | Cấp độ |
+|---|---|---|
+| I · Nền tảng | Chất & hỗn hợp · Nguyên tử · Electron · Bảng tuần hoàn · Liên kết · Phản ứng & phương trình · Mol · Oxide – acid – base – muối | KHTN 6–8, Lớp 10 |
+| II · Phản ứng, năng lượng & vô cơ | Oxi hoá – khử · Năng lượng · Tốc độ · Cân bằng (điện li, pH, chuẩn độ) · Chất khí · Phi kim · Điện hoá · Kim loại & phức chất | Lớp 10–12 |
+| III · Hoá hữu cơ | Đại cương · Hydrocarbon · Dẫn xuất halogen – alcohol – phenol · Carbonyl & carboxylic acid · Ester – lipid – carbohydrate · Amine – protein – polymer | Lớp 11–12 |
+| IV · Đại học & xa hơn | Lượng tử & MO · Nhiệt động · Động học · Nernst · Trường tinh thể · Cơ chế & lập thể · Phổ học · Hạt nhân · Biên giới hoá học hiện đại | Đại học |
+
+Tổng cộng **31 chương, 81 bài**. Mỗi bài có ý chính và quiz (trắc nghiệm, đúng/sai, điền số) kèm lời giải. Ứng dụng lưu điểm cao nhất của từng bài. Danh pháp theo IUPAC kèm tên tiếng Việt, quy ước theo GDPT 2018 (đkc 25 °C, 1 bar: 24,79 L/mol).
+
+**Trực quan hoá & công cụ (tab Lab):**
+- Bảng tuần hoàn tương tác 118 nguyên tố, tô màu theo loại, khối, độ âm điện, bán kính, khối lượng, trạng thái, phóng xạ.
+- Mô hình nguyên tử Bohr động, tự “lắp” nguyên tử từ p, n, e, cấu hình electron và ô orbital (Aufbau, Pauli, Hund).
+- 48 phân tử 3D xoay được (toạ độ tối ưu bằng RDKit ETKDG + MMFF94), mô hình VSEPR, đám mây orbital hydrogen.
+- Cân bằng phương trình (kể cả phương trình ion, hydrate), tính khối lượng mol.
+- Giản đồ năng lượng, phân bố Maxwell – Boltzmann, mô phỏng va chạm, cân bằng & Le Chatelier, ΔG = ΔH − TΔS.
+- Thang pH, tính pH, đường chuẩn độ, khí lí tưởng PV = nRT, pin Galvani, phân rã phóng xạ.
+
+## Chạy trên máy tính (local)
+
+Ứng dụng không cần bước build. Chỉ cần một web server tĩnh bất kì:
+
+```bash
+cd math-util-1a
+python3 -m http.server 8000
+# mở http://localhost:8000
+```
+
+> Mở trực tiếp file `index.html` (đường dẫn `file://`) cũng hiển thị được, nhưng service worker (chế độ offline) chỉ hoạt động trên `http://localhost` hoặc `https://`.
+
+**Xem thử trên điện thoại cùng mạng Wi-Fi:** chạy lệnh trên ở máy tính, rồi mở `http://<IP-máy-tính>:8000` trên điện thoại. Cách này chỉ để xem thử. iOS chỉ cho service worker chạy trên HTTPS, nên muốn cài app và dùng offline thì làm theo phần dưới.
+
+## Cài lên iPhone (dùng offline)
+
+1. Đưa ứng dụng lên một địa chỉ HTTPS **một lần**, ví dụ GitHub Pages (xem bên dưới).
+2. Trên iPhone, mở địa chỉ đó bằng **Safari**.
+3. Bấm nút **Chia sẻ** (ô vuông có mũi tên lên), chọn **Thêm vào MH chính** (Add to Home Screen).
+4. Mở app từ biểu tượng trên màn hình chính **một lần khi còn mạng** để app tải toàn bộ dữ liệu. Từ đó app chạy được cả khi tắt mạng.
+
+Android (Chrome) làm tương tự: menu ⋮, chọn **Cài đặt ứng dụng** / **Thêm vào màn hình chính**.
+
+## Đưa lên GitHub Pages
+
+1. Vào repository trên GitHub: **Settings → Pages**.
+2. Mục *Build and deployment*: *Source* = **Deploy from a branch**; *Branch* = nhánh chứa mã (ví dụ `main`), thư mục **/ (root)**, rồi bấm **Save**.
+3. Sau khoảng 1 phút, ứng dụng có ở `https://<tên-tài-khoản>.github.io/<tên-repo>/`.
+
+Mọi đường dẫn trong app đều là đường dẫn tương đối, nên app chạy đúng ở thư mục con của GitHub Pages.
+
+**Khi cập nhật nội dung:** tăng `VERSION` trong `sw.js` (ví dụ `hoahoc-v1.0.1`) để thiết bị đã cài tải bản mới. Bản mới có hiệu lực sau khi mở lại app.
+
+## Cấu trúc mã
+
+```
+index.html               Khung app, nạp các script theo thứ tự
+manifest.webmanifest     Thông tin cài đặt PWA
+sw.js                    Service worker: cache-first, chạy offline
+css/app.css              Giao diện mobile (sáng/tối, safe-area iPhone)
+js/core/ui.js            Tiện ích DOM, canvas, slider, công thức hoá học
+js/core/store.js         Lưu tiến độ, điểm quiz (localStorage)
+js/core/view3d.js        Bộ dựng hình 3D bằng Canvas 2D (không cần WebGL)
+js/data/elements.js      118 nguyên tố + cấu hình electron
+js/data/molecules.js     48 phân tử 3D (sinh bởi tools/gen_molecules.py)
+js/widgets/*.js          Các widget trực quan hoá
+js/content/curriculum.js Cấu trúc phần/chương/bài, cấp độ
+js/content/p1a…p4.js     Nội dung bài học và quiz
+js/quiz.js               Bộ chạy quiz
+js/app.js                Router (hash), các màn hình
+tools/                   Script sinh dữ liệu, icon và kiểm thử
+```
+
+### Thêm bài học
+
+Mỗi chương được khai báo bằng `Chem.chapter({...})` trong `js/content/*.js`. Ví dụ:
+
+```js
+Chem.chapter({
+  id: "vidu", part: "p2", order: 99, icon: "🧪", title: "Tên chương", desc: "Mô tả",
+  lessons: [{
+    title: "Tên bài", level: "L10", min: 10, tags: "tu khoa tim kiem",
+    lead: "Câu dẫn", body: `<h2>…</h2> ${w("balancer", { eq: "H2 + O2 -> H2O" })}`,
+    key: ["Ý chính 1", "Ý chính 2"],
+    quiz: [
+      { q: "Trắc nghiệm?", o: ["A", "B", "C"], a: 1, e: "Giải thích" },
+      { q: "Đúng hay sai?", tf: true, e: "Giải thích" },
+      { q: "Điền số?", num: 2.479, tol: 0.003, unit: "L", e: "Giải thích" }
+    ]
+  }]
+});
+```
+
+`level` là một trong `K6 K7 K8 K9 L10 L11 L12 DH`. Với câu điền số, `tol` là sai số tương đối (mặc định 2%). Người dùng được nhập dấu phẩy thập phân.
+
+## Kiểm thử
+
+```bash
+python3 -m http.server 8765 &
+node tools/smoke-test.js http://localhost:8765 [thư-mục-ảnh]
+```
+
+Lệnh này cần Node.js và Playwright (Chromium). Script mô phỏng iPhone 13 và kiểm tra:
+- Dữ liệu quiz hợp lệ (đủ câu hỏi, có lời giải, chỉ số đáp án đúng).
+- Mọi bài học mở được, mọi widget được gắn vào trang, mọi quiz làm được đến hết.
+- Các tab và công cụ Lab mở không lỗi.
+- Công cụ cân bằng cho kết quả đúng trên các phương trình mẫu.
+- App vẫn tải được sau khi tắt mạng.
+
+### Sinh lại dữ liệu
+
+```bash
+pip install rdkit pillow
+python3 tools/gen_molecules.py   # js/data/molecules.js
+python3 tools/gen_icons.py       # icons/*.png
+```

@@ -1,0 +1,127 @@
+/* Bộ máy quiz cuối bài: trắc nghiệm (o), đúng/sai (tf), điền số (num). Có giải thích từng câu. */
+(function () {
+  var Chem = window.Chem, ui = Chem.ui, h = ui.h;
+
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function qType(q) { return q.tf != null || typeof q.a === "boolean" ? "tf" : q.num != null ? "num" : "mc"; }
+  Chem.qType = qType;
+
+  function checkNum(q, raw) {
+    var v = parseFloat(String(raw).replace(/\s/g, "").replace(",", "."));
+    if (isNaN(v)) return null;
+    var target = q.num, tol = q.tol != null ? q.tol : 0.02;
+    return Math.abs(v - target) <= Math.abs(target) * tol + (q.abs || 1e-9);
+  }
+
+  Chem.renderQuiz = function (root, lesson, onFinish) {
+    var qs = lesson.quiz.map(function (q) {
+      var t = qType(q), item = { q: q, t: t };
+      if (t === "mc") { var idx = q.o.map(function (_, i) { return i; }); item.order = q.fixed ? idx : shuffle(idx); }
+      return item;
+    });
+    var i = 0, correct = 0, answers = [];
+    root.innerHTML = "";
+    var top = h("div.quiz-top", {}, [h("div.bar", {}, [h("i", { style: { width: "0%" } })]), h("span.cnt")]);
+    var stage = h("div.fade-in");
+    root.appendChild(top); root.appendChild(stage);
+
+    function progress() {
+      top.querySelector(".bar i").style.width = (i / qs.length * 100) + "%";
+      top.querySelector(".cnt").textContent = Math.min(i + 1, qs.length) + "/" + qs.length;
+    }
+
+    function show() {
+      progress();
+      var it = qs[i], q = it.q, chosen = null, done = false;
+      stage.innerHTML = ""; stage.className = "fade-in";
+      void stage.offsetWidth;
+      stage.appendChild(h("div.qtype", { text: { mc: "Trắc nghiệm", tf: "Đúng hay sai?", num: "Tính toán – điền số" }[it.t] }));
+      stage.appendChild(h("p.qtext", { html: q.q }));
+      var area = h("div"); stage.appendChild(area);
+      var foot = h("div.quiz-foot"); var btn = ui.btn("Kiểm tra", submit, "pri"); btn.disabled = true; foot.appendChild(btn);
+      var expl = h("div");
+      stage.appendChild(expl); stage.appendChild(foot);
+      var optEls = [];
+      if (it.t === "mc") {
+        it.order.forEach(function (oi, k) {
+          var b = h("button.opt", { type: "button", html: '<span class="k">' + "ABCDEF"[k] + "</span><span>" + q.o[oi] + "</span>" });
+          b.addEventListener("click", function () { if (done) return; chosen = oi; optEls.forEach(function (x) { x.classList.remove("sel"); }); b.classList.add("sel"); btn.disabled = false; });
+          b._oi = oi; optEls.push(b); area.appendChild(b);
+        });
+      } else if (it.t === "tf") {
+        var row = h("div.tf");
+        [[true, "✓ Đúng"], [false, "✗ Sai"]].forEach(function (o) {
+          var b = h("button.opt", { type: "button", html: o[1] });
+          b.addEventListener("click", function () { if (done) return; chosen = o[0]; optEls.forEach(function (x) { x.classList.remove("sel"); }); b.classList.add("sel"); btn.disabled = false; });
+          b._oi = o[0]; optEls.push(b); row.appendChild(b);
+        });
+        area.appendChild(row);
+      } else {
+        var inp = h("input.inp", { inputMode: "decimal", placeholder: "Nhập kết quả", autocomplete: "off" });
+        inp.addEventListener("input", function () { chosen = inp.value; btn.disabled = !inp.value.trim(); });
+        inp.addEventListener("keydown", function (e) { if (e.key === "Enter" && !btn.disabled) btn.click(); });
+        area.appendChild(h("div.numin", {}, [inp, q.unit ? h("span.unit", { html: q.unit }) : null]));
+        if (q.hint) area.appendChild(h("p.hint", { html: "Gợi ý: " + q.hint }));
+        setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) { } }, 50);
+      }
+      function submit() {
+        if (done) { i++; if (i < qs.length) show(); else finish(); return; }
+        var ok;
+        if (it.t === "mc") ok = chosen === q.a;
+        else if (it.t === "tf") ok = chosen === (q.tf != null ? q.tf : q.a);
+        else { ok = checkNum(q, chosen); if (ok === null) { ui.toast("Hãy nhập một số"); return; } }
+        done = true;
+        if (ok) correct++;
+        answers.push({ it: it, chosen: chosen, ok: ok });
+        optEls.forEach(function (b) {
+          b.disabled = true;
+          var right = it.t === "mc" ? b._oi === q.a : b._oi === (q.tf != null ? q.tf : q.a);
+          if (right) b.classList.add("right"); else if (b.classList.contains("sel")) b.classList.add("wrong");
+        });
+        if (it.t === "num") area.querySelector("input").disabled = true;
+        var ans = it.t === "num" ? "Đáp án: <b>" + ui.num(q.num, 4) + (q.unit ? " " + q.unit : "") + "</b>. " : "";
+        expl.appendChild(h("div.explain" + (ok ? "" : ".bad"), { html: '<b class="v ' + (ok ? "ok" : "no") + '">' + (ok ? "Chính xác! 🎉" : "Chưa đúng") + "</b>" + ans + (q.e || "") }));
+        btn.textContent = i + 1 < qs.length ? "Câu tiếp theo →" : "Xem kết quả";
+        btn.disabled = false;
+        setTimeout(function () { expl.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 50);
+      }
+    }
+
+    function finish() {
+      i = qs.length; progress();
+      var res = Chem.store.recordQuiz(lesson.id, correct, qs.length);
+      var pct = Math.round(correct / qs.length * 100);
+      stage.innerHTML = "";
+      var ring = h("canvas.res-ring"); stage.appendChild(ring);
+      var dpr = window.devicePixelRatio || 1; ring.width = 150 * dpr; ring.height = 150 * dpr;
+      var c = ring.getContext("2d"); c.scale(dpr, dpr);
+      var th = ui.theme(), t0 = performance.now();
+      (function anim(now) {
+        var f = Math.min(1, (now - t0) / 700), p = f * correct / qs.length;
+        c.clearRect(0, 0, 150, 150);
+        c.lineWidth = 14; c.lineCap = "round"; c.strokeStyle = th.card2; c.beginPath(); c.arc(75, 75, 60, 0, 7); c.stroke();
+        c.strokeStyle = pct >= 80 ? th.good : pct >= 50 ? th.warn : th.bad; c.beginPath(); c.arc(75, 75, 60, -Math.PI / 2, -Math.PI / 2 + p * Math.PI * 2); c.stroke();
+        c.fillStyle = th.text; c.font = "800 30px system-ui"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(Math.round(p * 100) + "%", 75, 75);
+        if (f < 1) requestAnimationFrame(anim);
+      })(t0);
+      var msg = pct === 100 ? "Xuất sắc! Hoàn hảo 🏆" : pct >= 80 ? "Rất tốt! 🌟" : pct >= 50 ? "Khá ổn – ôn lại vài ý nhé 👍" : "Cần ôn lại bài 📚";
+      stage.appendChild(h("div.res-title", { text: msg }));
+      stage.appendChild(h("p.res-sub", { html: "Đúng " + correct + "/" + qs.length + " câu · Điểm cao nhất: <b>" + Math.round(res.best * 100) + "%</b>" + (res.improved ? " (kỉ lục mới!)" : "") }));
+      var acts = h("div.lesson-nav");
+      acts.appendChild(ui.btn("↺ Làm lại", function () { Chem.renderQuiz(root, lesson, onFinish); window.scrollTo(0, 0); }));
+      var nextId = Chem.ORDER[Chem.ORDER.indexOf(lesson.id) + 1];
+      if (nextId) acts.appendChild(ui.btn("Bài tiếp →", function () { location.hash = "#/lesson/" + nextId; }, "pri"));
+      stage.appendChild(acts);
+      stage.appendChild(h("h3", { text: "Xem lại", style: { margin: "22px 0 8px" } }));
+      answers.forEach(function (a, k) {
+        var q = a.it.q, yours, right;
+        if (a.it.t === "mc") { yours = q.o[a.chosen]; right = q.o[q.a]; }
+        else if (a.it.t === "tf") { yours = a.chosen ? "Đúng" : "Sai"; right = (q.tf != null ? q.tf : q.a) ? "Đúng" : "Sai"; }
+        else { yours = a.chosen; right = ui.num(q.num, 4) + (q.unit ? " " + q.unit : ""); }
+        stage.appendChild(h("div.review-item." + (a.ok ? "r" : "w"), { html: "<b>Câu " + (k + 1) + ".</b> " + q.q + "<br>" + (a.ok ? '<span class="ok">✓ ' + yours + "</span>" : '<span class="no">✗ ' + yours + '</span> → <span class="ok">' + right + "</span>") + (q.e ? '<div class="hint">' + q.e + "</div>" : "") }));
+      });
+      if (onFinish) onFinish(correct, qs.length);
+    }
+    show();
+  };
+})();
