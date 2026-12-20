@@ -10,8 +10,8 @@
     Al: "#bfa6a6", K: "#8f40d4", Ca: "#3dff00", Fe: "#e06633", Cu: "#c88033", Zn: "#7d80b0", Li: "#cc80ff", He: "#d9ffff",
     Ne: "#b3e3f5", Ar: "#80d1e3", X: "#7fd4ff", A: "#ffb347"
   };
-  var COV = { H: 0.31, C: 0.76, N: 0.71, O: 0.66, F: 0.57, Cl: 1.02, Br: 1.2, I: 1.39, S: 1.05, P: 1.07, B: 0.84, Be: 0.96, Xe: 1.4, Si: 1.11 };
-  var VDW = { H: 1.2, C: 1.7, N: 1.55, O: 1.52, F: 1.47, Cl: 1.75, Br: 1.85, I: 1.98, S: 1.8, P: 1.8, B: 1.92, Be: 1.53, Xe: 2.16, Si: 2.1 };
+  var COV = { H: 0.31, C: 0.76, N: 0.71, O: 0.66, F: 0.57, Cl: 1.02, Br: 1.2, I: 1.39, S: 1.05, P: 1.07, B: 0.84, Be: 0.96, Xe: 1.4, Si: 1.11, Fe: 1.32, Na: 1.66, K: 2.03, Mg: 1.41, Ca: 1.76, Cu: 1.32, Zn: 1.22, Al: 1.21, Cs: 2.44 };
+  var VDW = { H: 1.2, C: 1.7, N: 1.55, O: 1.52, F: 1.47, Cl: 1.75, Br: 1.85, I: 1.98, S: 1.8, P: 1.8, B: 1.92, Be: 1.53, Xe: 2.16, Si: 2.1, Fe: 2.0, Na: 2.27, K: 2.75, Mg: 1.73, Ca: 2.31, Cu: 1.4, Zn: 1.39, Al: 1.84, Cs: 3.43 };
   Chem.CPK = CPK;
 
   function shade(hex, f) {
@@ -42,7 +42,7 @@
     var showLabels = !!opt.labels;
 
     function setModel(m) {
-      model = { atoms: m.atoms || [], bonds: m.bonds || [], lobes: m.lobes || [], points: m.points || [], axes: !!m.axes, labels: m.labels };
+      model = { atoms: m.atoms || [], bonds: m.bonds || [], lobes: m.lobes || [], points: m.points || [], lines: m.lines || [], axes: !!m.axes, labels: m.labels };
       radius = 0.5;
       model.atoms.forEach(function (a) { radius = Math.max(radius, Math.hypot(a.x, a.y, a.z) + (mode === "space" ? (VDW[a.el] || 1.6) : 0.5)); });
       model.lobes.forEach(function (l) { radius = Math.max(radius, Math.hypot(l.x, l.y, l.z) + 0.3); });
@@ -108,6 +108,17 @@
           } });
         });
       }
+
+      // đoạn thẳng mảnh (cạnh ô mạng, trục…)
+      (model.lines || []).forEach(function (ln) {
+        var p0 = project(ln.a[0], ln.a[1], ln.a[2], scale, cam), p1 = project(ln.b[0], ln.b[1], ln.b[2], scale, cam);
+        items.push({ z: (p0.z + p1.z) / 2 - 0.5, fn: function () {
+          ctx.strokeStyle = ln.c || th.muted; ctx.globalAlpha = ln.alpha || 0.8; ctx.lineWidth = ln.w || 1.3;
+          if (ln.dash) ctx.setLineDash([4, 4]);
+          ctx.beginPath(); ctx.moveTo(p0.x, p0.y); ctx.lineTo(p1.x, p1.y); ctx.stroke();
+          ctx.setLineDash([]); ctx.globalAlpha = 1;
+        } });
+      });
 
       // đám mây điểm
       if (model.points.length) {

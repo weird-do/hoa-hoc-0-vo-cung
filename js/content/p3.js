@@ -4,11 +4,11 @@
 
   /* ===================== CHƯƠNG 17: ĐẠI CƯƠNG HỮU CƠ ===================== */
   Chem.chapter({
-    id: "daicuonghc", part: "p3", order: 17, icon: "🌿", title: "Đại cương hoá hữu cơ",
+    id: "daicuonghc", icon: "🌿", title: "Đại cương hoá hữu cơ",
     desc: "Hợp chất hữu cơ là gì, nhóm chức, phương pháp tách biệt – tinh chế, công thức phân tử, công thức cấu tạo và đồng phân.",
     lessons: [
       {
-        title: "Hợp chất hữu cơ, nhóm chức & tách biệt", level: "L11", min: 11, tags: "hop chat huu co nhom chuc chung cat chiet ket tinh sac ki",
+        title: "Hợp chất hữu cơ, nhóm chức & tách biệt", level: "PT", min: 11, tags: "hop chat huu co nhom chuc chung cat chiet ket tinh sac ki",
         lead: "Hơn 99% trong số hàng trăm triệu hợp chất đã biết là hợp chất của carbon. Vì sao một nguyên tố lại “được ưu ái” đến vậy?",
         body: `
 <h2>1. Hợp chất hữu cơ</h2>
@@ -44,7 +44,7 @@ ${w("mol3d", { ids: ["ethanol", "phenol", "ch3cho", "acetone", "ch3cooh", "ethyl
         ]
       },
       {
-        title: "Công thức phân tử, cấu tạo & đồng phân", level: "L11", min: 13, tags: "cong thuc don gian nhat cong thuc phan tu pho khoi luong cong thuc cau tao dong phan dong dang",
+        title: "Công thức phân tử, cấu tạo & đồng phân", level: "PT", min: 13, tags: "cong thuc don gian nhat cong thuc phan tu pho khoi luong cong thuc cau tao dong phan dong dang",
         lead: "C₂H₆O có thể là ethanol (thức uống) hoặc dimethyl ether (khí ga bình xịt). Cùng công thức, khác hẳn tính chất!",
         body: `
 <h2>1. Lập công thức phân tử</h2>
@@ -83,11 +83,11 @@ ${w("mol3d", { ids: ["c4h10", "isobutane", "ch3cooh", "hcooh"] }, "Butane và is
 
   /* ===================== CHƯƠNG 18: HYDROCARBON ===================== */
   Chem.chapter({
-    id: "hydrocarbon", part: "p3", order: 18, icon: "⛽", title: "Hydrocarbon",
+    id: "hydrocarbon", icon: "⛽", title: "Hydrocarbon",
     desc: "Alkane, alkene, alkyne và arene – từ khí đốt, xăng dầu đến nhựa và thuốc nhuộm.",
     lessons: [
       {
-        title: "Alkane – hydrocarbon no", level: "L11", min: 12, tags: "alkane danh phap IUPAC phan ung the cracking dau mo",
+        title: "Alkane – hydrocarbon no", level: "PT", min: 12, tags: "alkane danh phap IUPAC phan ung the cracking dau mo",
         lead: "Khí bình gas, xăng, dầu hoả, nến – tất cả chủ yếu là alkane.",
         body: `
 <h2>1. Dãy đồng đẳng và cấu tạo</h2>
@@ -116,7 +116,7 @@ ${w("balancer", { eq: "C4H10 + O2 -> CO2 + H2O", examples: ["CH4 + Cl2 -> CH3Cl 
         ]
       },
       {
-        title: "Alkene & alkyne – hydrocarbon không no", level: "L11", min: 14, tags: "alkene alkyne phan ung cong Markovnikov trung hop nuoc bromine acetylene ethylene",
+        title: "Alkene & alkyne – hydrocarbon không no", level: "PT", min: 14, tags: "alkene alkyne phan ung cong Markovnikov trung hop nuoc bromine acetylene ethylene",
         lead: "Một chiếc liên kết π “dễ vỡ” biến ethylene thành nguyên liệu số một của ngành hoá dầu.",
         body: `
 <h2>1. Cấu tạo</h2>
@@ -144,7 +144,7 @@ ${w("mol3d", { ids: ["c2h4", "c2h2", "vinylcl"] })}
         ]
       },
       {
-        title: "Arene – benzene & đồng đẳng", level: "L11", min: 12, tags: "benzene toluene arene the bromine nitro hoa thom Kekule",
+        title: "Arene – benzene & đồng đẳng", level: "PT", min: 12, tags: "benzene toluene arene the bromine nitro hoa thom Kekule",
         lead: "Kekulé kể rằng ông mơ thấy con rắn cắn đuôi mình – và nghĩ ra cấu trúc vòng của benzene.",
         body: `
 <h2>1. Cấu tạo của benzene</h2>
@@ -172,11 +172,11 @@ ${w("mol3d", { ids: ["benzene", "toluene", "naphthalene", "phenol", "aniline"] }
 
   /* ===================== CHƯƠNG 19: DẪN XUẤT HALOGEN – ALCOHOL – PHENOL ===================== */
   Chem.chapter({
-    id: "alcohol", part: "p3", order: 19, icon: "🍶", title: "Dẫn xuất halogen – Alcohol – Phenol",
+    id: "alcohol", icon: "🍶", title: "Dẫn xuất halogen – Alcohol – Phenol",
     desc: "Phản ứng thế và tách của dẫn xuất halogen; alcohol đơn chức, đa chức; phenol.",
     lessons: [
       {
-        title: "Dẫn xuất halogen", level: "L11", min: 9, tags: "dan xuat halogen phan ung the OH phan ung tach Zaitsev CFC",
+        title: "Dẫn xuất halogen", level: "PT", min: 9, tags: "dan xuat halogen phan ung the OH phan ung tach Zaitsev CFC",
         lead: "Freon từng làm lạnh mọi tủ lạnh trên thế giới – cho đến khi người ta phát hiện nó đục thủng tầng ozone.",
         body: `
 <h2>1. Khái niệm</h2>
@@ -196,7 +196,7 @@ ${w("mol3d", { ids: ["ch3cl", "chcl3", "ccl4", "vinylcl"] })}
         ]
       },
       {
-        title: "Alcohol", level: "L11", min: 14, tags: "alcohol ethanol methanol bac alcohol tach nuoc oxi hoa glycerol Cu(OH)2",
+        title: "Alcohol", level: "PT", min: 14, tags: "alcohol ethanol methanol bac alcohol tach nuoc oxi hoa glycerol Cu(OH)2",
         lead: "Ethanol: dung môi, nhiên liệu, chất sát khuẩn – và là chất gây nghiện phổ biến nhất của loài người.",
         body: `
 <h2>1. Khái niệm và phân loại</h2>
@@ -222,7 +222,7 @@ ${w("mol3d", { ids: ["methanol", "ethanol", "glycol", "glycerol"] })}
         ]
       },
       {
-        title: "Phenol", level: "L11", min: 10, tags: "phenol tinh acid nuoc bromine 2,4,6-tribromophenol",
+        title: "Phenol", level: "PT", min: 10, tags: "phenol tinh acid nuoc bromine 2,4,6-tribromophenol",
         lead: "Phenol (acid carbolic) là chất sát khuẩn đầu tiên trong phẫu thuật – Joseph Lister dùng nó từ năm 1867.",
         body: `
 <h2>1. Cấu tạo</h2>
@@ -250,11 +250,11 @@ ${w("mol3d", { ids: ["phenol", "benzene", "aspirin"] })}
 
   /* ===================== CHƯƠNG 20: CARBONYL & CARBOXYLIC ACID ===================== */
   Chem.chapter({
-    id: "carbonyl", part: "p3", order: 20, icon: "🍋", title: "Hợp chất carbonyl & carboxylic acid",
+    id: "carbonyl", icon: "🍋", title: "Hợp chất carbonyl & carboxylic acid",
     desc: "Aldehyde, ketone và carboxylic acid: tráng bạc, phản ứng iodoform, tính acid và phản ứng ester hoá.",
     lessons: [
       {
-        title: "Aldehyde & ketone", level: "L11", min: 12, tags: "aldehyde ketone trang bac Tollens Cu(OH)2 iodoform formaldehyde acetone",
+        title: "Aldehyde & ketone", level: "PT", min: 12, tags: "aldehyde ketone trang bac Tollens Cu(OH)2 iodoform formaldehyde acetone",
         lead: "Mùi quế, mùi vani, mùi hạnh nhân – đều là aldehyde. Còn acetone là thứ bạn dùng để chùi sơn móng tay.",
         body: `
 <h2>1. Cấu tạo</h2>
@@ -275,7 +275,7 @@ ${w("mol3d", { ids: ["hcho", "ch3cho", "acetone"] })}
         ]
       },
       {
-        title: "Carboxylic acid & phản ứng ester hoá", level: "L11", min: 12, tags: "carboxylic acid acetic acid tinh acid ester hoa giam an",
+        title: "Carboxylic acid & phản ứng ester hoá", level: "PT", min: 12, tags: "carboxylic acid acetic acid tinh acid ester hoa giam an",
         lead: "Vị chua của giấm, của kiến cắn, của bơ ôi – đều từ carboxylic acid.",
         body: `
 <h2>1. Cấu tạo và danh pháp</h2>
@@ -310,11 +310,11 @@ ${w("mol3d", { ids: ["hcooh", "ch3cooh", "aspirin"] })}
 
   /* ===================== CHƯƠNG 21: ESTER – LIPID – CARBOHYDRATE ===================== */
   Chem.chapter({
-    id: "ester", part: "p3", order: 21, icon: "🧈", title: "Ester – Lipid – Carbohydrate",
+    id: "ester", icon: "🧈", title: "Ester – Lipid – Carbohydrate",
     desc: "Ester, chất béo, xà phòng và chất giặt rửa; glucose, fructose, saccharose, tinh bột, cellulose.",
     lessons: [
       {
-        title: "Ester, chất béo & xà phòng", level: "L12", min: 13, tags: "ester chat beo lipid xa phong hoa chat giat rua thuy phan",
+        title: "Ester, chất béo & xà phòng", level: "PT", min: 13, tags: "ester chat beo lipid xa phong hoa chat giat rua thuy phan",
         lead: "Mùi chuối chín là isoamyl acetate; mùi dứa là ethyl butanoate. Còn chất béo trong bơ, mỡ – cũng là ester.",
         body: `
 <h2>1. Ester</h2>
@@ -341,7 +341,7 @@ ${w("mol3d", { ids: ["ethylacetate", "glycerol", "aspirin"] })}
         ]
       },
       {
-        title: "Carbohydrate", level: "L12", min: 14, tags: "carbohydrate glucose fructose saccharose maltose tinh bot cellulose iodine len men",
+        title: "Carbohydrate", level: "PT", min: 14, tags: "carbohydrate glucose fructose saccharose maltose tinh bot cellulose iodine len men",
         lead: "Mỗi năm, thực vật trên Trái Đất tổng hợp khoảng 100 tỉ tấn carbohydrate từ CO₂, nước và ánh sáng Mặt Trời.",
         body: `
 <h2>1. Phân loại</h2>
@@ -376,11 +376,11 @@ ${w("mol3d", { ids: ["glucose"] }, "β-glucose dạng vòng (ghế) – mọi nh
 
   /* ===================== CHƯƠNG 22: HỢP CHẤT CHỨA N & POLYMER ===================== */
   Chem.chapter({
-    id: "amine", part: "p3", order: 22, icon: "🧬", title: "Amine – Amino acid – Protein – Polymer",
+    id: "amine", icon: "🧬", title: "Amine – Amino acid – Protein – Polymer",
     desc: "Hợp chất chứa nitrogen của sự sống và các vật liệu polymer trong đời sống hiện đại.",
     lessons: [
       {
-        title: "Amine", level: "L12", min: 11, tags: "amine bac amine tinh base aniline methylamine nuoc bromine",
+        title: "Amine", level: "PT", min: 11, tags: "amine bac amine tinh base aniline methylamine nuoc bromine",
         lead: "Mùi tanh của cá chính là các amine – vì thế vắt chanh khi ăn cá làm hết mùi.",
         body: `
 <h2>1. Khái niệm và phân loại</h2>
@@ -403,7 +403,7 @@ ${w("mol3d", { ids: ["nh3", "methylamine", "aniline", "caffeine"] }, "Nguyên t�
         ]
       },
       {
-        title: "Amino acid, peptide & protein", level: "L12", min: 14, tags: "amino acid luong tinh peptide protein phan ung biuret enzyme dong tu",
+        title: "Amino acid, peptide & protein", level: "PT", min: 14, tags: "amino acid luong tinh peptide protein phan ung biuret enzyme dong tu",
         lead: "Chỉ với 20 loại amino acid, sự sống tạo ra hàng chục nghìn loại protein khác nhau trong cơ thể bạn.",
         body: `
 <h2>1. Amino acid</h2>
@@ -435,7 +435,7 @@ ${w("mol3d", { ids: ["glycine", "alanine"] }, "Glycine H₂N–CH₂–COOH và 
         ]
       },
       {
-        title: "Polymer & vật liệu polymer", level: "L12", min: 13, tags: "polymer trung hop trung ngung chat deo to cao su PE PVC nylon composite",
+        title: "Polymer & vật liệu polymer", level: "PT", min: 13, tags: "polymer trung hop trung ngung chat deo to cao su PE PVC nylon composite",
         lead: "Thế kỉ XX đôi khi được gọi là “thời đại nhựa” – polymer có mặt từ chai nước đến áo chống đạn.",
         body: `
 <h2>1. Khái niệm</h2>

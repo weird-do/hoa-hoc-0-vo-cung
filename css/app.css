@@ -79,9 +79,15 @@ sub, sup { line-height: 0; }
 .lesson-row .tx b { display: block; font-size: 15px; line-height: 1.3; }
 .lesson-row .meta { display: flex; gap: 6px; margin-top: 4px; flex-wrap: wrap; align-items: center; }
 .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 20px; background: var(--card2); color: var(--muted); }
-.tag.lv-K6, .tag.lv-K7, .tag.lv-K8, .tag.lv-K9 { background: rgba(64,192,87,.16); color: var(--good); }
-.tag.lv-L10, .tag.lv-L11, .tag.lv-L12 { background: rgba(77,171,247,.16); color: var(--accent); }
-.tag.lv-DH { background: rgba(151,117,250,.18); color: var(--accent2); }
+.tag.lv-NM { background: rgba(64,192,87,.16); color: var(--good); }
+.tag.lv-PT { background: rgba(77,171,247,.16); color: var(--accent); }
+.tag.lv-DC { background: rgba(151,117,250,.18); color: var(--accent2); }
+.tag.lv-CN { background: rgba(255,146,43,.18); color: var(--warn); }
+.en { color: var(--muted); font-style: italic; font-size: .9em; }
+.en-name { font-style: italic; color: var(--muted); font-size: 12px; }
+.chap .tx small.en-name { display: block; margin: 1px 0 0; }
+.gl-row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 2px; border-bottom: 1px solid var(--line); font-size: 15px; }
+.gl-row span { color: var(--muted); font-style: italic; text-align: right; }
 .score { font-size: 12px; font-weight: 700; color: var(--good); }
 .chev { color: var(--muted); font-size: 18px; }
 
@@ -263,3 +269,8 @@ sub, sup { line-height: 0; }
   .pt { --cell: 44px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Nút chèn dấu trừ / luỹ thừa cho câu điền số */
+.num-tools { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 8px; }
+.num-tools .chip { min-width: 44px; justify-content: center; }
+.num-tools small { color: var(--muted); font-size: 12px; }

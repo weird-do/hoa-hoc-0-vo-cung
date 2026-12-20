@@ -4,11 +4,11 @@
 
   /* ===================== CHƯƠNG 9: OXI HOÁ – KHỬ ===================== */
   Chem.chapter({
-    id: "oxihoa", part: "p2", order: 9, icon: "🔥", title: "Phản ứng oxi hoá – khử",
+    id: "oxihoa", icon: "🔥", title: "Phản ứng oxi hoá – khử",
     desc: "Số oxi hoá, chất oxi hoá – chất khử, cân bằng phương trình bằng phương pháp thăng bằng electron.",
     lessons: [
       {
-        title: "Số oxi hoá", level: "L10", min: 10, tags: "so oxi hoa quy tac xac dinh",
+        title: "Số oxi hoá", level: "PT", min: 10, tags: "so oxi hoa quy tac xac dinh",
         lead: "Số oxi hoá là “sổ kế toán electron”: nó cho biết nguyên tử đã (giả định) cho hay nhận bao nhiêu electron.",
         body: `
 <h2>1. Khái niệm</h2>
@@ -40,7 +40,7 @@ ${w("mol3d", { ids: ["h2o2", "h2so4", "hno3", "so2"] }, "Trong H₂O₂, mỗi O
         ]
       },
       {
-        title: "Chất oxi hoá, chất khử & cân bằng electron", level: "L10", min: 14, tags: "chat oxi hoa chat khu qua trinh oxi hoa khu thang bang electron",
+        title: "Chất oxi hoá, chất khử & cân bằng electron", level: "PT", min: 14, tags: "chat oxi hoa chat khu qua trinh oxi hoa khu thang bang electron",
         lead: "Mỗi khi có ai đó cho electron, phải có người nhận. Oxi hoá và khử luôn đi cùng nhau.",
         body: `
 <h2>1. Các khái niệm</h2>
@@ -90,11 +90,11 @@ ${w("balancer", { eq: "KMnO4 + HCl -> KCl + MnCl2 + Cl2 + H2O", examples: ["Cu +
 
   /* ===================== CHƯƠNG 10: NĂNG LƯỢNG ===================== */
   Chem.chapter({
-    id: "nangluong", part: "p2", order: 10, icon: "🌡️", title: "Năng lượng hoá học",
+    id: "nangluong", icon: "🌡️", title: "Năng lượng hoá học",
     desc: "Phản ứng toả nhiệt và thu nhiệt, enthalpy, tính biến thiên enthalpy từ năng lượng liên kết và enthalpy tạo thành.",
     lessons: [
       {
-        title: "Phản ứng toả nhiệt, thu nhiệt & enthalpy", level: "L10", min: 11, tags: "toa nhiet thu nhiet enthalpy delta H dieu kien chuan gian do nang luong",
+        title: "Phản ứng toả nhiệt, thu nhiệt & enthalpy", level: "PT", min: 11, tags: "toa nhiet thu nhiet enthalpy delta H dieu kien chuan gian do nang luong",
         lead: "Gas cháy làm sôi nước, túi chườm lạnh tự mát lại khi bóp – hoá học luôn đi kèm với năng lượng.",
         body: `
 <h2>1. Toả nhiệt và thu nhiệt</h2>
@@ -120,7 +120,7 @@ ${w("energy", { dH: -90, Ea: 75 })}
         ]
       },
       {
-        title: "Tính ΔH: năng lượng liên kết & enthalpy tạo thành", level: "L10", min: 13, tags: "nang luong lien ket enthalpy tao thanh tinh delta H",
+        title: "Tính ΔH: năng lượng liên kết & enthalpy tạo thành", level: "PT", min: 13, tags: "nang luong lien ket enthalpy tao thanh tinh delta H",
         lead: "Phá vỡ liên kết tốn năng lượng, hình thành liên kết giải phóng năng lượng. Hiệu hai con số đó chính là ΔH.",
         body: `
 <h2>1. Enthalpy tạo thành chuẩn Δ<sub>f</sub>H°</h2>
@@ -151,11 +151,11 @@ ${w("mol3d", { ids: ["h2", "hcl", "ch4", "co2", "h2o"] })}
 
   /* ===================== CHƯƠNG 11: TỐC ĐỘ PHẢN ỨNG ===================== */
   Chem.chapter({
-    id: "tocdo", part: "p2", order: 11, icon: "⏱️", title: "Tốc độ phản ứng",
+    id: "tocdo", icon: "⏱️", title: "Tốc độ phản ứng",
     desc: "Phản ứng nhanh hay chậm? Định luật tác dụng khối lượng, thuyết va chạm và các yếu tố ảnh hưởng đến tốc độ.",
     lessons: [
       {
-        title: "Tốc độ phản ứng & định luật tác dụng khối lượng", level: "L10", min: 10, tags: "toc do phan ung trung binh hang so toc do dinh luat tac dung khoi luong",
+        title: "Tốc độ phản ứng & định luật tác dụng khối lượng", level: "PT", min: 10, tags: "toc do phan ung trung binh hang so toc do dinh luat tac dung khoi luong",
         lead: "Thuốc nổ phản ứng trong phần nghìn giây, gỉ sắt mất nhiều năm. Đo “nhanh – chậm” thế nào cho chính xác?",
         body: `
 <h2>1. Tốc độ phản ứng</h2>
@@ -179,7 +179,7 @@ ${w("collision", {})}`,
         ]
       },
       {
-        title: "Các yếu tố ảnh hưởng đến tốc độ", level: "L10", min: 12, tags: "nong do ap suat nhiet do dien tich be mat xuc tac van t Hoff thuyet va cham nang luong hoat hoa",
+        title: "Các yếu tố ảnh hưởng đến tốc độ", level: "PT", min: 12, tags: "nong do ap suat nhiet do dien tich be mat xuc tac van t Hoff thuyet va cham nang luong hoat hoa",
         lead: "Vì sao thực phẩm để tủ lạnh lâu hỏng hơn? Vì sao bột mì có thể gây nổ trong khi bao bột thì không?",
         body: `
 <h2>1. Thuyết va chạm</h2>
@@ -214,11 +214,11 @@ ${w("collision", {})}
 
   /* ===================== CHƯƠNG 12: CÂN BẰNG ===================== */
   Chem.chapter({
-    id: "canbang", part: "p2", order: 12, icon: "⚖️", title: "Cân bằng hoá học",
+    id: "canbang", icon: "⚖️", title: "Cân bằng hoá học",
     desc: "Phản ứng thuận nghịch, hằng số cân bằng, nguyên lí Le Chatelier, cân bằng trong dung dịch nước, pH và chuẩn độ.",
     lessons: [
       {
-        title: "Phản ứng thuận nghịch & hằng số cân bằng", level: "L11", min: 12, tags: "thuan nghich can bang dong hang so can bang Kc",
+        title: "Phản ứng thuận nghịch & hằng số cân bằng", level: "PT", min: 12, tags: "thuan nghich can bang dong hang so can bang Kc",
         lead: "Ở trạng thái cân bằng, phản ứng không dừng lại – nó chạy hai chiều với tốc độ bằng nhau.",
         body: `
 <h2>1. Phản ứng một chiều và thuận nghịch</h2>
@@ -247,7 +247,7 @@ ${w("equilibrium", { rxn: "n2o4" })}
         ]
       },
       {
-        title: "Nguyên lí chuyển dịch cân bằng Le Chatelier", level: "L11", min: 12, tags: "Le Chatelier chuyen dich can bang Haber tong hop ammonia",
+        title: "Nguyên lí chuyển dịch cân bằng Le Chatelier", level: "PT", min: 12, tags: "Le Chatelier chuyen dich can bang Haber tong hop ammonia",
         lead: "Một hệ cân bằng giống như một người “thích ngược”: bạn tác động gì, nó chống lại điều đó.",
         body: `
 <h2>1. Phát biểu</h2>
@@ -275,7 +275,7 @@ ${w("equilibrium", { rxn: "haber" })}
         ]
       },
       {
-        title: "Sự điện li & thuyết Brønsted – Lowry", level: "L11", min: 12, tags: "dien li chat dien li manh yeu Bronsted Lowry acid base lien hop Kw tich so ion cua nuoc",
+        title: "Sự điện li & thuyết Brønsted – Lowry", level: "PT", min: 12, tags: "dien li chat dien li manh yeu Bronsted Lowry acid base lien hop Kw tich so ion cua nuoc",
         lead: "Vì sao nước muối dẫn điện còn nước đường thì không?",
         body: `
 <h2>1. Sự điện li</h2>
@@ -307,7 +307,7 @@ ${w("ph", { mode: "calc" })}`,
         ]
       },
       {
-        title: "Chuẩn độ acid – base & thuỷ phân muối", level: "L11", min: 12, tags: "chuan do diem tuong duong chat chi thi thuy phan muoi dung dich dem",
+        title: "Chuẩn độ acid – base & thuỷ phân muối", level: "PT", min: 12, tags: "chuan do diem tuong duong chat chi thi thuy phan muoi dung dich dem",
         lead: "Chuẩn độ là cách nhà hoá học “đếm” lượng acid trong một mẫu, chính xác đến từng giọt.",
         body: `
 <h2>1. Nguyên tắc chuẩn độ</h2>
@@ -339,11 +339,11 @@ ${w("titration", { acid: "strong" })}
 
   /* ===================== CHƯƠNG 13: CHẤT KHÍ ===================== */
   Chem.chapter({
-    id: "chatkhi", part: "p2", order: 13, icon: "🎈", title: "Chất khí",
+    id: "chatkhi", icon: "🎈", title: "Chất khí",
     desc: "Các định luật chất khí, phương trình trạng thái khí lí tưởng và áp suất riêng phần.",
     lessons: [
       {
-        title: "Các định luật chất khí & PV = nRT", level: "L12", min: 12, tags: "Boyle Charles Gay Lussac Avogadro khi li tuong PV nRT",
+        title: "Các định luật chất khí & PV = nRT", level: "PT", min: 12, tags: "Boyle Charles Gay Lussac Avogadro khi li tuong PV nRT",
         lead: "Hàng tỉ tỉ phân tử khí chạy hỗn loạn – nhưng tổng thể chúng tuân theo một phương trình cực kì đơn giản.",
         body: `
 <h2>1. Mô hình động học phân tử</h2>
@@ -370,7 +370,7 @@ ${w("gas", {})}
         ]
       },
       {
-        title: "Hỗn hợp khí & áp suất riêng phần", level: "L12", min: 8, tags: "Dalton ap suat rieng phan phan mol khoi luong mol trung binh",
+        title: "Hỗn hợp khí & áp suất riêng phần", level: "PT", min: 8, tags: "Dalton ap suat rieng phan phan mol khoi luong mol trung binh",
         lead: "Không khí là hỗn hợp: mỗi khí “góp” một phần áp suất, như thể nó đứng một mình trong bình.",
         body: `
 <h2>1. Định luật Dalton</h2>
@@ -394,11 +394,11 @@ ${w("gas", {})}
 
   /* ===================== CHƯƠNG 14: PHI KIM ===================== */
   Chem.chapter({
-    id: "phikim", part: "p2", order: 14, icon: "☁️", title: "Phi kim tiêu biểu",
-    desc: "Nhóm halogen, nitrogen – ammonia – nitric acid, sulfur – sulfuric acid.",
+    id: "phikim", icon: "☁️", title: "Phi kim & á kim",
+    desc: "Các nguyên tố nhóm chính phi kim và á kim: halogen, nitrogen, sulfur, hydrogen, oxygen, carbon – silicon – boron, phosphorus, khí hiếm.",
     lessons: [
       {
-        title: "Nhóm halogen (VIIA)", level: "L10", min: 13, tags: "halogen fluorine chlorine bromine iodine hydrogen halide nuoc Javel nhan biet",
+        title: "Nhóm halogen (VIIA)", level: "PT", min: 13, tags: "halogen fluorine chlorine bromine iodine hydrogen halide nuoc Javel nhan biet",
         lead: "“Halogen” nghĩa là “tạo muối”. Đây là những phi kim hoạt động mạnh nhất.",
         body: `
 ${w("periodic", { only: [9, 17, 35, 53, 85, 117], highlight: [9, 17, 35, 53], compact: true, noControls: true, title: "Nhóm VIIA – halogen" })}
@@ -429,7 +429,7 @@ ${w("mol3d", { ids: ["hcl", "ccl4", "ch3cl", "vinylcl"] }, "Hợp chất của c
         ]
       },
       {
-        title: "Nitrogen, ammonia & nitric acid", level: "L11", min: 13, tags: "nitrogen ammonia NH3 nitric acid HNO3 muoi ammonium nitrate thu dong",
+        title: "Nitrogen, ammonia & nitric acid", level: "PT", min: 13, tags: "nitrogen ammonia NH3 nitric acid HNO3 muoi ammonium nitrate thu dong",
         lead: "78% không khí là nitrogen – trơ đến mức hầu hết sinh vật không thể dùng trực tiếp, dù nó là thành phần thiết yếu của protein.",
         body: `
 <h2>1. Nitrogen N₂</h2>
@@ -449,6 +449,12 @@ ${w("mol3d", { ids: ["n2", "nh3", "nh4", "hno3", "urea"] })}
 <li><b>Fe, Al, Cr bị thụ động</b> trong HNO₃ đặc nguội (và H₂SO₄ đặc nguội) ⇒ có thể chứa acid đặc nguội trong bình bằng nhôm, sắt.</li>
 <li>Kém bền với ánh sáng: 4HNO₃ → 4NO₂ + O₂ + 2H₂O ⇒ bảo quản trong chai tối màu.</li>
 </ul>
+<h2>4. Muối ammonium & hiện tượng phú dưỡng</h2>
+<ul>
+<li><b>Muối ammonium</b> (NH₄Cl, (NH₄)₂SO₄, NH₄NO₃) đều tan, là phân đạm. Với kiềm giải phóng NH₃ (mùi khai, làm quỳ ẩm hoá xanh) – cách nhận biết ion NH₄⁺: NH₄⁺ + OH⁻ → NH₃↑ + H₂O.</li>
+<li>Bị nhiệt phân: NH₄Cl ⇌ NH₃ + HCl; NH₄NO₃ —t°→ N₂O + 2H₂O.</li>
+<li><b>Phú dưỡng</b>: nitrate và phosphate từ phân bón, nước thải chảy vào ao hồ làm tảo phát triển bùng nổ; tảo chết phân huỷ tiêu thụ hết oxygen hoà tan ⇒ cá chết, nước bốc mùi.</li>
+</ul>
 <div class="callout fun"><b>Chu trình nitrogen</b>Tia sét cố định khoảng 5–8% lượng nitrogen tự nhiên (N₂ → NO → NO₂ → HNO₃ theo nước mưa → nitrate cho cây), phần lớn còn lại nhờ vi khuẩn nốt sần ở rễ cây họ đậu.</div>`,
         key: ["N₂ trơ do liên kết ba bền.", "NH₃: tan nhiều, base yếu, có tính khử; NH₃ + HCl → khói trắng NH₄Cl.", "HNO₃: acid mạnh, oxi hoá mạnh, không giải phóng H₂ với kim loại.", "Fe, Al, Cr thụ động trong HNO₃ đặc nguội."],
         quiz: [
@@ -459,7 +465,7 @@ ${w("mol3d", { ids: ["n2", "nh3", "nh4", "hno3", "urea"] })}
         ]
       },
       {
-        title: "Sulfur, sulfur dioxide & sulfuric acid", level: "L11", min: 13, tags: "sulfur luu huynh SO2 H2SO4 dac hao nuoc san xuat sulfuric acid mua acid",
+        title: "Sulfur, sulfur dioxide & sulfuric acid", level: "PT", min: 13, tags: "sulfur luu huynh SO2 H2SO4 dac hao nuoc san xuat sulfuric acid mua acid",
         lead: "Sulfuric acid được sản xuất nhiều nhất trong mọi hoá chất – sản lượng H₂SO₄ từng được dùng để đo trình độ công nghiệp của một quốc gia.",
         body: `
 <h2>1. Sulfur S</h2>
@@ -495,11 +501,11 @@ ${w("balancer", { eq: "Cu + H2SO4 -> CuSO4 + SO2 + H2O", examples: ["Fe + H2SO4 
 
   /* ===================== CHƯƠNG 15: ĐIỆN HOÁ ===================== */
   Chem.chapter({
-    id: "dienhoa", part: "p2", order: 15, icon: "🔋", title: "Điện hoá học",
+    id: "dienhoa", icon: "🔋", title: "Điện hoá học",
     desc: "Thế điện cực chuẩn, pin Galvani, điện phân, định luật Faraday và sự ăn mòn kim loại.",
     lessons: [
       {
-        title: "Thế điện cực chuẩn & pin Galvani", level: "L12", min: 14, tags: "the dien cuc chuan cap oxi hoa khu pin Galvani suc dien dong day dien hoa",
+        title: "Thế điện cực chuẩn & pin Galvani", level: "PT", min: 14, tags: "the dien cuc chuan cap oxi hoa khu pin Galvani suc dien dong day dien hoa",
         lead: "Một quả chanh, hai miếng kim loại khác nhau – và bạn có một chiếc pin. Bí mật nằm ở “sức đẩy electron” khác nhau của các kim loại.",
         body: `
 <h2>1. Cặp oxi hoá – khử và thế điện cực chuẩn</h2>
@@ -527,7 +533,7 @@ ${w("galvanic", { a: "Zn", b: "Cu" })}
         ]
       },
       {
-        title: "Điện phân & định luật Faraday", level: "L12", min: 13, tags: "dien phan nong chay dung dich Faraday ma dien",
+        title: "Điện phân & định luật Faraday", level: "PT", min: 13, tags: "dien phan nong chay dung dich Faraday ma dien",
         lead: "Pin biến hoá năng thành điện năng; điện phân làm điều ngược lại – dùng điện để “ép” phản ứng không tự xảy ra.",
         body: `
 <h2>1. Điện phân là gì?</h2>
@@ -557,7 +563,7 @@ ${w("galvanic", { a: "Zn", b: "Cu" })}
         ]
       },
       {
-        title: "Ăn mòn kim loại & chống ăn mòn", level: "L12", min: 10, tags: "an mon hoa hoc an mon dien hoa chong an mon phuong phap dien hoa ton sat tay",
+        title: "Ăn mòn kim loại & chống ăn mòn", level: "PT", min: 10, tags: "an mon hoa hoc an mon dien hoa chong an mon phuong phap dien hoa ton sat tay",
         lead: "Mỗi năm, khoảng 1/4 – 1/5 lượng thép sản xuất ra chỉ để thay thế phần bị ăn mòn.",
         body: `
 <h2>1. Ăn mòn hoá học và ăn mòn điện hoá</h2>
@@ -588,11 +594,11 @@ ${w("galvanic", { a: "Zn", b: "Fe" })}
 
   /* ===================== CHƯƠNG 16: KIM LOẠI ===================== */
   Chem.chapter({
-    id: "kimloai", part: "p2", order: 16, icon: "🔩", title: "Kim loại",
+    id: "kimloai", icon: "🔩", title: "Kim loại",
     desc: "Liên kết kim loại, tính chất chung, điều chế, hợp kim; kim loại kiềm, kiềm thổ, nhôm; kim loại chuyển tiếp và phức chất.",
     lessons: [
       {
-        title: "Đại cương về kim loại", level: "L12", min: 13, tags: "lien ket kim loai tinh chat vat li hoa hoc day hoat dong",
+        title: "Đại cương về kim loại", level: "PT", min: 13, tags: "lien ket kim loai tinh chat vat li hoa hoc day hoat dong",
         lead: "Vì sao kim loại sáng bóng, dẫn điện, dát mỏng được? Tất cả bắt nguồn từ “biển electron”.",
         body: `
 <h2>1. Liên kết kim loại</h2>
@@ -627,7 +633,7 @@ ${w("periodic", { mode: "cat", compact: true })}`,
         ]
       },
       {
-        title: "Điều chế kim loại & hợp kim", level: "L12", min: 10, tags: "dieu che kim loai nhiet luyen thuy luyen dien phan hop kim gang thep",
+        title: "Điều chế kim loại & hợp kim", level: "PT", min: 10, tags: "dieu che kim loai nhiet luyen thuy luyen dien phan hop kim gang thep",
         lead: "Hầu hết kim loại nằm trong quặng dưới dạng oxide, sulfide, muối. Luyện kim là nghệ thuật khử chúng về kim loại.",
         body: `
 <h2>1. Nguyên tắc</h2>
@@ -656,7 +662,7 @@ ${w("periodic", { mode: "cat", compact: true })}`,
         ]
       },
       {
-        title: "Kim loại nhóm IA, IIA & nhôm", level: "L12", min: 13, tags: "kim loai kiem kiem tho nhom nuoc cung mau ngon lua luong tinh",
+        title: "Kim loại nhóm IA, IIA & nhôm", level: "PT", min: 13, tags: "kim loai kiem kiem tho nhom nuoc cung mau ngon lua luong tinh",
         lead: "Sodium cắt được bằng dao, phải ngâm trong dầu hoả. Nhôm thì ngược lại – bền đến mức làm vỏ máy bay.",
         body: `
 ${w("periodic", { only: [3, 11, 19, 37, 55, 87, 4, 12, 20, 38, 56, 88, 13], highlight: [11, 12, 13, 20], compact: true, noControls: true, title: "Nhóm IA, IIA và nhôm" })}
@@ -692,7 +698,7 @@ ${w("atom", { Z: 11 })}
         ]
       },
       {
-        title: "Kim loại chuyển tiếp & phức chất", level: "L12", min: 13, tags: "kim loai chuyen tiep day thu nhat sat dong crom phuc chat phoi tu so phoi tri",
+        title: "Kim loại chuyển tiếp & phức chất", level: "PT", min: 13, tags: "kim loai chuyen tiep day thu nhat sat dong crom phuc chat phoi tu so phoi tri",
         lead: "Màu xanh của đồng sulfate, đỏ của hồng ngọc, lục của ngọc lục bảo – tất cả đều nhờ ion kim loại chuyển tiếp.",
         body: `
 <h2>1. Kim loại chuyển tiếp dãy thứ nhất (Sc → Cu)</h2>

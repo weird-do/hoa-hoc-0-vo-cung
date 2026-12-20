@@ -5,19 +5,26 @@
 
 ## Nội dung
 
-| Phần | Chương | Cấp độ |
-|---|---|---|
-| I · Nền tảng | Chất & hỗn hợp · Nguyên tử · Electron · Bảng tuần hoàn · Liên kết · Phản ứng & phương trình · Mol · Oxide – acid – base – muối | KHTN 6–8, Lớp 10 |
-| II · Phản ứng, năng lượng & vô cơ | Oxi hoá – khử · Năng lượng · Tốc độ · Cân bằng (điện li, pH, chuẩn độ) · Chất khí · Phi kim · Điện hoá · Kim loại & phức chất | Lớp 10–12 |
-| III · Hoá hữu cơ | Đại cương · Hydrocarbon · Dẫn xuất halogen – alcohol – phenol · Carbonyl & carboxylic acid · Ester – lipid – carbohydrate · Amine – protein – polymer | Lớp 11–12 |
-| IV · Đại học & xa hơn | Lượng tử & MO · Nhiệt động · Động học · Nernst · Trường tinh thể · Cơ chế & lập thể · Phổ học · Hạt nhân · Biên giới hoá học hiện đại | Đại học |
+Khung chương trình theo cách tổ chức của giáo trình phương Tây (OpenStax *Chemistry 2e*, IB/AP/A-level cho phổ thông; giáo trình hoá đại cương và chuyên ngành bậc đại học). Danh pháp và quy ước theo **IUPAC**: SATP 25 °C, 1 bar (24,79 L/mol); STP 0 °C, 1 bar (22,71 L/mol); dấu của công và nhiệt theo quy ước IUPAC. Lời giảng bằng tiếng Việt, thuật ngữ tiếng Anh hiện song song (bật/tắt trong Cài đặt) và có từ điển Việt – Anh hơn 360 mục.
 
-Tổng cộng **31 chương, 81 bài**. Mỗi bài có ý chính và quiz (trắc nghiệm, đúng/sai, điền số) kèm lời giải. Ứng dụng lưu điểm cao nhất của từng bài. Danh pháp theo IUPAC kèm tên tiếng Việt, quy ước theo GDPT 2018 (đkc 25 °C, 1 bar: 24,79 L/mol).
+| Phần | Chương |
+|---|---|
+| I · Nền tảng *(Foundations)* | Đo lường & phương pháp khoa học · Chất · Nguyên tử · Electron · Bảng tuần hoàn · Liên kết & danh pháp · Phản ứng · Mol · Acid – base – muối · Oxi hoá – khử |
+| II · Hoá đại cương *(General Chemistry)* | Lượng tử & MO · Nhiệt hoá học · Chất khí · Lỏng, rắn & giản đồ pha · Dung dịch & tính chất tập hợp · Tốc độ · Động học · Cân bằng (Kp, Q, ICE) · Cân bằng trong dung dịch (đệm, Ksp, Lewis & phức) · Nhiệt động học · Điện hoá & pin · Nernst · Hạt nhân |
+| III · Hoá vô cơ *(Inorganic)* | Phi kim & á kim (halogen, N, S, H, O, C – Si – B, P, khí hiếm) · Kim loại (khối s, d, f; gang thép) · Phối trí & cơ kim |
+| IV · Hoá hữu cơ *(Organic)* | Đại cương · Hydrocarbon & dầu mỏ · Dẫn xuất halogen – alcohol – phenol · Carbonyl · Ester – lipid – carbohydrate · Amine – protein – polymer · Cơ chế & lập thể · Phổ học · Tổng hợp hữu cơ & dị vòng |
+| V · Hoá sinh & hoá ứng dụng *(Biochemistry & Applied)* | Hoá sinh (DNA/RNA, enzyme, trao đổi chất) · Hoá dược & thực phẩm · Môi trường & an toàn hoá chất |
+| VI · Chuyên ngành & biên giới *(Advanced Topics)* | Hoá phân tích · Hoá lí (quang hoá, bề mặt & xúc tác) · Khoa học vật liệu · Biên giới hoá học hiện đại |
 
-**Trực quan hoá & công cụ (tab Lab):**
+Tổng cộng **42 chương, 127 bài, 587 câu hỏi**. Mỗi bài có cấp độ: **Nhập môn** (introductory) · **Phổ thông** (high school – IB/AP/A-level) · **Đại cương** (general chemistry, năm 1 đại học) · **Chuyên ngành** (upper-level). Mỗi bài có ý chính và quiz (trắc nghiệm, đúng/sai, điền số) kèm lời giải; ứng dụng lưu điểm cao nhất của từng bài.
+
+**Trực quan hoá & công cụ (tab Lab, 24 công cụ):**
 - Bảng tuần hoàn tương tác 118 nguyên tố, tô màu theo loại, khối, độ âm điện, bán kính, khối lượng, trạng thái, phóng xạ.
 - Mô hình nguyên tử Bohr động, tự “lắp” nguyên tử từ p, n, e, cấu hình electron và ô orbital (Aufbau, Pauli, Hund).
-- 48 phân tử 3D xoay được (toạ độ tối ưu bằng RDKit ETKDG + MMFF94), mô hình VSEPR, đám mây orbital hydrogen.
+- 75 phân tử 3D xoay được (toạ độ tối ưu bằng RDKit ETKDG + MMFF94; P₄, ferrocene, C₆₀… dựng hình học riêng), mô hình VSEPR, đám mây orbital hydrogen.
+- Ô mạng tinh thể 3D (lập phương đơn giản, bcc, fcc, NaCl, CsCl, kim cương) với đếm hạt, số phối trí, độ đặc khít, khối lượng riêng.
+- Giản đồ pha của nước và CO₂; dung dịch đệm (cân bằng điện tích chính xác); Ksp và hiệu ứng ion chung.
+- Động học enzyme Michaelis–Menten (3 kiểu ức chế, đồ thị Lineweaver–Burk); sắc kí bản mỏng; lí thuyết vùng năng lượng và LED.
 - Cân bằng phương trình (kể cả phương trình ion, hydrate), tính khối lượng mol.
 - Giản đồ năng lượng, phân bố Maxwell – Boltzmann, mô phỏng va chạm, cân bằng & Le Chatelier, ΔG = ΔH − TΔS.
 - Thang pH, tính pH, đường chuẩn độ, khí lí tưởng PV = nRT, pin Galvani, phân rã phóng xạ.
@@ -27,7 +34,7 @@ Tổng cộng **31 chương, 81 bài**. Mỗi bài có ý chính và quiz (trắ
 Ứng dụng không cần bước build. Chỉ cần một web server tĩnh bất kì:
 
 ```bash
-cd math-util-1a
+cd hoa-hoc-0-vo-cung
 python3 -m http.server 8000
 # mở http://localhost:8000
 ```
@@ -53,7 +60,7 @@ Android (Chrome) làm tương tự: menu ⋮, chọn **Cài đặt ứng dụng*
 
 Mọi đường dẫn trong app đều là đường dẫn tương đối, nên app chạy đúng ở thư mục con của GitHub Pages.
 
-**Khi cập nhật nội dung:** tăng `VERSION` trong `sw.js` (ví dụ `hoahoc-v1.0.1`) để thiết bị đã cài tải bản mới. Bản mới có hiệu lực sau khi mở lại app.
+**Khi cập nhật nội dung:** tăng `VERSION` trong `sw.js` (ví dụ `hoahoc-v2.0.1`) để thiết bị đã cài tải bản mới. Bản mới có hiệu lực sau khi mở lại app.
 
 ## Cấu trúc mã
 
@@ -66,10 +73,11 @@ js/core/ui.js            Tiện ích DOM, canvas, slider, công thức hoá họ
 js/core/store.js         Lưu tiến độ, điểm quiz (localStorage)
 js/core/view3d.js        Bộ dựng hình 3D bằng Canvas 2D (không cần WebGL)
 js/data/elements.js      118 nguyên tố + cấu hình electron
-js/data/molecules.js     48 phân tử 3D (sinh bởi tools/gen_molecules.py)
+js/data/molecules.js     75 phân tử 3D (sinh bởi tools/gen_molecules.py)
 js/widgets/*.js          Các widget trực quan hoá
-js/content/curriculum.js Cấu trúc phần/chương/bài, cấp độ
-js/content/p1a…p4.js     Nội dung bài học và quiz
+js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
+js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
+js/content/p*.js, x*.js  Nội dung bài học và quiz
 js/quiz.js               Bộ chạy quiz
 js/app.js                Router (hash), các màn hình
 tools/                   Script sinh dữ liệu, icon và kiểm thử
@@ -77,13 +85,15 @@ tools/                   Script sinh dữ liệu, icon và kiểm thử
 
 ### Thêm bài học
 
-Mỗi chương được khai báo bằng `Chem.chapter({...})` trong `js/content/*.js`. Ví dụ:
+Vị trí của mọi chương (phần, thứ tự, tên tiếng Anh) nằm duy nhất trong bảng `Chem.LAYOUT` của `js/content/curriculum.js`. Nội dung khai báo bằng `Chem.chapter({...})`, hoặc thêm bài vào cuối chương có sẵn bằng `Chem.extendChapter(id, [...])`:
 
 ```js
+// 1) curriculum.js: thêm dòng  vidu: ["p2", 99, "Example Chapter"]  vào Chem.LAYOUT
+// 2) file nội dung:
 Chem.chapter({
-  id: "vidu", part: "p2", order: 99, icon: "🧪", title: "Tên chương", desc: "Mô tả",
+  id: "vidu", icon: "🧪", title: "Tên chương", desc: "Mô tả",
   lessons: [{
-    title: "Tên bài", level: "L10", min: 10, tags: "tu khoa tim kiem",
+    title: "Tên bài", level: "PT", min: 10, tags: "tu khoa tim kiem",
     lead: "Câu dẫn", body: `<h2>…</h2> ${w("balancer", { eq: "H2 + O2 -> H2O" })}`,
     key: ["Ý chính 1", "Ý chính 2"],
     quiz: [
@@ -93,9 +103,10 @@ Chem.chapter({
     ]
   }]
 });
+Chem.extendChapter("chatkhi", [{ title: "Bài thêm", level: "DC", /* … */ }]);
 ```
 
-`level` là một trong `K6 K7 K8 K9 L10 L11 L12 DH`. Với câu điền số, `tol` là sai số tương đối (mặc định 2%). Người dùng được nhập dấu phẩy thập phân.
+`level` là một trong `NM` (nhập môn), `PT` (phổ thông), `DC` (đại cương), `CN` (chuyên ngành). Với câu điền số, `tol` là sai số tương đối (mặc định 2%). Người dùng được nhập dấu phẩy thập phân, dấu trừ và dạng khoa học (`2,74e-5`, `2,74×10^-5`); dưới ô nhập có nút chèn “−” và “×10ⁿ” vì bàn phím số của iPhone không có hai kí tự này. Nhớ thêm file mới vào `index.html` và danh sách `ASSETS` trong `sw.js`.
 
 ## Kiểm thử
 

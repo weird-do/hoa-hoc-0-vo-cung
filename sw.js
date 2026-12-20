@@ -1,12 +1,12 @@
 /* Service worker: lưu toàn bộ app vào bộ nhớ đệm để chạy offline.
  * Khi sửa nội dung, tăng VERSION để thiết bị tải bản mới. */
-var VERSION = "hoahoc-v1.0.0";
+var VERSION = "hoahoc-v2.0.0";
 var ASSETS = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
   "js/data/elements.js", "js/data/molecules.js",
   "js/core/ui.js", "js/core/store.js", "js/core/view3d.js",
-  "js/widgets/atomic.js", "js/widgets/periodic.js", "js/widgets/bonding.js", "js/widgets/reactions.js", "js/widgets/solutions.js",
-  "js/content/curriculum.js", "js/content/p1a.js", "js/content/p1b.js", "js/content/p2.js", "js/content/p3.js", "js/content/p4.js",
+  "js/widgets/atomic.js", "js/widgets/periodic.js", "js/widgets/bonding.js", "js/widgets/reactions.js", "js/widgets/solutions.js", "js/widgets/advanced.js",
+  "js/content/curriculum.js", "js/content/glossary.js", "js/content/p1a.js", "js/content/p1b.js", "js/content/p2.js", "js/content/p3.js", "js/content/p4.js", "js/content/x1.js", "js/content/x2.js", "js/content/x3.js", "js/content/x4.js",
   "js/quiz.js", "js/app.js",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"
 ];

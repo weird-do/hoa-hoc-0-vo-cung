@@ -21,11 +21,18 @@
     ["ionic", "⚡", "Liên kết ion", "Cho – nhận electron"],
     ["bondtype", "🧲", "Độ âm điện", "Δχ → loại liên kết"],
     ["states", "🧊", "Trạng thái của chất", "Rắn – lỏng – khí ở cấp hạt"],
-    ["halflife", "☢️", "Phân rã phóng xạ", "Chu kì bán rã"]
+    ["halflife", "☢️", "Phân rã phóng xạ", "Chu kì bán rã"],
+    ["unitcell", "🧊", "Ô mạng tinh thể", "Lập phương, NaCl, CsCl, kim cương – 3D"],
+    ["phase", "🗺️", "Giản đồ pha", "Nước & CO₂: điểm ba, điểm tới hạn"],
+    ["buffer", "🛡️", "Dung dịch đệm", "Thêm acid/base, so với nước cất"],
+    ["ksp", "🧂", "Tích số tan Ksp", "Q so với Ksp, hiệu ứng ion chung"],
+    ["michaelis", "🧬", "Động học enzyme", "Michaelis–Menten, chất ức chế"],
+    ["chroma", "🧫", "Sắc kí bản mỏng", "Tách hỗn hợp, đo Rf"],
+    ["band", "🔌", "Vùng năng lượng", "Kim loại, bán dẫn, cách điện, LED"]
   ];
 
   function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d"); }
-  function levelTag(lv) { return '<span class="tag lv-' + lv + '">' + (Chem.LEVELS[lv] || lv) + "</span>"; }
+  function levelTag(lv) { return '<span class="tag lv-' + lv + '" title="' + ((Chem.LEVEL_INFO || {})[lv] || "") + '">' + (Chem.LEVELS[lv] || lv) + "</span>"; }
   function chapterProgress(ch) {
     var done = 0; ch.lessons.forEach(function (l) { var r = store.lesson(l.id); if (r && r.done) done++; });
     return { done: done, total: ch.lessons.length };
@@ -81,11 +88,11 @@
     var tree = h("div"); main.appendChild(tree);
     Chem.PARTS.forEach(function (p) {
       tree.appendChild(h("div.part-title", { text: p.title }));
-      tree.appendChild(h("div.part-sub", { text: p.sub }));
+      tree.appendChild(h("div.part-sub", { html: "<i>" + p.en + "</i> — " + p.sub }));
       p.chapters.forEach(function (ch) {
         var pr = chapterProgress(ch), lv = {};
         ch.lessons.forEach(function (l) { lv[l.level] = 1; });
-        tree.appendChild(h("a.chap", { href: "#/chapter/" + ch.id, html: '<div class="em">' + ch.icon + '</div><div class="tx"><b>' + ch.title + "</b><small>" + ch.lessons.length + " bài · " + Object.keys(lv).map(function (k) { return Chem.LEVELS[k]; }).join(", ") + '</small><div class="bar"><i style="width:' + (pr.done / pr.total * 100) + '%"></i></div></div><span class="chev">›</span>' }));
+        tree.appendChild(h("a.chap", { href: "#/chapter/" + ch.id, html: '<div class="em">' + ch.icon + '</div><div class="tx"><b>' + ch.title + '</b><small class="en-name">' + ch.en + "</small><small>" + ch.lessons.length + " bài · " + Object.keys(lv).map(function (k) { return Chem.LEVELS[k]; }).join(", ") + '</small><div class="bar"><i style="width:' + (pr.done / pr.total * 100) + '%"></i></div></div><span class="chev">›</span>' }));
       });
     });
     function filter(q) {
@@ -111,7 +118,7 @@
     if (!ch) return notFound();
     setHeader(ch.icon + " " + ch.title, { back: true, parent: "#/" });
     var pr = chapterProgress(ch);
-    main.appendChild(h("div.card", { html: "<p style='margin:0'>" + ch.desc + '</p><div class="bar"><i style="width:' + (pr.done / pr.total * 100) + '%"></i></div><p class="hint">Đã hoàn thành ' + pr.done + "/" + pr.total + " bài</p>" }));
+    main.appendChild(h("div.card", { html: "<p class='en-name' style='margin:0 0 6px'>" + ch.en + "</p><p style='margin:0'>" + ch.desc + '</p><div class="bar"><i style="width:' + (pr.done / pr.total * 100) + '%"></i></div><p class="hint">Đã hoàn thành ' + pr.done + "/" + pr.total + " bài</p>" }));
     ch.lessons.forEach(function (l) { main.appendChild(lessonRow(l)); });
   }
 
@@ -128,6 +135,7 @@
       "<h1>" + l.title + "</h1>" + (l.lead ? '<p class="lead">' + l.lead + "</p>" : "") + l.body +
       (l.key ? '<div class="keypoints"><h3>📌 Ghi nhớ</h3><ul>' + l.key.map(function (k) { return "<li>" + k + "</li>"; }).join("") + "</ul></div>" : "");
     main.appendChild(art);
+    if (store.setting("enTerms") !== false && Chem.annotateTerms) Chem.annotateTerms(art);
     Chem.mountWidgets(art);
     var cta = h("a.btn.pri.big-cta", { href: "#/quiz/" + id, style: { textAlign: "center" }, html: "📝 Làm quiz (" + l.quiz.length + " câu)" });
     main.appendChild(cta);
@@ -227,6 +235,24 @@
     Chem.mountWidgets(main);
   }
 
+  /* ---------------- Từ điển thuật ngữ ---------------- */
+  function viewGlossary() {
+    setTab("lab");
+    setHeader("📖 Thuật ngữ Việt – Anh", { back: true, parent: "#/lab" });
+    var list = (Chem.GLOSSARY || []).slice().sort(function (a, b) { return a[0].localeCompare(b[0], "vi"); });
+    main.appendChild(h("p.hint", { text: list.length + " thuật ngữ, theo cách dùng trong các giáo trình tiếng Anh và danh pháp IUPAC.", style: { margin: "0 0 10px" } }));
+    var srch = h("div.search", {}, [h("input.inp", { type: "search", placeholder: "Tìm: liên kết, enthalpy, buffer…", on: { input: function (e) { draw(e.target.value); } } })]);
+    main.appendChild(srch);
+    var box = h("div.gloss"); main.appendChild(box);
+    function draw(q) {
+      q = norm((q || "").trim()); box.innerHTML = "";
+      var hits = list.filter(function (t) { return !q || norm(t[0]).indexOf(q) >= 0 || norm(t[1]).indexOf(q) >= 0; });
+      if (!hits.length) { box.appendChild(h("div.empty", { text: "Không có thuật ngữ phù hợp." })); return; }
+      box.innerHTML = hits.map(function (t) { return '<div class="gl-row"><b>' + t[0] + "</b><span>" + t[1] + "</span></div>"; }).join("");
+    }
+    draw("");
+  }
+
   function notFound() { setHeader("Không tìm thấy", { back: true }); main.appendChild(h("div.empty", { html: "Trang không tồn tại.<br><a href='#/'>Về trang chủ</a>" })); }
 
   /* ---------------- Cài đặt ---------------- */
@@ -235,6 +261,10 @@
     box.appendChild(h("h2", { text: "Cài đặt", style: { margin: "0 0 12px" } }));
     box.appendChild(h("div", { text: "Giao diện", style: { fontWeight: "700", marginBottom: "6px" } }));
     box.appendChild(ui.seg([["auto", "Theo máy"], ["light", "☀️ Sáng"], ["dark", "🌙 Tối"]], store.setting("theme") || "auto", function (v) { store.setting("theme", v); applyTheme(); }));
+    box.appendChild(h("div", { text: "Thuật ngữ tiếng Anh song song", style: { fontWeight: "700", margin: "14px 0 6px" } }));
+    box.appendChild(ui.seg([["on", "Hiện"], ["off", "Ẩn"]], store.setting("enTerms") === false ? "off" : "on", function (v) { store.setting("enTerms", v === "on"); }));
+    box.appendChild(h("a.btn", { href: "#/glossary", style: { display: "block", textAlign: "center", marginTop: "8px" }, text: "📖 Từ điển thuật ngữ Việt – Anh", on: { click: function () { ui._sheetClose && ui._sheetClose(); } } }));
+    box.appendChild(h("div.callout.key", { html: "<b>Cấp độ</b>" + Object.keys(Chem.LEVELS).map(function (k) { return levelTag(k) + " " + Chem.LEVEL_INFO[k]; }).join("<br>") }));
     box.appendChild(h("div.callout.tip", { html: "<b>Cài lên iPhone như một app</b>Mở trang này bằng <b>Safari</b> → nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) → <b>Thêm vào MH chính</b>. Sau lần mở đầu tiên, app chạy hoàn toàn offline." }));
     box.appendChild(h("div.callout.key", { html: "<b>Dữ liệu của bạn</b>Tiến độ và điểm quiz chỉ lưu trên thiết bị này (localStorage). Không có tài khoản, không gửi dữ liệu đi đâu." }));
     box.appendChild(ui.btn("🗑 Xoá toàn bộ tiến độ", function () {
@@ -260,6 +290,7 @@
       case "element": viewElement(parts[1]); break;
       case "molecules": viewMolecules(parts[1]); break;
       case "lab": parts[1] ? viewTool(parts[1]) : viewLab(); break;
+      case "glossary": viewGlossary(); break;
       default: notFound();
     }
     currentHash = hash;

@@ -6,8 +6,21 @@
   function qType(q) { return q.tf != null || typeof q.a === "boolean" ? "tf" : q.num != null ? "num" : "mc"; }
   Chem.qType = qType;
 
+  /** Đọc số người dùng nhập: chấp nhận dấu phẩy thập phân, dấu trừ Unicode, 2,74e-5, 2,74×10^-5, 2,74×10⁻⁵ */
+  var SUPC = { "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "⁻": "-", "⁺": "+" };
+  function parseNum(raw) {
+    var s = String(raw).replace(/\s/g, "").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]/g, function (c) { return SUPC[c]; }).replace(/[−–]/g, "-").replace(",", ".");
+    var m = s.match(/^([+-]?\d*\.?\d+)[x×*·]10\^?([+-]?\d+)$/i);
+    if (m) return parseFloat(m[1]) * Math.pow(10, +m[2]);
+    m = s.match(/^10\^([+-]?\d+)$/);
+    if (m) return Math.pow(10, +m[1]);
+    var v = Number(s);
+    return isNaN(v) ? parseFloat(s) : v;
+  }
+  Chem.parseNum = parseNum;
+
   function checkNum(q, raw) {
-    var v = parseFloat(String(raw).replace(/\s/g, "").replace(",", "."));
+    var v = parseNum(raw);
     if (isNaN(v)) return null;
     var target = q.num, tol = q.tol != null ? q.tol : 0.02;
     return Math.abs(v - target) <= Math.abs(target) * tol + (q.abs || 1e-9);
@@ -61,6 +74,18 @@
         inp.addEventListener("input", function () { chosen = inp.value; btn.disabled = !inp.value.trim(); });
         inp.addEventListener("keydown", function (e) { if (e.key === "Enter" && !btn.disabled) btn.click(); });
         area.appendChild(h("div.numin", {}, [inp, q.unit ? h("span.unit", { html: q.unit }) : null]));
+        // Bàn phím số của iPhone không có dấu trừ và luỹ thừa ⇒ thêm nút chèn nhanh
+        var ins = function (t) {
+          var a = inp.selectionStart != null ? inp.selectionStart : inp.value.length, b = inp.selectionEnd != null ? inp.selectionEnd : a;
+          inp.value = inp.value.slice(0, a) + t + inp.value.slice(b);
+          try { inp.focus({ preventScroll: true }); inp.setSelectionRange(a + t.length, a + t.length); } catch (e) { }
+          chosen = inp.value; btn.disabled = !inp.value.trim();
+        };
+        area.appendChild(h("div.num-tools", {}, [
+          h("button.chip", { type: "button", text: "−", title: "Dấu trừ", on: { mousedown: function (e) { e.preventDefault(); }, click: function () { ins("-"); } } }),
+          h("button.chip", { type: "button", html: "×10<sup>n</sup>", title: "Luỹ thừa 10", on: { mousedown: function (e) { e.preventDefault(); }, click: function () { ins("×10^"); } } }),
+          h("small", { text: "Ví dụ: 2,74×10^-5 hoặc 2,74e-5" })
+        ]));
         if (q.hint) area.appendChild(h("p.hint", { html: "Gợi ý: " + q.hint }));
         setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) { } }, 50);
       }

@@ -4,11 +4,11 @@
 
   /* ===================== CHƯƠNG 23: LƯỢNG TỬ ===================== */
   Chem.chapter({
-    id: "luongtu", part: "p4", order: 23, icon: "🌌", title: "Cơ học lượng tử & cấu trúc nguyên tử",
+    id: "luongtu", icon: "🌌", title: "Cơ học lượng tử & cấu trúc nguyên tử",
     desc: "Lưỡng tính sóng – hạt, phương trình Schrödinger, bốn số lượng tử, phổ nguyên tử hydrogen và thuyết orbital phân tử.",
     lessons: [
       {
-        title: "Sóng, hạt & bốn số lượng tử", level: "DH", min: 15, tags: "luong tu de Broglie Heisenberg Schrodinger so luong tu orbital pho hydrogen Bohr",
+        title: "Sóng, hạt & bốn số lượng tử", level: "DC", min: 15, tags: "luong tu de Broglie Heisenberg Schrodinger so luong tu orbital pho hydrogen Bohr",
         lead: "Electron không phải hòn bi chạy trên quỹ đạo. Nó là một “đám mây xác suất” – và điều đó thay đổi mọi thứ.",
         body: `
 <h2>1. Lưỡng tính sóng – hạt</h2>
@@ -40,7 +40,7 @@ ${w("orbital", { orb: "2p_z" })}
         ]
       },
       {
-        title: "Thuyết orbital phân tử (MO)", level: "DH", min: 12, tags: "orbital phan tu MO bac lien ket thuan tu O2 lien ket antibonding",
+        title: "Thuyết orbital phân tử (MO)", level: "DC", min: 12, tags: "orbital phan tu MO bac lien ket thuan tu O2 lien ket antibonding",
         lead: "Thuyết Lewis không giải thích được vì sao oxygen lỏng bị nam châm hút. Thuyết MO thì làm được.",
         body: `
 <h2>1. Ý tưởng</h2>
@@ -70,11 +70,11 @@ ${w("mol3d", { ids: ["h2", "n2", "o2", "benzene"] })}
 
   /* ===================== CHƯƠNG 24: NHIỆT ĐỘNG HỌC ===================== */
   Chem.chapter({
-    id: "nhietdong", part: "p4", order: 24, icon: "♨️", title: "Nhiệt động học hoá học",
+    id: "nhietdong", icon: "♨️", title: "Nhiệt động học hoá học",
     desc: "Entropy, nguyên lí II, năng lượng tự do Gibbs và mối liên hệ với hằng số cân bằng.",
     lessons: [
       {
-        title: "Entropy & năng lượng tự do Gibbs", level: "DH", min: 15, tags: "entropy nguyen li II Gibbs tu xay ra delta G hang so can bang",
+        title: "Entropy & năng lượng tự do Gibbs", level: "DC", min: 15, tags: "entropy nguyen li II Gibbs tu xay ra delta G hang so can bang",
         lead: "Vì sao đá tự tan ở nhiệt độ phòng dù quá trình đó thu nhiệt? Câu trả lời: entropy.",
         body: `
 <h2>1. Entropy S</h2>
@@ -107,11 +107,11 @@ ${w("gibbs", {})}
 
   /* ===================== CHƯƠNG 25: ĐỘNG HỌC ===================== */
   Chem.chapter({
-    id: "donghoc", part: "p4", order: 25, icon: "📈", title: "Động học hoá học",
+    id: "donghoc", icon: "📈", title: "Động học hoá học",
     desc: "Định luật tốc độ, bậc phản ứng, phương trình động học tích phân, chu kì bán huỷ, phương trình Arrhenius và cơ chế phản ứng.",
     lessons: [
       {
-        title: "Bậc phản ứng & phương trình Arrhenius", level: "DH", min: 15, tags: "dinh luat toc do bac phan ung chu ki ban huy Arrhenius co che giai doan quyet dinh toc do",
+        title: "Bậc phản ứng & phương trình Arrhenius", level: "DC", min: 15, tags: "dinh luat toc do bac phan ung chu ki ban huy Arrhenius co che giai doan quyet dinh toc do",
         lead: "Quy tắc “tăng 10 °C thì tốc độ gấp đôi” không phải phép màu – nó rơi ra từ một hàm mũ.",
         body: `
 <h2>1. Định luật tốc độ</h2>
@@ -144,11 +144,11 @@ ${w("energy", { dH: -40, Ea: 90 })}`,
 
   /* ===================== CHƯƠNG 26: ĐIỆN HOÁ NÂNG CAO ===================== */
   Chem.chapter({
-    id: "nernst", part: "p4", order: 26, icon: "⚡", title: "Điện hoá nâng cao",
+    id: "nernst", icon: "⚡", title: "Điện hoá nâng cao",
     desc: "Phương trình Nernst, quan hệ giữa sức điện động, năng lượng Gibbs và hằng số cân bằng.",
     lessons: [
       {
-        title: "Phương trình Nernst & ΔG = −nFE", level: "DH", min: 13, tags: "Nernst suc dien dong nong do Gibbs hang so can bang pin nong do pH ke",
+        title: "Phương trình Nernst & ΔG = −nFE", level: "DC", min: 13, tags: "Nernst suc dien dong nong do Gibbs hang so can bang pin nong do pH ke",
         lead: "Pin “chết” không phải vì hết kim loại – mà vì nồng độ ion thay đổi đến khi sức điện động bằng 0.",
         body: `
 <h2>1. Liên hệ với nhiệt động học</h2>
@@ -176,11 +176,11 @@ ${w("galvanic", { a: "Zn", b: "Cu" })}
 
   /* ===================== CHƯƠNG 27: PHỐI TRÍ ===================== */
   Chem.chapter({
-    id: "phoitri", part: "p4", order: 27, icon: "💎", title: "Hoá học phối trí",
+    id: "phoitri", icon: "💎", title: "Hoá học phối trí & cơ kim",
     desc: "Thuyết trường tinh thể, màu sắc và từ tính của phức chất, đồng phân hình học.",
     lessons: [
       {
-        title: "Thuyết trường tinh thể & màu của phức chất", level: "DH", min: 14, tags: "truong tinh the tach muc d spin cao spin thap day hoa pho mau phuc cisplatin",
+        title: "Thuyết trường tinh thể & màu của phức chất", level: "DC", min: 14, tags: "truong tinh the tach muc d spin cao spin thap day hoa pho mau phuc cisplatin",
         lead: "Hồng ngọc đỏ và ngọc lục bảo xanh đều có màu nhờ cùng một ion: Cr³⁺. Khác biệt nằm ở “trường” xung quanh nó.",
         body: `
 <h2>1. Sự tách mức năng lượng d</h2>
@@ -209,11 +209,11 @@ ${w("orbital", { orb: "3d_z²" })}
 
   /* ===================== CHƯƠNG 28: CƠ CHẾ HỮU CƠ ===================== */
   Chem.chapter({
-    id: "cochehc", part: "p4", order: 28, icon: "🔀", title: "Cơ chế phản ứng hữu cơ & lập thể",
+    id: "cochehc", icon: "🔀", title: "Cơ chế phản ứng hữu cơ & lập thể",
     desc: "Carbocation, thế nucleophile SN1/SN2, tách E1/E2, cộng electrophile và đồng phân quang học.",
     lessons: [
       {
-        title: "SN1, SN2 & cộng electrophile", level: "DH", min: 15, tags: "co che SN1 SN2 E1 E2 carbocation nucleophile electrophile Walden",
+        title: "SN1, SN2 & cộng electrophile", level: "DC", min: 15, tags: "co che SN1 SN2 E1 E2 carbocation nucleophile electrophile Walden",
         lead: "Các quy tắc Markovnikov, Zaitsev mà bạn học thuộc ở phổ thông đều có lời giải thích rất “vật lí” ở cấp độ cơ chế.",
         body: `
 <h2>1. Tác nhân</h2>
@@ -242,7 +242,7 @@ ${w("energy", { dH: -30, Ea: 70 })}
         ]
       },
       {
-        title: "Đồng phân quang học & tính chiral", level: "DH", min: 11, tags: "chiral doi quang carbon bat doi R S racemic thalidomide",
+        title: "Đồng phân quang học & tính chiral", level: "DC", min: 11, tags: "chiral doi quang carbon bat doi R S racemic thalidomide",
         lead: "Hai bàn tay của bạn giống hệt nhau nhưng không thể chồng khít lên nhau. Nhiều phân tử cũng vậy.",
         body: `
 <h2>1. Tính chiral</h2>
@@ -268,11 +268,11 @@ ${w("mol3d", { ids: ["alanine", "glycine", "glucose"] }, "Alanine có C bất đ
 
   /* ===================== CHƯƠNG 29: PHỔ HỌC ===================== */
   Chem.chapter({
-    id: "phohoc", part: "p4", order: 29, icon: "🔬", title: "Các phương pháp phổ",
+    id: "phohoc", icon: "🔬", title: "Các phương pháp phổ",
     desc: "Phổ hồng ngoại IR, phổ khối lượng MS, cộng hưởng từ hạt nhân NMR và quang phổ UV-Vis.",
     lessons: [
       {
-        title: "IR, MS, NMR & UV-Vis", level: "DH", min: 15, tags: "pho hong ngoai IR pho khoi luong MS NMR do dich chuyen hoa hoc UV-Vis Lambert-Beer",
+        title: "IR, MS, NMR & UV-Vis", level: "DC", min: 15, tags: "pho hong ngoai IR pho khoi luong MS NMR do dich chuyen hoa hoc UV-Vis Lambert-Beer",
         lead: "Nhà hoá học hiện đại hiếm khi “nếm thử” chất lạ. Họ chiếu sáng nó, bắn phá nó, đặt nó vào nam châm – và đọc cấu trúc từ các phổ.",
         body: `
 <h2>1. Phổ hồng ngoại (IR) – nhận ra nhóm chức</h2>
@@ -309,11 +309,11 @@ ${w("mol3d", { ids: ["ethanol", "acetone", "ethylacetate", "caffeine"] }, "Ethan
 
   /* ===================== CHƯƠNG 30: HẠT NHÂN ===================== */
   Chem.chapter({
-    id: "hatnhan", part: "p4", order: 30, icon: "☢️", title: "Hoá học hạt nhân",
+    id: "hatnhan", icon: "☢️", title: "Hoá học hạt nhân",
     desc: "Phóng xạ α, β, γ, chu kì bán rã, định tuổi bằng carbon-14, phân hạch và nhiệt hạch.",
     lessons: [
       {
-        title: "Phóng xạ & chu kì bán rã", level: "DH", min: 13, tags: "phong xa alpha beta gamma chu ki ban ra carbon-14 dinh tuoi y hoc hat nhan",
+        title: "Phóng xạ & chu kì bán rã", level: "DC", min: 13, tags: "phong xa alpha beta gamma chu ki ban ra carbon-14 dinh tuoi y hoc hat nhan",
         lead: "Hạt nhân không bất biến. Một số tự vỡ ra – theo một nhịp đều đặn đến mức có thể dùng làm đồng hồ cho hàng nghìn năm.",
         body: `
 <h2>1. Các loại phóng xạ</h2>
@@ -347,11 +347,11 @@ ${w("halflife", {})}
 
   /* ===================== CHƯƠNG 31: TIẾN TỚI VÔ CÙNG ===================== */
   Chem.chapter({
-    id: "vocung", part: "p4", order: 31, icon: "♾️", title: "Tiến tới vô cùng",
+    id: "vocung", icon: "♾️", title: "Tiến tới vô cùng",
     desc: "Hoá học xanh, vật liệu mới, hoá sinh, hoá tính toán – bản đồ các hướng đi tiếp theo.",
     lessons: [
       {
-        title: "Biên giới của hoá học hiện đại", level: "DH", min: 12, tags: "hoa hoc xanh hieu suat nguyen tu vat lieu nano graphene MOF cham luong tu hoa sinh AlphaFold Nobel",
+        title: "Biên giới của hoá học hiện đại", level: "CN", min: 12, tags: "hoa hoc xanh hieu suat nguyen tu vat lieu nano graphene MOF cham luong tu hoa sinh AlphaFold Nobel",
         lead: "Bạn đã đi từ “chất là gì” đến cơ học lượng tử. Đây không phải điểm cuối – đây là chỗ bắt đầu của nghiên cứu.",
         body: `
 <h2>1. Hoá học xanh</h2>

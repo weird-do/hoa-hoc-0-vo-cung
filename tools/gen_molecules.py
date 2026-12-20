@@ -55,6 +55,34 @@ MOLS = [
     ("glucose", "OC[C@H]1O[C@@H](O)[C@H](O)[C@@H](O)[C@@H]1O", "β-D-Glucose", "C₆H₁₂O₆", "Carbohydrate", "Dạng vòng 6 cạnh (pyranose) cấu dạng ghế; mọi nhóm –OH ở vị trí equatorial nên rất bền."),
     ("aspirin", "CC(=O)Oc1ccccc1C(=O)O", "Aspirin", "C₉H₈O₄", "Hợp chất khác", "Acetylsalicylic acid – vừa có nhóm ester vừa có nhóm –COOH."),
     ("caffeine", "Cn1cnc2c1c(=O)n(C)c(=O)n2C", "Caffeine", "C₈H₁₀N₄O₂", "Hợp chất khác", "Alkaloid trong cà phê, trà; khung purine."),
+    # --- bổ sung (khung chương trình mở rộng) ---
+    ("o3", "[O-][O+]=O", "Ozone", "O₃", "Vô cơ đơn giản", "Dạng góc ≈ 117°; hai liên kết O–O dài bằng nhau (128 pm) do cộng hưởng – trung gian giữa liên kết đơn và đôi."),
+    ("no3", "[O-][N+](=O)[O-]", "Ion nitrate", "NO₃⁻", "Ion", "Tam giác phẳng; ba liên kết N–O giống hệt nhau nhờ cộng hưởng (bậc liên kết 4/3)."),
+    ("co3", "[O-]C([O-])=O", "Ion carbonate", "CO₃²⁻", "Ion", "Tam giác phẳng; ba liên kết C–O bằng nhau nhờ cộng hưởng."),
+    ("h3po4", "OP(=O)(O)O", "Phosphoric acid", "H₃PO₄", "Acid", "P ở tâm tứ diện; acid ba nấc, khá yếu (pKa₁ ≈ 2,1)."),
+    ("p4", "P12P3P1P23", "Phosphorus trắng", "P₄", "Vô cơ đơn giản", "Tứ diện P₄ với góc P–P–P chỉ 60° – sức căng lớn nên phosphorus trắng rất hoạt động, tự bốc cháy trong không khí."),
+    ("boricacid", "OB(O)O", "Boric acid", "B(OH)₃", "Acid", "B lai hoá sp², phân tử phẳng; là acid Lewis (nhận OH⁻) chứ không cho H⁺."),
+    ("xef2", "F[Xe]F", "Xenon difluoride", "XeF₂", "Vô cơ đơn giản", "Hợp chất của khí hiếm: thẳng hàng (AX₂E₃) – ba cặp electron tự do nằm ở mặt phẳng xích đạo."),
+    ("cfc12", "FC(F)(Cl)Cl", "Dichlorodifluoromethane (CFC-12)", "CCl₂F₂", "Dẫn xuất halogen", "Freon làm lạnh thế hệ cũ; dưới tia UV giải phóng Cl· phá huỷ tầng ozone."),
+    ("butadiene", "C=CC=C", "Buta-1,3-diene", "C₄H₆", "Hydrocarbon", "Diene liên hợp – thành phần của phản ứng Diels–Alder và monomer của cao su buna."),
+    ("cyclohexene", "C1=CCCCC1", "Cyclohexene", "C₆H₁₀", "Hydrocarbon", "Sản phẩm Diels–Alder của buta-1,3-diene với ethene."),
+    ("diethylether", "CCOCC", "Diethyl ether", "(C₂H₅)₂O", "Hợp chất khác", "Dung môi kinh điển cho thuốc thử Grignard; từng được dùng gây mê."),
+    ("pyridine", "c1ccncc1", "Pyridine", "C₅H₅N", "Dị vòng", "Dị vòng thơm 6 cạnh; cặp electron tự do của N không tham gia hệ thơm nên pyridine là base."),
+    ("pyrrole", "c1cc[nH]c1", "Pyrrole", "C₄H₅N", "Dị vòng", "Dị vòng thơm 5 cạnh; cặp electron của N tham gia hệ 6 electron π nên pyrrole hầu như không có tính base."),
+    ("furan", "c1ccoc1", "Furan", "C₄H₄O", "Dị vòng", "Dị vòng thơm 5 cạnh chứa O."),
+    ("adenine", "Nc1ncnc2[nH]cnc12", "Adenine (A)", "C₅H₅N₅", "Acid nucleic", "Base purine; bắt cặp với T (trong DNA) hoặc U (trong RNA) bằng 2 liên kết hydrogen."),
+    ("guanine", "Nc1nc2[nH]cnc2c(=O)[nH]1", "Guanine (G)", "C₅H₅N₅O", "Acid nucleic", "Base purine; bắt cặp với C bằng 3 liên kết hydrogen."),
+    ("cytosine", "Nc1cc[nH]c(=O)n1", "Cytosine (C)", "C₄H₅N₃O", "Acid nucleic", "Base pyrimidine; bắt cặp với G."),
+    ("thymine", "Cc1c[nH]c(=O)[nH]c1=O", "Thymine (T)", "C₅H₆N₂O₂", "Acid nucleic", "Base pyrimidine chỉ có trong DNA; bắt cặp với A."),
+    ("uracil", "O=c1cc[nH]c(=O)[nH]1", "Uracil (U)", "C₄H₄N₂O₂", "Acid nucleic", "Base pyrimidine thay thế thymine trong RNA."),
+    ("atp", "C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N", "Adenosine triphosphate (ATP)", "C₁₀H₁₆N₅O₁₃P₃", "Hoá sinh", "“Đồng tiền năng lượng” của tế bào: thuỷ phân một liên kết phosphoanhydride giải phóng ≈ 30,5 kJ/mol (điều kiện chuẩn sinh hoá)."),
+    ("vitaminc", "C([C@@H]([C@@H]1C(=C(C(=O)O1)O)O)O)O", "Vitamin C (ascorbic acid)", "C₆H₈O₆", "Hoá sinh", "Chất chống oxi hoá tan trong nước; thiếu vitamin C gây bệnh scorbut."),
+    ("cholesterol", "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C", "Cholesterol", "C₂₇H₄₆O", "Hoá sinh", "Steroid trong màng tế bào; tiền chất của hormone steroid và vitamin D."),
+    ("paracetamol", "CC(=O)Nc1ccc(O)cc1", "Paracetamol (acetaminophen)", "C₈H₉NO₂", "Thuốc", "Thuốc giảm đau, hạ sốt; có nhóm amide và nhóm phenol."),
+    ("ibuprofen", "CC(C)Cc1ccc(cc1)C(C)C(=O)O", "Ibuprofen", "C₁₃H₁₈O₂", "Thuốc", "Thuốc chống viêm không steroid (NSAID); có 1 carbon bất đối, thường bán dưới dạng racemic."),
+    ("penicillin", "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C", "Penicillin G", "C₁₆H₁₈N₂O₄S", "Thuốc", "Kháng sinh đầu tiên (Fleming, 1928); vòng β-lactam 4 cạnh chịu sức căng lớn là “đầu đạn” phản ứng với enzyme của vi khuẩn."),
+    ("ferrocene", "", "Ferrocene", "Fe(C₅H₅)₂", "Cơ kim", "Hợp chất “bánh kẹp” (sandwich): Fe²⁺ nằm giữa hai vòng cyclopentadienyl – mở ra ngành hoá cơ kim hiện đại (Nobel 1973)."),
+    ("c60", "", "Buckminsterfullerene", "C₆₀", "Vật liệu", "60 nguyên tử C xếp thành 12 ngũ giác và 20 lục giác – hình quả bóng đá (Nobel 1996)."),
 ]
 
 def build(mid, smi):
@@ -100,11 +128,75 @@ def pyramid(center, outer, angle_deg, length):
         atoms.append([outer, round(r * math.cos(a), 3), round(-hgt * 0.25, 3), round(r * math.sin(a), 3)])
     return atoms
 
+
+def linear3(center, outer, length):
+    return [[center, 0.0, 0.0, 0.0], [outer, -length, 0.0, 0.0], [outer, length, 0.0, 0.0]]
+
+def p4():
+    k = 2.21 / (2 * math.sqrt(2))
+    pts = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+    atoms = [["P", round(x * k, 3), round(y * k, 3), round(z * k, 3)] for x, y, z in pts]
+    return atoms, [[i, j, 1] for i in range(4) for j in range(i + 1, 4)]
+
+def ferrocene():
+    atoms, bonds = [["Fe", 0.0, 0.0, 0.0]], []
+    r, d, ch = 1.40 / (2 * math.sin(math.pi / 5)), 1.66, 1.08
+    for z in (d, -d):
+        c0 = len(atoms)
+        for k in range(5):
+            a = 2 * math.pi * k / 5
+            atoms.append(["C", round(r * math.cos(a), 3), round(z, 3), round(r * math.sin(a), 3)])
+        for k in range(5):
+            a = 2 * math.pi * k / 5
+            atoms.append(["H", round((r + ch) * math.cos(a), 3), round(z * 1.03, 3), round((r + ch) * math.sin(a), 3)])
+        for k in range(5):
+            bonds.append([c0 + k, c0 + (k + 1) % 5, 1])
+            bonds.append([c0 + k, c0 + 5 + k, 1])
+            bonds.append([0, c0 + k, 1])
+    return atoms, bonds
+
+def c60():
+    phi = (1 + math.sqrt(5)) / 2
+    base = [(0, 1, 3 * phi), (1, 2 + phi, 2 * phi), (phi, 2, 2 * phi + 1)]
+    pts = set()
+    for b in base:
+        for sx in (1, -1):
+            for sy in (1, -1):
+                for sz in (1, -1):
+                    v = (b[0] * sx, b[1] * sy, b[2] * sz)
+                    for k in range(3):
+                        pts.add(tuple(round(c, 6) for c in (v[k % 3], v[(k + 1) % 3], v[(k + 2) % 3])))
+    pts = sorted(pts)
+    assert len(pts) == 60, len(pts)
+    n = len(pts)
+    nb = {i: set() for i in range(n)}
+    for i in range(n):
+        for j in range(i + 1, n):
+            if abs(math.dist(pts[i], pts[j]) - 2) < 1e-3:
+                nb[i].add(j); nb[j].add(i)
+    def in_pentagon(i, j):
+        for x in nb[j] - {i}:
+            for y in nb[x] - {j, i}:
+                for z in nb[y] - {x, j, i}:
+                    if i in nb[z]:
+                        return True
+        return False
+    k = 1.42 / 2
+    atoms = [["C", round(p[0] * k, 3), round(p[1] * k, 3), round(p[2] * k, 3)] for p in pts]
+    bonds = [[i, j, 1 if in_pentagon(i, j) else 2] for i in range(n) for j in nb[i] if j > i]
+    assert len(bonds) == 90 and sum(1 for b in bonds if b[2] == 2) == 30
+    return atoms, bonds
+
 # Hình học thực nghiệm cho vài phân tử nhỏ (chính xác hơn trường lực)
 OVERRIDE = {
     "h2o": (bent("O", "H", 104.5, 0.958), [[0, 1, 1], [0, 2, 1]]),
     "so2": (bent("S", "O", 119.5, 1.431), [[0, 1, 2], [0, 2, 2]]),
     "nh3": (pyramid("N", "H", 106.7, 1.012), [[0, 1, 1], [0, 2, 1], [0, 3, 1]]),
+    "o3": (bent("O", "O", 116.8, 1.278), [[0, 1, 2], [0, 2, 1]]),
+    "xef2": (linear3("Xe", "F", 1.977), [[0, 1, 1], [0, 2, 1]]),
+    "p4": p4(),
+    "ferrocene": ferrocene(),
+    "c60": c60(),
 }
 
 out = []

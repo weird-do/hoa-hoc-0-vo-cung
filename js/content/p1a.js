@@ -4,11 +4,11 @@
 
   /* ===================== CHƯƠNG 1 ===================== */
   Chem.chapter({
-    id: "chat", part: "p1", order: 1, icon: "🧪", title: "Chất và sự biến đổi của chất",
+    id: "chat", icon: "🧪", title: "Chất và sự biến đổi của chất",
     desc: "Điểm xuất phát: hoá học nghiên cứu gì, chất tồn tại ở những thể nào, hỗn hợp và cách tách, biến đổi vật lí khác biến đổi hoá học ra sao.",
     lessons: [
       {
-        title: "Hoá học là gì? Chất quanh ta", level: "K6", min: 8, tags: "vat the tinh chat vat li hoa hoc an toan",
+        title: "Hoá học là gì? Chất quanh ta", level: "NM", min: 8, tags: "vat the tinh chat vat li hoa hoc an toan",
         lead: "Mọi thứ bạn chạm vào – không khí, nước, cơ thể bạn, chiếc điện thoại – đều được tạo nên từ chất. Hoá học là khoa học về chất.",
         body: `
 <h2>1. Hoá học nghiên cứu gì?</h2>
@@ -54,7 +54,7 @@ ${w("atom", { Z: 8, build: false })}
         ]
       },
       {
-        title: "Ba thể của chất & sự chuyển thể", level: "K6", min: 9, tags: "ran long khi nong chay soi bay hoi ngung tu thang hoa",
+        title: "Ba thể của chất & sự chuyển thể", level: "NM", min: 9, tags: "ran long khi nong chay soi bay hoi ngung tu thang hoa",
         lead: "Cùng là nước nhưng có thể là băng, là nước lỏng hay hơi nước. Điều gì khác nhau ở cấp độ hạt?",
         body: `
 <h2>1. Ba thể cơ bản</h2>
@@ -87,7 +87,7 @@ ${w("states", { T: -20 })}
         ]
       },
       {
-        title: "Chất tinh khiết, hỗn hợp & cách tách chất", level: "K6", min: 10, tags: "don chat hop chat dung dich huyen phu nhu tuong loc chung cat chiet co can",
+        title: "Chất tinh khiết, hỗn hợp & cách tách chất", level: "NM", min: 10, tags: "don chat hop chat dung dich huyen phu nhu tuong loc chung cat chiet co can",
         lead: "Nước biển, không khí, sữa đều là hỗn hợp. Làm sao để lấy được muối từ nước biển hay cồn từ rượu?",
         body: `
 <h2>1. Chất tinh khiết và hỗn hợp</h2>
@@ -129,7 +129,7 @@ ${w("mol3d", { ids: ["o2", "n2", "h2o", "co2", "nh3", "ch4"] }, "Đơn chất (O
         ]
       },
       {
-        title: "Biến đổi vật lí và biến đổi hoá học", level: "K8", min: 8, tags: "hien tuong vat li hoa hoc dau hieu phan ung",
+        title: "Biến đổi vật lí và biến đổi hoá học", level: "NM", min: 8, tags: "hien tuong vat li hoa hoc dau hieu phan ung",
         lead: "Xé tờ giấy và đốt tờ giấy – cả hai đều làm tờ giấy “biến mất”, nhưng chỉ một trong hai tạo ra chất mới.",
         body: `
 <h2>1. Phân biệt hai loại biến đổi</h2>
@@ -161,11 +161,11 @@ ${w("energy", { dH: -60, Ea: 80 }, "Phần lớn phản ứng cần vượt qua 
 
   /* ===================== CHƯƠNG 2 ===================== */
   Chem.chapter({
-    id: "nguyentu", part: "p1", order: 2, icon: "⚛️", title: "Nguyên tử",
+    id: "nguyentu", icon: "⚛️", title: "Nguyên tử",
     desc: "Bên trong mọi chất là nguyên tử: proton, neutron, electron. Số hiệu nguyên tử, số khối, đồng vị và hành trình khám phá cấu trúc nguyên tử.",
     lessons: [
       {
-        title: "Cấu tạo nguyên tử: proton, neutron, electron", level: "K7", min: 10, tags: "hat nhan vo nguyen tu proton neutron electron dien tich khoi luong",
+        title: "Cấu tạo nguyên tử: proton, neutron, electron", level: "NM", min: 10, tags: "hat nhan vo nguyen tu proton neutron electron dien tich khoi luong",
         lead: "Nguyên tử nhỏ đến mức một giọt nước chứa khoảng 5×10²¹ nguyên tử. Bên trong nó có gì?",
         body: `
 <h2>1. Nguyên tử gồm những gì?</h2>
@@ -199,7 +199,7 @@ ${w("atom", { Z: 3, build: true })}
         ]
       },
       {
-        title: "Nguyên tố hoá học, số hiệu và số khối", level: "L10", min: 10, tags: "so hieu nguyen tu Z so khoi A ki hieu nguyen to ion cation anion",
+        title: "Nguyên tố hoá học, số hiệu và số khối", level: "PT", min: 10, tags: "so hieu nguyen tu Z so khoi A ki hieu nguyen to ion cation anion",
         lead: "Tất cả nguyên tử có 6 proton đều là carbon – dù chúng có 6, 7 hay 8 neutron. Số proton chính là “chứng minh thư” của nguyên tố.",
         body: `
 <h2>1. Nguyên tố hoá học</h2>
@@ -232,7 +232,7 @@ ${w("atom", { Z: 17, E: 17, build: true })}
         ]
       },
       {
-        title: "Đồng vị và nguyên tử khối trung bình", level: "L10", min: 10, tags: "dong vi nguyen tu khoi trung binh deuterium tritium amu",
+        title: "Đồng vị và nguyên tử khối trung bình", level: "PT", min: 10, tags: "dong vi nguyen tu khoi trung binh deuterium tritium amu",
         lead: "Vì sao nguyên tử khối của chlorine là 35,45 chứ không phải số nguyên? Câu trả lời nằm ở đồng vị.",
         body: `
 <h2>1. Đồng vị</h2>
@@ -261,7 +261,7 @@ ${w("atom", { Z: 6, N: 6, build: true })}
         ]
       },
       {
-        title: "Hành trình khám phá nguyên tử", level: "L10", min: 9, tags: "lich su mo hinh nguyen tu Dalton Thomson Rutherford Bohr Schrodinger Chadwick",
+        title: "Hành trình khám phá nguyên tử", level: "PT", min: 9, tags: "lich su mo hinh nguyen tu Dalton Thomson Rutherford Bohr Schrodinger Chadwick",
         lead: "Mô hình nguyên tử đã thay đổi năm lần trong hơn 100 năm. Mỗi lần, một thí nghiệm khéo léo đã lật đổ quan niệm cũ.",
         body: `
 <h2>Dòng thời gian</h2>
@@ -293,11 +293,11 @@ ${w("orbital", { orb: "2p_z" })}
 
   /* ===================== CHƯƠNG 3 ===================== */
   Chem.chapter({
-    id: "electron", part: "p1", order: 3, icon: "🌀", title: "Lớp vỏ electron",
+    id: "electron", icon: "🌀", title: "Lớp vỏ electron",
     desc: "Electron sắp xếp theo lớp, phân lớp và orbital. Cấu hình electron giải thích vì sao nguyên tố là kim loại, phi kim hay khí hiếm.",
     lessons: [
       {
-        title: "Lớp, phân lớp và orbital", level: "L10", min: 10, tags: "lop electron phan lop s p d f orbital so electron toi da 2n2",
+        title: "Lớp, phân lớp và orbital", level: "PT", min: 10, tags: "lop electron phan lop s p d f orbital so electron toi da 2n2",
         lead: "Electron không “nằm lộn xộn”: chúng sống trong các “tầng” (lớp), “phòng” (phân lớp) và “giường” (orbital) có sức chứa xác định.",
         body: `
 <h2>1. Orbital nguyên tử</h2>
@@ -331,7 +331,7 @@ ${w("orbital", { orb: "1s" })}
         ]
       },
       {
-        title: "Quy tắc viết cấu hình electron", level: "L10", min: 12, tags: "cau hinh electron aufbau vung ben pauli hund o orbital ngoai le Cr Cu",
+        title: "Quy tắc viết cấu hình electron", level: "PT", min: 12, tags: "cau hinh electron aufbau vung ben pauli hund o orbital ngoai le Cr Cu",
         lead: "Có ba quy tắc đơn giản – nắm được chúng, bạn viết được cấu hình electron cho hầu hết 118 nguyên tố.",
         body: `
 <h2>1. Nguyên lí vững bền (Aufbau)</h2>
@@ -365,7 +365,7 @@ ${w("econfig", { Z: 8 })}
         ]
       },
       {
-        title: "Electron lớp ngoài cùng & tính chất nguyên tố", level: "L10", min: 8, tags: "electron hoa tri lop ngoai cung kim loai phi kim khi hiem octet",
+        title: "Electron lớp ngoài cùng & tính chất nguyên tố", level: "PT", min: 8, tags: "electron hoa tri lop ngoai cung kim loai phi kim khi hiem octet",
         lead: "Hoá học của một nguyên tố được quyết định chủ yếu bởi vài electron ở lớp ngoài cùng.",
         body: `
 <h2>1. Electron hoá trị</h2>
@@ -394,11 +394,11 @@ ${w("ionic", { M: "Na", X: "Cl" })}
 
   /* ===================== CHƯƠNG 4 ===================== */
   Chem.chapter({
-    id: "bangtuanhoan", part: "p1", order: 4, icon: "🧱", title: "Bảng tuần hoàn",
+    id: "bangtuanhoan", icon: "🧱", title: "Bảng tuần hoàn",
     desc: "Bản đồ của toàn bộ hoá học: cấu tạo bảng tuần hoàn, xu hướng biến đổi bán kính – độ âm điện – tính kim loại, và định luật tuần hoàn.",
     lessons: [
       {
-        title: "Cấu tạo bảng tuần hoàn", level: "L10", min: 11, tags: "o nguyen to chu ki nhom A B khoi s p d f vi tri",
+        title: "Cấu tạo bảng tuần hoàn", level: "PT", min: 11, tags: "o nguyen to chu ki nhom A B khoi s p d f vi tri",
         lead: "Năm 1869, Mendeleev xếp 63 nguyên tố đã biết thành một bảng và chừa chỗ trống cho những nguyên tố chưa ai tìm ra. Ông đã đúng.",
         body: `
 <h2>1. Nguyên tắc sắp xếp</h2>
@@ -436,7 +436,7 @@ Z = 26: [Ar]3d⁶4s² → 4 lớp ⇒ <b>chu kì 4</b>; e cuối ở 3d ⇒ kh�
         ]
       },
       {
-        title: "Xu hướng tuần hoàn: bán kính, độ âm điện, tính kim loại", level: "L10", min: 12, tags: "ban kinh nguyen tu do am dien nang luong ion hoa tinh kim loai phi kim xu huong",
+        title: "Xu hướng tuần hoàn: bán kính, độ âm điện, tính kim loại", level: "PT", min: 12, tags: "ban kinh nguyen tu do am dien nang luong ion hoa tinh kim loai phi kim xu huong",
         lead: "Đi từ trái sang phải hay từ trên xuống dưới bảng tuần hoàn, các tính chất thay đổi có quy luật. Hiểu nguyên nhân, bạn sẽ không cần học thuộc.",
         body: `
 <h2>1. Hai “lực lượng” điều khiển mọi xu hướng</h2>
@@ -475,7 +475,7 @@ ${w("periodic", { mode: "en", compact: true })}
         ]
       },
       {
-        title: "Định luật tuần hoàn & ý nghĩa", level: "L10", min: 9, tags: "dinh luat tuan hoan mendeleev oxide hydroxide hoa tri cao nhat tinh acid base",
+        title: "Định luật tuần hoàn & ý nghĩa", level: "PT", min: 9, tags: "dinh luat tuan hoan mendeleev oxide hydroxide hoa tri cao nhat tinh acid base",
         lead: "Bảng tuần hoàn không chỉ để tra cứu – nó cho phép dự đoán tính chất của nguyên tố mà ta chưa từng thấy.",
         body: `
 <h2>1. Định luật tuần hoàn</h2>

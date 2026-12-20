@@ -4,11 +4,11 @@
 
   /* ===================== CHƯƠNG 5: LIÊN KẾT ===================== */
   Chem.chapter({
-    id: "lienket", part: "p1", order: 5, icon: "🔗", title: "Liên kết hoá học",
+    id: "lienket", icon: "🔗", title: "Liên kết hoá học",
     desc: "Vì sao nguyên tử kết hợp với nhau? Liên kết ion, cộng hoá trị, sự phân cực, hình học phân tử VSEPR, liên kết hydrogen và tương tác van der Waals.",
     lessons: [
       {
-        title: "Quy tắc octet & liên kết ion", level: "L10", min: 11, tags: "octet lien ket ion cation anion tinh the NaCl cho nhan electron",
+        title: "Quy tắc octet & liên kết ion", level: "PT", min: 11, tags: "octet lien ket ion cation anion tinh the NaCl cho nhan electron",
         lead: "Sodium là kim loại mềm bốc cháy trong nước, chlorine là khí độc màu vàng lục. Khi gặp nhau, chúng tạo ra… muối ăn.",
         body: `
 <h2>1. Quy tắc octet</h2>
@@ -37,7 +37,7 @@ ${w("ionic", { M: "Mg", X: "Cl" })}
         ]
       },
       {
-        title: "Liên kết cộng hoá trị & công thức Lewis", level: "L10", min: 12, tags: "lien ket cong hoa tri cap electron chung Lewis lien ket don doi ba sigma pi cho nhan",
+        title: "Liên kết cộng hoá trị & công thức Lewis", level: "PT", min: 12, tags: "lien ket cong hoa tri cap electron chung Lewis lien ket don doi ba sigma pi cho nhan",
         lead: "Hai nguyên tử phi kim đều “muốn nhận” electron. Giải pháp: dùng chung!",
         body: `
 <h2>1. Liên kết cộng hoá trị</h2>
@@ -75,7 +75,7 @@ ${w("mol3d", { ids: ["nh3", "nh4", "h2o", "h3o"] })}`,
         ]
       },
       {
-        title: "Độ âm điện & sự phân cực", level: "L10", min: 10, tags: "do am dien hieu do am dien phan cuc lien ket phan tu phan cuc momen luong cuc",
+        title: "Độ âm điện & sự phân cực", level: "PT", min: 10, tags: "do am dien hieu do am dien phan cuc lien ket phan tu phan cuc momen luong cuc",
         lead: "Trong liên kết H–Cl, cặp electron không được chia đều – chlorine “tham lam” hơn. Điều này giải thích vì sao nước hoà tan được muối.",
         body: `
 <h2>1. Hiệu độ âm điện quyết định loại liên kết</h2>
@@ -105,7 +105,7 @@ ${w("mol3d", { ids: ["co2", "h2o", "ccl4", "chcl3", "nh3"] })}
         ]
       },
       {
-        title: "Hình học phân tử: VSEPR & lai hoá", level: "L10", min: 13, tags: "VSEPR hinh hoc phan tu lai hoa sp sp2 sp3 goc lien ket cap electron tu do",
+        title: "Hình học phân tử: VSEPR & lai hoá", level: "PT", min: 13, tags: "VSEPR hinh hoc phan tu lai hoa sp sp2 sp3 goc lien ket cap electron tu do",
         lead: "Vì sao phân tử nước gấp khúc còn CO₂ lại thẳng? Câu trả lời: các cặp electron đẩy nhau ra xa nhất có thể.",
         body: `
 <h2>1. Ý tưởng của mô hình VSEPR</h2>
@@ -139,7 +139,7 @@ ${w("mol3d", { ids: ["ch4", "c2h4", "c2h2", "benzene"] }, "Carbon lai hoá sp³ 
         ]
       },
       {
-        title: "Liên kết hydrogen & tương tác van der Waals", level: "L10", min: 10, tags: "lien ket hydrogen van der waals tuong tac lien phan tu nhiet do soi nuoc da noi",
+        title: "Liên kết hydrogen & tương tác van der Waals", level: "PT", min: 10, tags: "lien ket hydrogen van der waals tuong tac lien phan tu nhiet do soi nuoc da noi",
         lead: "Nếu không có liên kết hydrogen, nước sẽ sôi ở khoảng −80 °C và sự sống như ta biết sẽ không tồn tại.",
         body: `
 <h2>1. Liên kết hydrogen</h2>
@@ -174,11 +174,11 @@ ${w("mol3d", { ids: ["h2o", "ethanol", "nh3", "glucose"] }, "Các phân tử có
 
   /* ===================== CHƯƠNG 6: PHẢN ỨNG & PHƯƠNG TRÌNH ===================== */
   Chem.chapter({
-    id: "phanung", part: "p1", order: 6, icon: "⚗️", title: "Phản ứng hoá học & phương trình",
+    id: "phanung", icon: "⚗️", title: "Phản ứng hoá học & phương trình",
     desc: "Định luật bảo toàn khối lượng, cách lập và cân bằng phương trình hoá học, các loại phản ứng cơ bản.",
     lessons: [
       {
-        title: "Định luật bảo toàn khối lượng", level: "K8", min: 8, tags: "Lavoisier bao toan khoi luong",
+        title: "Định luật bảo toàn khối lượng", level: "NM", min: 8, tags: "Lavoisier bao toan khoi luong",
         lead: "“Không có gì tự sinh ra, không có gì mất đi, mọi thứ chỉ biến đổi.” – Antoine Lavoisier, 1789",
         body: `
 <h2>1. Phát biểu</h2>
@@ -203,7 +203,7 @@ ${w("mol3d", { ids: ["h2", "o2", "h2o"] }, "2H₂ + O₂ → 2H₂O: 4 nguyên t
         ]
       },
       {
-        title: "Lập phương trình hoá học", level: "K8", min: 12, tags: "can bang phuong trinh he so",
+        title: "Lập phương trình hoá học", level: "NM", min: 12, tags: "can bang phuong trinh he so",
         lead: "Phương trình hoá học là “câu văn” của hoá học: ngắn gọn, chính xác và phải cân bằng.",
         body: `
 <h2>1. Các bước lập phương trình</h2>
@@ -237,7 +237,7 @@ ${w("balancer", { eq: "Al + O2 -> Al2O3" })}
         ]
       },
       {
-        title: "Các loại phản ứng hoá học cơ bản", level: "K8", min: 10, tags: "hoa hop phan huy the trao doi chay oxi hoa",
+        title: "Các loại phản ứng hoá học cơ bản", level: "NM", min: 10, tags: "hoa hop phan huy the trao doi chay oxi hoa",
         lead: "Có hàng triệu phản ứng hoá học, nhưng phần lớn thuộc về vài “kiểu mẫu” cơ bản.",
         body: `
 <h2>1. Phản ứng hoá hợp</h2>
@@ -270,11 +270,11 @@ ${w("balancer", { eq: "Fe + CuSO4 -> FeSO4 + Cu", examples: ["CaCO3 -> CaO + CO2
 
   /* ===================== CHƯƠNG 7: MOL ===================== */
   Chem.chapter({
-    id: "mol", part: "p1", order: 7, icon: "🧮", title: "Mol & tính toán hoá học",
+    id: "mol", icon: "🧮", title: "Mol & tính toán hoá học",
     desc: "Cây cầu nối thế giới hạt với thế giới cân đo: mol, khối lượng mol, thể tích khí, tính theo phương trình, hiệu suất và nồng độ dung dịch.",
     lessons: [
       {
-        title: "Mol và số Avogadro", level: "K8", min: 9, tags: "mol so avogadro 6022 hat",
+        title: "Mol và số Avogadro", level: "NM", min: 9, tags: "mol so avogadro 6022 hat",
         lead: "Một thìa nước chứa khoảng 1 000 000 000 000 000 000 000 000 phân tử. Đếm từng cái là bất khả – nên nhà hoá học đếm theo “tá” khổng lồ: mol.",
         body: `
 <h2>1. Mol là gì?</h2>
@@ -296,7 +296,7 @@ ${w("balancer", { eq: "Fe + CuSO4 -> FeSO4 + Cu", examples: ["CaCO3 -> CaO + CO2
         ]
       },
       {
-        title: "Khối lượng mol & tỉ khối chất khí", level: "K8", min: 11, tags: "khoi luong mol M tinh so mol ti khoi khong khi 29",
+        title: "Khối lượng mol & tỉ khối chất khí", level: "NM", min: 11, tags: "khoi luong mol M tinh so mol ti khoi khong khi 29",
         lead: "Khối lượng mol là “trọng lượng” của một mol – con số kì diệu cho phép ta đếm hạt bằng cái cân.",
         body: `
 <h2>1. Khối lượng mol (M)</h2>
@@ -322,20 +322,20 @@ ${w("molar", { f: "H2SO4" })}
         ]
       },
       {
-        title: "Thể tích mol của chất khí", level: "K8", min: 9, tags: "the tich mol dkc 24,79 dktc 22,4 dinh luat avogadro",
+        title: "Thể tích mol của chất khí", level: "NM", min: 9, tags: "the tich mol dkc 24,79 dktc 22,4 dinh luat avogadro",
         lead: "1 mol khí H₂ nhẹ tênh và 1 mol khí CO₂ nặng gấp 22 lần – vậy mà chúng chiếm cùng một thể tích!",
         body: `
 <h2>1. Định luật Avogadro</h2>
 <p>Ở cùng nhiệt độ và áp suất, những thể tích <b>bằng nhau</b> của mọi chất khí chứa <b>cùng số phân tử</b>. Lí do: trong chất khí, khoảng cách giữa các phân tử rất lớn so với kích thước phân tử, nên thể tích khí không phụ thuộc vào bản chất phân tử.</p>
 <h2>2. Thể tích mol ở điều kiện chuẩn</h2>
-<div class="callout key"><b>Điều kiện chuẩn (đkc): 25 °C và 1 bar</b>1 mol bất kì chất khí nào chiếm thể tích <b>24,79 L</b>.</div>
+<div class="callout key"><b>Điều kiện chuẩn (đkc): 25 °C và 1 bar</b>IUPAC gọi là <b>SATP</b> (standard ambient temperature and pressure). 1 mol bất kì chất khí nào chiếm thể tích <b>24,79 L</b>.</div>
 <div class="eq">V = n × 24,79 (L) &nbsp;&nbsp;⇔&nbsp;&nbsp; n = V / 24,79</div>
-<div class="callout warn"><b>Tài liệu cũ dùng đktc</b>Điều kiện tiêu chuẩn cũ (đktc: 0 °C, 1 atm) có thể tích mol 22,4 L. Chương trình GDPT 2018 dùng đkc 25 °C, 1 bar – 24,79 L. Luôn đọc kĩ đề!</div>
+<div class="callout warn"><b>SATP, STP và con số 22,4 L</b>Theo IUPAC: <b>SATP</b> (25 °C, 1 bar) – 24,79 L/mol; <b>STP</b> (0 °C, 1 bar) – 22,71 L/mol. Con số quen thuộc <b>22,4 L</b> ứng với 0 °C và 1 atm – định nghĩa STP cũ, vẫn gặp trong nhiều sách Mỹ. Luôn đọc kĩ đề dùng điều kiện nào!</div>
 <p>Thể tích mol phụ thuộc nhiệt độ và áp suất theo phương trình khí lí tưởng PV = nRT. Mô phỏng dưới đây mặc định n = 1 mol, V = 24,79 L, T = 300 K (gần 25 °C) – áp suất ≈ 100 kPa ≈ 1 bar. Thử tăng nhiệt độ hoặc nén khí:</p>
 ${w("gas", {})}
 <div class="ex"><b>Ví dụ:</b> Tính thể tích ở đkc của 8,8 g CO₂.
 <details><summary>Xem lời giải</summary><div>n = 8,8 / 44 = 0,2 mol ⇒ V = 0,2 × 24,79 = <b>4,958 L</b>.</div></details></div>`,
-        key: ["Cùng T, P: thể tích bằng nhau ↔ số phân tử bằng nhau (Avogadro).", "Ở đkc (25 °C, 1 bar): 1 mol khí = 24,79 L.", "V = n × 24,79; tài liệu cũ dùng 22,4 L (đktc: 0 °C, 1 atm)."],
+        key: ["Cùng T, P: thể tích bằng nhau ↔ số phân tử bằng nhau (Avogadro).", "Ở đkc (25 °C, 1 bar): 1 mol khí = 24,79 L.", "V = n × 24,79 (SATP); STP của IUPAC (0 °C, 1 bar): 22,71 L; con số 22,4 L ứng với 0 °C, 1 atm."],
         quiz: [
           { q: "Thể tích của 0,5 mol khí O₂ ở đkc là:", num: 12.395, tol: 0.002, unit: "L", e: "V = 0,5 × 24,79 = 12,395 L." },
           { q: "4,958 L khí N₂ ở đkc ứng với bao nhiêu mol?", num: 0.2, tol: 0.001, unit: "mol", e: "n = 4,958 / 24,79 = 0,2 mol." },
@@ -344,7 +344,7 @@ ${w("gas", {})}
         ]
       },
       {
-        title: "Tính theo phương trình, chất dư & hiệu suất", level: "K8", min: 13, tags: "tinh theo phuong trinh chat du hieu suat phan ung",
+        title: "Tính theo phương trình, chất dư & hiệu suất", level: "NM", min: 13, tags: "tinh theo phuong trinh chat du hieu suat phan ung",
         lead: "Đây là kĩ năng tính toán quan trọng nhất của hoá học phổ thông: từ lượng chất này suy ra lượng chất khác.",
         body: `
 <h2>1. Bốn bước tính theo phương trình</h2>
@@ -377,7 +377,7 @@ ${w("balancer", { eq: "Zn + HCl -> ZnCl2 + H2" })}`,
         ]
       },
       {
-        title: "Dung dịch: độ tan & nồng độ", level: "K8", min: 12, tags: "dung dich do tan nong do phan tram nong do mol pha loang C% CM",
+        title: "Dung dịch: độ tan & nồng độ", level: "NM", min: 12, tags: "dung dich do tan nong do phan tram nong do mol pha loang C% CM",
         lead: "Nước muối sinh lí 0,9% và dung dịch NaOH 1 M – hai cách nói “đậm đặc bao nhiêu”.",
         body: `
 <h2>1. Dung dịch, chất tan, dung môi</h2>
@@ -409,11 +409,11 @@ ${w("molar", { f: "NaOH" })}`,
 
   /* ===================== CHƯƠNG 8: ACID – BASE – MUỐI – OXIDE ===================== */
   Chem.chapter({
-    id: "acidbase", part: "p1", order: 8, icon: "🧴", title: "Oxide – Acid – Base – Muối",
+    id: "acidbase", icon: "🧴", title: "Oxide – Acid – Base – Muối",
     desc: "Bốn loại hợp chất vô cơ quan trọng nhất, thang pH và phân bón hoá học.",
     lessons: [
       {
-        title: "Oxide", level: "K8", min: 9, tags: "oxide base oxide acid luong tinh trung tinh",
+        title: "Oxide", level: "NM", min: 9, tags: "oxide base oxide acid luong tinh trung tinh",
         lead: "Gỉ sắt, cát, vôi sống, khí CO₂ – tất cả đều là oxide.",
         body: `
 <h2>1. Khái niệm</h2>
@@ -436,7 +436,7 @@ ${w("molar", { f: "NaOH" })}`,
         ]
       },
       {
-        title: "Acid", level: "K8", min: 10, tags: "acid tinh chat hoa hoc quy tim kim loai H2 acid manh yeu",
+        title: "Acid", level: "NM", min: 10, tags: "acid tinh chat hoa hoc quy tim kim loai H2 acid manh yeu",
         lead: "Vị chua của chanh, giấm, sữa chua – đều do acid.",
         body: `
 <h2>1. Khái niệm</h2>
@@ -471,7 +471,7 @@ ${w("ph", { mode: "calc" })}
         ]
       },
       {
-        title: "Base", level: "K8", min: 9, tags: "base kiem tinh chat hoa hoc phenolphthalein trung hoa",
+        title: "Base", level: "NM", min: 9, tags: "base kiem tinh chat hoa hoc phenolphthalein trung hoa",
         lead: "Xà phòng trơn tay, nước vôi ăn da – đó là đặc trưng của base.",
         body: `
 <h2>1. Khái niệm</h2>
@@ -501,7 +501,7 @@ ${w("titration", { acid: "strong" })}`,
         ]
       },
       {
-        title: "Thang pH & chất chỉ thị", level: "K8", min: 9, tags: "pH thang pH chat chi thi quy tim phenolphthalein",
+        title: "Thang pH & chất chỉ thị", level: "NM", min: 9, tags: "pH thang pH chat chi thi quy tim phenolphthalein",
         lead: "Dạ dày của bạn có pH ≈ 1,5 – đủ acid để hoà tan một chiếc đinh. Máu của bạn lại luôn giữ pH 7,35–7,45.",
         body: `
 <h2>1. Thang pH</h2>
@@ -529,7 +529,7 @@ ${w("ph", { pH: 2.9 })}
         ]
       },
       {
-        title: "Muối & phản ứng trong dung dịch", level: "K8", min: 11, tags: "muoi tinh tan ket tua phan ung trao doi dieu kien",
+        title: "Muối & phản ứng trong dung dịch", level: "NM", min: 11, tags: "muoi tinh tan ket tua phan ung trao doi dieu kien",
         lead: "Muối không chỉ là NaCl: phấn viết bảng, thạch cao, phèn chua, baking soda… đều là muối.",
         body: `
 <h2>1. Khái niệm và tên gọi</h2>
@@ -564,7 +564,7 @@ ${w("balancer", { eq: "FeCl3 + NaOH -> Fe(OH)3 + NaCl", examples: ["AgNO3 + NaCl
         ]
       },
       {
-        title: "Phân bón hoá học", level: "K8", min: 8, tags: "phan bon dam lan kali NPK ure",
+        title: "Phân bón hoá học", level: "NM", min: 8, tags: "phan bon dam lan kali NPK ure",
         lead: "Một nửa dân số thế giới có lương thực là nhờ phân bón hoá học.",
         body: `
 <h2>1. Cây cần gì?</h2>
