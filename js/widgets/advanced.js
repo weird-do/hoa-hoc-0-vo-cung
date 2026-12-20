@@ -1,7 +1,7 @@
 /* Widget nâng cao: ô mạng tinh thể, giản đồ pha, dung dịch đệm, Ksp & kết tủa,
  * động học enzyme, sắc kí bản mỏng, lí thuyết vùng năng lượng */
 (function () {
-  var Chem = window.Chem, ui = Chem.ui, h = ui.h, W = Chem.W;
+  var Chem = window.Chem, ui = Chem.ui, h = ui.h, W = Chem.W, LT = Chem.L;
   var KW = 1e-14, NA = 6.02214076e23;
 
   function readout(pairs) {
@@ -16,12 +16,12 @@
   /* ======================= Ô mạng tinh thể ======================= */
   var R3 = Math.sqrt(3), R2 = Math.sqrt(2);
   var CELLS = {
-    sc: { name: "Lập phương đơn giản", en: "simple cubic", ex: "Po (polonium-α)", a: 335.9, M: 208.98, Z: 1, cn: "6", rel: "a = 2r", count: "8 đỉnh × ⅛ = 1", dnn: 1, sp: [["Po", "#ab7c5c", 0.5, 0.11]] },
-    bcc: { name: "Lập phương tâm khối", en: "body-centred cubic (bcc)", ex: "Fe-α, Na, K, Cr, W", a: 286.65, M: 55.845, Z: 2, cn: "8", rel: "a√3 = 4r", count: "8 đỉnh × ⅛ + 1 tâm = 2", dnn: R3 / 2, sp: [["Fe", "#e06633", R3 / 4, 0.1]] },
-    fcc: { name: "Lập phương tâm mặt", en: "face-centred cubic (fcc = ccp)", ex: "Cu, Al, Ag, Au, Ni", a: 361.5, M: 63.546, Z: 4, cn: "12", rel: "a√2 = 4r", count: "8 đỉnh × ⅛ + 6 mặt × ½ = 4", dnn: R2 / 2, sp: [["Cu", "#c88033", R2 / 4, 0.1]] },
-    nacl: { name: "Kiểu muối mỏ NaCl", en: "rock salt", ex: "NaCl, KCl, MgO, LiF", a: 564.0, M: 58.44, Z: 4, cn: "6 : 6", rel: "a = 2(r₊ + r₋)", count: "Cl⁻: 8 × ⅛ + 6 × ½ = 4 · Na⁺: 12 cạnh × ¼ + 1 = 4", dnn: 0.5, sp: [["Na", "#ab5cf2", 102 / 564, 0.08, "Na⁺"], ["Cl", "#1fd01f", 181 / 564, 0.13, "Cl⁻"]] },
-    cscl: { name: "Kiểu CsCl", en: "caesium chloride", ex: "CsCl, CsBr, NH₄Cl", a: 412.3, M: 168.36, Z: 1, cn: "8 : 8", rel: "a√3 = 2(r₊ + r₋)", count: "Cl⁻: 8 × ⅛ = 1 · Cs⁺: 1 (tâm)", dnn: R3 / 2, sp: [["Cs", "#7b3fbf", 174 / 412.3, 0.12, "Cs⁺"], ["Cl", "#1fd01f", 181 / 412.3, 0.13, "Cl⁻"]] },
-    diamond: { name: "Kim cương", en: "diamond cubic", ex: "C (kim cương), Si, Ge", a: 356.7, M: 12.011, Z: 8, cn: "4", rel: "a√3 = 8r", count: "8 × ⅛ + 6 × ½ + 4 bên trong = 8", dnn: R3 / 4, sp: [["C", "#808890", R3 / 8, 0.08]] }
+    sc: { name: LT("Lập phương đơn giản", "Simple cubic"), en: "simple cubic", ex: "Po (polonium-α)", a: 335.9, M: 208.98, Z: 1, cn: "6", rel: "a = 2r", count: LT("8 đỉnh × ⅛ = 1", "8 corners × ⅛ = 1"), dnn: 1, sp: [["Po", "#ab7c5c", 0.5, 0.11]] },
+    bcc: { name: LT("Lập phương tâm khối", "Body-centred cubic"), en: "body-centred cubic (bcc)", ex: "Fe-α, Na, K, Cr, W", a: 286.65, M: 55.845, Z: 2, cn: "8", rel: "a√3 = 4r", count: LT("8 đỉnh × ⅛ + 1 tâm = 2", "8 corners × ⅛ + 1 centre = 2"), dnn: R3 / 2, sp: [["Fe", "#e06633", R3 / 4, 0.1]] },
+    fcc: { name: LT("Lập phương tâm mặt", "Face-centred cubic"), en: "face-centred cubic (fcc = ccp)", ex: "Cu, Al, Ag, Au, Ni", a: 361.5, M: 63.546, Z: 4, cn: "12", rel: "a√2 = 4r", count: LT("8 đỉnh × ⅛ + 6 mặt × ½ = 4", "8 corners × ⅛ + 6 faces × ½ = 4"), dnn: R2 / 2, sp: [["Cu", "#c88033", R2 / 4, 0.1]] },
+    nacl: { name: LT("Kiểu muối mỏ NaCl", "Rock-salt (NaCl) structure"), en: "rock salt", ex: "NaCl, KCl, MgO, LiF", a: 564.0, M: 58.44, Z: 4, cn: "6 : 6", rel: "a = 2(r₊ + r₋)", count: LT("Cl⁻: 8 × ⅛ + 6 × ½ = 4 · Na⁺: 12 cạnh × ¼ + 1 = 4", "Cl⁻: 8 × ⅛ + 6 × ½ = 4 · Na⁺: 12 edges × ¼ + 1 = 4"), dnn: 0.5, sp: [["Na", "#ab5cf2", 102 / 564, 0.08, "Na⁺"], ["Cl", "#1fd01f", 181 / 564, 0.13, "Cl⁻"]] },
+    cscl: { name: LT("Kiểu CsCl", "CsCl structure"), en: "caesium chloride", ex: "CsCl, CsBr, NH₄Cl", a: 412.3, M: 168.36, Z: 1, cn: "8 : 8", rel: "a√3 = 2(r₊ + r₋)", count: LT("Cl⁻: 8 × ⅛ = 1 · Cs⁺: 1 (tâm)", "Cl⁻: 8 × ⅛ = 1 · Cs⁺: 1 (centre)"), dnn: R3 / 2, sp: [["Cs", "#7b3fbf", 174 / 412.3, 0.12, "Cs⁺"], ["Cl", "#1fd01f", 181 / 412.3, 0.13, "Cl⁻"]] },
+    diamond: { name: LT("Kim cương", "Diamond"), en: "diamond cubic", ex: LT("C (kim cương), Si, Ge", "C (diamond), Si, Ge"), a: 356.7, M: 12.011, Z: 8, cn: "4", rel: "a√3 = 8r", count: LT("8 × ⅛ + 6 × ½ + 4 bên trong = 8", "8 × ⅛ + 6 × ½ + 4 inside = 8"), dnn: R3 / 4, sp: [["C", "#808890", R3 / 8, 0.08]] }
   };
   function cellSites(t) {
     var s = [], i, j, k;
@@ -46,15 +46,15 @@
 
   W.unitcell = function (el, props) {
     var type = props.type || "fcc", pack = false, siteCol = false, bonds = null;
-    el.appendChild(h("div.wt", { html: "🧊 Ô mạng tinh thể 3D <small>– kéo để xoay</small>" }));
+    el.appendChild(h("div.wt", { html: LT("🧊 Ô mạng tinh thể 3D <small>– kéo để xoay</small>", "🧊 3D unit cell <small>– drag to rotate</small>") }));
     var chips = h("div.chips"); el.appendChild(chips);
     var vw = h("div"); el.appendChild(vw);
     var V = Chem.View3D(vw, { aspect: 0.85, maxH: 360 });
     var ctr = h("div.row", { style: { marginTop: "8px", flexWrap: "wrap", gap: "6px" } });
-    var segPack = ui.seg([["ball", "Vị trí hạt"], ["pack", "Xếp chặt (tiếp xúc)"]], "ball", function (v) { pack = v === "pack"; show(); });
+    var segPack = ui.seg([["ball", LT("Vị trí hạt", "Lattice points")], ["pack", LT("Xếp chặt (tiếp xúc)", "Close-packed (touching)")]], "ball", function (v) { pack = v === "pack"; show(); });
     ctr.appendChild(segPack);
-    ctr.appendChild(ui.btn("Tô màu vị trí", function () { siteCol = !siteCol; show(); }, "sm"));
-    ctr.appendChild(ui.btn("Liên kết", function () { bonds = !bonds; show(); }, "sm"));
+    ctr.appendChild(ui.btn(LT("Tô màu vị trí", "Colour by site"), function () { siteCol = !siteCol; show(); }, "sm"));
+    ctr.appendChild(ui.btn(LT("Liên kết", "Bonds"), function () { bonds = !bonds; show(); }, "sm"));
     el.appendChild(ctr);
     var info = h("div"); el.appendChild(info);
     Object.keys(CELLS).forEach(function (k) {
@@ -62,12 +62,12 @@
       c.dataset.id = k; chips.appendChild(c);
     });
     function show() {
-      var C = CELLS[type], L = 3, sites = cellSites(type);
+      var C = CELLS[type], LC = 3, sites = cellSites(type);
       if (bonds === null) bonds = type === "nacl" || type === "cscl" || type === "diamond";
       [].forEach.call(chips.children, function (c) { c.classList.toggle("on", c.dataset.id === type); });
       var atoms = sites.map(function (s) {
         var sp = C.sp[s.sp];
-        return { el: sp[0], x: (s.f[0] - .5) * L, y: (s.f[2] - .5) * L, z: (s.f[1] - .5) * L, r: (pack ? sp[2] : sp[3]) * L,
+        return { el: sp[0], x: (s.f[0] - .5) * LC, y: (s.f[2] - .5) * LC, z: (s.f[1] - .5) * LC, r: (pack ? sp[2] : sp[3]) * LC,
           color: siteCol ? SITE_COL[s.site] : sp[1], label: !pack && sp[4] ? sp[4] : null };
       });
       var bl = [];
@@ -77,14 +77,14 @@
           if (Math.abs(d - C.dnn) < 0.01) bl.push({ a: i, b: j, order: 1 });
         }
       }
-      var lines = [], c0 = -L / 2, c1 = L / 2;
+      var lines = [], c0 = -LC / 2, c1 = LC / 2;
       [[c0, c0, c0, c1, c0, c0], [c0, c1, c0, c1, c1, c0], [c0, c0, c1, c1, c0, c1], [c0, c1, c1, c1, c1, c1],
         [c0, c0, c0, c0, c1, c0], [c1, c0, c0, c1, c1, c0], [c0, c0, c1, c0, c1, c1], [c1, c0, c1, c1, c1, c1],
         [c0, c0, c0, c0, c0, c1], [c1, c0, c0, c1, c0, c1], [c0, c1, c0, c0, c1, c1], [c1, c1, c0, c1, c1, c1]].forEach(function (e) {
         lines.push({ a: [e[0], e[1], e[2]], b: [e[3], e[4], e[5]], w: 1.4 });
       });
       var rmax = Math.max.apply(null, atoms.map(function (a) { return a.r; }));
-      V.setModel({ atoms: atoms, bonds: bl, lines: lines, radius: L * R3 / 2 + rmax * 0.9 });
+      V.setModel({ atoms: atoms, bonds: bl, lines: lines, radius: LC * R3 / 2 + rmax * 0.9 });
       // hệ số xếp chặt & khối lượng riêng
       var vol = 0;
       C.sp.forEach(function (sp, k) {
@@ -94,15 +94,15 @@
       var a_cm = C.a * 1e-10, rho = C.Z * C.M / (NA * Math.pow(a_cm, 3));
       var zLabel = type === "nacl" ? "4 NaCl" : type === "cscl" ? "1 CsCl" : String(C.Z);
       info.innerHTML = readout([
-        ["Kiểu mạng", C.name + ' <span class="en">(' + C.en + ")</span>"],
-        ["Số đơn vị / ô (Z)", zLabel],
-        ["Số phối trí", C.cn],
-        ["Độ đặc khít", ui.num(vol * 100, 1) + "%"],
-        ["Quan hệ a – r", C.rel],
-        ["Ví dụ", C.ex]
-      ]) + '<p class="hint"><b>Đếm:</b> ' + C.count + "<br><b>Khối lượng riêng</b> ρ = Z·M / (N<sub>A</sub>·a³) — với " + C.ex.split(",")[0] +
+        [LT("Kiểu mạng", "Lattice type"), C.name + ' <span class="en">(' + C.en + ")</span>"],
+        [LT("Số đơn vị / ô (Z)", "Formula units per cell (Z)"), zLabel],
+        [LT("Số phối trí", "Coordination number"), C.cn],
+        [LT("Độ đặc khít", "Packing efficiency"), ui.num(vol * 100, 1) + "%"],
+        [LT("Quan hệ a – r", "a – r relation"), C.rel],
+        [LT("Ví dụ", "Examples"), C.ex]
+      ]) + LT('<p class="hint"><b>Đếm:</b> ', "<p class=\"hint\"><b>Counting:</b> ") + C.count + LT("<br><b>Khối lượng riêng</b> ρ = Z·M / (N<sub>A</sub>·a³) — với ", "<br><b>Density</b> ρ = Z·M / (N<sub>A</sub>·a³) — for ") + C.ex.split(",")[0] +
         " (a = " + ui.num(C.a, 1) + " pm, M = " + ui.num(C.M, 2) + " g/mol): ρ ≈ <b>" + ui.num(rho, 2) + " g/cm³</b>" +
-        (siteCol ? '<br><span style="color:#4dabf7">●</span> đỉnh (⅛) <span style="color:#f783ac">●</span> mặt (½) <span style="color:#ffd43b">●</span> cạnh (¼) <span style="color:#69db7c">●</span> bên trong (1)' : "") + "</p>";
+        (siteCol ? LT('<br><span style="color:#4dabf7">●</span> đỉnh (⅛) <span style="color:#f783ac">●</span> mặt (½) <span style="color:#ffd43b">●</span> cạnh (¼) <span style="color:#69db7c">●</span> bên trong (1)', "<br><span style=\"color:#4dabf7\">●</span> corner (⅛) <span style=\"color:#f783ac\">●</span> face (½) <span style=\"color:#ffd43b\">●</span> edge (¼) <span style=\"color:#69db7c\">●</span> inside (1)") : "") + "</p>";
       segPack.set(pack ? "pack" : "ball");
     }
     show();
@@ -110,12 +110,12 @@
 
   /* ======================= Giản đồ pha ======================= */
   var PHASE = {
-    h2o: { name: "Nước H₂O", Tr: [-60, 420], Pr: [0, 8], tp: [0.01, 611.657], cp: [373.946, 22.064e6],
+    h2o: { name: LT("Nước H₂O", "Water H₂O"), Tr: [-60, 420], Pr: [0, 8], tp: [0.01, 611.657], cp: [373.946, 22.064e6],
       vap: [[0.01, 611.657], [100, 101325], [373.946, 22.064e6]], sub: [-40, 12.84], kMelt: -13.5e6 / 5, exag: true,
-      presets: [["25 °C · 1 atm", 25, 101325], ["Sôi ở 1 atm", 100, 101325], ["Đỉnh Everest", "boil", 33.7e3], ["Sấy thăng hoa", -10, 100], ["Điểm ba", 0.01, 611.657], ["Điểm tới hạn", 373.946, 22.064e6]] },
+      presets: [["25 °C · 1 atm", 25, 101325], [LT("Sôi ở 1 atm", "Boiling at 1 atm"), 100, 101325], [LT("Đỉnh Everest", "Top of Everest"), "boil", 33.7e3], [LT("Sấy thăng hoa", "Freeze-drying"), -10, 100], [LT("Điểm ba", "Triple point"), 0.01, 611.657], [LT("Điểm tới hạn", "Critical point"), 373.946, 22.064e6]] },
     co2: { name: "Carbon dioxide CO₂", Tr: [-120, 60], Pr: [2, 8], tp: [-56.56, 5.18e5], cp: [30.98, 7.377e6],
       vap: [[-56.56, 5.18e5], [0, 3.485e6], [30.98, 7.377e6]], sub: [-78.46, 101325], kMelt: 5.0e6,
-      presets: [["25 °C · 1 atm", 25, 101325], ["Đá khô", -78.46, 101325], ["Bình CO₂ (20 °C)", 20, "sat"], ["Điểm ba", -56.56, 5.18e5], ["Điểm tới hạn", 30.98, 7.377e6], ["Siêu tới hạn", 40, 1.2e7]] }
+      presets: [["25 °C · 1 atm", 25, 101325], [LT("Đá khô", "Dry ice"), -78.46, 101325], [LT("Bình CO₂ (20 °C)", "CO₂ cylinder (20 °C)"), 20, "sat"], [LT("Điểm ba", "Triple point"), -56.56, 5.18e5], [LT("Điểm tới hạn", "Critical point"), 30.98, 7.377e6], [LT("Siêu tới hạn", "Supercritical"), 40, 1.2e7]] }
   };
   function phaseModel(S) {
     var K = function (t) { return t + 273.15; };
@@ -138,17 +138,17 @@
     function boilT(P) { return bisect(function (T) { return Math.log(satP(T)) - Math.log(P); }, S.tp[0], S.cp[0]); }
     return { satP: satP, meltT: meltT, phase: phase, boilT: boilT };
   }
-  var PH_NAME = { solid: ["Rắn", "rgba(77,171,247,.20)"], liquid: ["Lỏng", "rgba(32,201,151,.20)"], gas: ["Khí / hơi", "rgba(250,176,5,.14)"], sc: ["Chất lưu siêu tới hạn", "rgba(190,75,219,.18)"] };
+  var PH_NAME = { solid: [LT("Rắn", "Solid"), "rgba(77,171,247,.20)"], liquid: [LT("Lỏng", "Liquid"), "rgba(32,201,151,.20)"], gas: [LT("Khí / hơi", "Gas / vapour"), "rgba(250,176,5,.14)"], sc: [LT("Chất lưu siêu tới hạn", "Supercritical fluid"), "rgba(190,75,219,.18)"] };
 
   W.phase = function (el, props) {
     var sub = props.sub || "h2o", S, M, T, lp;
-    el.appendChild(h("div.wt", { html: "🗺️ Giản đồ pha <small>– chạm vào giản đồ để chọn (T, P)</small>" }));
-    el.appendChild(ui.seg([["h2o", "Nước"], ["co2", "CO₂"]], sub, function (v) { sub = v; init(); }));
+    el.appendChild(h("div.wt", { html: LT("🗺️ Giản đồ pha <small>– chạm vào giản đồ để chọn (T, P)</small>", "🗺️ Phase diagram <small>– tap the diagram to pick (T, P)</small>") }));
+    el.appendChild(ui.seg([["h2o", LT("Nước", "Water")], ["co2", "CO₂"]], sub, function (v) { sub = v; init(); }));
     var cw = h("div", { style: { marginTop: "8px" } }); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.75, maxH: 360, minH: 240 });
     var chips = h("div.chips"); el.appendChild(chips);
-    var slT = ui.slider("Nhiệt độ", -120, 420, 0.5, 25, function (v) { T = v; draw(); }, function (v) { return ui.num(v, 1) + " °C"; });
-    var slP = ui.slider("Áp suất (thang log)", 0, 8, 0.01, 5, function (v) { lp = v; draw(); }, function (v) { return fmtP(Math.pow(10, v)); });
+    var slT = ui.slider(LT("Nhiệt độ", "Temperature"), -120, 420, 0.5, 25, function (v) { T = v; draw(); }, function (v) { return ui.num(v, 1) + " °C"; });
+    var slP = ui.slider(LT("Áp suất (thang log)", "Pressure (log scale)"), 0, 8, 0.01, 5, function (v) { lp = v; draw(); }, function (v) { return fmtP(Math.pow(10, v)); });
     el.appendChild(slT); el.appendChild(slP);
     var ro = h("div"); el.appendChild(ro);
     C.onresize = function () { draw(); };
@@ -193,12 +193,12 @@
       // nhãn vùng
       ctx.fillStyle = th.text; ctx.font = "700 12px system-ui"; ctx.textAlign = "center";
       var midT = (tp[0] + cp[0]) / 2;
-      ctx.fillText("RẮN", X(S.Tr[0] + (tp[0] - S.Tr[0]) * 0.45), Y(Math.pow(10, S.Pr[1] - 0.8)));
-      ctx.fillText("LỎNG", X(midT * 0.8 + tp[0] * 0.2), Y(Math.pow(10, S.Pr[1] - 0.8)));
-      ctx.fillText("KHÍ", X(midT), Y(Math.pow(10, S.Pr[0] + 0.8)));
-      ctx.font = "600 10.5px system-ui"; ctx.fillText("SIÊU TỚI HẠN", Math.min(box.x1 - 40, X(cp[0]) + 42), Y(Math.pow(10, S.Pr[1] - 0.3)));
+      ctx.fillText(LT("RẮN", "SOLID"), X(S.Tr[0] + (tp[0] - S.Tr[0]) * 0.45), Y(Math.pow(10, S.Pr[1] - 0.8)));
+      ctx.fillText(LT("LỎNG", "LIQUID"), X(midT * 0.8 + tp[0] * 0.2), Y(Math.pow(10, S.Pr[1] - 0.8)));
+      ctx.fillText(LT("KHÍ", "GAS"), X(midT), Y(Math.pow(10, S.Pr[0] + 0.8)));
+      ctx.font = "600 10.5px system-ui"; ctx.fillText(LT("SIÊU TỚI HẠN", "SUPERCRITICAL"), Math.min(box.x1 - 40, X(cp[0]) + 42), Y(Math.pow(10, S.Pr[1] - 0.3)));
       // điểm ba & tới hạn
-      [[tp, "Điểm ba"], [cp, "Điểm tới hạn"]].forEach(function (q) {
+      [[tp, LT("Điểm ba", "Triple point")], [cp, LT("Điểm tới hạn", "Critical point")]].forEach(function (q) {
         ctx.fillStyle = th.bad; ctx.beginPath(); ctx.arc(X(q[0][0]), Y(q[0][1]), 4, 0, 7); ctx.fill();
         var rightSide = X(q[0][0]) > box.x1 - 80;
         ctx.fillStyle = th.text; ctx.font = "10.5px system-ui"; ctx.textAlign = rightSide ? "right" : "left"; ctx.fillText(q[1], X(q[0][0]) + (rightSide ? -6 : 6), Y(q[0][1]) + 14);
@@ -211,7 +211,7 @@
       ctx.fillStyle = th.muted; ctx.textAlign = "center";
       var step = S.Tr[1] - S.Tr[0] > 300 ? 100 : 40;
       for (var t = Math.ceil(S.Tr[0] / step) * step; t <= S.Tr[1]; t += step) ctx.fillText(t + " °C", X(t), box.y1 + 13);
-      ctx.fillText("Nhiệt độ →", (box.x0 + box.x1) / 2, box.y1 + 26);
+      ctx.fillText(LT("Nhiệt độ →", "Temperature →"), (box.x0 + box.x1) / 2, box.y1 + 26);
       // điểm đang chọn
       var P0 = Math.pow(10, lp), ph = M.phase(T, P0);
       ctx.fillStyle = th.accent2; ctx.strokeStyle = "#fff"; ctx.lineWidth = 2;
@@ -221,13 +221,13 @@
       var onMelt = P0 > tp[1] && Math.abs(T - M.meltT(P0)) < (S.Tr[1] - S.Tr[0]) * 0.006;
       var nearTP = Math.abs(T - tp[0]) < 1 && Math.abs(Math.log10(P0 / tp[1])) < 0.03;
       var nearCP = Math.abs(T - cp[0]) < 1.5 && Math.abs(Math.log10(P0 / cp[1])) < 0.03;
-      var txt = nearTP ? "Điểm ba: rắn ⇌ lỏng ⇌ khí cùng tồn tại" : nearCP ? "Điểm tới hạn: lỏng và khí không còn phân biệt" :
-        onCurve ? (T < tp[0] ? "Cân bằng rắn ⇌ khí (thăng hoa)" : "Cân bằng lỏng ⇌ hơi (đang sôi)") : onMelt ? "Cân bằng rắn ⇌ lỏng (nóng chảy)" : PH_NAME[ph][0];
-      var rows = [["Trạng thái", txt], ["T", ui.num(T, 1) + " °C"], ["P", fmtP(P0) + (Math.abs(P0 - 101325) < 2000 ? " (≈ 1 atm)" : "")]];
-      if (P0 > tp[1] && P0 < cp[1]) rows.push(["Nhiệt độ sôi ở P này", ui.num(M.boilT(P0), 1) + " °C"]);
-      if (P0 < tp[1]) rows.push(["Ở P này", "không có pha lỏng – chất rắn thăng hoa"]);
-      ro.innerHTML = readout(rows) + '<p class="hint">Điểm ba: ' + ui.num(tp[0], 2) + " °C, " + fmtP(tp[1]) + " · Điểm tới hạn: " + ui.num(cp[0], 1) + " °C, " + fmtP(cp[1]) +
-        (S.exag ? "<br>Đường rắn – lỏng của nước nghiêng sang trái (băng nóng chảy dễ hơn khi bị nén); độ nghiêng được phóng đại ~5 lần để dễ nhìn." : "<br>Ở 1 atm CO₂ rắn không nóng chảy mà thăng hoa ở −78,5 °C, vì điểm ba nằm trên 1 atm (5,18 bar).") + "</p>";
+      var txt = nearTP ? LT("Điểm ba: rắn ⇌ lỏng ⇌ khí cùng tồn tại", "Triple point: solid ⇌ liquid ⇌ gas coexist") : nearCP ? LT("Điểm tới hạn: lỏng và khí không còn phân biệt", "Critical point: liquid and gas become indistinguishable") :
+        onCurve ? (T < tp[0] ? LT("Cân bằng rắn ⇌ khí (thăng hoa)", "Solid ⇌ gas equilibrium (sublimation)") : LT("Cân bằng lỏng ⇌ hơi (đang sôi)", "Liquid ⇌ vapour equilibrium (boiling)")) : onMelt ? LT("Cân bằng rắn ⇌ lỏng (nóng chảy)", "Solid ⇌ liquid equilibrium (melting)") : PH_NAME[ph][0];
+      var rows = [[LT("Trạng thái", "State"), txt], ["T", ui.num(T, 1) + " °C"], ["P", fmtP(P0) + (Math.abs(P0 - 101325) < 2000 ? " (≈ 1 atm)" : "")]];
+      if (P0 > tp[1] && P0 < cp[1]) rows.push([LT("Nhiệt độ sôi ở P này", "Boiling point at this P"), ui.num(M.boilT(P0), 1) + " °C"]);
+      if (P0 < tp[1]) rows.push([LT("Ở P này", "At this P"), LT("không có pha lỏng – chất rắn thăng hoa", "no liquid phase – the solid sublimes")]);
+      ro.innerHTML = readout(rows) + LT('<p class="hint">Điểm ba: ', "<p class=\"hint\">Triple point: ") + ui.num(tp[0], 2) + " °C, " + fmtP(tp[1]) + LT(" · Điểm tới hạn: ", " · Critical point: ") + ui.num(cp[0], 1) + " °C, " + fmtP(cp[1]) +
+        (S.exag ? LT("<br>Đường rắn – lỏng của nước nghiêng sang trái (băng nóng chảy dễ hơn khi bị nén); độ nghiêng được phóng đại ~5 lần để dễ nhìn.", "<br>The solid–liquid line of water slopes to the left (ice melts more easily under pressure); the slope is exaggerated ~5× for visibility.") : LT("<br>Ở 1 atm CO₂ rắn không nóng chảy mà thăng hoa ở −78,5 °C, vì điểm ba nằm trên 1 atm (5,18 bar).", "<br>At 1 atm solid CO₂ does not melt but sublimes at −78.5 °C, because its triple point lies above 1 atm (5.18 bar).")) + "</p>";
     }
     function pick(e) {
       var r = C.cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
@@ -259,11 +259,11 @@
 
   W.buffer = function (el, props) {
     var key = props.sys || "ac", Ca = 0.1, Cb = 0.1, add = 0, V = 0.1;
-    el.appendChild(h("div.wt", { html: "🛡️ Dung dịch đệm <small>– 100 mL, so sánh với nước cất</small>" }));
+    el.appendChild(h("div.wt", { html: LT("🛡️ Dung dịch đệm <small>– 100 mL, so sánh với nước cất</small>", "🛡️ Buffer solution <small>– 100 mL, compared with pure water</small>") }));
     el.appendChild(ui.select(Object.keys(BUFS).map(function (k) { return [k, BUFS[k].name + " (pKₐ " + ui.num(-Math.log10(BUFS[k].Ka[BUFS[k].la]), 2) + ")"]; }), key, function (v) { key = v; draw(); }));
-    el.appendChild(ui.slider("Nồng độ dạng acid", 0, 0.5, 0.01, Ca, function (v) { Ca = v; draw(); }, function (v) { return ui.num(v, 2) + " M"; }));
-    el.appendChild(ui.slider("Nồng độ dạng base", 0, 0.5, 0.01, Cb, function (v) { Cb = v; draw(); }, function (v) { return ui.num(v, 2) + " M"; }));
-    var slA = ui.slider("Thêm HCl ← → thêm NaOH", -10, 10, 0.1, add, function (v) { add = v; draw(); }, function (v) { return v < 0 ? ui.num(-v, 1) + " mmol HCl" : v > 0 ? ui.num(v, 1) + " mmol NaOH" : "không thêm"; });
+    el.appendChild(ui.slider(LT("Nồng độ dạng acid", "Acid-form concentration"), 0, 0.5, 0.01, Ca, function (v) { Ca = v; draw(); }, function (v) { return ui.num(v, 2) + " M"; }));
+    el.appendChild(ui.slider(LT("Nồng độ dạng base", "Base-form concentration"), 0, 0.5, 0.01, Cb, function (v) { Cb = v; draw(); }, function (v) { return ui.num(v, 2) + " M"; }));
+    var slA = ui.slider(LT("Thêm HCl ← → thêm NaOH", "Add HCl ← → add NaOH"), -10, 10, 0.1, add, function (v) { add = v; draw(); }, function (v) { return v < 0 ? ui.num(-v, 1) + " mmol HCl" : v > 0 ? ui.num(v, 1) + " mmol NaOH" : LT("không thêm", "nothing added"); });
     el.appendChild(slA);
     var cw = h("div"); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.55, maxH: 260 });
@@ -285,15 +285,15 @@
       curve(function (n) { return bufferPH(B, Ca, Cb, n / 1000, V); }, th.good);
       var pB = bufferPH(B, Ca, Cb, add / 1000, V), pW = waterPH(add / 1000, V), pB0 = bufferPH(B, Ca, Cb, 0, V);
       [[pB, th.good], [pW, th.bad]].forEach(function (q) { ctx.fillStyle = q[1]; ctx.beginPath(); ctx.arc(Xf(add), Yf(q[0]), 5, 0, 7); ctx.fill(); });
-      ctx.font = "11px system-ui"; ctx.fillStyle = th.good; ctx.fillText("● Dung dịch đệm", x0 + 8, y0 + 12); ctx.fillStyle = th.bad; ctx.fillText("● Nước cất", x0 + 120, y0 + 12);
+      ctx.font = "11px system-ui"; ctx.fillStyle = th.good; ctx.fillText(LT("● Dung dịch đệm", "● Buffer"), x0 + 8, y0 + 12); ctx.fillStyle = th.bad; ctx.fillText(LT("● Nước cất", "● Pure water"), x0 + 120, y0 + 12);
       // mmol mỗi dạng sau khi thêm: HCl chuyển base → acid, NaOH chuyển acid → base
       var na = Ca * V * 1000 - add, nb = Cb * V * 1000 + add;
-      var hh = na > 0.05 && nb > 0.05 ? "pKₐ + log(" + ui.num(nb, 2) + "/" + ui.num(na, 2) + ") = " + ui.num(pKa + Math.log10(nb / na), 2) : "không áp dụng được – đã vượt khả năng đệm";
+      var hh = na > 0.05 && nb > 0.05 ? "pKₐ + log(" + ui.num(nb, 2) + "/" + ui.num(na, 2) + ") = " + ui.num(pKa + Math.log10(nb / na), 2) : LT("không áp dụng được – đã vượt khả năng đệm", "not applicable – buffer capacity exceeded");
       ro.innerHTML = readout([
-        ['<span style="color:' + th.good + '">pH dung dịch đệm</span>', ui.num(pB, 2) + " <small>(Δ " + (pB - pB0 >= 0 ? "+" : "") + ui.num(pB - pB0, 2) + ")</small>"],
-        ['<span style="color:' + th.bad + '">pH nước cất</span>', ui.num(pW, 2) + " <small>(Δ " + (pW - 7 >= 0 ? "+" : "") + ui.num(pW - 7, 2) + ")</small>"],
-        ["Tỉ lệ " + B.pair[1] + " / " + B.pair[0], na > 0 && nb > 0 ? ui.num(nb / na, 3) : "—"]
-      ]) + '<p class="hint">Henderson–Hasselbalch: pH ≈ ' + hh + "<br>Tính chính xác bằng cân bằng điện tích (bỏ qua thay đổi thể tích và hệ số hoạt độ). Đệm tốt nhất khi pH ≈ pKₐ ± 1 và nồng độ các dạng lớn.</p>";
+        ['<span style="color:' + th.good + LT('">pH dung dịch đệm</span>', "\">Buffer pH</span>"), ui.num(pB, 2) + " <small>(Δ " + (pB - pB0 >= 0 ? "+" : "") + ui.num(pB - pB0, 2) + ")</small>"],
+        ['<span style="color:' + th.bad + LT('">pH nước cất</span>', "\">Pure-water pH</span>"), ui.num(pW, 2) + " <small>(Δ " + (pW - 7 >= 0 ? "+" : "") + ui.num(pW - 7, 2) + ")</small>"],
+        [LT("Tỉ lệ ", "Ratio ") + B.pair[1] + " / " + B.pair[0], na > 0 && nb > 0 ? ui.num(nb / na, 3) : "—"]
+      ]) + '<p class="hint">Henderson–Hasselbalch: pH ≈ ' + hh + LT("<br>Tính chính xác bằng cân bằng điện tích (bỏ qua thay đổi thể tích và hệ số hoạt độ). Đệm tốt nhất khi pH ≈ pKₐ ± 1 và nồng độ các dạng lớn.</p>", "<br>Computed exactly from the charge balance (ignoring volume changes and activity coefficients). A buffer works best when pH ≈ pKₐ ± 1 and both forms are concentrated.</p>");
     }
     draw();
   };
@@ -306,10 +306,10 @@
   ];
   W.ksp = function (el, props) {
     var idx = props.salt ? Math.max(0, KSP.map(function (k) { return k[0]; }).indexOf(props.salt)) : 0, lm = -4, lx = -4;
-    el.appendChild(h("div.wt", { html: "🧂 Tích số tan K<sub>sp</sub> & điều kiện kết tủa" }));
+    el.appendChild(h("div.wt", { html: LT("🧂 Tích số tan K<sub>sp</sub> & điều kiện kết tủa", "🧂 Solubility product K<sub>sp</sub> & precipitation") }));
     el.appendChild(ui.select(KSP.map(function (k, i) { return [i, ui.sub(k[0]) + "  (Ksp = " + ui.sci(k[1], 2) + ")"]; }), idx, function (v) { idx = +v; draw(); }));
-    var slM = ui.slider("[cation] sau khi trộn", -8, -1, 0.05, lm, function (v) { lm = v; draw(); }, function (v) { return ui.sci(Math.pow(10, v), 2) + " M"; });
-    var slX = ui.slider("[anion] sau khi trộn", -8, -1, 0.05, lx, function (v) { lx = v; draw(); }, function (v) { return ui.sci(Math.pow(10, v), 2) + " M"; });
+    var slM = ui.slider(LT("[cation] sau khi trộn", "[cation] after mixing"), -8, -1, 0.05, lm, function (v) { lm = v; draw(); }, function (v) { return ui.sci(Math.pow(10, v), 2) + " M"; });
+    var slX = ui.slider(LT("[anion] sau khi trộn", "[anion] after mixing"), -8, -1, 0.05, lx, function (v) { lx = v; draw(); }, function (v) { return ui.sci(Math.pow(10, v), 2) + " M"; });
     el.appendChild(slM); el.appendChild(slX);
     var row = h("div", { style: { display: "flex", gap: "10px", alignItems: "stretch" } }); el.appendChild(row);
     var cw = h("div", { style: { width: "110px", flex: "0 0 110px" } }); row.appendChild(cw);
@@ -319,16 +319,16 @@
     var seed = []; for (var i = 0; i < 60; i++) seed.push([Math.random(), Math.random()]);
     function draw() {
       var k = KSP[idx], Ksp = k[1], m = k[2], n = k[3], cM = Math.pow(10, lm), cX = Math.pow(10, lx);
-      slM.querySelector(".sl-lab").innerHTML = "[" + k[4] + "] sau khi trộn"; slX.querySelector(".sl-lab").innerHTML = "[" + k[5] + "] sau khi trộn";
+      slM.querySelector(".sl-lab").innerHTML = "[" + k[4] + LT("] sau khi trộn", "] after mixing"); slX.querySelector(".sl-lab").innerHTML = "[" + k[5] + LT("] sau khi trộn", "] after mixing");
       var Q = Math.pow(cM, m) * Math.pow(cX, n), ratio = Math.log10(Q / Ksp);
       var s0 = Math.pow(Ksp / (Math.pow(m, m) * Math.pow(n, n)), 1 / (m + n));
       var Mm = ui.molarMass(ui.parseFormula(k[0]).counts);
       var sC = bisect(function (s) { return Math.pow(m * s, m) * Math.pow(cX + n * s, n) - Ksp; }, 0, s0 * 1.0001 + 1e-30, 100);
       var expr = "[" + k[4] + "]" + (m > 1 ? "²" : "") + "[" + k[5] + "]" + (n > 1 ? "²" : "");
-      var verdict = ratio > 0.02 ? ["Q > Ksp ⇒ có kết tủa", "var(--bad)"] : ratio < -0.02 ? ["Q < Ksp ⇒ chưa bão hoà, không kết tủa", "var(--good)"] : ["Q ≈ Ksp ⇒ dung dịch bão hoà", "var(--warn)"];
-      ro.innerHTML = readout([["Ksp = " + expr, ui.sci(Ksp, 2)], ["Q = " + expr, ui.sci(Q, 2)], ["Kết luận", '<span style="color:' + verdict[1] + '">' + verdict[0] + "</span>"]]);
-      note.innerHTML = "Độ tan trong nước nguyên chất: s = (Ksp / " + (m === 1 && n === 1 ? "1" : (Math.pow(m, m) * Math.pow(n, n))) + ")<sup>1/" + (m + n) + "</sup> ≈ <b>" + ui.sci(s0, 3) + " mol/L</b> ≈ " + ui.sci(s0 * Mm, 3) + " g/L" +
-        "<br>Hiệu ứng ion chung: nếu dung dịch đã có sẵn [" + k[5] + "] = " + ui.sci(cX, 2) + " M thì độ tan giảm còn <b>" + ui.sci(sC, 3) + " mol/L</b> (" + ui.num(sC / s0 * 100, 1) + "% so với nước nguyên chất).";
+      var verdict = ratio > 0.02 ? [LT("Q > Ksp ⇒ có kết tủa", "Q > Ksp ⇒ a precipitate forms"), "var(--bad)"] : ratio < -0.02 ? [LT("Q < Ksp ⇒ chưa bão hoà, không kết tủa", "Q < Ksp ⇒ unsaturated, no precipitate"), "var(--good)"] : [LT("Q ≈ Ksp ⇒ dung dịch bão hoà", "Q ≈ Ksp ⇒ saturated solution"), "var(--warn)"];
+      ro.innerHTML = readout([["Ksp = " + expr, ui.sci(Ksp, 2)], ["Q = " + expr, ui.sci(Q, 2)], [LT("Kết luận", "Conclusion"), '<span style="color:' + verdict[1] + '">' + verdict[0] + "</span>"]]);
+      note.innerHTML = LT("Độ tan trong nước nguyên chất: s = (Ksp / ", "Solubility in pure water: s = (Ksp / ") + (m === 1 && n === 1 ? "1" : (Math.pow(m, m) * Math.pow(n, n))) + ")<sup>1/" + (m + n) + "</sup> ≈ <b>" + ui.sci(s0, 3) + " mol/L</b> ≈ " + ui.sci(s0 * Mm, 3) + " g/L" +
+        LT("<br>Hiệu ứng ion chung: nếu dung dịch đã có sẵn [", "<br>Common-ion effect: if the solution already contains [") + k[5] + "] = " + ui.sci(cX, 2) + LT(" M thì độ tan giảm còn <b>", " M, the solubility drops to <b>") + ui.sci(sC, 3) + " mol/L</b> (" + ui.num(sC / s0 * 100, 1) + LT("% so với nước nguyên chất).", "% of that in pure water).");
       // cốc
       var th = ui.theme(), ctx = C.ctx; ctx.clearRect(0, 0, C.w, C.h);
       var bx = 12, bw = C.w - 24, by = 14, bh = C.h - 22;
@@ -348,14 +348,14 @@
   /* ======================= Động học enzyme ======================= */
   W.michaelis = function (el, props) {
     var Km = 2, iK = 0, type = "none", S = 5, view = props.view || "mm";
-    el.appendChild(h("div.wt", { html: "🧬 Động học enzyme Michaelis–Menten" }));
+    el.appendChild(h("div.wt", { html: LT("🧬 Động học enzyme Michaelis–Menten", "🧬 Michaelis–Menten enzyme kinetics") }));
     el.appendChild(ui.seg([["mm", "v theo [S]"], ["lb", "Lineweaver–Burk"]], view, function (v) { view = v; draw(); }));
     var cw = h("div", { style: { marginTop: "8px" } }); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.62, maxH: 280 });
     C.onresize = draw;
-    el.appendChild(ui.slider("K<sub>M</sub> (ái lực enzyme – cơ chất)", 0.5, 10, 0.1, Km, function (v) { Km = v; draw(); }, function (v) { return ui.num(v, 1) + " mM"; }));
+    el.appendChild(ui.slider(LT("K<sub>M</sub> (ái lực enzyme – cơ chất)", "K<sub>M</sub> (enzyme–substrate affinity)"), 0.5, 10, 0.1, Km, function (v) { Km = v; draw(); }, function (v) { return ui.num(v, 1) + " mM"; }));
     el.appendChild(ui.slider("[S]", 0.2, 40, 0.1, S, function (v) { S = v; draw(); }, function (v) { return ui.num(v, 1) + " mM"; }));
-    el.appendChild(ui.select([["none", "Không có chất ức chế"], ["comp", "Ức chế cạnh tranh (competitive)"], ["non", "Ức chế không cạnh tranh (noncompetitive)"], ["un", "Ức chế phi cạnh tranh (uncompetitive)"]], type, function (v) { type = v; draw(); }));
+    el.appendChild(ui.select([["none", LT("Không có chất ức chế", "No inhibitor")], ["comp", LT("Ức chế cạnh tranh (competitive)", "Competitive inhibition")], ["non", LT("Ức chế không cạnh tranh (noncompetitive)", "Noncompetitive inhibition")], ["un", LT("Ức chế phi cạnh tranh (uncompetitive)", "Uncompetitive inhibition")]], type, function (v) { type = v; draw(); }));
     el.appendChild(ui.slider("[I]/K<sub>i</sub>", 0, 5, 0.1, iK, function (v) { iK = v; draw(); }, function (v) { return ui.num(v, 1); }));
     var ro = h("div"); el.appendChild(ro);
     function params() {
@@ -396,11 +396,11 @@
         ctx.fillStyle = th.good; ctx.beginPath(); ctx.arc(Xl(0), Yl(1 / p.V), 4, 0, 7); ctx.fill(); ctx.textAlign = "left"; ctx.fillText("1/Vmax", Xl(0) + 6, Yl(1 / p.V) + 4);
       }
       var vS = p.V * S / (p.K + S);
-      var TXT = { none: "Không có chất ức chế.", comp: "Ức chế cạnh tranh: chất ức chế giành tâm hoạt động ⇒ K<sub>M</sub> biểu kiến tăng, V<sub>max</sub> giữ nguyên (thêm nhiều cơ chất sẽ thắng). Đường Lineweaver–Burk cắt nhau trên trục tung.",
-        non: "Ức chế không cạnh tranh: chất ức chế gắn vào chỗ khác (dị lập thể) ⇒ V<sub>max</sub> giảm, K<sub>M</sub> giữ nguyên. Các đường cắt nhau trên trục hoành.",
-        un: "Ức chế phi cạnh tranh: chỉ gắn vào phức ES ⇒ cả V<sub>max</sub> và K<sub>M</sub> giảm cùng tỉ lệ. Các đường Lineweaver–Burk song song." };
-      ro.innerHTML = readout([["V<sub>max</sub> biểu kiến", ui.num(p.V, 1) + "%"], ["K<sub>M</sub> biểu kiến", ui.num(p.K, 2) + " mM"], ["v tại [S] = " + ui.num(S, 1) + " mM", ui.num(vS, 1) + "% V<sub>max</sub> gốc"]]) +
-        '<p class="hint">v = V<sub>max</sub>[S] / (K<sub>M</sub> + [S]). Khi [S] = K<sub>M</sub> thì v = V<sub>max</sub>/2. ' + TXT[type] + "</p>";
+      var TXT = { none: LT("Không có chất ức chế.", "No inhibitor."), comp: LT("Ức chế cạnh tranh: chất ức chế giành tâm hoạt động ⇒ K<sub>M</sub> biểu kiến tăng, V<sub>max</sub> giữ nguyên (thêm nhiều cơ chất sẽ thắng). Đường Lineweaver–Burk cắt nhau trên trục tung.", "Competitive inhibition: the inhibitor competes for the active site ⇒ apparent K<sub>M</sub> rises, V<sub>max</sub> is unchanged (enough substrate wins). Lineweaver–Burk lines meet on the y-axis."),
+        non: LT("Ức chế không cạnh tranh: chất ức chế gắn vào chỗ khác (dị lập thể) ⇒ V<sub>max</sub> giảm, K<sub>M</sub> giữ nguyên. Các đường cắt nhau trên trục hoành.", "Noncompetitive inhibition: the inhibitor binds elsewhere (allosteric site) ⇒ V<sub>max</sub> falls, K<sub>M</sub> is unchanged. The lines meet on the x-axis."),
+        un: LT("Ức chế phi cạnh tranh: chỉ gắn vào phức ES ⇒ cả V<sub>max</sub> và K<sub>M</sub> giảm cùng tỉ lệ. Các đường Lineweaver–Burk song song.", "Uncompetitive inhibition: binds only to the ES complex ⇒ V<sub>max</sub> and K<sub>M</sub> fall by the same factor. The Lineweaver–Burk lines are parallel.") };
+      ro.innerHTML = readout([[LT("V<sub>max</sub> biểu kiến", "Apparent V<sub>max</sub>"), ui.num(p.V, 1) + "%"], [LT("K<sub>M</sub> biểu kiến", "Apparent K<sub>M</sub>"), ui.num(p.K, 2) + " mM"], [LT("v tại [S] = ", "v at [S] = ") + ui.num(S, 1) + " mM", ui.num(vS, 1) + LT("% V<sub>max</sub> gốc", "% of original V<sub>max</sub>")]]) +
+        LT('<p class="hint">v = V<sub>max</sub>[S] / (K<sub>M</sub> + [S]). Khi [S] = K<sub>M</sub> thì v = V<sub>max</sub>/2. ', "<p class=\"hint\">v = V<sub>max</sub>[S] / (K<sub>M</sub> + [S]). When [S] = K<sub>M</sub>, v = V<sub>max</sub>/2. ") + TXT[type] + "</p>";
     }
     draw();
   };
@@ -408,27 +408,27 @@
   /* ======================= Sắc kí bản mỏng (TLC) ======================= */
   var CMP = {
     car: ["β-Carotene", "#f08c00", 0.02], pha: ["Pheophytin", "#6b705c", 0.22], chla: ["Chlorophyll a", "#2b8a3e", 0.36], chlb: ["Chlorophyll b", "#82c91e", 0.47], xan: ["Xanthophyll", "#fcc419", 0.6],
-    y: ["Phẩm màu vàng", "#fab005", 0.28], m: ["Phẩm màu đỏ tía", "#e64980", 0.45], b: ["Phẩm màu xanh", "#1c7ed6", 0.68],
+    y: [LT("Phẩm màu vàng", "Yellow dye"), "#fab005", 0.28], m: [LT("Phẩm màu đỏ tía", "Magenta dye"), "#e64980", 0.45], b: [LT("Phẩm màu xanh", "Blue dye"), "#1c7ed6", 0.68],
     ibu: ["Ibuprofen", "#adb5bd", 0.1], asp: ["Aspirin", "#adb5bd", 0.28], par: ["Paracetamol", "#adb5bd", 0.48], caf: ["Caffeine", "#adb5bd", 0.66]
   };
   var TLC = {
-    leaf: { name: "Lá xanh", s: 0.3, lanes: [["Dịch chiết lá", ["car", "pha", "chla", "chlb", "xan"]]] },
-    ink: { name: "Mực bút", s: 0.45, lanes: [["Mực đen", ["y", "m", "b"]], ["Mực tím", ["m", "b"]]] },
-    drug: { name: "Thuốc giảm đau", s: 0.4, uv: true, lanes: [["Aspirin", ["asp"]], ["Paracetamol", ["par"]], ["Caffeine", ["caf"]], ["Viên X", ["par", "caf"]]] }
+    leaf: { name: LT("Lá xanh", "Green leaf"), s: 0.3, lanes: [[LT("Dịch chiết lá", "Leaf extract"), ["car", "pha", "chla", "chlb", "xan"]]] },
+    ink: { name: LT("Mực bút", "Pen ink"), s: 0.45, lanes: [[LT("Mực đen", "Black ink"), ["y", "m", "b"]], [LT("Mực tím", "Purple ink"), ["m", "b"]]] },
+    drug: { name: LT("Thuốc giảm đau", "Painkiller"), s: 0.4, uv: true, lanes: [["Aspirin", ["asp"]], ["Paracetamol", ["par"]], ["Caffeine", ["caf"]], [LT("Viên X", "Tablet X"), ["par", "caf"]]] }
   };
   W.chroma = function (el, props) {
     var key = props.mix || "leaf", s = TLC[key].s, front = 0, running = false;
-    el.appendChild(h("div.wt", { html: "🧫 Sắc kí bản mỏng (TLC) <small>– pha tĩnh silica (phân cực)</small>" }));
+    el.appendChild(h("div.wt", { html: LT("🧫 Sắc kí bản mỏng (TLC) <small>– pha tĩnh silica (phân cực)</small>", "🧫 Thin-layer chromatography (TLC) <small>– silica stationary phase (polar)</small>") }));
     var segM = ui.seg(Object.keys(TLC).map(function (k) { return [k, TLC[k].name]; }), key, function (v) { key = v; s = TLC[v].s; slS.set(s); front = 0; running = false; draw(); });
     el.appendChild(segM);
     var cw = h("div", { style: { marginTop: "8px" } }); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.75, maxH: 320 });
     C.onresize = draw;
-    var slS = ui.slider("Độ phân cực pha động", 0, 1, 0.01, s, function (v) { s = v; draw(); }, function (v) { return v < 0.25 ? "thấp · hexane" : v < 0.6 ? "vừa · hexane/EtOAc" : "cao · EtOAc/MeOH"; });
+    var slS = ui.slider(LT("Độ phân cực pha động", "Mobile-phase polarity"), 0, 1, 0.01, s, function (v) { s = v; draw(); }, function (v) { return v < 0.25 ? LT("thấp · hexane", "low · hexane") : v < 0.6 ? LT("vừa · hexane/EtOAc", "medium · hexane/EtOAc") : "cao · EtOAc/MeOH"; });
     el.appendChild(slS);
     var ctr = h("div.row", { style: { gap: "6px" } });
-    ctr.appendChild(ui.btn("▶ Chạy sắc kí", function () { front = 0; running = true; }, "sm primary"));
-    ctr.appendChild(ui.btn("↺ Bản mới", function () { front = 0; running = false; draw(); }, "sm"));
+    ctr.appendChild(ui.btn(LT("▶ Chạy sắc kí", "▶ Run the plate"), function () { front = 0; running = true; }, "sm primary"));
+    ctr.appendChild(ui.btn(LT("↺ Bản mới", "↺ New plate"), function () { front = 0; running = false; draw(); }, "sm"));
     el.appendChild(ctr);
     var ro = h("div"); el.appendChild(ro);
     function Rf(id) { return 1 / (1 + Math.exp(7 * (CMP[id][2] - s) + 0.3)); }
@@ -452,22 +452,22 @@
         });
         ctx.fillStyle = T.uv ? "#dee2e6" : "#495057"; ctx.font = "10px system-ui"; ctx.textAlign = "center"; ctx.fillText(lane[0], cx, py + ph - 10);
       });
-      ctx.fillStyle = T.uv ? "#dee2e6" : "#495057"; ctx.textAlign = "left"; ctx.font = "9.5px system-ui"; ctx.fillText("vạch xuất phát", px + 4, base + 11);
-      if (front > 0.02) ctx.fillText("tuyến dung môi", px + 4, base - front * run - 4);
+      ctx.fillStyle = T.uv ? "#dee2e6" : "#495057"; ctx.textAlign = "left"; ctx.font = "9.5px system-ui"; ctx.fillText(LT("vạch xuất phát", "baseline"), px + 4, base + 11);
+      if (front > 0.02) ctx.fillText(LT("tuyến dung môi", "solvent front"), px + 4, base - front * run - 4);
       if (front >= 1) {
         var ids = []; T.lanes.forEach(function (l) { l[1].forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); }); });
         ids.sort(function (a, b) { return Rf(b) - Rf(a); });
         ro.innerHTML = readout(ids.map(function (id) { return ['<i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:' + CMP[id][1] + '"></i> ' + CMP[id][0], "R<sub>f</sub> = " + ui.num(Rf(id), 2)]; })) +
-          '<p class="hint">R<sub>f</sub> = quãng đường chất đi / quãng đường dung môi đi. Chất kém phân cực bám silica yếu ⇒ R<sub>f</sub> lớn. Tăng độ phân cực pha động ⇒ mọi vết đều chạy xa hơn.' +
-          (T.uv ? " Bản dùng chất phát quang, soi dưới đèn UV 254 nm. Vết của “Viên X” trùng R<sub>f</sub> với paracetamol và caffeine ⇒ viên thuốc chứa hai chất này." : "") + " (R<sub>f</sub> ở đây là mô hình minh hoạ.)</p>";
-      } else ro.innerHTML = '<p class="hint">Bấm “Chạy sắc kí” để dung môi mao dẫn lên bản.</p>';
+          LT('<p class="hint">R<sub>f</sub> = quãng đường chất đi / quãng đường dung môi đi. Chất kém phân cực bám silica yếu ⇒ R<sub>f</sub> lớn. Tăng độ phân cực pha động ⇒ mọi vết đều chạy xa hơn.', "<p class=\"hint\">R<sub>f</sub> = distance moved by the compound / distance moved by the solvent. Less polar compounds stick weakly to silica ⇒ larger R<sub>f</sub>. A more polar mobile phase makes every spot travel further.") +
+          (T.uv ? LT(" Bản dùng chất phát quang, soi dưới đèn UV 254 nm. Vết của “Viên X” trùng R<sub>f</sub> với paracetamol và caffeine ⇒ viên thuốc chứa hai chất này.", " The plate contains a fluorescent indicator and is viewed under 254 nm UV light. The spots of “Tablet X” match the R<sub>f</sub> of paracetamol and caffeine ⇒ the tablet contains both.") : "") + LT(" (R<sub>f</sub> ở đây là mô hình minh hoạ.)</p>", " (R<sub>f</sub> values here are illustrative.)</p>");
+      } else ro.innerHTML = LT('<p class="hint">Bấm “Chạy sắc kí” để dung môi mao dẫn lên bản.</p>', "<p class=\"hint\">Press “Run the plate” to let the solvent rise by capillary action.</p>");
     }
     ui.loop(C.cv, function (dt) { if (running) { front = Math.min(1, front + dt / 3.5); if (front >= 1) running = false; draw(); } });
     draw();
   };
 
   /* ======================= Lí thuyết vùng năng lượng ======================= */
-  var BAND = [["Cu", "Đồng (kim loại)", 0], ["Ge", "Germanium", 0.67], ["Si", "Silicon", 1.12], ["GaAs", "Gallium arsenide", 1.42], ["GaP", "Gallium phosphide", 2.26], ["GaN", "Gallium nitride", 3.4], ["C", "Kim cương", 5.47], ["SiO2", "Thạch anh SiO₂", 8.9]];
+  var BAND = [["Cu", LT("Đồng (kim loại)", "Copper (metal)"), 0], ["Ge", "Germanium", 0.67], ["Si", "Silicon", 1.12], ["GaAs", "Gallium arsenide", 1.42], ["GaP", "Gallium phosphide", 2.26], ["GaN", "Gallium nitride", 3.4], ["C", LT("Kim cương", "Diamond"), 5.47], ["SiO2", LT("Thạch anh SiO₂", "Quartz SiO₂"), 8.9]];
   function waveColor(nm) {
     var r = 0, g = 0, b = 0;
     if (nm >= 380 && nm < 440) { r = (440 - nm) / 60; b = 1; } else if (nm < 490) { g = (nm - 440) / 50; b = 1; } else if (nm < 510) { g = 1; b = (510 - nm) / 20; }
@@ -476,13 +476,13 @@
   }
   W.band = function (el, props) {
     var idx = 2, T = 300, dope = "none";
-    el.appendChild(h("div.wt", { html: "🔌 Lí thuyết vùng: kim loại – bán dẫn – cách điện" }));
+    el.appendChild(h("div.wt", { html: LT("🔌 Lí thuyết vùng: kim loại – bán dẫn – cách điện", "🔌 Band theory: metal – semiconductor – insulator") }));
     el.appendChild(ui.select(BAND.map(function (b, i) { return [i, b[1] + (b[2] ? " (Eg = " + ui.num(b[2], 2) + " eV)" : "")]; }), idx, function (v) { idx = +v; draw(); }));
     var cw = h("div", { style: { marginTop: "8px" } }); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.62, maxH: 280 });
     C.onresize = draw;
-    el.appendChild(ui.slider("Nhiệt độ", 100, 600, 10, T, function (v) { T = v; draw(); }, function (v) { return v + " K"; }));
-    var segD = ui.seg([["none", "Tinh khiết"], ["n", "Pha tạp loại n (P)"], ["p", "Pha tạp loại p (B)"]], dope, function (v) { dope = v; draw(); });
+    el.appendChild(ui.slider(LT("Nhiệt độ", "Temperature"), 100, 600, 10, T, function (v) { T = v; draw(); }, function (v) { return v + " K"; }));
+    var segD = ui.seg([["none", LT("Tinh khiết", "Intrinsic")], ["n", LT("Pha tạp loại n (P)", "n-type doping (P)")], ["p", LT("Pha tạp loại p (B)", "p-type doping (B)")]], dope, function (v) { dope = v; draw(); });
     el.appendChild(segD);
     var ro = h("div"); el.appendChild(ro);
     var rnd = []; for (var i = 0; i < 80; i++) rnd.push([Math.random(), Math.random()]);
@@ -497,32 +497,32 @@
       ctx.fillStyle = "rgba(173,181,189,.25)"; ui.roundRect(ctx, x0, cbBot - bandH, x1 - x0, bandH, 6); ctx.fill();
       ctx.strokeStyle = th.line; ui.roundRect(ctx, x0, cbBot - bandH, x1 - x0, bandH, 6); ctx.stroke();
       ctx.fillStyle = th.muted; ctx.font = "10.5px system-ui"; ctx.textAlign = "right";
-      ctx.fillText("Vùng", x0 - 6, cbBot - bandH / 2 - 2); ctx.fillText("dẫn", x0 - 6, cbBot - bandH / 2 + 10);
-      ctx.fillText("Vùng", x0 - 6, vbTop + bandH / 2 - 2); ctx.fillText("hoá trị", x0 - 6, vbTop + bandH / 2 + 10);
+      ctx.fillText(LT("Vùng", "Band"), x0 - 6, cbBot - bandH / 2 - 2); ctx.fillText(LT("dẫn", "conduction"), x0 - 6, cbBot - bandH / 2 + 10);
+      ctx.fillText(LT("Vùng", "Band"), x0 - 6, vbTop + bandH / 2 - 2); ctx.fillText(LT("hoá trị", "valence"), x0 - 6, vbTop + bandH / 2 + 10);
       var kT = 8.617e-5 * T, ni = 2.5e19 * Math.pow(T / 300, 1.5) * Math.exp(-Eg / (2 * kT)), ni0 = 2.5e19 * Math.exp(-1.12 / (2 * 8.617e-5 * 300));
       var nE = metal ? 30 : Math.max(0, Math.min(24, Math.round(3 + 1.6 * Math.log10(ni / ni0))));
       if (!metal && dope === "n" && semi) nE += 8;
       var nH = metal ? 0 : Math.max(0, Math.min(24, Math.round(3 + 1.6 * Math.log10(ni / ni0)))) + (dope === "p" && semi ? 8 : 0);
       if (metal) {
         ctx.fillStyle = "rgba(77,171,247,.55)"; ctx.fillRect(x0, cbBot - 4, x1 - x0, vbTop - cbBot + 8);
-        ctx.fillStyle = th.text; ctx.textAlign = "center"; ctx.fillText("Các vùng chồng lên nhau — electron tự do di chuyển", (x0 + x1) / 2, cbBot - bandH / 2);
+        ctx.fillStyle = th.text; ctx.textAlign = "center"; ctx.fillText(LT("Các vùng chồng lên nhau — electron tự do di chuyển", "Bands overlap — electrons move freely"), (x0 + x1) / 2, cbBot - bandH / 2);
       } else {
         ctx.strokeStyle = th.muted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(x0 + 30, vbTop); ctx.lineTo(x0 + 30, cbBot); ctx.stroke(); ctx.setLineDash([]);
         ctx.fillStyle = th.text; ctx.textAlign = "left"; ctx.fillText("Eg = " + ui.num(Eg, 2) + " eV", x0 + 36, (vbTop + cbBot) / 2 + 4);
         if (semi && dope !== "none") {
           var ly = dope === "n" ? cbBot + 7 : vbTop - 7;
           ctx.strokeStyle = dope === "n" ? th.good : th.warn; ctx.setLineDash([6, 4]); ctx.beginPath(); ctx.moveTo(x0 + 140, ly); ctx.lineTo(x1 - 10, ly); ctx.stroke(); ctx.setLineDash([]);
-          ctx.fillStyle = ctx.strokeStyle; ctx.textAlign = "right"; ctx.fillText(dope === "n" ? "mức donor (P)" : "mức acceptor (B)", x1 - 10, ly + (dope === "n" ? 12 : -4));
+          ctx.fillStyle = ctx.strokeStyle; ctx.textAlign = "right"; ctx.fillText(dope === "n" ? LT("mức donor (P)", "donor level (P)") : LT("mức acceptor (B)", "acceptor level (B)"), x1 - 10, ly + (dope === "n" ? 12 : -4));
         }
         for (var k = 0; k < nE; k++) { var p = rnd[k]; ctx.fillStyle = "#ffd43b"; ctx.beginPath(); ctx.arc(x0 + 10 + p[0] * (x1 - x0 - 20), cbBot - 6 - p[1] * (bandH - 12), 4, 0, 7); ctx.fill(); }
         for (k = 0; k < nH; k++) { var q = rnd[40 + k]; ctx.strokeStyle = th.text; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(x0 + 10 + q[0] * (x1 - x0 - 20), vbTop + 6 + q[1] * (bandH - 12), 4, 0, 7); ctx.stroke(); }
       }
-      var cls = metal ? "Kim loại (dẫn điện tốt, điện trở tăng khi nóng)" : semi ? "Bán dẫn (dẫn điện tăng mạnh khi nóng)" : "Cách điện (khe năng lượng quá rộng)";
+      var cls = metal ? LT("Kim loại (dẫn điện tốt, điện trở tăng khi nóng)", "Metal (good conductor, resistance rises when heated)") : semi ? LT("Bán dẫn (dẫn điện tăng mạnh khi nóng)", "Semiconductor (conductivity rises sharply when heated)") : LT("Cách điện (khe năng lượng quá rộng)", "Insulator (band gap too wide)");
       var lam = Eg ? 1240 / Eg : 0;
-      var light = !Eg ? "—" : lam > 750 ? ui.num(lam, 0) + " nm (hồng ngoại)" : lam < 380 ? ui.num(lam, 0) + " nm (tử ngoại)" : '<span style="color:' + waveColor(lam) + '">■</span> ' + ui.num(lam, 0) + " nm";
-      ro.innerHTML = readout([["Loại vật liệu", cls], ["Mật độ hạt tải nội tại (ước tính bậc độ lớn)", metal ? "~10²³ e⁻/cm³" : "~" + ui.sci(ni, 1) + " cm⁻³"], ["Ánh sáng λ = hc/E<sub>g</sub>", light]]) +
-        '<p class="hint">● electron ở vùng dẫn, ○ lỗ trống ở vùng hoá trị. Pha tạp P (5 e⁻ hoá trị) cho thêm electron ⇒ bán dẫn loại n; pha tạp B (3 e⁻) tạo lỗ trống ⇒ loại p. λ = 1240/E<sub>g</sub> (nm) gần đúng với màu của LED làm từ vật liệu đó.' +
-        (!semi && dope !== "none" ? " (Pha tạp chỉ minh hoạ cho chất bán dẫn.)" : "") + "</p>";
+      var light = !Eg ? "—" : lam > 750 ? ui.num(lam, 0) + LT(" nm (hồng ngoại)", " nm (infrared)") : lam < 380 ? ui.num(lam, 0) + LT(" nm (tử ngoại)", " nm (ultraviolet)") : '<span style="color:' + waveColor(lam) + '">■</span> ' + ui.num(lam, 0) + " nm";
+      ro.innerHTML = readout([[LT("Loại vật liệu", "Material type"), cls], [LT("Mật độ hạt tải nội tại (ước tính bậc độ lớn)", "Intrinsic carrier density (order of magnitude)"), metal ? "~10²³ e⁻/cm³" : "~" + ui.sci(ni, 1) + " cm⁻³"], [LT("Ánh sáng λ = hc/E<sub>g</sub>", "Light λ = hc/E<sub>g</sub>"), light]]) +
+        LT('<p class="hint">● electron ở vùng dẫn, ○ lỗ trống ở vùng hoá trị. Pha tạp P (5 e⁻ hoá trị) cho thêm electron ⇒ bán dẫn loại n; pha tạp B (3 e⁻) tạo lỗ trống ⇒ loại p. λ = 1240/E<sub>g</sub> (nm) gần đúng với màu của LED làm từ vật liệu đó.', "<p class=\"hint\">● electrons in the conduction band, ○ holes in the valence band. Doping with P (5 valence e⁻) adds electrons ⇒ n-type; doping with B (3 e⁻) creates holes ⇒ p-type. λ = 1240/E<sub>g</sub> (nm) roughly matches the colour of an LED made from that material.") +
+        (!semi && dope !== "none" ? LT(" (Pha tạp chỉ minh hoạ cho chất bán dẫn.)", " (Doping is shown for semiconductors only.)") : "") + "</p>";
     }
     draw();
   };

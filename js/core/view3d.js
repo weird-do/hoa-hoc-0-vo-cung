@@ -8,9 +8,19 @@
     H: "#ffffff", C: "#8f8f8f", N: "#3050f8", O: "#ff0d0d", F: "#90e050", Cl: "#1ff01f", Br: "#a62929", I: "#940094",
     S: "#ffff30", P: "#ff8000", B: "#ffb5b5", Be: "#c2ff00", Xe: "#429eb0", Si: "#f0c8a0", Na: "#ab5cf2", Mg: "#8aff00",
     Al: "#bfa6a6", K: "#8f40d4", Ca: "#3dff00", Fe: "#e06633", Cu: "#c88033", Zn: "#7d80b0", Li: "#cc80ff", He: "#d9ffff",
-    Ne: "#b3e3f5", Ar: "#80d1e3", X: "#7fd4ff", A: "#ffb347"
+    Ne: "#b3e3f5", Ar: "#80d1e3", X: "#7fd4ff", A: "#ffb347",
+    Sc: "#e6e6e6", Ti: "#bfc2c7", V: "#a6a6ab", Cr: "#8a99c7", Mn: "#9c7ac7", Co: "#f090a0", Ni: "#50d050", Ga: "#c28f8f",
+    Ge: "#668f8f", As: "#bd80e3", Se: "#ffa100", Kr: "#5cb8d1", Rb: "#702eb0", Sr: "#00ff00", Y: "#94ffff", Zr: "#94e0e0",
+    Nb: "#73c2c9", Mo: "#54b5b5", Tc: "#3b9e9e", Ru: "#248f8f", Rh: "#0a7d8c", Pd: "#006985", Ag: "#c0c0c0", Cd: "#ffd98f",
+    In: "#a67573", Sn: "#668080", Sb: "#9e63b5", Te: "#d47a00", Cs: "#57178f", Ba: "#00c900", La: "#70d4ff", Ce: "#ffffc7",
+    Pr: "#d9ffc7", Nd: "#c7ffc7", Sm: "#8fffc7", Eu: "#61ffc7", Gd: "#45ffc7", Tb: "#30ffc7", Dy: "#1fffc7", Ho: "#00ff9c",
+    Er: "#00e675", Tm: "#00d452", Yb: "#00bf38", Lu: "#00ab24", Hf: "#4dc2ff", Ta: "#4da6ff", W: "#2194d6", Re: "#267dab",
+    Os: "#266696", Ir: "#175487", Pt: "#d0d0e0", Au: "#ffd123", Hg: "#b8b8d0", Tl: "#a6544d", Pb: "#575961", Bi: "#9e4fb5",
+    Po: "#ab5c00", Rn: "#428296", Ra: "#007d00", Th: "#00baff", U: "#008fff", Np: "#0080ff", Pu: "#006bff"
   };
-  var COV = { H: 0.31, C: 0.76, N: 0.71, O: 0.66, F: 0.57, Cl: 1.02, Br: 1.2, I: 1.39, S: 1.05, P: 1.07, B: 0.84, Be: 0.96, Xe: 1.4, Si: 1.11, Fe: 1.32, Na: 1.66, K: 2.03, Mg: 1.41, Ca: 1.76, Cu: 1.32, Zn: 1.22, Al: 1.21, Cs: 2.44 };
+  var COV = { H: 0.31, C: 0.76, N: 0.71, O: 0.66, F: 0.57, Cl: 1.02, Br: 1.2, I: 1.39, S: 1.05, P: 1.07, B: 0.84, Be: 0.96, Xe: 1.4, Si: 1.11, Fe: 1.32, Na: 1.66, K: 2.03, Mg: 1.41, Ca: 1.76, Cu: 1.32, Zn: 1.22, Al: 1.21, Cs: 2.44,
+    Li: 1.28, Ti: 1.6, Cr: 1.39, Mn: 1.39, Co: 1.26, Ni: 1.24, Ag: 1.45, Au: 1.36, Pt: 1.36, Hg: 1.32, Pb: 1.46, Sn: 1.39,
+    Ba: 2.15, Sr: 1.95, Se: 1.2, As: 1.19, Ge: 1.2, Ga: 1.22, Rb: 2.2, U: 1.96, Sb: 1.39, Te: 1.38, Bi: 1.48, Cd: 1.44, Mo: 1.54, W: 1.62 };
   var VDW = { H: 1.2, C: 1.7, N: 1.55, O: 1.52, F: 1.47, Cl: 1.75, Br: 1.85, I: 1.98, S: 1.8, P: 1.8, B: 1.92, Be: 1.53, Xe: 2.16, Si: 2.1, Fe: 2.0, Na: 2.27, K: 2.75, Mg: 1.73, Ca: 2.31, Cu: 1.4, Zn: 1.39, Al: 1.84, Cs: 3.43 };
   Chem.CPK = CPK;
 

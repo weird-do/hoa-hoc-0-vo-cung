@@ -128,19 +128,92 @@
     ["nguyên lí thứ ba", "third law of thermodynamics"], ["phản ứng dây chuyền", "chain reaction"], ["liều hiệu dụng", "effective dose"],
     ["quy tắc 18 electron", "18-electron rule"], ["phản ứng aldol", "aldol reaction"], ["thẩm thấu ngược", "reverse osmosis"],
     ["thời gian lưu", "retention time"], ["đẳng nhiệt hấp phụ", "adsorption isotherm"], ["hoá trị", "valence"],
+    // Bổ sung: các khái niệm in đậm trong bài học
+    ["nhiệt phân", "thermal decomposition"], ["ăn mòn kim loại", "metal corrosion"], ["toả nhiệt", "exothermic"], ["thu nhiệt", "endothermic"],
+    ["thí nghiệm có đối chứng", "controlled experiment"], ["biến phụ thuộc", "dependent variable"], ["kính bảo hộ", "safety goggles"], ["tủ hút", "fume hood"],
+    ["phiếu an toàn hoá chất", "safety data sheet"], ["vật thể tự nhiên", "natural object"], ["vật thể nhân tạo", "artificial object"], ["vĩ mô", "macroscopic"],
+    ["vi mô", "microscopic"], ["ngưng kết", "deposition"], ["cô cạn", "evaporation to dryness"], ["chất kết tủa", "precipitate"],
+    ["ống tia âm cực", "cathode-ray tube"], ["mô hình cơ học lượng tử", "quantum-mechanical model"], ["orbital nguyên tử", "atomic orbital"], ["electron độc thân", "unpaired electron"],
+    ["lớp ngoài cùng", "outermost shell"], ["điện tích hạt nhân", "nuclear charge"], ["lực hút tĩnh điện", "electrostatic attraction"], ["miền electron", "electron domain"],
+    ["hình học miền electron", "electron-domain geometry"], ["lưỡng cực", "dipole"], ["lai cộng hưởng", "resonance hybrid"], ["lớp vỏ mở rộng", "expanded octet"],
+    ["sơ đồ phản ứng", "reaction scheme"], ["dung dịch chưa bão hoà", "unsaturated solution"], ["oxide trung tính", "neutral oxide"], ["oxide acid", "acidic oxide"],
+    ["oxide base", "basic oxide"], ["base tan", "soluble base"], ["chỉ thị tự nhiên", "natural indicator"], ["nguyên tố đa lượng", "macronutrient"],
+    ["nguyên tố vi lượng", "micronutrient"], ["phân đạm", "nitrogen fertiliser"], ["phân lân", "phosphate fertiliser"], ["phân kali", "potash fertiliser"],
+    ["luyện kim", "metallurgy"], ["orbital phân tử", "molecular orbital"], ["bom nhiệt lượng", "bomb calorimeter"], ["mao dẫn", "capillary action"],
+    ["áp suất hơi bão hoà", "saturated vapour pressure"], ["vô định hình", "amorphous"], ["hydrat hoá", "hydration"], ["bệnh giảm áp", "decompression sickness"],
+    ["nước muối sinh lí", "normal saline"], ["chất nhũ hoá", "emulsifier"], ["diện tích bề mặt", "surface area"], ["phản ứng sơ cấp", "elementary reaction"],
+    ["giai đoạn sơ cấp", "elementary step"], ["phản ứng một chiều", "irreversible reaction"], ["cân bằng dị thể", "heterogeneous equilibrium"], ["chất không điện li", "non-electrolyte"],
+    ["acid liên hợp", "conjugate acid"], ["base liên hợp", "conjugate base"], ["kết tủa chọn lọc", "selective precipitation"], ["phản ứng ghép cặp", "coupled reaction"],
+    ["cặp oxi hoá – khử", "redox couple"], ["pin sơ cấp", "primary cell"], ["pin thứ cấp", "secondary cell"], ["mật độ năng lượng", "energy density"],
+    ["định tuổi carbon-14", "radiocarbon dating"], ["khối lượng tới hạn", "critical mass"], ["tính háo nước", "dehydrating property"], ["hydride cộng hoá trị", "covalent hydride"],
+    ["tầng bình lưu", "stratosphere"], ["thuỷ tinh borosilicate", "borosilicate glass"], ["xi măng Portland", "Portland cement"], ["gốm sứ", "ceramics"],
+    ["ánh kim", "metallic lustre"], ["tính dẻo", "malleability"], ["phản ứng nhiệt nhôm", "thermite reaction"], ["màu ngọn lửa", "flame colour"],
+    ["cứng tạm thời", "temporary hardness"], ["cứng vĩnh cửu", "permanent hardness"], ["nguyên tử trung tâm", "central atom"], ["quặng sắt", "iron ore"],
+    ["than cốc", "coke"], ["lò thổi oxygen", "basic oxygen furnace"], ["lò điện hồ quang", "electric arc furnace"], ["thép hợp kim", "alloy steel"],
+    ["màu bổ sung", "complementary colour"], ["cộng oxi hoá", "oxidative addition"], ["khử tách", "reductive elimination"], ["chuyển kim loại", "transmetalation"],
+    ["sắc kí cột", "column chromatography"], ["phân tử khối", "molecular mass"], ["đồng đẳng", "homologue"], ["mạch chính", "main chain"],
+    ["bậc alcohol", "alcohol class"], ["thuốc thử Tollens", "Tollens' reagent"], ["tráng bạc", "silver mirror reaction"], ["đầu ưa nước", "hydrophilic head"],
+    ["đuôi kị nước", "hydrophobic tail"], ["nước bromine", "bromine water"], ["bậc amine", "amine class"], ["phản ứng màu biuret", "biuret test"],
+    ["đông tụ", "coagulation"], ["trùng hợp", "polymerisation"], ["mũi tên cong", "curly arrow"], ["ánh sáng phân cực", "polarised light"],
+    ["ion phân tử", "molecular ion"], ["tách vạch", "spin–spin splitting"], ["ghép cặp Suzuki", "Suzuki coupling"], ["hoán vị olefin", "olefin metathesis"],
+    ["chọn lọc hoá học", "chemoselectivity"], ["chọn lọc vị trí", "regioselectivity"], ["chọn lọc lập thể", "stereoselectivity"], ["bảo vệ trực giao", "orthogonal protection"],
+    ["tổng hợp hội tụ", "convergent synthesis"], ["quy tắc Chargaff", "Chargaff's rules"], ["đối song song", "antiparallel"], ["biến tính", "denaturation"],
+    ["dị hoá", "catabolism"], ["đồng hoá", "anabolism"], ["protein đích", "target protein"], ["caramel hoá", "caramelisation"],
+    ["ôi hoá", "rancidification"], ["nghị định thư Montreal", "Montreal Protocol"], ["nhựa trao đổi ion", "ion-exchange resin"], ["tạo bông", "flocculation"],
+    ["khử trùng", "disinfection"], ["kim loại nặng", "heavy metal"], ["giới hạn nổ", "explosive limits"], ["nổ bụi", "dust explosion"],
+    ["pha đảo", "reversed phase"], ["giới hạn định lượng", "limit of quantitation"], ["thêm chuẩn", "standard addition"], ["nội chuẩn", "internal standard"],
+    ["xúc tác quang", "photocatalysis"], ["quang khắc", "photolithography"], ["giải hấp", "desorption"], ["nguyên lí Sabatier", "Sabatier principle"],
+    ["ngộ độc xúc tác", "catalyst poisoning"], ["lỗ trống", "hole"], ["lớp tiếp giáp p–n", "p–n junction"], ["pin mặt trời", "solar cell"],
+    ["hiệu ứng lượng tử", "quantum effect"], ["ống nano carbon", "carbon nanotube"], ["khung hữu cơ – kim loại", "metal–organic framework"], ["hoá học click", "click chemistry"],
+    ["điều kiện chuẩn", "standard conditions"], ["sự oxi hoá", "oxidation"], ["sự khử", "reduction"], ["thăng bằng electron", "electron-balance method"],
+    ["thụ động hoá", "passivation"], ["chu trình nitrogen", "nitrogen cycle"],
+  ];
+
+  /** Chữ viết tắt → tên đầy đủ tiếng Anh (khớp phân biệt hoa/thường, chỉ lần đầu trong mỗi bài) */
+  Chem.ABBR = [
+    ["IUPAC", "International Union of Pure and Applied Chemistry"], ["SI", "Système International d'Unités – International System of Units"],
+    ["SDS", "Safety Data Sheet"], ["GHS", "Globally Harmonized System of Classification and Labelling of Chemicals"],
+    ["SATP", "standard ambient temperature and pressure"], ["STP", "standard temperature and pressure"],
+    ["đkc", "standard ambient conditions – SATP"], ["CTPT", "molecular formula"], ["CTĐGN", "empirical formula"], ["STT", "ordinal number"], ["TCN", "BC – before Christ"],
+    ["VSEPR", "valence shell electron pair repulsion"], ["MO", "molecular orbital"], ["AO", "atomic orbital"], ["HSAB", "hard and soft acids and bases"],
+    ["ICE", "Initial – Change – Equilibrium"], ["EDTA", "ethylenediaminetetraacetic acid"],
+    ["DNA", "deoxyribonucleic acid"], ["RNA", "ribonucleic acid"], ["mRNA", "messenger RNA"], ["ATP", "adenosine triphosphate"], ["ADP", "adenosine diphosphate"],
+    ["GTP", "guanosine triphosphate"], ["NADH", "nicotinamide adenine dinucleotide, reduced form"], ["NAD", "nicotinamide adenine dinucleotide"], ["FAD", "flavin adenine dinucleotide"],
+    ["PCR", "polymerase chain reaction"], ["CRISPR-Cas9", "CRISPR-associated protein 9 gene editing"], ["CRISPR", "clustered regularly interspaced short palindromic repeats"],
+    ["GFP", "green fluorescent protein"], ["COX", "cyclooxygenase"], ["ADME", "absorption, distribution, metabolism, excretion"],
+    ["HBD", "hydrogen-bond donor"], ["HBA", "hydrogen-bond acceptor"], ["FDA", "U.S. Food and Drug Administration"], ["BHT", "butylated hydroxytoluene"],
+    ["GC–MS", "gas chromatography–mass spectrometry"], ["MS", "mass spectrometry"], ["IR", "infrared"], ["NMR", "nuclear magnetic resonance"], ["MRI", "magnetic resonance imaging"], ["CT", "computed tomography"],
+    ["UV-Vis", "ultraviolet–visible"], ["UV-B", "ultraviolet B"], ["UV-C", "ultraviolet C"], ["UV", "ultraviolet"],
+    ["TLC", "thin-layer chromatography"], ["GC", "gas chromatography"], ["HPLC", "high-performance liquid chromatography"], ["FID", "flame ionisation detector"],
+    ["AAS", "atomic absorption spectroscopy"], ["ICP-OES", "inductively coupled plasma optical emission spectroscopy"], ["ICP-MS", "inductively coupled plasma mass spectrometry"],
+    ["LOD", "limit of detection"], ["LOQ", "limit of quantitation"], ["RSD", "relative standard deviation"], ["BET", "Brunauer–Emmett–Teller"],
+    ["DFT", "density functional theory"], ["AI", "artificial intelligence"], ["AE", "atom economy"], ["TBS", "tert-butyldimethylsilyl"],
+    ["LED", "light-emitting diode"], ["OLED", "organic light-emitting diode"], ["QLED", "quantum-dot light-emitting diode"], ["LCD", "liquid-crystal display"],
+    ["MOF", "metal–organic framework"], ["YAG", "yttrium aluminium garnet"], ["ITER", "International Thermonuclear Experimental Reactor"],
+    ["PE", "polyethylene"], ["PMMA", "poly(methyl methacrylate)"], ["PLA", "polylactic acid"], ["PAC", "polyaluminium chloride"],
+    ["LNG", "liquefied natural gas"], ["LPG", "liquefied petroleum gas"], ["RON", "research octane number"], ["BTX", "benzene, toluene, xylenes"],
+    ["GWP", "global warming potential"], ["BOD", "biochemical oxygen demand"], ["COD", "chemical oxygen demand"], ["DAP", "diammonium phosphate"],
+    ["Ni–MH", "nickel–metal hydride"]
   ];
 
   var LETTER = /[\p{L}\p{N}]/u;
-  var RE = null, MAP = null;
+  var RE = null, MAP = null, RA = null, MAPA = null;
   function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   function build() {
     var terms = Chem.GLOSSARY.slice().sort(function (a, b) { return b[0].length - a[0].length; });
     MAP = {};
     terms.forEach(function (t) { MAP[t[0].toLowerCase()] = t[1]; });
     RE = new RegExp(terms.map(function (t) { return esc(t[0]); }).join("|"), "giu");
+    var ab = Chem.ABBR.slice().sort(function (a, b) { return b[0].length - a[0].length; });
+    MAPA = {};
+    ab.forEach(function (t) { MAPA[t[0]] = t[1]; });
+    RA = new RegExp(ab.map(function (t) { return esc(t[0]); }).join("|"), "gu");
   }
   var SKIP = "figure, .wfig, [data-w], .eq, h1, h2, h3, .en, script, style, .meta, summary, button, sub, sup, code";
+  function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
 
+  /** Lần đầu mỗi thuật ngữ / chữ viết tắt xuất hiện trong bài: thêm tiếng Anh trong ngoặc.
+   * Bỏ qua nếu ngay sau đã có ngoặc giải thích, hoặc cụm tiếng Anh đã có sẵn gần đó. */
   Chem.annotateTerms = function (root) {
     try { if (!RE) build(); } catch (e) { return; }
     var used = {}, nodes = [];
@@ -148,20 +221,31 @@
     for (var n = walker.nextNode(); n; n = walker.nextNode()) {
       if (n.parentElement && !n.parentElement.closest(SKIP)) nodes.push(n);
     }
-    nodes.forEach(function (node) {
-      var text = node.nodeValue, m, cuts = [];
-      RE.lastIndex = 0;
-      while ((m = RE.exec(text))) {
+    function scan(text, re, map, ci, cuts, around) {
+      var m;
+      re.lastIndex = 0;
+      while ((m = re.exec(text))) {
         var a = m.index, b = a + m[0].length;
-        if ((a > 0 && LETTER.test(text[a - 1])) || (b < text.length && LETTER.test(text[b]))) { RE.lastIndex = a + 1; continue; }
-        var key = m[0].toLowerCase();
-        if (used[key] || !MAP[key]) continue;
-        used[key] = 1;
-        cuts.push([b, MAP[key]]);
+        if ((a > 0 && LETTER.test(text[a - 1])) || (b < text.length && LETTER.test(text[b]))) { re.lastIndex = a + 1; continue; }
+        var key = ci ? m[0].toLowerCase() : m[0], en = map[key];
+        if (!en || used["k:" + key]) continue;
+        used["k:" + key] = 1;
+        var rest = text.slice(b).replace(/^[\s\u00a0]+/, "");
+        if (rest[0] === "(") continue;
+        if (around.indexOf(norm(en)) >= 0) continue;
+        cuts.push([b, en]);
       }
+    }
+    nodes.forEach(function (node) {
+      var text = node.nodeValue, cuts = [];
+      var par = node.parentElement, around = norm((par && par.textContent) || text);
+      scan(text, RE, MAP, true, cuts, around);
+      scan(text, RA, MAPA, false, cuts, around);
       if (!cuts.length) return;
+      cuts.sort(function (x, y) { return x[0] - y[0]; });
       var frag = document.createDocumentFragment(), pos = 0;
       cuts.forEach(function (c) {
+        if (c[0] < pos) return;
         frag.appendChild(document.createTextNode(text.slice(pos, c[0])));
         var s = document.createElement("span"); s.className = "en"; s.textContent = " (" + c[1] + ")";
         frag.appendChild(s); pos = c[0];

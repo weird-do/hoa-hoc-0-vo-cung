@@ -1,0 +1,278 @@
+# Tên thông dụng tiếng Việt cho kho hợp chất. Cột: CAS <TAB> từ khoá tiếng Anh để kiểm tra CAS <TAB> tên Việt (cách nhau bởi "; ")
+# Cột 2 phải xuất hiện trong tên/đồng nghĩa tiếng Anh của bản ghi, nếu không gen_compounds.py sẽ báo lỗi (chống gõ sai CAS).
+7732-18-5	water	nước
+7647-14-5	sodium chloride	muối ăn; muối mỏ
+1310-73-2	sodium hydroxide	xút; xút ăn da
+1310-58-3	potassium hydroxide	potat ăn da
+1305-78-8	calcium oxide	vôi sống
+1305-62-0	calcium hydroxide	vôi tôi; nước vôi trong (dung dịch)
+471-34-1	calcium carbonate	đá vôi; đá phấn
+144-55-8	bicarbonate	thuốc muối; baking soda; muối nở
+497-19-8	sodium carbonate	soda; sođa
+7722-64-7	permanganate	thuốc tím
+7722-84-1	hydrogen peroxide	nước oxi già (dung dịch); hiđro peoxit
+10024-97-2	nitrous oxide	khí cười; đinitơ oxit
+7757-79-1	potassium nitrate	diêm tiêu
+7631-99-4	sodium nitrate	diêm tiêu natri; diêm tiêu Chile
+7681-52-9	hypochlorite	nước Javel (thành phần chính); nước Gia-ven
+57-13-6	urea	urê; đạm urê
+6484-52-2	ammonium nitrate	đạm hai lá
+7783-20-2	ammonium sulfate	đạm một lá; đạm SA
+1066-33-7	ammonium bicarbonate	bột khai
+7758-99-8	copper	phèn xanh; đá xanh; đồng(II) sunfat ngậm nước
+7784-24-9	potassium	phèn chua
+10043-01-3	aluminum sulfate	phèn nhôm
+7778-18-9	calcium sulfate	thạch cao khan
+10101-41-4	calcium sulfate	thạch cao sống
+10034-76-1	calcium sulfate	thạch cao nung
+10034-99-8	magnesium sulfate	muối Epsom
+7727-73-3	sodium sulfate	muối Glauber
+10102-17-7	thiosulfate	hypo (thuốc hãm ảnh)
+1303-96-4	borax	hàn the; borax
+7447-40-7	potassium chloride	phân kali; muối kali
+7681-49-4	sodium fluoride	natri florua (kem đánh răng)
+7664-93-9	sulfuric acid	axit sunfuric
+7647-01-0	hydrogen chloride	hiđro clorua; axit clohiđric (dung dịch)
+7697-37-2	nitric acid	axit nitric
+7664-38-2	phosphoric acid	axit photphoric
+7664-39-3	hydrogen fluoride	hiđro florua; axit flohiđric (dung dịch)
+10043-35-3	boric acid	axit boric
+7664-41-7	ammonia	amoniac; khí amoniac
+124-38-9	carbon dioxide	khí cacbonic; đá khô (thể rắn); cacbon đioxit
+630-08-0	carbon monoxide	khí than; cacbon monooxit
+7446-09-5	sulfur dioxide	khí sunfurơ; lưu huỳnh đioxit
+7446-11-9	sulfur trioxide	lưu huỳnh trioxit; anhiđrit sunfuric
+7783-06-4	hydrogen sulfide	khí trứng thối; hiđro sunfua
+10102-43-9	nitric oxide	nitơ monooxit
+10102-44-0	nitrogen dioxide	nitơ đioxit; khí màu nâu đỏ
+7782-50-5	chlorine	khí clo
+7782-44-7	oxygen	khí oxi
+10028-15-6	ozone	ozon; khí ozon
+7727-37-9	nitrogen	khí nitơ
+1333-74-0	hydrogen	khí hiđro
+7440-59-7	helium	heli; khí heli
+7440-37-1	argon	agon
+7631-86-9	silicon dioxide	silica; silic đioxit; cát thạch anh
+1344-28-1	aluminum oxide	nhôm oxit; corinđon
+1309-37-1	iron	sắt(III) oxit; hematit
+1317-61-9	iron	oxit sắt từ; magnetit
+13463-67-7	titanium dioxide	titan đioxit; bột màu trắng titan
+1314-13-2	zinc oxide	kẽm oxit
+75-20-7	calcium carbide	đất đèn
+1309-48-4	magnesium oxide	magie oxit; magnesia
+1309-42-8	magnesium hydroxide	sữa magie (huyền phù)
+7553-56-2	iodine	iot
+7726-95-6	bromine	brom
+7782-41-4	fluorine	flo
+7704-34-9	sulfur	lưu huỳnh
+7439-97-6	mercury	thuỷ ngân
+1314-56-3	phosphorus	điphotpho pentaoxit; anhiđrit photphoric
+2551-62-4	sulfur hexafluoride	lưu huỳnh hexaflorua
+74-90-8	hydrogen cyanide	axit xianhiđric; hiđro xianua
+143-33-9	sodium cyanide	natri xianua
+7803-51-2	phosphine	photphin
+75-15-0	carbon disulfide	cacbon đisunfua
+75-44-5	phosgene	photgen
+7761-88-8	silver nitrate	bạc nitrat
+64-17-5	ethanol	cồn; rượu etylic; ancol etylic
+67-56-1	methanol	rượu metylic; ancol metylic; cồn công nghiệp
+67-63-0	isopropyl	cồn isopropyl; ancol isopropylic
+71-23-8	propanol	ancol propylic
+71-36-3	butanol	ancol butylic
+56-81-5	glycerol	glixerol; glixerin
+107-21-1	ethylene glycol	etylen glicol
+64-19-7	acetic acid	axit axetic; giấm (dung dịch 2–5 %)
+64-18-6	formic acid	axit fomic; axit kiến
+50-21-5	lactic acid	axit lactic; axit sữa
+77-92-9	citric acid	axit xitric; axit chanh
+144-62-7	oxalic acid	axit oxalic
+65-85-0	benzoic acid	axit benzoic
+69-72-7	salicylic acid	axit salixylic
+6915-15-7	malic acid	axit malic
+87-69-4	tartaric acid	axit tactric
+110-15-6	succinic acid	axit sucxinic
+124-04-9	adipic acid	axit ađipic
+100-21-0	terephthalic acid	axit terephtalic
+57-10-3	palmitic acid	axit panmitic
+57-11-4	stearic acid	axit stearic
+112-80-1	oleic acid	axit oleic
+60-33-3	linoleic acid	axit linoleic
+79-10-7	acrylic acid	axit acrylic
+50-78-2	aspirin	aspirin; axit axetylsalixylic
+103-90-2	acetaminophen	paracetamol; axetaminophen
+58-08-2	caffeine	cafein
+57-50-1	sucrose	đường mía; đường kính; saccarozơ
+50-99-7	glucose	glucozơ; đường nho
+57-48-7	fructose	fructozơ; đường quả
+63-42-3	lactose	lactozơ; đường sữa
+56-40-6	glycine	glyxin
+56-41-7	alanine	alanin
+56-86-0	glutamic acid	axit glutamic
+142-47-2	glutamate	bột ngọt; mì chính
+50-81-7	ascorbic acid	vitamin C; axit ascobic
+83-88-5	riboflavin	vitamin B2
+68-26-8	retinol	vitamin A
+59-02-9	tocopherol	vitamin E
+67-97-0	cholecalciferol	vitamin D3
+57-88-5	cholesterol	cholesterol; cholesteron
+51-43-4	epinephrine	adrenalin
+51-61-6	dopamine	đopamin
+50-67-9	serotonin	serotonin
+22083-74-5	pyridine	nicotin
+57-27-2	morphine	morphin
+61-33-6	penicillin	penixilin G
+74-82-8	methane	metan; khí metan; thành phần chính của khí biogas
+74-84-0	ethane	etan
+74-98-6	propane	propan; thành phần khí gas (LPG)
+106-97-8	butane	butan; khí bật lửa
+74-85-1	ethylene	etilen; khí làm chín quả
+115-07-1	propene	propilen
+74-86-2	acetylene	axetilen; khí đất đèn
+71-43-2	benzene	benzen
+108-88-3	toluene	toluen
+106-42-3	xylene	p-xilen
+100-42-5	styrene	stiren
+91-20-3	naphthalene	naphtalen; băng phiến
+76-22-2	camphor	long não
+108-95-2	phenol	phenol; axit phenic
+62-53-3	aniline	anilin
+50-00-0	formaldehyde	fomanđehit; anđehit fomic
+75-07-0	acetaldehyde	axetanđehit; anđehit axetic
+67-64-1	acetone	axeton
+78-93-3	butanone	butanon; metyl etyl xeton
+60-29-7	ether	đietyl ete; ete
+67-66-3	chloroform	clorofom
+56-23-5	carbon tetrachloride	cacbon tetraclorua
+75-09-2	dichloromethane	điclometan; metylen clorua
+141-78-6	ethyl acetate	etyl axetat
+123-92-2	isoamyl acetate	isoamyl axetat; dầu chuối
+75-01-4	vinyl chloride	vinyl clorua
+107-13-1	acrylonitrile	acrilonitrin
+78-79-5	isoprene	isopren
+106-99-0	butadiene	buta-1,3-đien; butađien
+110-82-7	cyclohexane	xiclohexan
+110-54-3	hexane	hexan
+111-65-9	octane	octan
+540-84-1	trimethylpentane	isooctan
+105-60-2	caprolactam	caprolactam
+124-09-4	hexanediamine	hexametylenđiamin
+108-05-4	vinyl acetate	vinyl axetat
+80-62-6	methyl methacrylate	metyl metacrylat
+118-96-7	trinitrotoluene	thuốc nổ TNT; 2,4,6-trinitrotoluen
+55-63-0	nitroglycerin	nitroglixerin
+50-29-3	ddt	DDT
+122-32-7	triolein	triolein
+555-43-1	tristearin	tristearin
+98-01-1	furfural	furfurol
+123-31-9	hydroquinone	hiđroquinon
+1634-04-4	methyl tert-butyl ether	MTBE
+75-65-0	tert-butanol	ancol tert-butylic
+7681-11-0	potassium iodide	kali iotua
+10043-52-4	calcium chloride	canxi clorua
+7705-08-0	ferric chloride	sắt(III) clorua
+7758-98-7	copper	đồng(II) sunfat khan
+7720-78-7	ferrous sulfate	sắt(II) sunfat
+12125-02-9	ammonium chloride	amoni clorua; muối lạnh
+13573-18-7	triphosph	natri tripolyphotphat
+7778-53-2	potassium phosphate	kali photphat
+7758-11-4	potassium phosphate	đikali hiđrophotphat
+7778-77-0	potassium phosphate	kali đihiđrophotphat
+7722-76-1	ammonium	amoni đihiđrophotphat (phân MAP)
+7783-28-0	ammonium	điamoni hiđrophotphat (phân DAP)
+7758-23-8	calcium	canxi đihiđrophotphat (supephotphat)
+7757-93-9	calcium	canxi hiđrophotphat
+7758-87-4	calcium phosphate	canxi photphat; quặng photphorit (thành phần)
+7789-75-5	calcium fluoride	canxi florua; fluorit
+546-93-0	magnesium carbonate	magie cacbonat
+16389-88-1	dolomite	đolomit
+1327-53-3	arsenic	asen trioxit; thạch tín
+7440-38-2	arsenic	asen
+7439-92-1	lead	chì
+7440-57-5	gold	vàng
+7440-22-4	silver	bạc
+7440-50-8	copper	đồng
+7439-89-6	iron	sắt
+7429-90-5	aluminum	nhôm
+7440-66-6	zinc	kẽm
+7440-31-5	tin	thiếc
+7440-02-0	nickel	niken
+7440-06-4	platinum	platin; bạch kim
+7440-21-3	silicon	silic
+7440-23-5	sodium	natri
+7440-09-7	potassium	kali
+7439-95-4	magnesium	magie
+7440-70-2	calcium	canxi
+1336-21-6	ammonium hydroxide	amoni hiđroxit; nước amoniac
+7790-98-9	ammonium perchlorate	amoni peclorat
+7601-89-0	sodium perchlorate	natri peclorat
+3811-04-9	potassium chlorate	kali clorat
+7775-09-9	sodium chlorate	natri clorat
+7778-50-9	potassium dichromate	kali đicromat
+7789-00-6	potassium chromate	kali cromat
+1333-82-0	chromium	crom(VI) oxit; anhiđrit cromic
+1313-13-9	manganese dioxide	mangan đioxit
+7646-85-7	zinc chloride	kẽm clorua
+7733-02-0	zinc sulfate	kẽm sunfat
+7487-88-9	magnesium sulfate	magie sunfat khan
+7757-82-6	sodium sulfate	natri sunfat khan
+7681-38-1	sodium bisulfate	natri hiđrosunfat
+7631-90-5	sodium bisulfite	natri hiđrosunfit
+7757-83-7	sodium sulfite	natri sunfit
+1313-82-2	sodium sulfide	natri sunfua
+7775-14-6	dithionite	natri đithionit
+6132-04-3	sodium citrate	natri xitrat
+127-09-3	sodium acetate	natri axetat
+532-32-1	sodium benzoate	natri benzoat
+24634-61-5	potassium sorbate	kali sorbat
+110-44-1	sorbic acid	axit sorbic
+81-07-2	saccharin	sacarin
+22839-47-0	aspartame	aspartam
+69-65-8	mannitol	manitol
+50-70-4	sorbitol	sorbitol
+25990-60-7	xylose	xilozơ
+59-23-4	galactose	galactozơ
+69-79-4	maltose	mantozơ; đường mạch nha
+147-85-3	proline	prolin
+61-90-5	leucine	lơxin
+73-32-5	isoleucine	isolơxin
+72-18-4	valine	valin
+63-91-2	phenylalanine	phenylalanin
+73-22-3	tryptophan	tryptophan
+60-18-4	tyrosine	tyrosin
+56-45-1	serine	serin
+72-19-5	threonine	threonin
+52-90-4	cysteine	xistein
+63-68-3	methionine	methionin
+56-87-1	lysine	lysin
+74-79-3	arginine	arginin
+71-00-1	histidine	histiđin
+70-47-3	asparagine	asparagin
+56-84-8	aspartic acid	axit aspartic
+56-85-9	glutamine	glutamin
+65-71-4	thymine	thymin
+66-22-8	uracil	uraxin
+71-30-7	cytosine	xytosin
+73-24-5	adenine	ađenin
+73-40-5	guanine	guanin
+56-65-5	adenosine	ATP (adenosin triphotphat)
+58-61-7	adenosine	ađenosin
+69-93-2	uric acid	axit uric
+51-17-2	benzimidazole	benzimiđazol
+110-86-1	pyridine	piriđin
+109-99-9	tetrahydrofuran	tetrahiđrofuran
+123-91-1	dioxane	1,4-đioxan
+67-68-5	dimethyl sulfoxide	đimetyl sunfoxit
+68-12-2	dimethylformamide	đimetylfomamit
+75-05-8	acetonitrile	axetonitrin
+100-51-6	benzyl alcohol	ancol benzylic
+100-52-7	benzaldehyde	benzanđehit; dầu hạnh nhân đắng
+121-33-5	vanillin	vanilin
+104-55-2	cinnamaldehyde	xinamanđehit; tinh dầu quế (thành phần chính)
+1490-04-6	menthol	mentol; tinh dầu bạc hà (thành phần)
+97-53-0	eugenol	eugenol; tinh dầu hương nhu, đinh hương
+5989-27-5	limonene	limonen; tinh dầu vỏ cam chanh
+106-24-1	geraniol	geraniol
+78-70-6	linalool	linalool
+119-36-8	methyl salicylate	metyl salixylat; dầu gió xanh (thành phần)
+94-36-0	benzoyl peroxide	benzoyl peoxit
+7173-51-5	didecyldimethylammonium	chất sát khuẩn amoni bậc bốn

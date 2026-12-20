@@ -1,6 +1,6 @@
 /* Widget dung dịch & điện hoá: thang pH, chuẩn độ, khí lí tưởng, pin điện hoá */
 (function () {
-  var Chem = window.Chem, ui = Chem.ui, h = ui.h, W = Chem.W;
+  var Chem = window.Chem, ui = Chem.ui, h = ui.h, W = Chem.W, LT = Chem.L;
   var KW = 1e-14;
 
   var UNI = [[0, "#c92a2a"], [2, "#f03e3e"], [3, "#fd7e14"], [4, "#fab005"], [5, "#fcc419"], [6, "#a9e34b"], [7, "#40c057"], [8, "#12b886"], [9, "#15aabf"], [10, "#1c7ed6"], [11, "#4263eb"], [12, "#5f3dc4"], [14, "#862e9c"]];
@@ -13,9 +13,9 @@
     }
     return UNI[UNI.length - 1][1];
   };
-  function litmus(pH) { return pH < 5 ? ["đỏ", "#e03131"] : pH <= 8 ? ["tím", "#9c36b5"] : ["xanh", "#1971c2"]; }
-  function phenol(pH) { return pH < 8.2 ? ["không màu", "transparent"] : ["hồng", "#f06595"]; }
-  function methylOrange(pH) { return pH < 3.1 ? ["đỏ", "#e03131"] : pH <= 4.4 ? ["cam", "#fd7e14"] : ["vàng", "#fab005"]; }
+  function litmus(pH) { return pH < 5 ? [LT("đỏ", "red"), "#e03131"] : pH <= 8 ? [LT("tím", "purple"), "#9c36b5"] : ["xanh", "#1971c2"]; }
+  function phenol(pH) { return pH < 8.2 ? [LT("không màu", "colourless"), "transparent"] : [LT("hồng", "pink"), "#f06595"]; }
+  function methylOrange(pH) { return pH < 3.1 ? [LT("đỏ", "red"), "#e03131"] : pH <= 4.4 ? ["cam", "#fd7e14"] : [LT("vàng", "yellow"), "#fab005"]; }
 
   /** Giải [H⁺] từ phương trình trung hoà điện (chia đôi theo log) */
   function solveH(f) {
@@ -25,27 +25,27 @@
   }
   Chem.solveH = solveH;
 
-  var SUBST = [[1.5, "Dịch vị dạ dày"], [2.4, "Nước chanh"], [2.9, "Giấm ăn"], [3.5, "Nước cam"], [5, "Cà phê"], [5.6, "Nước mưa"], [6.6, "Sữa bò"], [7, "Nước tinh khiết"], [7.4, "Máu người"], [8.1, "Nước biển"], [8.3, "Baking soda"], [10, "Nước xà phòng"], [11.6, "Nước ammonia"], [12.4, "Nước vôi trong"], [13, "Nước tẩy Javel"], [14, "NaOH 1 M"]];
+  var SUBST = [[1.5, LT("Dịch vị dạ dày", "Stomach acid")], [2.4, LT("Nước chanh", "Lemon juice")], [2.9, LT("Giấm ăn", "Vinegar")], [3.5, LT("Nước cam", "Orange juice")], [5, LT("Cà phê", "Coffee")], [5.6, LT("Nước mưa", "Rainwater")], [6.6, LT("Sữa bò", "Cow's milk")], [7, LT("Nước tinh khiết", "Pure water")], [7.4, LT("Máu người", "Human blood")], [8.1, LT("Nước biển", "Seawater")], [8.3, "Baking soda"], [10, LT("Nước xà phòng", "Soapy water")], [11.6, LT("Nước ammonia", "Household ammonia")], [12.4, LT("Nước vôi trong", "Limewater")], [13, LT("Nước tẩy Javel", "Bleach")], [14, "NaOH 1 M"]];
 
   W.ph = function (el, props) {
     var pH = props.pH != null ? props.pH : 7, mode = props.mode || "scale";
-    el.appendChild(h("div.wt", { html: "🌈 Thang pH & chất chỉ thị" }));
-    var seg = ui.seg([["scale", "Thang pH"], ["calc", "Tính pH dung dịch"]], mode, function (m) { mode = m; build(); });
+    el.appendChild(h("div.wt", { html: LT("🌈 Thang pH & chất chỉ thị", "🌈 pH scale & indicators") }));
+    var seg = ui.seg([["scale", "Thang pH"], ["calc", LT("Tính pH dung dịch", "Calculate the pH")]], mode, function (m) { mode = m; build(); });
     el.appendChild(seg);
     var body = h("div", { style: { marginTop: "10px" } }); el.appendChild(body);
     function build() { body.innerHTML = ""; if (mode === "scale") scale(); else calc(); }
 
     function showPH(target, v) {
-      var env = v < 6.95 ? "Acid" : v > 7.05 ? "Base (kiềm)" : "Trung tính";
+      var env = v < 6.95 ? "Acid" : v > 7.05 ? LT("Base (kiềm)", "Base (alkaline)") : LT("Trung tính", "Neutral");
       var L = litmus(v), P = phenol(v), M = methylOrange(v);
       target.innerHTML =
         '<div style="display:flex;gap:10px;align-items:stretch">' +
         '<div style="width:86px;border-radius:14px;background:' + Chem.uniColor(v) + ';display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5)"><small>pH</small><b style="font-size:28px">' + ui.num(v, 2) + '</b></div>' +
         '<div class="readout" style="flex:1;margin:0;grid-template-columns:1fr 1fr">' +
-        "<div><small>Môi trường</small><b>" + env + "</b></div><div><small>pOH = 14 − pH</small><b>" + ui.num(14 - v, 2) + "</b></div>" +
+        LT("<div><small>Môi trường</small><b>", "<div><small>Medium</small><b>") + env + "</b></div><div><small>pOH = 14 − pH</small><b>" + ui.num(14 - v, 2) + "</b></div>" +
         "<div><small>[H⁺]</small><b>" + ui.sci(Math.pow(10, -v), 3) + " M</b></div><div><small>[OH⁻]</small><b>" + ui.sci(Math.pow(10, v - 14), 3) + " M</b></div></div></div>" +
         '<div class="readout">' +
-        '<div><small>Quỳ tím</small><b><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:' + L[1] + '"></i> ' + L[0] + "</b></div>" +
+        LT('<div><small>Quỳ tím</small><b><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:', "<div><small>Litmus</small><b><i style=\"display:inline-block;width:12px;height:12px;border-radius:3px;background:") + L[1] + '"></i> ' + L[0] + "</b></div>" +
         '<div><small>Phenolphthalein</small><b><i style="display:inline-block;width:12px;height:12px;border-radius:3px;border:1px solid var(--line);background:' + P[1] + '"></i> ' + P[0] + "</b></div>" +
         '<div><small>Methyl da cam</small><b><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:' + M[1] + '"></i> ' + M[0] + "</b></div></div>";
     }
@@ -54,23 +54,23 @@
       var bar = h("div", { style: { position: "relative", height: "34px", borderRadius: "10px", margin: "12px 0 4px", background: "linear-gradient(90deg," + UNI.map(function (u) { return u[1] + " " + (u[0] / 14 * 100) + "%"; }).join(",") + ")" } });
       var mark = h("div", { style: { position: "absolute", top: "-6px", width: "4px", height: "46px", background: "var(--text)", borderRadius: "2px", transform: "translateX(-2px)" } });
       bar.appendChild(mark); body.appendChild(bar);
-      body.appendChild(h("div.grad-labels", {}, [h("span", { text: "0 – acid mạnh" }), h("span", { text: "7" }), h("span", { text: "base mạnh – 14" })]));
-      var sl = ui.slider("Kéo để đổi pH", 0, 14, 0.1, pH, function (v) { pH = v; upd(); }, function (v) { return ui.num(v, 1); });
+      body.appendChild(h("div.grad-labels", {}, [h("span", { text: LT("0 – acid mạnh", "0 – strong acid") }), h("span", { text: "7" }), h("span", { text: LT("base mạnh – 14", "strong base – 14") })]));
+      var sl = ui.slider(LT("Kéo để đổi pH", "Drag to change pH"), 0, 14, 0.1, pH, function (v) { pH = v; upd(); }, function (v) { return ui.num(v, 1); });
       body.appendChild(sl);
       var chips = h("div.chips");
       SUBST.forEach(function (s) { chips.appendChild(h("button.chip", { type: "button", html: s[1] + " <b>" + ui.num(s[0], 1) + "</b>", on: { click: function () { pH = s[0]; sl.set(pH); upd(); } } })); });
-      body.appendChild(h("small", { text: "Chất quen thuộc:", style: { color: "var(--muted)" } }));
+      body.appendChild(h("small", { text: LT("Chất quen thuộc:", "Everyday substances:"), style: { color: "var(--muted)" } }));
       body.appendChild(chips);
-      body.appendChild(h("p.hint", { text: "pH = −log[H⁺]. Mỗi khi pH giảm 1 đơn vị, nồng độ H⁺ tăng gấp 10 lần: nước chanh (pH 2,4) có [H⁺] lớn hơn cà phê (pH 5) khoảng 400 lần." }));
+      body.appendChild(h("p.hint", { text: LT("pH = −log[H⁺]. Mỗi khi pH giảm 1 đơn vị, nồng độ H⁺ tăng gấp 10 lần: nước chanh (pH 2,4) có [H⁺] lớn hơn cà phê (pH 5) khoảng 400 lần.", "pH = −log[H⁺]. Each drop of 1 pH unit means 10 times more H⁺: lemon juice (pH 2.4) has about 400 times the [H⁺] of coffee (pH 5).") }));
       function upd() { mark.style.left = (pH / 14 * 100) + "%"; showPH(out, pH); }
       upd();
     }
     function calc() {
       var type = "sa", logc = -2;
-      var TYPES = { sa: ["Acid mạnh (HCl)", 0], sb: ["Base mạnh (NaOH)", 0], wa: ["Acid yếu (CH₃COOH, Kₐ = 1,75×10⁻⁵)", 1.75e-5], wb: ["Base yếu (NH₃, K_b = 1,8×10⁻⁵)", 1.8e-5] };
+      var TYPES = { sa: [LT("Acid mạnh (HCl)", "Strong acid (HCl)"), 0], sb: [LT("Base mạnh (NaOH)", "Strong base (NaOH)"), 0], wa: [LT("Acid yếu (CH₃COOH, Kₐ = 1,75×10⁻⁵)", "Weak acid (CH₃COOH, Kₐ = 1.75×10⁻⁵)"), 1.75e-5], wb: [LT("Base yếu (NH₃, K_b = 1,8×10⁻⁵)", "Weak base (NH₃, K_b = 1.8×10⁻⁵)"), 1.8e-5] };
       var sel = ui.select(Object.keys(TYPES).map(function (k) { return [k, TYPES[k][0]]; }), type, function (v) { type = v; upd(); });
       body.appendChild(sel);
-      body.appendChild(ui.slider("Nồng độ C", -7, 0, 0.1, logc, function (v) { logc = v; upd(); }, function (v) { return ui.sci(Math.pow(10, v), 2) + " M"; }));
+      body.appendChild(ui.slider(LT("Nồng độ C", "Concentration C"), -7, 0, 0.1, logc, function (v) { logc = v; upd(); }, function (v) { return ui.sci(Math.pow(10, v), 2) + " M"; }));
       var out = h("div"); body.appendChild(out);
       var how = h("div.eq.left", { style: { fontSize: "14px" } }); body.appendChild(how);
       function upd() {
@@ -82,9 +82,9 @@
         var v = -Math.log10(H);
         showPH(out, v);
         var cs = ui.sci(c, 2);
-        how.innerHTML = type === "sa" ? "HCl → H⁺ + Cl⁻ (phân li hoàn toàn)<br>[H⁺] ≈ C = " + cs + " M ⇒ pH = −log(" + cs + ") ≈ " + ui.num(-Math.log10(c), 2) + (c < 1e-6 ? "<br>⚠ C rất nhỏ: phải tính thêm H⁺ do nước phân li → pH thực ≈ " + ui.num(v, 2) : "") :
+        how.innerHTML = type === "sa" ? LT("HCl → H⁺ + Cl⁻ (phân li hoàn toàn)<br>[H⁺] ≈ C = ", "HCl → H⁺ + Cl⁻ (complete dissociation)<br>[H⁺] ≈ C = ") + cs + " M ⇒ pH = −log(" + cs + ") ≈ " + ui.num(-Math.log10(c), 2) + (c < 1e-6 ? LT("<br>⚠ C rất nhỏ: phải tính thêm H⁺ do nước phân li → pH thực ≈ ", "<br>⚠ Very small C: H⁺ from water autoionisation matters → actual pH ≈ ") + ui.num(v, 2) : "") :
           type === "sb" ? "NaOH → Na⁺ + OH⁻<br>[OH⁻] ≈ " + cs + " M ⇒ pOH ≈ " + ui.num(-Math.log10(c), 2) + " ⇒ pH = 14 − pOH ≈ " + ui.num(14 + Math.log10(c), 2) :
-            type === "wa" ? "CH₃COOH ⇌ CH₃COO⁻ + H⁺ (phân li một phần)<br>Kₐ = x²/(C − x) ⇒ x = [H⁺] ≈ " + ui.sci(H, 3) + " M<br>Độ điện li α = x/C ≈ " + ui.num(Math.min(1, H / c) * 100, 2) + "%" :
+            type === "wa" ? LT("CH₃COOH ⇌ CH₃COO⁻ + H⁺ (phân li một phần)<br>Kₐ = x²/(C − x) ⇒ x = [H⁺] ≈ ", "CH₃COOH ⇌ CH₃COO⁻ + H⁺ (partial dissociation)<br>Kₐ = x²/(C − x) ⇒ x = [H⁺] ≈ ") + ui.sci(H, 3) + LT(" M<br>Độ điện li α = x/C ≈ ", " M<br>Degree of dissociation α = x/C ≈ ") + ui.num(Math.min(1, H / c) * 100, 2) + "%" :
               "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻<br>K_b = x²/(C − x) ⇒ [OH⁻] ≈ " + ui.sci(KW / H, 3) + " M";
       }
       upd();
@@ -95,11 +95,11 @@
   /* =============== Chuẩn độ acid – base =============== */
   W.titration = function (el, props) {
     var acid = props.acid || "strong", Vb = 0, ind = "phenol", Ca = 0.1, Va = 25, Cb = 0.1, Ka = 1.75e-5;
-    el.appendChild(h("div.wt", { html: "🧪 Chuẩn độ acid bằng NaOH 0,100 M" }));
-    el.appendChild(ui.seg([["strong", "HCl 0,1 M (acid mạnh)"], ["weak", "CH₃COOH 0,1 M (acid yếu)"]], acid, function (v) { acid = v; draw(); }));
+    el.appendChild(h("div.wt", { html: LT("🧪 Chuẩn độ acid bằng NaOH 0,100 M", "🧪 Titrating an acid with 0.100 M NaOH") }));
+    el.appendChild(ui.seg([["strong", LT("HCl 0,1 M (acid mạnh)", "0.1 M HCl (strong acid)")], ["weak", LT("CH₃COOH 0,1 M (acid yếu)", "0.1 M CH₃COOH (weak acid)")]], acid, function (v) { acid = v; draw(); }));
     var cw = h("div", { style: { marginTop: "8px" } }); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.62, maxH: 300 });
-    var sl = ui.slider("Thể tích NaOH đã thêm", 0, 50, 0.1, Vb, function (v) { Vb = v; draw(); }, function (v) { return ui.num(v, 1) + " mL"; });
+    var sl = ui.slider(LT("Thể tích NaOH đã thêm", "Volume of NaOH added"), 0, 50, 0.1, Vb, function (v) { Vb = v; draw(); }, function (v) { return ui.num(v, 1) + " mL"; });
     el.appendChild(sl);
     el.appendChild(ui.seg([["phenol", "Phenolphthalein"], ["mo", "Methyl da cam"]], ind, function (v) { ind = v; draw(); }));
     var ro = h("div"); el.appendChild(ro);
@@ -139,10 +139,10 @@
       ctx.stroke();
       ctx.strokeStyle = th.muted; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(X(25), gy); ctx.lineTo(X(25), gy1); ctx.stroke(); ctx.setLineDash([]);
       ctx.fillStyle = "#fa5252"; ctx.beginPath(); ctx.arc(X(Vb), Y(p), 5.5, 0, 7); ctx.fill();
-      var eqp = pHat(25), phase = Vb < 24.95 ? "Trước điểm tương đương (acid dư)" : Vb <= 25.05 ? "Điểm tương đương!" : "Sau điểm tương đương (NaOH dư)";
-      ro.innerHTML = '<div class="readout"><div><small>pH hiện tại</small><b>' + ui.num(p, 2) + "</b></div><div><small>Giai đoạn</small><b style='font-size:13px'>" + phase + "</b></div><div><small>pH tại điểm tương đương</small><b>" + ui.num(eqp, 2) + "</b></div></div>" +
-        '<p class="hint">' + (acid === "strong" ? "HCl + NaOH → NaCl + H₂O. Muối NaCl trung tính nên điểm tương đương có pH = 7; bước nhảy pH rất lớn (≈ 4 → 10) nên cả hai chỉ thị đều dùng được." :
-          "CH₃COOH + NaOH → CH₃COONa + H₂O. Ion CH₃COO⁻ thuỷ phân tạo môi trường base nên điểm tương đương có pH ≈ 8,7 → nên dùng phenolphthalein. Tại V = 12,5 mL (nửa tương đương), pH = pKₐ = 4,76.") + "</p>";
+      var eqp = pHat(25), phase = Vb < 24.95 ? LT("Trước điểm tương đương (acid dư)", "Before the equivalence point (excess acid)") : Vb <= 25.05 ? LT("Điểm tương đương!", "Equivalence point!") : LT("Sau điểm tương đương (NaOH dư)", "After the equivalence point (excess NaOH)");
+      ro.innerHTML = LT('<div class="readout"><div><small>pH hiện tại</small><b>', "<div class=\"readout\"><div><small>Current pH</small><b>") + ui.num(p, 2) + LT("</b></div><div><small>Giai đoạn</small><b style='font-size:13px'>", "</b></div><div><small>Stage</small><b style='font-size:13px'>") + phase + LT("</b></div><div><small>pH tại điểm tương đương</small><b>", "</b></div><div><small>pH at equivalence</small><b>") + ui.num(eqp, 2) + "</b></div></div>" +
+        '<p class="hint">' + (acid === "strong" ? LT("HCl + NaOH → NaCl + H₂O. Muối NaCl trung tính nên điểm tương đương có pH = 7; bước nhảy pH rất lớn (≈ 4 → 10) nên cả hai chỉ thị đều dùng được.", "HCl + NaOH → NaCl + H₂O. NaCl is a neutral salt, so the equivalence point is at pH 7; the pH jump is huge (≈ 4 → 10), so either indicator works.") :
+          LT("CH₃COOH + NaOH → CH₃COONa + H₂O. Ion CH₃COO⁻ thuỷ phân tạo môi trường base nên điểm tương đương có pH ≈ 8,7 → nên dùng phenolphthalein. Tại V = 12,5 mL (nửa tương đương), pH = pKₐ = 4,76.", "CH₃COOH + NaOH → CH₃COONa + H₂O. The CH₃COO⁻ ion hydrolyses to give a basic solution, so the equivalence point is at pH ≈ 8.7 → use phenolphthalein. At V = 12.5 mL (half-equivalence), pH = pKₐ = 4.76.")) + "</p>";
     }
     draw();
   };
@@ -150,17 +150,17 @@
   /* =============== Khí lí tưởng PV = nRT =============== */
   W.gas = function (el, props) {
     var n = 1, T = 300, V = 24.79, lockP = false, P0, hits = 0, hitT = 0, hitRate = 0;
-    el.appendChild(h("div.wt", { html: "🎈 Chất khí lí tưởng: PV = nRT" }));
+    el.appendChild(h("div.wt", { html: LT("🎈 Chất khí lí tưởng: PV = nRT", "🎈 Ideal gas: PV = nRT") }));
     var cw = h("div"); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.6, maxH: 300 });
     var ro = h("div.readout"); el.appendChild(ro);
-    var sN = ui.slider("Lượng khí n", 0.2, 3, 0.1, n, function (v) { n = v; syncP(); }, function (v) { return ui.num(v, 1) + " mol"; });
-    var sT = ui.slider("Nhiệt độ T", 100, 1000, 5, T, function (v) { T = v; syncP(); }, function (v) { return v + " K (" + Math.round(v - 273.15) + " °C)"; });
-    var sV = ui.slider("Thể tích V", 5, 60, 0.5, V, function (v) { V = v; if (lockP) { lockP = false; cb.checked = false; } }, function (v) { return ui.num(v, 1) + " L"; });
+    var sN = ui.slider(LT("Lượng khí n", "Amount of gas n"), 0.2, 3, 0.1, n, function (v) { n = v; syncP(); }, function (v) { return ui.num(v, 1) + " mol"; });
+    var sT = ui.slider(LT("Nhiệt độ T", "Temperature T"), 100, 1000, 5, T, function (v) { T = v; syncP(); }, function (v) { return v + " K (" + Math.round(v - 273.15) + " °C)"; });
+    var sV = ui.slider(LT("Thể tích V", "Volume V"), 5, 60, 0.5, V, function (v) { V = v; if (lockP) { lockP = false; cb.checked = false; } }, function (v) { return ui.num(v, 1) + " L"; });
     el.appendChild(sN); el.appendChild(sT); el.appendChild(sV);
     var cb = h("input", { type: "checkbox", on: { change: function (e) { lockP = e.target.checked; P0 = n * 8.314 * T / V; } } });
-    el.appendChild(h("label", { style: { display: "flex", gap: "8px", alignItems: "center", fontSize: "14px" } }, [cb, h("span", { text: "Giữ áp suất không đổi (piston tự do) – định luật Charles" })]));
-    el.appendChild(h("p.hint", { html: "R = 8,314 J/(mol·K). Với V tính bằng lít, P = nRT/V cho ra kPa. Ở đkc (25 °C, 1 bar), 1 mol khí chiếm 24,79 L." }));
+    el.appendChild(h("label", { style: { display: "flex", gap: "8px", alignItems: "center", fontSize: "14px" } }, [cb, h("span", { text: LT("Giữ áp suất không đổi (piston tự do) – định luật Charles", "Keep pressure constant (free piston) – Charles’s law") })]));
+    el.appendChild(h("p.hint", { html: LT("R = 8,314 J/(mol·K). Với V tính bằng lít, P = nRT/V cho ra kPa. Ở đkc (25 °C, 1 bar), 1 mol khí chiếm 24,79 L.", "R = 8.314 J/(mol·K). With V in litres, P = nRT/V gives kPa. At SATP (25 °C, 1 bar), 1 mol of gas occupies 24.79 L.") }));
     function syncP() { if (lockP) { V = Math.max(5, Math.min(60, n * 8.314 * T / P0)); sV.set(V); } }
     var parts = [];
     function ensure() {
@@ -188,7 +188,7 @@
       ctx.fillStyle = th.card2; ctx.fillRect(x0 + Wd, y0 - 4, 10, H + 8);
       ctx.fillStyle = th.muted; ctx.fillRect(x0 + Wd + 10, y0 + H / 2 - 4, C.w - (x0 + Wd + 10) - 4, 8);
       var P = n * 8.314 * T / V;
-      ro.innerHTML = "<div><small>Áp suất P</small><b>" + ui.num(P, 1) + " kPa</b></div><div><small>= </small><b>" + ui.num(P / 101.325, 3) + " atm</b></div><div><small>Va chạm vào piston</small><b>" + Math.round(hitRate) + "/s</b></div>";
+      ro.innerHTML = LT("<div><small>Áp suất P</small><b>", "<div><small>Pressure P</small><b>") + ui.num(P, 1) + " kPa</b></div><div><small>= </small><b>" + ui.num(P / 101.325, 3) + LT(" atm</b></div><div><small>Va chạm vào piston</small><b>", " atm</b></div><div><small>Hits on the piston</small><b>") + Math.round(hitRate) + "/s</b></div>";
     });
   };
 
@@ -204,9 +204,9 @@
   function gcd(a, b) { return b ? gcd(b, a % b) : a; }
   W.galvanic = function (el, props) {
     var a = props.a || "Zn", b = props.b || "Cu";
-    el.appendChild(h("div.wt", { html: "🔋 Pin điện hoá (pin Galvani)" }));
+    el.appendChild(h("div.wt", { html: LT("🔋 Pin điện hoá (pin Galvani)", "🔋 Galvanic (voltaic) cell") }));
     var row = h("div.row");
-    var opts = EL.map(function (e) { return [e[0], e[1] + " (E° = " + (e[2] > 0 ? "+" : "") + String(e[2]).replace(".", ",") + " V)"]; });
+    var opts = EL.map(function (e) { return [e[0], e[1] + " (E° = " + (e[2] > 0 ? "+" : "") + String(e[2]).replace(".", Chem.isEN() ? "." : ",") + " V)"]; });
     var s1 = ui.select(opts, a, function (v) { a = v; info(); }), s2 = ui.select(opts, b, function (v) { b = v; info(); });
     s1.style.flex = s2.style.flex = "1";
     row.appendChild(s1); row.appendChild(s2); el.appendChild(row);
@@ -217,7 +217,7 @@
     var an, ca, E;
     function info() {
       var A = get(a), B = get(b);
-      if (a === b) { an = A; ca = B; E = 0; out.innerHTML = '<p class="hint">Hai điện cực giống nhau → không có hiệu điện thế (E = 0).</p>'; return; }
+      if (a === b) { an = A; ca = B; E = 0; out.innerHTML = LT('<p class="hint">Hai điện cực giống nhau → không có hiệu điện thế (E = 0).</p>', "<p class=\"hint\">Identical electrodes → no potential difference (E = 0).</p>"); return; }
       an = A[2] < B[2] ? A : B; ca = an === A ? B : A; E = ca[2] - an[2];
       var ion = function (x) { return x[1].split("/")[0].replace(/^2/, ""); };
       var sym = function (x) { return x[0] === "H2" ? "H₂" : x[0]; };
@@ -228,9 +228,9 @@
       var coef = function (k, s) { return (k > 1 ? k : "") + s; };
       var anIon = an[0] === "H2" ? "2H⁺" : ion(an), caIon = ca[0] === "H2" ? "2H⁺" : ion(ca);
       var overall = coef(ka, sym(an)) + " + " + coef(kc, caIon) + " → " + coef(ka, anIon) + " + " + coef(kc, sym(ca));
-      out.innerHTML = '<div class="readout"><div><small>E°<sub>pin</sub> = E°(+) − E°(−)</small><b>' + ui.num(E, 3) + " V</b></div><div><small>Anode (cực −)</small><b>" + sym(an) + "</b></div><div><small>Cathode (cực +)</small><b>" + sym(ca) + "</b></div></div>" +
-        '<div class="eq left mono" style="font-size:14px;line-height:1.9">Anode (oxi hoá): ' + anodeR + "<br>Cathode (khử): " + cathR + "<br><b>Tổng: " + overall + "</b></div>" +
-        '<p class="hint">Kim loại có E° nhỏ hơn (mạnh hơn về tính khử) bị oxi hoá, làm anode. Electron đi từ anode qua dây dẫn sang cathode; cầu muối giữ trung hoà điện cho hai dung dịch.</p>';
+      out.innerHTML = '<div class="readout"><div><small>E°<sub>pin</sub> = E°(+) − E°(−)</small><b>' + ui.num(E, 3) + LT(" V</b></div><div><small>Anode (cực −)</small><b>", " V</b></div><div><small>Anode (−)</small><b>") + sym(an) + LT("</b></div><div><small>Cathode (cực +)</small><b>", "</b></div><div><small>Cathode (+)</small><b>") + sym(ca) + "</b></div></div>" +
+        LT('<div class="eq left mono" style="font-size:14px;line-height:1.9">Anode (oxi hoá): ', "<div class=\"eq left mono\" style=\"font-size:14px;line-height:1.9\">Anode (oxidation): ") + anodeR + LT("<br>Cathode (khử): ", "<br>Cathode (reduction): ") + cathR + LT("<br><b>Tổng: ", "<br><b>Overall: ") + overall + "</b></div>" +
+        LT('<p class="hint">Kim loại có E° nhỏ hơn (mạnh hơn về tính khử) bị oxi hoá, làm anode. Electron đi từ anode qua dây dẫn sang cathode; cầu muối giữ trung hoà điện cho hai dung dịch.</p>', "<p class=\"hint\">The metal with the lower E° (the stronger reducing agent) is oxidised and acts as the anode. Electrons flow from the anode through the wire to the cathode; the salt bridge keeps both solutions electrically neutral.</p>");
     }
     info();
     var th = ui.theme(), bubbles = [];
@@ -254,7 +254,7 @@
       // cầu muối
       ctx.strokeStyle = "rgba(250,176,5,0.7)"; ctx.lineWidth = 12; ctx.lineCap = "butt"; ctx.beginPath();
       ctx.moveTo(lx + bw * 0.8, by + bh * 0.55); ctx.lineTo(lx + bw * 0.8, by - 4); ctx.lineTo(rx + bw * 0.2, by - 4); ctx.lineTo(rx + bw * 0.2, by + bh * 0.55); ctx.stroke();
-      ctx.fillStyle = th.muted; ctx.font = "10px system-ui"; ctx.textAlign = "center"; ctx.fillText("cầu muối (KNO₃)", C.w / 2, by + 10);
+      ctx.fillStyle = th.muted; ctx.font = "10px system-ui"; ctx.textAlign = "center"; ctx.fillText(LT("cầu muối (KNO₃)", "salt bridge (KNO₃)"), C.w / 2, by + 10);
       // dây & vôn kế
       var wy = 18, lex = lx + bw * 0.35 + 8, rex = rx + bw * 0.35 + 8;
       ctx.strokeStyle = th.text; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(lex, by - bh * 0.25); ctx.lineTo(lex, wy); ctx.lineTo(rex, wy); ctx.lineTo(rex, by - bh * 0.25); ctx.stroke();

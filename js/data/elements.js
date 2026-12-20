@@ -305,7 +305,7 @@
     return null;
   }
 
-  function displayName(e) { return e.vn ? e.name + " (" + e.vn + ")" : e.name; }
+  function displayName(e) { return e.vn && !(Chem.isEN && Chem.isEN()) ? e.name + " (" + e.vn + ")" : e.name; }
 
   Chem.ELEMENTS = ELEMENTS;
   Chem.EL = BY_SYM;

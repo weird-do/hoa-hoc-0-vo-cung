@@ -1,6 +1,6 @@
 /* Bộ máy quiz cuối bài: trắc nghiệm (o), đúng/sai (tf), điền số (num). Có giải thích từng câu. */
 (function () {
-  var Chem = window.Chem, ui = Chem.ui, h = ui.h;
+  var Chem = window.Chem, ui = Chem.ui, h = ui.h, L = Chem.L;
 
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function qType(q) { return q.tf != null || typeof q.a === "boolean" ? "tf" : q.num != null ? "num" : "mc"; }
@@ -48,10 +48,10 @@
       var it = qs[i], q = it.q, chosen = null, done = false;
       stage.innerHTML = ""; stage.className = "fade-in";
       void stage.offsetWidth;
-      stage.appendChild(h("div.qtype", { text: { mc: "Trắc nghiệm", tf: "Đúng hay sai?", num: "Tính toán – điền số" }[it.t] }));
+      stage.appendChild(h("div.qtype", { text: { mc: L("Trắc nghiệm", "Multiple choice"), tf: L("Đúng hay sai?", "True or false?"), num: L("Tính toán – điền số", "Calculation – enter a number") }[it.t] }));
       stage.appendChild(h("p.qtext", { html: q.q }));
       var area = h("div"); stage.appendChild(area);
-      var foot = h("div.quiz-foot"); var btn = ui.btn("Kiểm tra", submit, "pri"); btn.disabled = true; foot.appendChild(btn);
+      var foot = h("div.quiz-foot"); var btn = ui.btn(L("Kiểm tra", "Check"), submit, "pri"); btn.disabled = true; foot.appendChild(btn);
       var expl = h("div");
       stage.appendChild(expl); stage.appendChild(foot);
       var optEls = [];
@@ -63,14 +63,14 @@
         });
       } else if (it.t === "tf") {
         var row = h("div.tf");
-        [[true, "✓ Đúng"], [false, "✗ Sai"]].forEach(function (o) {
+        [[true, "✓ " + L("Đúng", "True")], [false, "✗ " + L("Sai", "False")]].forEach(function (o) {
           var b = h("button.opt", { type: "button", html: o[1] });
           b.addEventListener("click", function () { if (done) return; chosen = o[0]; optEls.forEach(function (x) { x.classList.remove("sel"); }); b.classList.add("sel"); btn.disabled = false; });
           b._oi = o[0]; optEls.push(b); row.appendChild(b);
         });
         area.appendChild(row);
       } else {
-        var inp = h("input.inp", { inputMode: "decimal", placeholder: "Nhập kết quả", autocomplete: "off" });
+        var inp = h("input.inp", { inputMode: "decimal", placeholder: L("Nhập kết quả", "Enter your answer"), autocomplete: "off" });
         inp.addEventListener("input", function () { chosen = inp.value; btn.disabled = !inp.value.trim(); });
         inp.addEventListener("keydown", function (e) { if (e.key === "Enter" && !btn.disabled) btn.click(); });
         area.appendChild(h("div.numin", {}, [inp, q.unit ? h("span.unit", { html: q.unit }) : null]));
@@ -82,11 +82,11 @@
           chosen = inp.value; btn.disabled = !inp.value.trim();
         };
         area.appendChild(h("div.num-tools", {}, [
-          h("button.chip", { type: "button", text: "−", title: "Dấu trừ", on: { mousedown: function (e) { e.preventDefault(); }, click: function () { ins("-"); } } }),
-          h("button.chip", { type: "button", html: "×10<sup>n</sup>", title: "Luỹ thừa 10", on: { mousedown: function (e) { e.preventDefault(); }, click: function () { ins("×10^"); } } }),
-          h("small", { text: "Ví dụ: 2,74×10^-5 hoặc 2,74e-5" })
+          h("button.chip", { type: "button", text: "−", title: L("Dấu trừ", "Minus sign"), on: { mousedown: function (e) { e.preventDefault(); }, click: function () { ins("-"); } } }),
+          h("button.chip", { type: "button", html: "×10<sup>n</sup>", title: L("Luỹ thừa 10", "Power of ten"), on: { mousedown: function (e) { e.preventDefault(); }, click: function () { ins("×10^"); } } }),
+          h("small", { text: L("Ví dụ: 2,74×10^-5 hoặc 2,74e-5", "e.g. 2.74×10^-5 or 2.74e-5") })
         ]));
-        if (q.hint) area.appendChild(h("p.hint", { html: "Gợi ý: " + q.hint }));
+        if (q.hint) area.appendChild(h("p.hint", { html: L("Gợi ý: ", "Hint: ") + q.hint }));
         setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) { } }, 50);
       }
       function submit() {
@@ -94,7 +94,7 @@
         var ok;
         if (it.t === "mc") ok = chosen === q.a;
         else if (it.t === "tf") ok = chosen === (q.tf != null ? q.tf : q.a);
-        else { ok = checkNum(q, chosen); if (ok === null) { ui.toast("Hãy nhập một số"); return; } }
+        else { ok = checkNum(q, chosen); if (ok === null) { ui.toast(L("Hãy nhập một số", "Please enter a number")); return; } }
         done = true;
         if (ok) correct++;
         answers.push({ it: it, chosen: chosen, ok: ok });
@@ -104,9 +104,9 @@
           if (right) b.classList.add("right"); else if (b.classList.contains("sel")) b.classList.add("wrong");
         });
         if (it.t === "num") area.querySelector("input").disabled = true;
-        var ans = it.t === "num" ? "Đáp án: <b>" + ui.num(q.num, 4) + (q.unit ? " " + q.unit : "") + "</b>. " : "";
-        expl.appendChild(h("div.explain" + (ok ? "" : ".bad"), { html: '<b class="v ' + (ok ? "ok" : "no") + '">' + (ok ? "Chính xác! 🎉" : "Chưa đúng") + "</b>" + ans + (q.e || "") }));
-        btn.textContent = i + 1 < qs.length ? "Câu tiếp theo →" : "Xem kết quả";
+        var ans = it.t === "num" ? L("Đáp án: ", "Answer: ") + "<b>" + ui.num(q.num, 4) + (q.unit ? " " + q.unit : "") + "</b>. " : "";
+        expl.appendChild(h("div.explain" + (ok ? "" : ".bad"), { html: '<b class="v ' + (ok ? "ok" : "no") + '">' + (ok ? L("Chính xác! 🎉", "Correct! 🎉") : L("Chưa đúng", "Not quite")) + "</b>" + ans + (q.e || "") }));
+        btn.textContent = i + 1 < qs.length ? L("Câu tiếp theo →", "Next question →") : L("Xem kết quả", "See results");
         btn.disabled = false;
         setTimeout(function () { expl.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, 50);
       }
@@ -129,21 +129,21 @@
         c.fillStyle = th.text; c.font = "800 30px system-ui"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(Math.round(p * 100) + "%", 75, 75);
         if (f < 1) requestAnimationFrame(anim);
       })(t0);
-      var msg = pct === 100 ? "Xuất sắc! Hoàn hảo 🏆" : pct >= 80 ? "Rất tốt! 🌟" : pct >= 50 ? "Khá ổn – ôn lại vài ý nhé 👍" : "Cần ôn lại bài 📚";
+      var msg = pct === 100 ? L("Xuất sắc! Hoàn hảo 🏆", "Outstanding – perfect score 🏆") : pct >= 80 ? L("Rất tốt! 🌟", "Very good! 🌟") : pct >= 50 ? L("Khá ổn – ôn lại vài ý nhé 👍", "Not bad – review a few points 👍") : L("Cần ôn lại bài 📚", "Time to review the lesson 📚");
       stage.appendChild(h("div.res-title", { text: msg }));
-      stage.appendChild(h("p.res-sub", { html: "Đúng " + correct + "/" + qs.length + " câu · Điểm cao nhất: <b>" + Math.round(res.best * 100) + "%</b>" + (res.improved ? " (kỉ lục mới!)" : "") }));
+      stage.appendChild(h("p.res-sub", { html: L("Đúng " + correct + "/" + qs.length + " câu · Điểm cao nhất: ", correct + "/" + qs.length + " correct · Best score: ") + "<b>" + Math.round(res.best * 100) + "%</b>" + (res.improved ? L(" (kỉ lục mới!)", " (new record!)") : "") }));
       var acts = h("div.lesson-nav");
-      acts.appendChild(ui.btn("↺ Làm lại", function () { Chem.renderQuiz(root, lesson, onFinish); window.scrollTo(0, 0); }));
+      acts.appendChild(ui.btn("↺ " + L("Làm lại", "Try again"), function () { Chem.renderQuiz(root, lesson, onFinish); window.scrollTo(0, 0); }));
       var nextId = Chem.ORDER[Chem.ORDER.indexOf(lesson.id) + 1];
-      if (nextId) acts.appendChild(ui.btn("Bài tiếp →", function () { location.hash = "#/lesson/" + nextId; }, "pri"));
+      if (nextId) acts.appendChild(ui.btn(L("Bài tiếp →", "Next lesson →"), function () { location.hash = "#/lesson/" + nextId; }, "pri"));
       stage.appendChild(acts);
-      stage.appendChild(h("h3", { text: "Xem lại", style: { margin: "22px 0 8px" } }));
+      stage.appendChild(h("h3", { text: L("Xem lại", "Review"), style: { margin: "22px 0 8px" } }));
       answers.forEach(function (a, k) {
         var q = a.it.q, yours, right;
         if (a.it.t === "mc") { yours = q.o[a.chosen]; right = q.o[q.a]; }
-        else if (a.it.t === "tf") { yours = a.chosen ? "Đúng" : "Sai"; right = (q.tf != null ? q.tf : q.a) ? "Đúng" : "Sai"; }
+        else if (a.it.t === "tf") { yours = a.chosen ? L("Đúng", "True") : L("Sai", "False"); right = (q.tf != null ? q.tf : q.a) ? L("Đúng", "True") : L("Sai", "False"); }
         else { yours = a.chosen; right = ui.num(q.num, 4) + (q.unit ? " " + q.unit : ""); }
-        stage.appendChild(h("div.review-item." + (a.ok ? "r" : "w"), { html: "<b>Câu " + (k + 1) + ".</b> " + q.q + "<br>" + (a.ok ? '<span class="ok">✓ ' + yours + "</span>" : '<span class="no">✗ ' + yours + '</span> → <span class="ok">' + right + "</span>") + (q.e ? '<div class="hint">' + q.e + "</div>" : "") }));
+        stage.appendChild(h("div.review-item." + (a.ok ? "r" : "w"), { html: "<b>" + L("Câu ", "Q") + (k + 1) + ".</b> " + q.q + "<br>" + (a.ok ? '<span class="ok">✓ ' + yours + "</span>" : '<span class="no">✗ ' + yours + '</span> → <span class="ok">' + right + "</span>") + (q.e ? '<div class="hint">' + q.e + "</div>" : "") }));
       });
       if (onFinish) onFinish(correct, qs.length);
     }

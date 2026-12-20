@@ -21,6 +21,7 @@
     (function () {
       try {
         var s = JSON.parse(localStorage.getItem("hoahoc.v1") || "{}").settings || {};
+        if (s.lang === "en") document.documentElement.lang = "en";
         var light = s.theme === "light" || ((!s.theme || s.theme === "auto") && matchMedia("(prefers-color-scheme: light)").matches);
         document.documentElement.setAttribute("data-theme-resolved", light ? "light" : "dark");
       } catch (e) { }
@@ -31,20 +32,23 @@
   <header id="hdr">
     <button class="ibtn hide" id="back" type="button" aria-label="Quay lại">‹</button>
     <div class="ttl">Hoá Học 0 → ∞</div>
+    <button class="ibtn lang-btn" id="lang" type="button" aria-label="Switch to English">EN</button>
     <button class="ibtn hide" id="right" type="button" aria-label="Cài đặt"></button>
   </header>
   <main id="main"><div class="empty">Đang tải…</div></main>
   <nav id="tabs">
-    <a href="#/" data-tab="learn"><span class="ico">📚</span>Học</a>
-    <a href="#/table" data-tab="table"><span class="ico">🧱</span>Bảng TH</a>
-    <a href="#/molecules" data-tab="mol"><span class="ico">🧬</span>Phân tử</a>
-    <a href="#/lab" data-tab="lab"><span class="ico">🔬</span>Lab</a>
+    <a href="#/" data-tab="learn"><span class="ico">📚</span><span class="lab">Học</span></a>
+    <a href="#/search" data-tab="search"><span class="ico">🔎</span><span class="lab">Tra cứu</span></a>
+    <a href="#/table" data-tab="table"><span class="ico">🧱</span><span class="lab">Bảng TH</span></a>
+    <a href="#/molecules" data-tab="mol"><span class="ico">🧬</span><span class="lab">Phân tử</span></a>
+    <a href="#/lab" data-tab="lab"><span class="ico">🔬</span><span class="lab">Lab</span></a>
   </nav>
 
   <script src="js/data/elements.js"></script>
   <script src="js/data/molecules.js"></script>
   <script src="js/core/ui.js"></script>
   <script src="js/core/store.js"></script>
+  <script src="js/core/i18n.js"></script>
   <script src="js/core/view3d.js"></script>
   <script src="js/widgets/atomic.js"></script>
   <script src="js/widgets/periodic.js"></script>
@@ -63,7 +67,18 @@
   <script src="js/content/x2.js"></script>
   <script src="js/content/x3.js"></script>
   <script src="js/content/x4.js"></script>
+  <script src="js/content/en/meta.js"></script>
+  <script src="js/content/en/p1a.js"></script>
+  <script src="js/content/en/p1b.js"></script>
+  <script src="js/content/en/p2.js"></script>
+  <script src="js/content/en/p3.js"></script>
+  <script src="js/content/en/p4.js"></script>
+  <script src="js/content/en/x1.js"></script>
+  <script src="js/content/en/x2.js"></script>
+  <script src="js/content/en/x3.js"></script>
+  <script src="js/content/en/x4.js"></script>
   <script src="js/quiz.js"></script>
+  <script src="js/search.js"></script>
   <script src="js/app.js"></script>
   <script>
     Chem.start();

@@ -1,6 +1,6 @@
 /* Widget liên kết: phân tử 3D, VSEPR, liên kết ion, độ âm điện & loại liên kết */
 (function () {
-  var Chem = window.Chem, ui = Chem.ui, h = ui.h, W = Chem.W;
+  var Chem = window.Chem, ui = Chem.ui, h = ui.h, W = Chem.W, LT = Chem.L;
 
   /* ---------- Thư viện phân tử 3D ---------- */
   W.mol3d = function (el, props) {
@@ -8,7 +8,7 @@
     if (props.ids) list = props.ids.map(function (id) { return Chem.MOLECULES.filter(function (m) { return m.id === id; })[0]; }).filter(Boolean);
     var cur = props.id ? list.filter(function (m) { return m.id === props.id; })[0] || list[0] : list[0];
     var mode = "ball";
-    el.appendChild(h("div.wt", { html: "🧬 Phân tử 3D <small>– kéo để xoay, chụm 2 ngón để phóng to</small>" }));
+    el.appendChild(h("div.wt", { html: LT("🧬 Phân tử 3D <small>– kéo để xoay, chụm 2 ngón để phóng to</small>", "🧬 3D molecule <small>– drag to rotate, pinch to zoom</small>") }));
     var chips = null;
     if (list.length > 1) {
       chips = h("div.mol-list");
@@ -21,9 +21,9 @@
     var vw = h("div"); el.appendChild(vw);
     var V = Chem.View3D(vw, { aspect: 0.85, maxH: 380 });
     var ctr = h("div.row", { style: { marginTop: "8px" } });
-    ctr.appendChild(ui.seg([["ball", "Que – cầu"], ["space", "Đặc (vdW)"]], mode, function (m) { mode = m; V.setMode(m); }));
+    ctr.appendChild(ui.seg([["ball", LT("Que – cầu", "Ball & stick")], ["space", LT("Đặc (vdW)", "Space-filling (vdW)")]], mode, function (m) { mode = m; V.setMode(m); }));
     var labOn = false;
-    ctr.appendChild(ui.btn("Kí hiệu", function () { labOn = !labOn; V.setLabels(labOn); }, "sm"));
+    ctr.appendChild(ui.btn(LT("Kí hiệu", "Labels"), function () { labOn = !labOn; V.setLabels(labOn); }, "sm"));
     ctr.appendChild(ui.btn("↺", function () { V.resetView(); }, "sm"));
     el.appendChild(ctr);
     var info = h("div"); el.appendChild(info);
@@ -34,9 +34,10 @@
       cur.atoms.forEach(function (a) { cnt[a[0]] = (cnt[a[0]] || 0) + 1; });
       var legend = Object.keys(cnt).map(function (s) { return '<span><i style="background:' + (Chem.CPK[s] || "#ccc") + ';border-radius:50%"></i>' + s + " × " + cnt[s] + "</span>"; }).join("");
       var M = 0; for (var s in cnt) M += Chem.EL[s].mass * cnt[s];
-      info.innerHTML = '<div style="margin-top:10px"><b style="font-size:17px">' + cur.name + '</b> <span class="tag">' + cur.cat + "</span></div>" +
+      var mt = Chem.molText(cur);
+      info.innerHTML = '<div style="margin-top:10px"><b style="font-size:17px">' + mt.name + '</b> <span class="tag">' + mt.cat + "</span></div>" +
         '<div class="mono" style="font-size:16px;margin:2px 0">' + cur.formula + ' · M = ' + ui.num(M, 2) + " g/mol</div>" +
-        '<div class="legend">' + legend + '</div><p style="margin:8px 0 0;font-size:14.5px">' + cur.note + "</p>";
+        '<div class="legend">' + legend + '</div><p style="margin:8px 0 0;font-size:14.5px">' + mt.note + "</p>";
     }
     show();
   };
@@ -52,26 +53,26 @@
   };
   // [kí hiệu, số miền, chỉ số miền là cặp e tự do, tên hình học, hình học miền e, góc, ví dụ, tâm, phối tử, lai hoá, bậc liên kết]
   var VS = [
-    ["AX₂", 2, [], "Đường thẳng", "Đường thẳng", "180°", "BeCl₂ (CO₂ cũng thẳng)", "Be", "Cl", "sp"],
-    ["AX₃", 3, [], "Tam giác phẳng", "Tam giác phẳng", "120°", "BF₃", "B", "F", "sp²"],
-    ["AX₂E", 3, [0], "Gấp khúc (chữ V)", "Tam giác phẳng", "< 120° (SO₂ ≈ 119°)", "SO₂", "S", "O", "sp²", 2],
-    ["AX₄", 4, [], "Tứ diện", "Tứ diện", "109,5°", "CH₄", "C", "H", "sp³"],
-    ["AX₃E", 4, [0], "Chóp tam giác", "Tứ diện", "≈ 107° (NH₃)", "NH₃", "N", "H", "sp³"],
-    ["AX₂E₂", 4, [0, 3], "Gấp khúc (chữ V)", "Tứ diện", "≈ 104,5° (H₂O)", "H₂O", "O", "H", "sp³"],
-    ["AX₅", 5, [], "Lưỡng tháp tam giác", "Lưỡng tháp tam giác", "90° và 120°", "PCl₅", "P", "Cl", "sp³d"],
-    ["AX₄E", 5, [2], "Bập bênh (seesaw)", "Lưỡng tháp tam giác", "< 90°, < 120°", "SF₄", "S", "F", "sp³d"],
-    ["AX₃E₂", 5, [3, 4], "Chữ T", "Lưỡng tháp tam giác", "≈ 87,5° (ClF₃)", "ClF₃", "Cl", "F", "sp³d"],
-    ["AX₂E₃", 5, [2, 3, 4], "Đường thẳng", "Lưỡng tháp tam giác", "180°", "XeF₂", "Xe", "F", "sp³d"],
-    ["AX₆", 6, [], "Bát diện", "Bát diện", "90°", "SF₆", "S", "F", "sp³d²"],
-    ["AX₅E", 6, [0], "Chóp vuông", "Bát diện", "< 90°", "BrF₅", "Br", "F", "sp³d²"],
-    ["AX₄E₂", 6, [0, 1], "Vuông phẳng", "Bát diện", "90°", "XeF₄", "Xe", "F", "sp³d²"]
+    ["AX₂", 2, [], LT("Đường thẳng", "Linear"), LT("Đường thẳng", "Linear"), "180°", LT("BeCl₂ (CO₂ cũng thẳng)", "BeCl₂ (CO₂ is also linear)"), "Be", "Cl", "sp"],
+    ["AX₃", 3, [], LT("Tam giác phẳng", "Trigonal planar"), LT("Tam giác phẳng", "Trigonal planar"), "120°", "BF₃", "B", "F", "sp²"],
+    ["AX₂E", 3, [0], LT("Gấp khúc (chữ V)", "Bent (V-shaped)"), LT("Tam giác phẳng", "Trigonal planar"), "< 120° (SO₂ ≈ 119°)", "SO₂", "S", "O", "sp²", 2],
+    ["AX₄", 4, [], LT("Tứ diện", "Tetrahedral"), LT("Tứ diện", "Tetrahedral"), "109,5°", "CH₄", "C", "H", "sp³"],
+    ["AX₃E", 4, [0], LT("Chóp tam giác", "Trigonal pyramidal"), LT("Tứ diện", "Tetrahedral"), "≈ 107° (NH₃)", "NH₃", "N", "H", "sp³"],
+    ["AX₂E₂", 4, [0, 3], LT("Gấp khúc (chữ V)", "Bent (V-shaped)"), LT("Tứ diện", "Tetrahedral"), "≈ 104,5° (H₂O)", "H₂O", "O", "H", "sp³"],
+    ["AX₅", 5, [], LT("Lưỡng tháp tam giác", "Trigonal bipyramidal"), LT("Lưỡng tháp tam giác", "Trigonal bipyramidal"), LT("90° và 120°", "90° and 120°"), "PCl₅", "P", "Cl", "sp³d"],
+    ["AX₄E", 5, [2], LT("Bập bênh (seesaw)", "Seesaw"), LT("Lưỡng tháp tam giác", "Trigonal bipyramidal"), "< 90°, < 120°", "SF₄", "S", "F", "sp³d"],
+    ["AX₃E₂", 5, [3, 4], LT("Chữ T", "T-shaped"), LT("Lưỡng tháp tam giác", "Trigonal bipyramidal"), "≈ 87,5° (ClF₃)", "ClF₃", "Cl", "F", "sp³d"],
+    ["AX₂E₃", 5, [2, 3, 4], LT("Đường thẳng", "Linear"), LT("Lưỡng tháp tam giác", "Trigonal bipyramidal"), "180°", "XeF₂", "Xe", "F", "sp³d"],
+    ["AX₆", 6, [], LT("Bát diện", "Octahedral"), LT("Bát diện", "Octahedral"), "90°", "SF₆", "S", "F", "sp³d²"],
+    ["AX₅E", 6, [0], LT("Chóp vuông", "Square pyramidal"), LT("Bát diện", "Octahedral"), "< 90°", "BrF₅", "Br", "F", "sp³d²"],
+    ["AX₄E₂", 6, [0, 1], LT("Vuông phẳng", "Square planar"), LT("Bát diện", "Octahedral"), "90°", "XeF₄", "Xe", "F", "sp³d²"]
   ];
   W.vsepr = function (el, props) {
     var idx = 0;
     if (props.type) VS.forEach(function (v, i) { if (v[0].replace(/[₀-₉]/g, function (c) { return "₀₁₂₃₄₅₆₇₈₉".indexOf(c); }) === props.type) idx = i; });
     var list = props.only ? VS.filter(function (v) { return props.only.indexOf(v[0].replace(/[₀-₉]/g, function (c) { return "₀₁₂₃₄₅₆₇₈₉".indexOf(c); })) >= 0; }) : VS;
     if (props.only) idx = 0;
-    el.appendChild(h("div.wt", { html: "🔺 Mô hình VSEPR <small>– cặp electron đẩy nhau xa nhất</small>" }));
+    el.appendChild(h("div.wt", { html: LT("🔺 Mô hình VSEPR <small>– cặp electron đẩy nhau xa nhất</small>", "🔺 VSEPR model <small>– electron pairs repel as far apart as possible</small>") }));
     var seg = ui.seg(list.map(function (v, i) { return [i, v[0]]; }), idx, function (i) { idx = +i; show(); });
     el.appendChild(seg);
     var vw = h("div", { style: { marginTop: "8px" } }); el.appendChild(vw);
@@ -87,12 +88,12 @@
       V.setModel({ atoms: atoms, bonds: bonds, lobes: lobes, radius: 2.4 });
       var nb = v[1] - v[2].length, ne = v[2].length;
       info.innerHTML = '<div class="readout">' +
-        "<div><small>Hình học phân tử</small><b>" + v[3] + "</b></div>" +
-        "<div><small>Hình học miền electron</small><b>" + v[4] + "</b></div>" +
-        "<div><small>Góc liên kết</small><b>" + v[5] + "</b></div>" +
-        "<div><small>Lai hoá tâm</small><b>" + v[9] + "</b></div></div>" +
-        '<p class="hint">Ví dụ: <b>' + v[6] + "</b>. Nguyên tử trung tâm có " + nb + " miền liên kết (X) và " + ne + " cặp electron tự do (E, màu hồng)." +
-        (ne ? " Cặp e tự do chiếm nhiều không gian hơn nên ép các góc liên kết nhỏ lại." : "") + "</p>";
+        LT("<div><small>Hình học phân tử</small><b>", "<div><small>Molecular geometry</small><b>") + v[3] + "</b></div>" +
+        LT("<div><small>Hình học miền electron</small><b>", "<div><small>Electron-domain geometry</small><b>") + v[4] + "</b></div>" +
+        LT("<div><small>Góc liên kết</small><b>", "<div><small>Bond angle</small><b>") + v[5] + "</b></div>" +
+        LT("<div><small>Lai hoá tâm</small><b>", "<div><small>Central hybridisation</small><b>") + v[9] + "</b></div></div>" +
+        LT('<p class="hint">Ví dụ: <b>', "<p class=\"hint\">Example: <b>") + v[6] + LT("</b>. Nguyên tử trung tâm có ", "</b>. The central atom has ") + nb + LT(" miền liên kết (X) và ", " bonding domains (X) and ") + ne + LT(" cặp electron tự do (E, màu hồng).", " lone pairs (E, pink).") +
+        (ne ? LT(" Cặp e tự do chiếm nhiều không gian hơn nên ép các góc liên kết nhỏ lại.", " Lone pairs take up more space and squeeze the bond angles.") : "") + "</p>";
     }
     show();
   };
@@ -103,7 +104,7 @@
   function gcd(a, b) { return b ? gcd(b, a % b) : a; }
   W.ionic = function (el, props) {
     var M = props.M || "Na", X = props.X || "Cl", prog = 0, playing = false;
-    el.appendChild(h("div.wt", { html: "⚡ Hình thành liên kết ion" }));
+    el.appendChild(h("div.wt", { html: LT("⚡ Hình thành liên kết ion", "⚡ Forming an ionic bond") }));
     var row = h("div.row");
     var s1 = ui.select(METALS.map(function (m) { return [m[0], m[0] + " – " + Chem.EL[m[0]].name]; }), M, function (v) { M = v; reset(); });
     var s2 = ui.select(NONM.map(function (m) { return [m[0], m[0] + " – " + Chem.EL[m[0]].name]; }), X, function (v) { X = v; reset(); });
@@ -112,7 +113,7 @@
     el.appendChild(row);
     var cw = h("div", { style: { marginTop: "8px" } }); el.appendChild(cw);
     var C = ui.canvas(cw, { aspect: 0.7, maxH: 330 });
-    var btn = ui.btn("▶ Cho – nhận electron", function () { if (prog >= 1) reset(); playing = true; }, "pri");
+    var btn = ui.btn(LT("▶ Cho – nhận electron", "▶ Transfer electrons"), function () { if (prog >= 1) reset(); playing = true; }, "pri");
     btn.style.width = "100%"; btn.style.marginTop = "8px";
     el.appendChild(btn);
     var info = h("div"); el.appendChild(info);
@@ -128,14 +129,14 @@
       info.innerHTML = '<div class="eq left mono" style="font-size:14px;line-height:1.8">' +
         M + " (" + Chem.econf.shells(ZM).join(",") + ") → " + M + ui.sup((vm > 1 ? vm : "") + "+") + " (" + Chem.econf.shells(ZM - vm).join(",") + ") + " + vm + "e<br>" +
         X + " (" + Chem.econf.shells(ZX).join(",") + ") + " + qx + "e → " + X + ui.sup((qx > 1 ? qx : "") + "-") + " (" + Chem.econf.shells(ZX + qx).join(",") + ")</div>" +
-        '<p style="margin:6px 0 0;font-size:15px">Ion ' + M + ui.sup((vm > 1 ? vm : "") + "+") + " có cấu hình giống khí hiếm <b>" + noble(ZM - vm) + "</b>, ion " + X + ui.sup((qx > 1 ? qx : "") + "-") + " giống <b>" + noble(ZX + qx) + "</b>. " +
-        "Tổng điện tích phải bằng 0: " + cfg.nM + "×(+" + vm + ") + " + cfg.nX + "×(−" + qx + ") = 0 ⇒ công thức <b class='mono' style='font-size:18px'>" + f + "</b></p>";
+        '<p style="margin:6px 0 0;font-size:15px">Ion ' + M + ui.sup((vm > 1 ? vm : "") + "+") + LT(" có cấu hình giống khí hiếm <b>", " has the noble-gas configuration of <b>") + noble(ZM - vm) + "</b>, ion " + X + ui.sup((qx > 1 ? qx : "") + "-") + LT(" giống <b>", " like <b>") + noble(ZX + qx) + "</b>. " +
+        LT("Tổng điện tích phải bằng 0: ", "The total charge must be 0: ") + cfg.nM + "×(+" + vm + ") + " + cfg.nX + "×(−" + qx + LT(") = 0 ⇒ công thức <b class='mono' style='font-size:18px'>", ") = 0 ⇒ formula <b class='mono' style='font-size:18px'>") + f + "</b></p>";
     }
     reset();
     var th = ui.theme();
     ui.loop(C.cv, function (dt, t) {
-      if (playing) { prog = Math.min(1, prog + dt / 2.2); if (prog >= 1) { playing = false; btn.innerHTML = "↺ Làm lại"; } else btn.innerHTML = "Đang chuyển electron…"; }
-      else if (prog === 0) btn.innerHTML = "▶ Cho – nhận electron";
+      if (playing) { prog = Math.min(1, prog + dt / 2.2); if (prog >= 1) { playing = false; btn.innerHTML = LT("↺ Làm lại", "↺ Reset"); } else btn.innerHTML = LT("Đang chuyển electron…", "Transferring electrons…"); }
+      else if (prog === 0) btn.innerHTML = LT("▶ Cho – nhận electron", "▶ Transfer electrons");
       var ctx = C.ctx; ctx.clearRect(0, 0, C.w, C.h);
       var maxN = Math.max(cfg.nM, cfg.nX), R = Math.min(C.h / (maxN * 2.6), C.w * 0.13, 38);
       function pos(i, n, xf) { return { x: C.w * xf, y: C.h / 2 + (i - (n - 1) / 2) * R * 2.7 }; }
@@ -175,7 +176,7 @@
         ctx.fillStyle = "#4dabf7"; ctx.beginPath(); ctx.arc(x, y, 4.2, 0, 7); ctx.fill();
       });
       ctx.fillStyle = th.muted; ctx.font = "12px system-ui"; ctx.textAlign = "left";
-      ctx.fillText("● e của " + M, 8, C.h - 24); ctx.fillStyle = "#2f9e44"; ctx.fillText("● e lớp ngoài của " + X, 8, C.h - 8);
+      ctx.fillText(LT("● e của ", "● e of ") + M, 8, C.h - 24); ctx.fillStyle = "#2f9e44"; ctx.fillText(LT("● e lớp ngoài của ", "● outer e of ") + X, 8, C.h - 8);
     });
   };
 
@@ -183,9 +184,9 @@
   var ENLIST = ["H", "Li", "Be", "B", "C", "N", "O", "F", "Na", "Mg", "Al", "Si", "P", "S", "Cl", "K", "Ca", "Br", "I", "Cs"];
   W.bondtype = function (el, props) {
     var A = props.A || "H", B = props.B || "Cl";
-    el.appendChild(h("div.wt", { html: "🧲 Hiệu độ âm điện Δχ & loại liên kết" }));
+    el.appendChild(h("div.wt", { html: LT("🧲 Hiệu độ âm điện Δχ & loại liên kết", "🧲 Electronegativity difference Δχ & bond type") }));
     var row = h("div.row");
-    var opts = ENLIST.map(function (s) { return [s, s + " (χ = " + String(Chem.EL[s].en).replace(".", ",") + ")"]; });
+    var opts = ENLIST.map(function (s) { return [s, s + " (χ = " + String(Chem.EL[s].en).replace(".", Chem.isEN() ? "." : ",") + ")"]; });
     var sa = ui.select(opts, A, function (v) { A = v; draw(); }), sb = ui.select(opts, B, function (v) { B = v; draw(); });
     sa.style.flex = sb.style.flex = "1";
     row.appendChild(sa); row.appendChild(sb); el.appendChild(row);
@@ -197,7 +198,7 @@
       var th = ui.theme(), ctx = C.ctx, ea = Chem.EL[A].en, eb = Chem.EL[B].en, d = Math.abs(ea - eb);
       ctx.clearRect(0, 0, C.w, C.h);
       var type = d < 0.4 ? 0 : d < 1.7 ? 1 : 2;
-      var names = ["Cộng hoá trị không phân cực", "Cộng hoá trị phân cực", "Liên kết ion"];
+      var names = [LT("Cộng hoá trị không phân cực", "Nonpolar covalent"), LT("Cộng hoá trị phân cực", "Polar covalent"), LT("Liên kết ion", "Ionic")];
       var cy = C.h * 0.42, xa = C.w * 0.33, xb = C.w * 0.67, r = Math.min(C.h * 0.22, 46);
       var shift = (eb - ea) / 3.3; // >0: lệch về B
       // đám mây electron dùng chung
@@ -219,10 +220,10 @@
       var x0 = 16, x1 = C.w - 16, yb = C.h - 26, sc = function (v) { return x0 + (x1 - x0) * Math.min(v, 3.3) / 3.3; };
       [[0, 0.4, "#94d82d"], [0.4, 1.7, "#fcc419"], [1.7, 3.3, "#ff6b6b"]].forEach(function (z) { ctx.fillStyle = z[2]; ctx.fillRect(sc(z[0]), yb, sc(z[1]) - sc(z[0]), 8); });
       ctx.fillStyle = th.muted; ctx.font = "11px system-ui"; ctx.textAlign = "center";
-      [0, 0.4, 1.7, 3.3].forEach(function (v) { ctx.fillText(String(v).replace(".", ","), sc(v), yb + 21); });
+      [0, 0.4, 1.7, 3.3].forEach(function (v) { ctx.fillText(String(v).replace(".", Chem.isEN() ? "." : ","), sc(v), yb + 21); });
       ctx.fillStyle = th.text; ctx.beginPath(); ctx.moveTo(sc(d), yb - 2); ctx.lineTo(sc(d) - 6, yb - 12); ctx.lineTo(sc(d) + 6, yb - 12); ctx.fill();
-      info.innerHTML = '<div class="readout"><div><small>Δχ = |' + String(ea).replace(".", ",") + " − " + String(eb).replace(".", ",") + "|</small><b>" + ui.num(d, 2) + "</b></div><div><small>Loại liên kết</small><b>" + names[type] + "</b></div></div>" +
-        '<p class="hint">Quy ước: Δχ < 0,4 → cộng hoá trị không phân cực; 0,4 ≤ Δχ < 1,7 → cộng hoá trị phân cực; Δχ ≥ 1,7 → liên kết ion. Đây là quy ước gần đúng, có ngoại lệ (vd HF có Δχ = 1,78 nhưng là liên kết cộng hoá trị phân cực).</p>';
+      info.innerHTML = '<div class="readout"><div><small>Δχ = |' + String(ea).replace(".", Chem.isEN() ? "." : ",") + " − " + String(eb).replace(".", Chem.isEN() ? "." : ",") + "|</small><b>" + ui.num(d, 2) + LT("</b></div><div><small>Loại liên kết</small><b>", "</b></div><div><small>Bond type</small><b>") + names[type] + "</b></div></div>" +
+        LT('<p class="hint">Quy ước: Δχ < 0,4 → cộng hoá trị không phân cực; 0,4 ≤ Δχ < 1,7 → cộng hoá trị phân cực; Δχ ≥ 1,7 → liên kết ion. Đây là quy ước gần đúng, có ngoại lệ (vd HF có Δχ = 1,78 nhưng là liên kết cộng hoá trị phân cực).</p>', "<p class=\"hint\">Convention: Δχ < 0.4 → nonpolar covalent; 0.4 ≤ Δχ < 1.7 → polar covalent; Δχ ≥ 1.7 → ionic. This is only a rule of thumb with exceptions (e.g. HF has Δχ = 1.78 but is polar covalent).</p>");
     }
     draw();
   };

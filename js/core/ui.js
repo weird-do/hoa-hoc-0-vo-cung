@@ -118,18 +118,19 @@
     return s;
   };
 
-  /** Định dạng số kiểu Việt Nam (dấu phẩy thập phân) */
+  /** Dấu thập phân theo ngôn ngữ: phẩy (tiếng Việt), chấm (tiếng Anh) */
+  function dec(s) { return Chem.lang && Chem.lang() === "en" ? s : s.replace(".", ","); }
   ui.num = function (x, d) {
     if (x == null || isNaN(x)) return "—";
     if (d == null) d = 3;
     var s = Math.abs(x) >= 1e5 || (Math.abs(x) < 1e-3 && x !== 0) ? ui.sci(x, d) : (+x.toFixed(d)).toString();
-    return s.replace(".", ",");
+    return dec(s);
   };
   ui.sci = function (x, d) {
     if (x === 0) return "0";
     var e = Math.floor(Math.log10(Math.abs(x))), m = x / Math.pow(10, e);
     if (+m.toFixed(d - 1) >= 10) { m /= 10; e++; }
-    return (+m.toFixed(d - 1)).toString().replace(".", ",") + "×10" + supStr(String(e));
+    return dec((+m.toFixed(d - 1)).toString()) + "×10" + supStr(String(e));
   };
 
   /* ---------- Chỉ số dưới / trên ---------- */
@@ -157,7 +158,7 @@
   /** Trả về {counts:{Fe:1,O:2}, charge:0} hoặc ném lỗi tiếng Việt */
   ui.parseFormula = function (input) {
     var s = String(input).trim().replace(/\s+/g, "").replace(/[₀-₉]/g, function (c) { return SUB.indexOf(c); });
-    if (!s) throw new Error("Công thức trống");
+    if (!s) throw new Error(Chem.L ? Chem.L("Công thức trống", "Empty formula") : "Công thức trống");
     var charge = 0;
     var cm = s.match(/\^\{?(\d*)([+-])\}?$/);
     if (cm) { charge = (cm[1] ? +cm[1] : 1) * (cm[2] === "+" ? 1 : -1); s = s.slice(0, cm.index); }
@@ -181,7 +182,7 @@
       if (ch === "(" || ch === "[") { stack.push({}); i++; }
       else if (ch === ")" || ch === "]") {
         i++;
-        if (stack.length < 2) throw new Error("Thừa dấu đóng ngoặc");
+        if (stack.length < 2) throw new Error(Chem.L("Thừa dấu đóng ngoặc", "Unmatched closing bracket"));
         var top = stack.pop(), n = readNum();
         for (var k in top) add(stack[stack.length - 1], k, top[k] * n);
       } else if (/[A-Z]/.test(ch)) {
@@ -189,11 +190,11 @@
         while (i < s.length && /[a-z]/.test(s[i])) { sym += s[i]; i++; }
         // thử khớp kí hiệu dài nhất hợp lệ (vd "Co" vs "C"+"o")
         while (sym.length > 1 && !Chem.EL[sym]) { sym = sym.slice(0, -1); i--; }
-        if (!Chem.EL[sym]) throw new Error('Không có nguyên tố "' + sym + '"');
+        if (!Chem.EL[sym]) throw new Error(Chem.L('Không có nguyên tố "', 'Unknown element "') + sym + '"');
         add(stack[stack.length - 1], sym, readNum());
-      } else throw new Error('Kí tự không hợp lệ: "' + ch + '"');
+      } else throw new Error(Chem.L('Kí tự không hợp lệ: "', 'Invalid character: "') + ch + '"');
     }
-    if (stack.length !== 1) throw new Error("Thiếu dấu đóng ngoặc");
+    if (stack.length !== 1) throw new Error(Chem.L("Thiếu dấu đóng ngoặc", "Missing closing bracket"));
     return stack[0];
   }
 
@@ -239,8 +240,8 @@
       try { props = JSON.parse(el.getAttribute("data-p") || "{}"); } catch (e) { }
       var fn = Chem.W[name];
       el.classList.add("widget");
-      if (!fn) { el.innerHTML = '<div class="werr">Không tìm thấy mô phỏng: ' + ui.esc(name) + "</div>"; return; }
-      try { fn(el, props); } catch (err) { console.error(err); el.innerHTML = '<div class="werr">Lỗi mô phỏng ' + ui.esc(name) + ": " + ui.esc(err.message) + "</div>"; }
+      if (!fn) { el.innerHTML = '<div class="werr">' + Chem.L("Không tìm thấy mô phỏng: ", "Simulation not found: ") + ui.esc(name) + "</div>"; return; }
+      try { fn(el, props); } catch (err) { console.error(err); el.innerHTML = '<div class="werr">' + Chem.L("Lỗi mô phỏng ", "Simulation error ") + ui.esc(name) + ": " + ui.esc(err.message) + "</div>"; }
     });
   };
   /** Tạo chuỗi HTML nhúng widget trong bài học */
