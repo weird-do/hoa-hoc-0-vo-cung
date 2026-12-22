@@ -300,7 +300,7 @@ ${w("phase", { sub: "h2o" }, "Tap the diagram or use the suggestion buttons. Try
 <p><b>Amorphous</b> solids (glass, plastics) have no long-range order and soften gradually on heating instead of melting at a definite temperature.</p>
 <h2>2. Unit cells</h2>
 <p>The unit cell is the smallest “brick” repeated in space. When counting the particles belonging to one cell: a particle at a <b>corner</b> contributes ⅛, on an <b>edge</b> ¼, on a <b>face</b> ½, <b>inside</b> 1.</p>
-${w("unitcell", { type: "fcc" }, "Turn on site colouring to count, and close packing to see the spheres touching.")}
+${w("unitcell", { type: "fcc" }, "Press “Colour by site” to count, and choose “Close-packed (touching)” to see the spheres touching.")}
 <table><tr><th>Lattice type</th><th>Z</th><th>Coordination number</th><th>Packing efficiency</th><th>Examples</th></tr>
 <tr><td>Simple cubic</td><td>1</td><td>6</td><td>52%</td><td>Po</td></tr>
 <tr><td>Body-centred cubic (bcc)</td><td>2</td><td>8</td><td>68%</td><td>α-Fe, Na, W</td></tr>

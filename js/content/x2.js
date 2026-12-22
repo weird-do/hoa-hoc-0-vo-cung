@@ -62,7 +62,7 @@ ${w("buffer", { sys: "ac" }, "Kéo thanh “Thêm HCl/NaOH”: đường xanh (�
 <table><tr><th>Acid</th><th>pK<sub>a1</sub></th><th>pK<sub>a2</sub></th><th>pK<sub>a3</sub></th></tr>
 <tr><td>H₃PO₄</td><td>2,1</td><td>7,2</td><td>12,3</td></tr>
 <tr><td>H₂CO₃ (CO₂ + H₂O)</td><td>6,35</td><td>10,33</td><td>—</td></tr>
-<tr><td>H₂S</td><td>7,0</td><td><tr><td>H₂S</td><td>7,0</td><td>≈ 14 (tranh cãi)</td><td>—</td></tr>gt; 14 (rất nhỏ, khó đo)</td><td>—</td></tr></table>
+<tr><td>H₂S</td><td>7,0</td><td>&gt; 14 (rất nhỏ, còn tranh cãi)</td><td>—</td></tr></table>
 <ul>
 <li>pH của dung dịch acid đa chức chủ yếu do <b>nấc thứ nhất</b> quyết định.</li>
 <li>Ion lưỡng tính (HCO₃⁻, H₂PO₄⁻, HPO₄²⁻): pH ≈ (pK<sub>a1</sub> + pK<sub>a2</sub>)/2 ⇒ dung dịch NaHCO₃ có pH ≈ 8,3.</li>
