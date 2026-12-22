@@ -1,11 +1,11 @@
 # Hoá Học 0 → ∞
 
-Ứng dụng học hoá học trên điện thoại, đi từ con số 0 đến bậc đại học. Kiến thức được trực quan hoá và có quiz kiểm tra cuối mỗi bài.
+Ứng dụng học hoá học trên điện thoại, đi từ con số 0 đến bậc đại học. Kiến thức được trực quan hoá và có quiz kiểm tra cuối mỗi bài. App có **hai ngôn ngữ (tiếng Việt / English)** và **kho tra cứu ~9.000 hợp chất** có cấu trúc 2D + 3D.
 Ứng dụng là một **PWA** (Progressive Web App): cài được lên màn hình chính iPhone/Android như app thật, **chạy offline**, không cần App Store, không có máy chủ và không thu thập dữ liệu (tiến độ học chỉ lưu trong máy, ở `localStorage`).
 
 ## Nội dung
 
-Khung chương trình theo cách tổ chức của giáo trình phương Tây (OpenStax *Chemistry 2e*, IB/AP/A-level cho phổ thông; giáo trình hoá đại cương và chuyên ngành bậc đại học). Danh pháp và quy ước theo **IUPAC**: SATP 25 °C, 1 bar (24,79 L/mol); STP 0 °C, 1 bar (22,71 L/mol); dấu của công và nhiệt theo quy ước IUPAC. Lời giảng bằng tiếng Việt, thuật ngữ tiếng Anh hiện song song (bật/tắt trong Cài đặt) và có từ điển Việt – Anh hơn 360 mục.
+Khung chương trình theo cách tổ chức của giáo trình phương Tây (OpenStax *Chemistry 2e*, IB/AP/A-level cho phổ thông; giáo trình hoá đại cương và chuyên ngành bậc đại học). Danh pháp và quy ước theo **IUPAC**: SATP 25 °C, 1 bar (24,79 L/mol); STP 0 °C, 1 bar (22,71 L/mol); dấu của công và nhiệt theo quy ước IUPAC. Có từ điển Việt – Anh 512 thuật ngữ và 81 chữ viết tắt.
 
 | Phần | Chương |
 |---|---|
@@ -28,6 +28,26 @@ Tổng cộng **42 chương, 127 bài, 587 câu hỏi**. Mỗi bài có cấp đ
 - Cân bằng phương trình (kể cả phương trình ion, hydrate), tính khối lượng mol.
 - Giản đồ năng lượng, phân bố Maxwell – Boltzmann, mô phỏng va chạm, cân bằng & Le Chatelier, ΔG = ΔH − TΔS.
 - Thang pH, tính pH, đường chuẩn độ, khí lí tưởng PV = nRT, pin Galvani, phân rã phóng xạ.
+
+## Hai ngôn ngữ
+
+Nút **EN / VI** ở góc trên bên phải chuyển toàn bộ app giữa tiếng Việt và tiếng Anh (lựa chọn được lưu lại):
+- **English**: giao diện, 24 công cụ Lab, cả 127 bài học và 587 câu quiz đều được dịch đầy đủ, dùng dấu chấm thập phân.
+- **Tiếng Việt**: thuật ngữ, khái niệm và chữ viết tắt được ghi kèm tiếng Anh trong ngoặc ở **lần xuất hiện đầu tiên trong mỗi bài**, ví dụ *độ âm điện (electronegativity)*, *SATP (standard ambient temperature and pressure)*. Bật/tắt chú thích trong **Cài đặt → Thuật ngữ tiếng Anh song song**.
+
+Câu hỏi quiz ở hai bản giống hệt nhau (cùng đáp án, cùng thứ tự), chỉ khác ngôn ngữ, nên điểm cao nhất dùng chung.
+
+## Tra cứu & kho hợp chất
+
+Tab **Tra cứu** tìm cùng lúc trong:
+- **Bài học** (toàn văn: tiêu đề, lời giảng, ý chính), **thuật ngữ**, **nguyên tố**, **phân tử 3D** và **công cụ Lab**.
+- **Kho ~9.000 hợp chất**: tìm theo tên tiếng Anh, tên IUPAC, tên tiếng Việt, công thức (`H2SO4`, `C2H5OH`), số CAS hoặc tên đồng nghĩa.
+
+Tìm kiếm không phân biệt dấu (`the ran` tìm được “Thể rắn”), nhận chỉ số dưới/trên (`H₂SO₄` = `H2SO4`) và cho kết quả ở bản EN khi gõ tiếng Việt có dấu.
+
+Mỗi hợp chất có trang riêng: công thức, khối lượng mol, tên gọi và đồng nghĩa; tính chất vật lí (trạng thái ở 25 °C, nhiệt độ nóng chảy, sôi, khối lượng riêng, chiết suất, logP, nhiệt nóng chảy, nhiệt hoá hơi); nhiệt động chuẩn ở 298,15 K theo từng pha (ΔfH°, ΔfG°, S°, Cp); an toàn cháy nổ (điểm chớp cháy, nhiệt độ tự bốc cháy, giới hạn nổ); cấu trúc **2D** và mô hình **3D** xoay được; danh sách bài học nhắc đến chất đó. Ô nào nguồn không có số liệu thì để trống.
+
+Danh mục tìm kiếm (`index.json`, ~1,3 MB) luôn được lưu offline; chi tiết từng chất nằm trong 90 tệp nhỏ và được tải khi mở. Muốn tra cứu mọi chất khi không có mạng, vào **Cài đặt → Tải kho hợp chất để dùng offline** (~8 MB).
 
 ## Chạy trên máy tính (local)
 
@@ -60,7 +80,7 @@ Android (Chrome) làm tương tự: menu ⋮, chọn **Cài đặt ứng dụng*
 
 Mọi đường dẫn trong app đều là đường dẫn tương đối, nên app chạy đúng ở thư mục con của GitHub Pages.
 
-**Khi cập nhật nội dung:** tăng `VERSION` trong `sw.js` (ví dụ `hoahoc-v2.0.1`) để thiết bị đã cài tải bản mới. Bản mới có hiệu lực sau khi mở lại app.
+**Khi cập nhật nội dung:** tăng `VERSION` trong `sw.js` (ví dụ `hoahoc-v3.0.1`) để thiết bị đã cài tải bản mới. Bản mới có hiệu lực sau khi mở lại app. Khi sinh lại kho hợp chất, tăng thêm `DATA` trong `sw.js`.
 
 ## Cấu trúc mã
 
@@ -70,15 +90,19 @@ manifest.webmanifest     Thông tin cài đặt PWA
 sw.js                    Service worker: cache-first, chạy offline
 css/app.css              Giao diện mobile (sáng/tối, safe-area iPhone)
 js/core/ui.js            Tiện ích DOM, canvas, slider, công thức hoá học
-js/core/store.js         Lưu tiến độ, điểm quiz (localStorage)
+js/core/store.js         Lưu tiến độ, điểm quiz, cài đặt (localStorage)
+js/core/i18n.js          Chuyển ngôn ngữ VI/EN: Chem.L(vi, en), Chem.loc(bài học)
 js/core/view3d.js        Bộ dựng hình 3D bằng Canvas 2D (không cần WebGL)
 js/data/elements.js      118 nguyên tố + cấu hình electron
 js/data/molecules.js     75 phân tử 3D (sinh bởi tools/gen_molecules.py)
+js/data/compounds/       Kho ~9.000 hợp chất: index.json + d/000–089.json (sinh bởi tools/gen_compounds.py)
 js/widgets/*.js          Các widget trực quan hoá
 js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
-js/content/p*.js, x*.js  Nội dung bài học và quiz
+js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)
+js/content/en/*.js       Bản dịch tiếng Anh của từng bài (cùng tên tệp)
 js/quiz.js               Bộ chạy quiz
+js/search.js             Tra cứu toàn văn + trang hợp chất
 js/app.js                Router (hash), các màn hình
 tools/                   Script sinh dữ liệu, icon và kiểm thử
 ```
@@ -108,11 +132,25 @@ Chem.extendChapter("chatkhi", [{ title: "Bài thêm", level: "DC", /* … */ }])
 
 `level` là một trong `NM` (nhập môn), `PT` (phổ thông), `DC` (đại cương), `CN` (chuyên ngành). Với câu điền số, `tol` là sai số tương đối (mặc định 2%). Người dùng được nhập dấu phẩy thập phân, dấu trừ và dạng khoa học (`2,74e-5`, `2,74×10^-5`); dưới ô nhập có nút chèn “−” và “×10ⁿ” vì bàn phím số của iPhone không có hai kí tự này. Nhớ thêm file mới vào `index.html` và danh sách `ASSETS` trong `sw.js`.
 
+**Bản tiếng Anh của bài mới** đặt trong `js/content/en/` theo mã bài `chương-số thứ tự` (bài trong `extendChapter` đánh số tiếp theo các bài có sẵn). Chỉ dịch phần chữ; đáp án (`a`, `tf`, `num`, `tol`) luôn lấy từ bản tiếng Việt:
+
+```js
+EN.lessons["vidu-1"] = {
+  title: "Lesson title", lead: "Lead", body: `<h2>…</h2> ${w("balancer", { eq: "H2 + O2 -> H2O" })}`,
+  key: ["Key point 1", "Key point 2"],
+  quiz: [{ q: "Multiple choice?", o: ["A", "B", "C"], e: "Explanation" }, { q: "True or false?", e: "…" }, { q: "Number?", unit: "L", e: "…" }]
+};
+```
+
+`node tools/check-en.js` kiểm tra bản dịch: đủ bài, cùng số câu hỏi và phương án, cùng widget và tham số, không sót chữ tiếng Việt.
+
 ## Kiểm thử
 
 ```bash
 python3 -m http.server 8765 &
-node tools/smoke-test.js http://localhost:8765 [thư-mục-ảnh]
+node tools/check-en.js                                   # bản dịch tiếng Anh
+node tools/smoke-test.js http://localhost:8765 [thư-mục-ảnh]               # bản tiếng Việt
+LANG_TEST=en node tools/smoke-test.js http://localhost:8765 [thư-mục-ảnh]  # bản tiếng Anh
 ```
 
 Lệnh này cần Node.js và Playwright (Chromium). Script mô phỏng iPhone 13 và kiểm tra:
@@ -121,6 +159,7 @@ Lệnh này cần Node.js và Playwright (Chromium). Script mô phỏng iPhone 1
 - Các tab và công cụ Lab mở không lỗi.
 - Công cụ cân bằng cho kết quả đúng trên các phương trình mẫu.
 - App vẫn tải được sau khi tắt mạng.
+- Bản tiếng Anh: mọi bài có tiêu đề đã dịch và không còn sót chữ tiếng Việt.
 
 ### Sinh lại dữ liệu
 
@@ -128,4 +167,18 @@ Lệnh này cần Node.js và Playwright (Chromium). Script mô phỏng iPhone 1
 pip install rdkit pillow
 python3 tools/gen_molecules.py   # js/data/molecules.js
 python3 tools/gen_icons.py       # icons/*.png
+
+# Kho hợp chất (js/data/compounds/)
+pip download chemicals==1.5.2 --no-deps -d /tmp/pkg
+python3 -I tools/gen_compounds.py /tmp/pkg/chemicals-1.5.2-py3-none-any.whl js/data/compounds 9000
 ```
+
+Tên tiếng Việt của các chất phổ biến nằm trong `tools/compounds_vi.tsv` (mỗi dòng: CAS, tên Việt).
+
+## Nguồn dữ liệu & giấy phép
+
+- **Hợp chất**: gói Python [`chemicals`](https://github.com/CalebBell/chemicals) 1.5.2 (giấy phép MIT), tổng hợp từ PubChem (định danh, tên, công thức), CRC Handbook of Chemistry and Physics (hằng số vật lí, nhiệt động chuẩn), Wikidata và CAS Common Chemistry. Cấu trúc 2D (CoordGen) và 3D (ETKDG v3 + MMFF94) được tính bằng RDKit. Một số bảng gốc (CRC, CAS) có điều khoản riêng: dữ liệu ở đây phục vụ học tập cá nhân, phi thương mại.
+- **Nguyên tố**: giá trị IUPAC/NIST thông dụng.
+- **Nội dung bài học**: biên soạn theo cách tổ chức của OpenStax *Chemistry 2e* (CC BY 4.0), IB/AP/A-level và giáo trình đại học phương Tây; danh pháp theo khuyến nghị IUPAC.
+
+Dữ liệu chỉ dùng để học tập. Không dùng thông tin an toàn trong app thay cho phiếu an toàn hoá chất (SDS) chính thức của nhà cung cấp.

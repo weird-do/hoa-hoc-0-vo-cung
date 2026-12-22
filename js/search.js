@@ -22,6 +22,7 @@
   function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   function tokenize(qn) { return qn.split(/[\s,;]+/).filter(Boolean); }
   function wordRe(t) { return new RegExp("(^|[^a-z0-9])" + escRe(t)); }
+  var VI_RE = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹàáèéìíòóùúýãõĩũỹ]/i;
 
   /* ================= Chỉ mục bài học ================= */
   var LIDX = null, LIDX_LANG = null;
@@ -32,10 +33,14 @@
       var l0 = Chem.LESSONS[id], l = Chem.loc(l0), ch = l0.chapter;
       var title = plain(l.title), lead = plain(l.lead), body = plain(l.body), key = plain((l.key || []).join(" · "));
       var raw = (lead ? lead + " · " : "") + body + " · " + key;
-      return {
+      var d = {
         l: l0, title: title, raw: raw, rawN: norm(raw), rawL: raw.toLowerCase(), titleL: title.toLowerCase(),
         f: [[norm(title), 12], [norm(l.tags || ""), 6], [norm(ch.title + " " + ch.en), 3], [norm(lead), 3], [norm(key), 2], [norm(body), 1]]
       };
+      // Bản EN: giữ thêm các trường tiếng Việt để câu hỏi gõ có dấu (vd. “Thể rắn”) vẫn tìm đúng bài,
+      // thay vì khớp nhầm “the”, “ran” trong văn bản tiếng Anh sau khi bỏ dấu.
+      if (lang === "en") d.fVI = [[norm(l0.title), 12], [norm(l0.tags || ""), 6], [norm(ch.title), 3], [norm(plain(l0.lead)), 3], [norm(plain((l0.key || []).join(" · "))), 2], [norm(plain(l0.body)), 1]];
+      return d;
     });
     LIDX_LANG = lang;
     return LIDX;
@@ -44,13 +49,13 @@
   function searchLessons(q, max) {
     var qn = norm(q).trim(), toks = tokenize(qn), ql = q.trim().toLowerCase();
     if (!toks.length) return [];
-    var res = [], res2 = toks.map(wordRe);
+    var res = [], res2 = toks.map(wordRe), viQ = VI_RE.test(q.normalize("NFC"));
     lessonIndex().forEach(function (d) {
-      var score = 0;
+      var score = 0, F = viQ && d.fVI ? d.fVI : d.f;
       for (var i = 0; i < toks.length; i++) {
         var best = 0;
-        for (var j = 0; j < d.f.length; j++) {
-          var fld = d.f[j][0], w = d.f[j][1];
+        for (var j = 0; j < F.length; j++) {
+          var fld = F[j][0], w = F[j][1];
           if (fld.indexOf(toks[i]) < 0) continue;
           var ws = res2[i].test(fld);
           if (!ws && toks[i].length <= 3) continue;
@@ -60,18 +65,18 @@
         score += best;
       }
       if (toks.length > 1) {
-        if (d.f[0][0].indexOf(qn) >= 0) score += 25;
+        if (F[0][0].indexOf(qn) >= 0) score += 25;
         else if (d.rawN.indexOf(qn) >= 0) score += 10;
       }
       if (d.titleL.indexOf(ql) >= 0) score += 18;
       else if (d.rawL.indexOf(ql) >= 0) score += 8;
-      res.push({ d: d, s: score });
+      res.push({ d: d, s: score, vi: F !== d.f });
     });
     res.sort(function (a, b) { return b.s - a.s; });
     // bỏ các kết quả quá yếu so với kết quả tốt nhất (khớp lỏng do bỏ dấu)
     var cut = res.length ? res[0].s * 0.3 : 0;
     res = res.filter(function (r) { return r.s >= cut; });
-    return res.slice(0, max || 30).map(function (r) { return { l: r.d.l, snip: snippet(r.d, qn, toks, ql), score: r.s }; });
+    return res.slice(0, max || 30).map(function (r) { return { l: r.d.l, snip: snippet(r.d, qn, r.vi ? [] : toks, ql), score: r.s }; });
   }
 
   function snippet(d, qn, toks, ql) {
@@ -82,7 +87,14 @@
     var start = Math.max(0, pos - 50), end = Math.min(d.raw.length, start + 170);
     if (start > 0) { var sp = d.raw.indexOf(" ", start); if (sp > 0 && sp < pos) start = sp + 1; }
     var seg = d.raw.slice(start, end), segN = d.rawN.slice(start, end), marks = [];
-    toks.forEach(function (t) { var i = -1; while ((i = segN.indexOf(t, i + 1)) >= 0) marks.push([i, i + t.length]); });
+    toks.forEach(function (t) {
+      var i = -1;
+      while ((i = segN.indexOf(t, i + 1)) >= 0) {
+        // từ ngắn (≤ 3 kí tự) chỉ tô khi đứng thành từ riêng, tránh tô “the” trong “they”, “ran” trong “random”
+        if (t.length <= 3 && (/[a-z0-9]/.test(segN.charAt(i - 1)) || /[a-z0-9]/.test(segN.charAt(i + t.length)))) continue;
+        marks.push([i, i + t.length]);
+      }
+    });
     marks.sort(function (a, b) { return a[0] - b[0]; });
     var out = "", at = 0;
     marks.forEach(function (m) { if (m[0] < at) return; out += ui.esc(seg.slice(at, m[0])) + "<mark>" + ui.esc(seg.slice(m[0], m[1])) + "</mark>"; at = m[1]; });

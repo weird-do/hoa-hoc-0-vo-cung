@@ -5,10 +5,20 @@
 const { chromium, devices } = require("playwright");
 const BASE = process.argv[2] || "http://localhost:8765";
 const SHOTS = process.argv[3] || null;
+const LANG = process.env.LANG_TEST === "en" ? "en" : "vi"; // LANG_TEST=en để kiểm thử bản tiếng Anh
+const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
 
 (async () => {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ ...devices["iPhone 13"] });
+  await ctx.addInitScript((lang) => {
+    try {
+      const s = JSON.parse(localStorage.getItem("hoahoc.v1") || "{}");
+      s.settings = s.settings || { theme: "auto" };
+      s.settings.lang = lang;
+      localStorage.setItem("hoahoc.v1", JSON.stringify(s));
+    } catch (e) {}
+  }, LANG);
   const page = await ctx.newPage();
   const errors = [];
   page.on("pageerror", (e) => errors.push("pageerror: " + e.message));
@@ -23,7 +33,8 @@ const SHOTS = process.argv[3] || null;
     lessons: Chem.ORDER.slice(), chapters: Chem.CHAPTERS.map((c) => c.id),
     tools: [...document.querySelectorAll("#tabs a")].length
   }));
-  console.log("Chương:", info.chapters.length, "· Bài:", info.lessons.length);
+  console.log("Ngôn ngữ:", LANG, "· Chương:", info.chapters.length, "· Bài:", info.lessons.length);
+  const viLeaks = [];
 
   // Kiểm tra dữ liệu quiz
   const bad = await page.evaluate(() => {
@@ -62,13 +73,20 @@ const SHOTS = process.argv[3] || null;
     const n = await page.$$eval("[data-w]", (els) => els.length);
     const h1 = await page.$eval(".lesson h1", (e) => e.textContent).catch(() => "");
     check(h1.length > 0, "không có tiêu đề");
+    if (LANG === "en") {
+      const enTitle = await page.evaluate((id) => (Chem.EN.lessons[id] || {}).title || "", id);
+      check(enTitle && h1.indexOf(enTitle) >= 0, "tiêu đề chưa dịch: " + h1);
+      const txt = await page.$eval("#main", (e) => e.innerText).catch(() => "");
+      const m = txt.split(/\n/).filter((ln) => VI_CHARS.test(ln));
+      if (m.length) viLeaks.push(id + ": " + m.slice(0, 2).join(" | ").slice(0, 160));
+    }
     // Làm quiz: luôn chọn phương án đầu / nhập đáp án đúng cho câu số
     await visit("#/quiz/" + id, 150);
     const total = await page.evaluate((id) => Chem.LESSONS[id].quiz.length, id);
     for (let k = 0; k < total; k++) {
       const numInput = await page.$(".numin input");
       if (numInput) {
-        const ans = await page.evaluate(({ id, k }) => String(Chem.LESSONS[id].quiz[k].num).replace(".", ","), { id, k });
+        const ans = await page.evaluate(({ id, k, lang }) => String(Chem.LESSONS[id].quiz[k].num).replace(".", lang === "en" ? "." : ","), { id, k, lang: LANG });
         await numInput.fill(ans);
       } else {
         await page.click(".opt >> nth=0");
@@ -124,6 +142,10 @@ const SHOTS = process.argv[3] || null;
   }
 
   await browser.close();
+  if (LANG === "en") {
+    console.log("Bài còn chữ tiếng Việt trong bản EN:", viLeaks.length);
+    viLeaks.slice(0, 40).forEach((e) => console.log("  ", e));
+  }
   const uniqErr = [...new Set(errors)];
   console.log("Lỗi JS:", uniqErr.length);
   uniqErr.slice(0, 30).forEach((e) => console.log("  ", e));
