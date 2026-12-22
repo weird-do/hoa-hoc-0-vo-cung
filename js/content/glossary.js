@@ -178,7 +178,24 @@
     ["hấp dẫn lượng tử vòng", "loop quantum gravity"], ["hấp dẫn lượng tử", "quantum gravity"], ["sóng hấp dẫn", "gravitational wave"], ["đơn cực từ", "magnetic monopole"],
     ["phân rã proton", "proton decay"], ["thuyết thống nhất lớn", "grand unified theory"], ["chiều không gian phụ", "extra dimension"],
     ["nguyên lí bất định", "uncertainty principle"], ["bảo toàn điện tích", "conservation of charge"], ["luỹ thừa của 10", "power of ten"],
-    ["vũ trụ quan sát được", "observable universe"], ["năm ánh sáng", "light-year"], ["Vụ Nổ Lớn", "Big Bang"], ["vật chất", "matter"]
+    ["vũ trụ quan sát được", "observable universe"], ["năm ánh sáng", "light-year"], ["Vụ Nổ Lớn", "Big Bang"], ["vật chất", "matter"],
+    /* Lớp 1A nâng cao & 1B */
+    ["phương trình Schrödinger", "Schrödinger equation"], ["phương trình Dirac", "Dirac equation"], ["quy tắc Born", "Born rule"], ["chồng chập", "superposition"],
+    ["xuyên hầm", "quantum tunnelling"], ["rối lượng tử", "quantum entanglement"], ["bất đẳng thức Bell", "Bell inequality"], ["hằng số Planck", "Planck constant"],
+    ["bước sóng de Broglie", "de Broglie wavelength"], ["định lí spin – thống kê", "spin–statistics theorem"], ["số baryon", "baryon number"], ["số lepton", "lepton number"],
+    ["số lạ", "strangeness"], ["định lí Noether", "Noether's theorem"], ["đối xứng chẵn lẻ", "parity (P) symmetry"], ["liên hợp điện tích", "charge conjugation"],
+    ["đảo thời gian", "time reversal"], ["vi phạm CP", "CP violation"], ["định lí CPT", "CPT theorem"], ["dòng mang điện", "charged current"], ["dòng trung hoà", "neutral current"],
+    ["ma trận CKM", "CKM matrix"], ["ma trận PMNS", "PMNS matrix"], ["góc Weinberg", "Weinberg (weak mixing) angle"], ["hằng số Fermi", "Fermi constant"],
+    ["phá vỡ đối xứng tự phát", "spontaneous symmetry breaking"], ["cơ chế Higgs", "Higgs mechanism"], ["lí thuyết trường lượng tử", "quantum field theory"],
+    ["đối xứng chuẩn", "gauge symmetry"], ["giản đồ Feynman", "Feynman diagram"], ["hạt ảo", "virtual particle"], ["hằng số cấu trúc tinh tế", "fine-structure constant"],
+    ["tái chuẩn hoá", "renormalization"], ["QCD mạng", "lattice QCD"], ["dịch chuyển Lamb", "Lamb shift"], ["hiệu ứng Casimir", "Casimir effect"],
+    ["con đường bát phân", "eightfold way"], ["biển quark", "sea quarks"], ["tia hạt", "(particle) jet"], ["tia vũ trụ", "cosmic rays"], ["máy gia tốc", "particle accelerator"],
+    ["máy va chạm", "collider"], ["buồng mây", "cloud chamber"], ["buồng bọt", "bubble chamber"], ["khối lượng bất biến", "invariant mass"], ["tiết diện", "cross section"],
+    ["tỉ lệ phân nhánh", "branching ratio"], ["hạt giả định", "hypothetical particle"], ["vấn đề thứ bậc", "hierarchy problem"], ["vấn đề CP mạnh", "strong CP problem"],
+    ["bài toán đo lường", "measurement problem"], ["khoảng trống khối lượng", "mass gap"], ["neutrino trơ", "sterile neutrino"], ["photon tối", "dark photon"],
+    ["thuyết vạn vật", "theory of everything"], ["thuyết M", "M-theory"], ["an toàn tiệm cận", "asymptotic safety"], ["nguyên lí toàn ảnh", "holographic principle"],
+    ["bọt không – thời gian", "spacetime foam"], ["cơ chế bập bênh", "seesaw mechanism"], ["sinh lepton", "leptogenesis"], ["nhiều thế giới", "many-worlds interpretation"],
+    ["sóng dẫn đường", "pilot-wave theory"], ["sụp đổ khách quan", "objective-collapse theory"], ["biến ẩn cục bộ", "local hidden variables"], ["Higgs ghép", "composite Higgs"]
   ];
 
   /** Chữ viết tắt → tên đầy đủ tiếng Anh (khớp phân biệt hoa/thường, chỉ lần đầu trong mỗi bài) */
@@ -206,7 +223,8 @@
     ["LNG", "liquefied natural gas"], ["LPG", "liquefied petroleum gas"], ["RON", "research octane number"], ["BTX", "benzene, toluene, xylenes"],
     ["GWP", "global warming potential"], ["BOD", "biochemical oxygen demand"], ["COD", "chemical oxygen demand"], ["DAP", "diammonium phosphate"],
     ["Ni–MH", "nickel–metal hydride"],
-    ["LHC", "Large Hadron Collider"], ["CERN", "European Organization for Nuclear Research"], ["keV", "kilo-electronvolt"], ["MeV", "mega-electronvolt"], ["GeV", "giga-electronvolt"], ["eV", "electronvolt"], ["WIMP", "weakly interacting massive particle"]
+    ["LHC", "Large Hadron Collider"], ["CERN", "European Organization for Nuclear Research"], ["keV", "kilo-electronvolt"], ["MeV", "mega-electronvolt"], ["GeV", "giga-electronvolt"], ["eV", "electronvolt"], ["WIMP", "weakly interacting massive particle"],
+    ["QED", "quantum electrodynamics"], ["QCD", "quantum chromodynamics"], ["QFT", "quantum field theory"], ["CKM", "Cabibbo–Kobayashi–Maskawa"], ["PMNS", "Pontecorvo–Maki–Nakagawa–Sakata"], ["LEP", "Large Electron–Positron Collider"], ["EIC", "Electron–Ion Collider"], ["KATRIN", "Karlsruhe Tritium Neutrino experiment"], ["JUNO", "Jiangmen Underground Neutrino Observatory"], ["PDG", "Particle Data Group"]
   ];
 
   var LETTER = /[\p{L}\p{N}]/u;

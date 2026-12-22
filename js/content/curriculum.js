@@ -27,7 +27,8 @@
 
   /** id chương → [phần, thứ tự, tên tiếng Anh] */
   Chem.LAYOUT = {
-    hatcoban: ["p0", 0, "Layer 1 · Elementary Particles: Quarks, Electrons & Forces"],
+    hatcoban: ["p0", 0, "Layer 1A · Elementary Particles: What Has Been Proven"],
+    hatcobangt: ["p0", 1, "Layer 1B · Elementary Particles: Open Questions & Hypotheses"],
 
     dolong: ["p1", 1, "Measurement & the Scientific Method"],
     chat: ["p1", 2, "Matter and Its Changes"],

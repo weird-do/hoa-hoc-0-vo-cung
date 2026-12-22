@@ -13,7 +13,7 @@
 
   /* ---------- 8 lớp của lộ trình ---------- */
   Chem.LAYERS = [
-    { n: 1, ch: "hatcoban", c: "#e64980", t: LT("Hạt cơ bản", "Elementary particles"), d: LT("quark, electron, neutrino, các lực và hạt truyền lực", "quarks, electrons, neutrinos, forces and force carriers"), s: "< 10⁻¹⁸ m" },
+    { n: 1, ch: "hatcoban", c: "#e64980", t: LT("Hạt cơ bản", "Elementary particles"), d: LT("1A đã chứng minh: quark, lepton, các lực, lượng tử · 1B: câu hỏi mở & giả thuyết", "1A proven: quarks, leptons, forces, quantum rules · 1B: open questions & hypotheses"), s: "< 10⁻¹⁸ m" },
     { n: 2, c: "#fd7e14", t: LT("Proton, neutron & hạt nhân", "Protons, neutrons & nuclei"), d: LT("quark kết thành nucleon, nucleon kết thành hạt nhân", "quarks bind into nucleons, nucleons into nuclei"), s: "10⁻¹⁵ – 10⁻¹⁴ m" },
     { n: 3, c: "#fab005", t: LT("Nguyên tử & nguyên tố", "Atoms & elements"), d: LT("hạt nhân giữ electron, 118 nguyên tố, bảng tuần hoàn", "nuclei hold electrons; 118 elements; the periodic table"), s: "10⁻¹⁰ m" },
     { n: 4, c: "#40c057", t: LT("Phân tử & tinh thể", "Molecules & crystals"), d: LT("nguyên tử liên kết với nhau", "atoms bond together"), s: "10⁻¹⁰ – 10⁻⁷ m" },
@@ -152,12 +152,12 @@
   var PT = [
     ["u", "quark up (lên)", "up quark", "2,2 MeV", "+⅔", "½", "q", 1, "1968", "Proton có 2 quark u, neutron có 1. Là quark nhẹ nhất.", "A proton has 2 up quarks, a neutron has 1. The lightest quark."],
     ["c", "quark charm (duyên)", "charm quark", "1,27 GeV", "+⅔", "½", "q", 2, "1974", "Phát hiện năm 1974 qua hạt J/ψ – hai nhóm ở hai bờ nước Mỹ cùng công bố trong một tuần.", "Discovered in 1974 through the J/ψ particle – two teams on opposite coasts of the USA announced it in the same week."],
-    ["t", "quark top (đỉnh)", "top quark", "173 GeV", "+⅔", "½", "q", 3, "1995", "Nặng nhất trong mọi hạt cơ bản đã biết, gần bằng cả một nguyên tử vàng. Chỉ sống khoảng 5×10⁻²⁵ s.", "The heaviest known elementary particle, almost as heavy as a whole gold atom. It lives only about 5×10⁻²⁵ s."],
+    ["t", "quark top (đỉnh)", "top quark", "172,6 GeV", "+⅔", "½", "q", 3, "1995", "Nặng nhất trong mọi hạt cơ bản đã biết, gần bằng cả một nguyên tử vàng. Chỉ sống khoảng 5×10⁻²⁵ s.", "The heaviest known elementary particle, almost as heavy as a whole gold atom. It lives only about 5×10⁻²⁵ s."],
     ["g", "gluon", "gluon", "0", "0", "1", "b", 0, "1979", "Truyền lực mạnh, “dán” các quark lại với nhau. Có 8 loại gluon và bản thân chúng cũng mang tích màu.", "Carries the strong force and “glues” quarks together. There are 8 kinds, and they carry colour charge themselves."],
     ["H", "boson Higgs", "Higgs boson", "125 GeV", "0", "0", "h", 0, "2012", "Dấu hiệu của trường Higgs – trường cho các hạt cơ bản khối lượng. Tìm thấy tại CERN ngày 4/7/2012.", "The sign of the Higgs field – the field that gives elementary particles their mass. Found at CERN on 4 July 2012."],
     ["d", "quark down (xuống)", "down quark", "4,7 MeV", "−⅓", "½", "q", 1, "1968", "Proton có 1 quark d, neutron có 2. Trong phân rã beta, một quark d biến thành quark u.", "A proton has 1 down quark, a neutron has 2. In beta decay a down quark turns into an up quark."],
     ["s", "quark strange (lạ)", "strange quark", "93 MeV", "−⅓", "½", "q", 2, "1947/1968", "Các hạt “lạ” chứa quark s được thấy trong tia vũ trụ từ 1947, trước cả khi có ý tưởng quark.", "“Strange” particles containing it were seen in cosmic rays from 1947, before the quark idea existed."],
-    ["b", "quark bottom (đáy)", "bottom quark", "4,18 GeV", "−⅓", "½", "q", 3, "1977", "Phát hiện tại Fermilab (Mỹ) năm 1977 qua hạt upsilon.", "Discovered at Fermilab (USA) in 1977 through the upsilon particle."],
+    ["b", "quark bottom (đáy)", "bottom quark", "4,19 GeV", "−⅓", "½", "q", 3, "1977", "Phát hiện tại Fermilab (Mỹ) năm 1977 qua hạt upsilon.", "Discovered at Fermilab (USA) in 1977 through the upsilon particle."],
     ["γ", "photon", "photon", "0", "0", "1", "b", 0, "1905", "Hạt ánh sáng, truyền lực điện từ – lực đứng sau mọi liên kết và phản ứng hoá học.", "The particle of light; it carries the electromagnetic force – the force behind every chemical bond and reaction."],
     ["e", "electron", "electron", "0,511 MeV", "−1", "½", "l", 1, "1897", "Hạt của hoá học: liên kết hoá học là chuyện electron được chia sẻ hay chuyển đi. Chưa từng thấy electron phân rã.", "The particle of chemistry: chemical bonds are about electrons being shared or transferred. No electron has ever been seen to decay."],
     ["μ", "muon", "muon", "105,7 MeV", "−1", "½", "l", 2, "1936", "“Electron béo”, nặng gấp ~207 lần, sống 2,2 µs. Sinh ra từ tia vũ trụ – cứ khoảng mỗi giây có một muon xuyên qua bàn tay bạn.", "A “heavy electron”, ~207 times heavier, living 2.2 µs. Made by cosmic rays – roughly one passes through your hand every second."],
@@ -221,7 +221,7 @@
   };
 
   /* ---------- Lắp ghép quark thành hadron ---------- */
-  var QK = { u: { q: 2, m: 2.16 }, d: { q: -1, m: 4.7 }, s: { q: -1, m: 93.5 }, "ū": { q: -2, m: 2.16 }, "d̄": { q: 1, m: 4.7 }, "s̄": { q: 1, m: 93.5 } };
+  var QK = { u: { q: 2, m: 2.16 }, d: { q: -1, m: 4.7 }, s: { q: -1, m: 92.9 }, "ū": { q: -2, m: 2.16 }, "d̄": { q: 1, m: 4.7 }, "s̄": { q: 1, m: 92.9 } };
   // khoá: các quark đã sắp xếp → [ký hiệu, tên VI, tên EN, khối lượng MeV, thời gian sống VI, EN, ghi chú VI, EN]
   var HAD = {
     uuu: ["Δ⁺⁺", "delta cộng cộng", "delta-plus-plus", 1232, "≈ 6×10⁻²⁴ s", "≈ 6×10⁻²⁴ s", "Ba quark giống hệt nhau – chính hạt này buộc các nhà vật lí phải nghĩ ra “tích màu” để không vi phạm nguyên lí Pauli.", "Three identical quarks – this particle forced physicists to invent “colour charge” so as not to break the Pauli principle."],
@@ -234,8 +234,8 @@
     uss: ["Ξ⁰", "xi không", "xi-zero", 1314.9, "2,9×10⁻¹⁰ s", "2.9×10⁻¹⁰ s", "Có hai quark lạ.", "Contains two strange quarks."],
     dss: ["Ξ⁻", "xi trừ", "xi-minus", 1321.7, "1,6×10⁻¹⁰ s", "1.6×10⁻¹⁰ s", "Có hai quark lạ.", "Contains two strange quarks."],
     sss: ["Ω⁻", "omega trừ", "omega-minus", 1672.5, "8×10⁻¹¹ s", "8×10⁻¹¹ s", "Gell-Mann dự đoán hạt này năm 1962, hai năm sau người ta tìm thấy đúng như dự đoán – chiến thắng lớn của mô hình quark.", "Gell-Mann predicted it in 1962 and it was found two years later exactly as predicted – a big win for the quark model."],
-    "uū": ["π⁰", "pion trung hoà", "neutral pion", 135, "8,5×10⁻¹⁷ s", "8.5×10⁻¹⁷ s", "Thực ra π⁰ là “chồng chập” của uū và dd̄ – một nét kì lạ của lượng tử.", "π⁰ is really a quantum “superposition” of uū and dd̄."],
-    "dd̄": ["π⁰", "pion trung hoà", "neutral pion", 135, "8,5×10⁻¹⁷ s", "8.5×10⁻¹⁷ s", "Thực ra π⁰ là “chồng chập” của uū và dd̄ – một nét kì lạ của lượng tử.", "π⁰ is really a quantum “superposition” of uū and dd̄."],
+    "uū": ["π⁰", "pion trung hoà", "neutral pion", 135, "8,4×10⁻¹⁷ s", "8.4×10⁻¹⁷ s", "Thực ra π⁰ là “chồng chập” của uū và dd̄ – một nét kì lạ của lượng tử.", "π⁰ is really a quantum “superposition” of uū and dd̄."],
+    "dd̄": ["π⁰", "pion trung hoà", "neutral pion", 135, "8,4×10⁻¹⁷ s", "8.4×10⁻¹⁷ s", "Thực ra π⁰ là “chồng chập” của uū và dd̄ – một nét kì lạ của lượng tử.", "π⁰ is really a quantum “superposition” of uū and dd̄."],
     "ud̄": ["π⁺", "pion dương", "positive pion", 139.6, "2,6×10⁻⁸ s", "2.6×10⁻⁸ s", "Meson nhẹ nhất mang điện. Trao đổi pion là một phần lí do proton và neutron hút nhau trong hạt nhân (lớp 2).", "The lightest charged meson. Exchanging pions is part of why protons and neutrons attract in a nucleus (layer 2)."],
     "dū": ["π⁻", "pion âm", "negative pion", 139.6, "2,6×10⁻⁸ s", "2.6×10⁻⁸ s", "Phản hạt của π⁺.", "The antiparticle of π⁺."],
     "us̄": ["K⁺", "kaon dương", "positive kaon", 493.7, "1,2×10⁻⁸ s", "1.2×10⁻⁸ s", "Một trong những hạt “lạ” đầu tiên thấy trong tia vũ trụ.", "One of the first “strange” particles seen in cosmic rays."],

@@ -311,6 +311,8 @@ mark { background: rgba(250,176,5,.28); color: inherit; border-radius: 3px; padd
 .st-ok { background: rgba(64,192,87,.18); color: #2f9e44; }
 .st-mid { background: rgba(250,176,5,.22); color: #d9480f; }
 .st-hyp { background: rgba(190,75,219,.18); color: #ae3ec9; }
+.st-q { background: rgba(77,171,247,.2); color: #1971c2; }
+.st-no { background: rgba(134,142,150,.22); color: #868e96; }
 .callout.new { border-left: 4px solid #e64980; }
 .callout.new ul { margin: 4px 0 0; padding-left: 18px; }
 .callout.new li { margin: 2px 0; }

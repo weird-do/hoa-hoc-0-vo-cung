@@ -3,7 +3,8 @@
   var EN = window.Chem.EN;
 
   EN.chapters = {
-    hatcoban: "The real starting point: the smallest things we know – quarks, electrons, neutrinos – the forces that hold them together, antimatter, the quantum rules, the Standard Model, and the hypotheses that are not yet proven.",
+    hatcoban: "The real starting point: everything that has been proven about the smallest level of matter – quarks, leptons, the four forces and their carriers, the Higgs field, antimatter, the quantum rules, symmetries and conservation laws, QED, QCD and electroweak theory, hadrons, and how scientists found them all. The unproven part sits just below, in layer 1B.",
+    hatcobangt: "What is NOT yet proven at the smallest level of matter: phenomena that are measured but not understood, hypothetical particles nobody has found, and theories bigger than the Standard Model – each clearly labelled with how much is known.",
     dolong: "The scientific method, laboratory safety, SI units, significant figures, uncertainty and dimensional analysis – the first tools of every chemist.",
     chat: "The starting point: what chemistry studies, the states of matter, mixtures and how to separate them, and how physical changes differ from chemical ones.",
     nguyentu: "Inside every substance are atoms: protons, neutrons and electrons. Atomic number, mass number, isotopes and the story of how atomic structure was discovered.",

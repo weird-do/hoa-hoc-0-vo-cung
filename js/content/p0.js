@@ -11,8 +11,8 @@
   }
 
   Chem.chapter({
-    id: "hatcoban", icon: "✨", title: "Lớp 1 · Hạt cơ bản: quark, electron & các lực",
-    desc: "Điểm xuất phát thật sự: những thứ nhỏ nhất mà con người biết – quark, electron, neutrino – các lực giữ chúng lại với nhau, phản vật chất, luật chơi lượng tử, Mô hình Chuẩn, và cả những giả thuyết chưa được chứng minh.",
+    id: "hatcoban", icon: "✨", title: "Lớp 1A · Hạt cơ bản: những điều đã chứng minh",
+    desc: "Điểm xuất phát thật sự: mọi điều con người đã chứng minh ở tầng nhỏ nhất của vật chất – quark, lepton, bốn lực và hạt truyền lực, trường Higgs, phản vật chất, luật chơi lượng tử, đối xứng và định luật bảo toàn, QED – QCD – điện yếu, hadron, và cách các nhà khoa học tìm ra chúng. Phần chưa chứng minh nằm ngay bên dưới, ở lớp 1B.",
     lessons: [
       /* ---------- 1 ---------- */
       {
@@ -57,8 +57,9 @@ ${w("roadmap", { at: 1 })}
 <li>${MID} thấy rõ tác động của nó, nhưng chưa bắt được trực tiếp hoặc chưa biết nó là gì.</li>
 <li>${HYP} một ý tưởng hợp lí, có thể đúng, nhưng <b>chưa có bằng chứng thực nghiệm</b>.</li>
 </ul>
+<div class="callout key"><b>Đã chứng minh ở trên, chưa chứng minh ở dưới</b>Mỗi lớp chia làm hai phần: <b>phần A</b> (ở trên) gom mọi điều <b>đã được chứng minh</b>; <b>phần B</b> (ngay bên dưới) gom <b>câu hỏi chưa có lời giải</b> và <b>giả thuyết</b>. Lớp 1 gồm 1A (18 bài) và 1B (4 bài).</div>
 <p>Ngay ý “nguyên tử không thể chia cắt” cũng từng được tin suốt nhiều thế kỉ rồi bị lật đổ. Vì vậy hãy luôn hỏi: <i>“Điều này đã được kiểm chứng chưa?”</i></p>`,
-        key: ["Vật chất được ghép thành từng lớp: quark, electron → proton, neutron → hạt nhân → nguyên tử → phân tử → chất → sự sống → Trái Đất → vũ trụ.", "Luỹ thừa của 10: mỗi nấc số mũ là gấp 10 lần; 10⁻³ = 0,001; 10³ = 1 000.", "Từ thứ nhỏ nhất đo được đến cả vũ trụ quan sát được chênh nhau khoảng 45 nấc (10⁻¹⁸ → 10²⁷ m).", "Mỗi ý tưởng được gắn nhãn: đã xác nhận – có bằng chứng gián tiếp – giả thuyết."],
+        key: ["Vật chất được ghép thành từng lớp: quark, electron → proton, neutron → hạt nhân → nguyên tử → phân tử → chất → sự sống → Trái Đất → vũ trụ.", "Luỹ thừa của 10: mỗi nấc số mũ là gấp 10 lần; 10⁻³ = 0,001; 10³ = 1 000.", "Từ thứ nhỏ nhất đo được đến cả vũ trụ quan sát được chênh nhau khoảng 45 nấc (10⁻¹⁸ → 10²⁷ m).", "Mỗi ý tưởng được gắn nhãn: đã xác nhận – có bằng chứng gián tiếp – giả thuyết.", "Mỗi lớp: phần A – đã chứng minh (ở trên); phần B – câu hỏi mở và giả thuyết (ở dưới)."],
         quiz: [
           { q: "10⁻³ bằng bao nhiêu?", o: ["1 000", "0,001", "−1 000", "0,3"], a: 1, e: "Số mũ âm nghĩa là chia cho 10 ba lần: 1 : 10 : 10 : 10 = 0,001." },
           { q: "Nguyên tử cỡ 10⁻¹⁰ m, hạt nhân cỡ 10⁻¹⁵ m. Nguyên tử lớn gấp khoảng bao nhiêu lần hạt nhân?", o: ["10 lần", "1 000 lần", "100 000 lần", "10 tỉ lần"], a: 2, e: "Chênh nhau 5 nấc số mũ (−10 so với −15), tức 10⁵ = 100 000 lần – như sân vận động so với hạt đậu." },
@@ -80,7 +81,7 @@ ${moi(["<b>Hạt cơ bản</b> (elementary particle): hạt không được ghé
 <li><b>Hạt cơ bản</b> giống chữ cái: electron, quark, photon… Chưa ai tách được chúng ra thành gì nhỏ hơn.</li>
 <li><b>Hạt ghép</b> giống từ: proton được ghép từ 3 quark, nguyên tử được ghép từ hạt nhân và electron.</li>
 </ul>
-<p>Chữ “cơ bản” luôn đi kèm “theo hiểu biết hiện nay” – nếu mai kia thí nghiệm thấy quark có cấu trúc bên trong, danh sách sẽ thay đổi. (Ý tưởng này có tên và đang là ${HYP} – bài 11.)</p>
+<p>Chữ “cơ bản” luôn đi kèm “theo hiểu biết hiện nay” – nếu mai kia thí nghiệm thấy quark có cấu trúc bên trong, danh sách sẽ thay đổi. (Ý tưởng quark và electron có cấu trúc bên trong – “preon” – vẫn chỉ là giả thuyết, nằm ở lớp 1B.)</p>
 <h2>2. Khối lượng: nặng bao nhiêu?</h2>
 <p>Khối lượng cho biết một vật chứa bao nhiêu vật chất và khó làm nó chuyển động đến đâu: đẩy chiếc xe tải khó hơn đẩy chiếc xe đạp. Hạt thì nhẹ đến mức khó hình dung:</p>
 <table><tr><th>Hạt</th><th>Khối lượng</th></tr>
@@ -148,7 +149,7 @@ ${w("particles", { focus: "l", sel: "e" }, "Bấm vào từng lepton (màu xanh 
 <ul>
 <li>Mỗi giây có khoảng <b>65 tỉ neutrino</b> từ Mặt Trời xuyên qua mỗi cm² cơ thể bạn – và gần như tất cả đi xuyên qua cả Trái Đất mà không chạm vào gì.</li>
 <li>Neutrino có thể “đổi loại” khi bay (dao động neutrino). Điều này chỉ xảy ra được nếu chúng có khối lượng – phát hiện được giải Nobel năm 2015 ${OK}.</li>
-<li>Khối lượng chính xác là bao nhiêu, và neutrino có phải phản hạt của chính nó không – <b>chưa ai biết</b> (bài 11).</li>
+<li>Khối lượng chính xác là bao nhiêu, và neutrino có phải phản hạt của chính nó không – <b>chưa ai biết</b> (lớp 1B).</li>
 </ul>`,
         key: ["Electron (Thomson, 1897): điện tích −1, 0,511 MeV, như một điểm, bền vững; mọi electron giống hệt nhau.", "Hoá học là chuyện của electron lớp ngoài: dùng chung hay chuyển electron tạo liên kết.", "Họ lepton có 6 hạt: electron, muon, tau (−1) và 3 neutrino (0).", "Neutrino gần như không tương tác; có khối lượng rất nhỏ (dao động neutrino, Nobel 2015)."],
         quiz: [
@@ -183,8 +184,8 @@ ${w("hadron", { mode: "b", q: ["u", "u", "d"] }, "Đổi từng quark để tự
 <tr><td>down (d)</td><td>−⅓</td><td>4,7 MeV</td><td>1968</td></tr>
 <tr><td>strange (s)</td><td>−⅓</td><td>93 MeV</td><td>1968*</td></tr>
 <tr><td>charm (c)</td><td>+⅔</td><td>1,27 GeV</td><td>1974</td></tr>
-<tr><td>bottom (b)</td><td>−⅓</td><td>4,18 GeV</td><td>1977</td></tr>
-<tr><td>top (t)</td><td>+⅔</td><td>173 GeV – nặng gần bằng cả một nguyên tử vàng!</td><td>1995</td></tr></table>
+<tr><td>bottom (b)</td><td>−⅓</td><td>4,19 GeV</td><td>1977</td></tr>
+<tr><td>top (t)</td><td>+⅔</td><td>172,6 GeV – nặng gần bằng cả một nguyên tử vàng!</td><td>1995</td></tr></table>
 <p class="hint">* Các hạt “lạ” chứa quark s được thấy từ năm 1947, trước khi có ý tưởng quark.</p>
 <h2>5. Hadron: gia đình hạt ghép từ quark</h2>
 <ul>
@@ -217,10 +218,10 @@ ${w("forces", { sel: "e" }, "Bấm vào từng lực để xem nó do hạt nào
 <tr><td>Mạnh</td><td>gluon</td><td>dán quark thành proton, neutron; giữ hạt nhân</td></tr>
 <tr><td>Điện từ</td><td>photon</td><td>giữ electron quanh hạt nhân, tạo mọi liên kết hoá học, ánh sáng, điện</td></tr>
 <tr><td>Yếu</td><td>W⁺, W⁻, Z</td><td>đổi loại quark: phân rã beta, giúp Mặt Trời cháy sáng</td></tr>
-<tr><td>Hấp dẫn</td><td>graviton? ${HYP}</td><td>giữ bạn trên mặt đất, giữ hành tinh quanh Mặt Trời</td></tr></table>
+<tr><td>Hấp dẫn</td><td>chưa phát hiện (lớp 1B)</td><td>giữ bạn trên mặt đất, giữ hành tinh quanh Mặt Trời</td></tr></table>
 <h2>2. Lực được “truyền” bằng hạt</h2>
 <p>Vật lí hiện đại mô tả lực như sự <b>trao đổi hạt</b>: hai electron đẩy nhau vì chúng trao đổi photon. Hình dung hai người đứng trên ván trượt ném qua lại một quả bóng nặng – mỗi lần ném và bắt, cả hai bị đẩy lùi ra xa. (Hình ảnh này chỉ giúp hình dung lực đẩy; lực hút thì khó vẽ hơn, nhưng toán học mô tả cả hai rất chính xác.)</p>
-<p>Photon, gluon, W và Z đều đã được phát hiện ${OK} (W và Z tại CERN năm 1983). Riêng <b>graviton</b> – hạt truyền lực hấp dẫn – mới chỉ là ${HYP}.</p>
+<p>Photon, gluon, W và Z đều đã được phát hiện ${OK} (W và Z tại CERN năm 1983). Riêng hạt truyền lực hấp dẫn (graviton) thì chưa ai phát hiện – nó nằm ở phần giả thuyết, lớp 1B.</p>
 <h2>3. Lực của hoá học</h2>
 <div class="callout key"><b>Hoá học = lực điện từ</b>Từ liên kết trong phân tử nước, muối tan trong nước, đến cảm giác “cứng” khi bạn đặt tay lên mặt bàn (electron ở tay đẩy electron ở bàn) – tất cả là lực điện từ. Ba lực kia hầu như đứng ngoài các phản ứng hoá học.</div>
 <h2>4. Hấp dẫn yếu khủng khiếp – vậy sao nó giữ được cả hành tinh?</h2>
@@ -230,7 +231,7 @@ ${w("forces", { sel: "e" }, "Bấm vào từng lực để xem nó do hạt nào
 <li>Khối lượng chỉ có <b>một dấu</b>: hấp dẫn luôn hút và cộng dồn. Cả Trái Đất cùng kéo bạn xuống.</li>
 </ul>
 <h2>5. Các lực có phải là một?</h2>
-<p>Thập niên 1960–70, lực điện từ và lực yếu được chứng minh là hai mặt của cùng một <b>lực điện – yếu</b> ở năng lượng rất cao ${OK} (giải Nobel 1979). Liệu cả bốn lực có hợp nhất thành một hay không vẫn là câu hỏi mở ${HYP} – bài 11.</p>`,
+<p>Thập niên 1960–70, lực điện từ và lực yếu được chứng minh là hai mặt của cùng một <b>lực điện – yếu</b> ở năng lượng rất cao ${OK} (giải Nobel 1979). Ba lực còn lại cùng được mô tả bằng một khung lí thuyết chung (bài 15). Liệu cả bốn lực có hợp nhất thành một hay không vẫn là câu hỏi mở – lớp 1B.</p>`,
         key: ["Bốn lực cơ bản: mạnh, điện từ, yếu, hấp dẫn.", "Lực được truyền bằng hạt: gluon (mạnh), photon (điện từ), W và Z (yếu); graviton (hấp dẫn) mới là giả thuyết.", "Mọi liên kết và phản ứng hoá học là lực điện từ.", "Giữa hai proton, lực điện mạnh hơn hấp dẫn ≈ 10³⁶ lần; hấp dẫn thắng ở quy mô lớn vì khối lượng chỉ cộng dồn.", "Điện từ và yếu đã được hợp nhất thành lực điện – yếu."],
         quiz: [
           { q: "Liên kết hoá học là kết quả của lực nào?", o: ["Hấp dẫn", "Điện từ", "Lực mạnh", "Lực yếu"], a: 1, e: "Liên kết hoá học là lực hút – đẩy điện giữa electron và hạt nhân của các nguyên tử." },
@@ -258,7 +259,7 @@ ${w("hadron", { mode: "b", q: ["u", "u", "d"] }, "Quan sát: màu của các qua
 <p>Lực điện yếu đi khi hai hạt ra xa nhau. Lực giữa hai quark thì ngược lại: <b>như sợi dây chun</b> – càng kéo xa, càng căng, cỡ hơn mười tấn lực. Nếu bạn dùng năng lượng thật lớn để giật một quark ra, năng lượng tích trong “sợi dây” sẽ biến thành một cặp quark – phản quark mới (E = mc²). Kết quả: không thu được quark lẻ, mà thu được thêm hadron mới.</p>
 <ul>
 <li>Thực nghiệm: chưa từng thấy quark tự do, dù đã tìm rất kĩ ${OK}.</li>
-<li>Chứng minh bằng toán học rằng điều này <i>bắt buộc</i> xảy ra: <b>chưa ai làm được</b>. Đây là một trong bảy “Bài toán Thiên niên kỉ”, treo giải 1 triệu đô la.</li>
+<li>Chứng minh bằng toán học rằng điều này <i>bắt buộc</i> xảy ra: <b>chưa ai làm được</b>. Đây là một trong bảy “Bài toán Thiên niên kỉ”, treo giải 1 triệu đô la (lớp 1B).</li>
 </ul>
 <p>Điều kì lạ thứ hai: khi quark ở <b>rất gần</b> nhau, lực giữa chúng lại yếu, chúng gần như tự do (tự do tiệm cận, giải Nobel 2004) ${OK}.</p>
 <h2>4. Lời giải câu đố: 99% khối lượng ở đâu ra?</h2>
@@ -302,11 +303,7 @@ ${w("particles", { sel: "H" }, "Boson Higgs (màu vàng) – mảnh ghép cuối
 <tr><td>proton, neutron (≈ 99% khối lượng mọi vật quanh ta)</td><td>năng lượng lực mạnh bên trong (bài 6)</td></tr></table>
 <p>Vậy trong cơ thể bạn, trường Higgs trực tiếp “tạo ra” chỉ khoảng 1% khối lượng. Nhưng 1% đó sống còn:</p>
 <div class="callout key"><b>Không có Higgs thì không có hoá học</b>Kích thước nguyên tử phụ thuộc vào khối lượng electron: electron càng nặng, nguyên tử càng nhỏ. Nếu electron không có khối lượng, nó không thể bị giữ lại quanh hạt nhân – sẽ không có nguyên tử, không có liên kết, không có chúng ta. Bằng chứng thú vị ${OK}: thay electron bằng muon (nặng gấp 207 lần), người ta tạo được “nguyên tử muon” nhỏ hơn khoảng 200 lần.</div>
-<h2>5. Còn bỏ ngỏ</h2>
-<ul>
-<li>Vì sao mỗi hạt lại có đúng khối lượng như vậy? Mô hình Chuẩn không dự đoán được, phải đo.</li>
-<li>Boson Higgs là hạt cơ bản hay được ghép từ gì nhỏ hơn? Các phép đo đến nay khớp với “cơ bản”, nhưng chưa thể loại trừ hoàn toàn.</li>
-</ul>`,
+<p class="hint">Vì sao mỗi hạt lại có đúng khối lượng như vậy, và boson Higgs có thật sự là hạt cơ bản không – là các câu hỏi mở ở lớp 1B.</p>`,
         key: ["Mỗi loại hạt là gợn sóng của một trường lấp đầy không gian.", "Hạt tương tác với trường Higgs thì có khối lượng; photon, gluon không tương tác nên không có khối lượng.", "Boson Higgs (≈ 125 GeV) được tìm thấy tại LHC, CERN ngày 4/7/2012.", "Higgs cho khối lượng hạt cơ bản; còn ≈ 99% khối lượng vật chất thường là năng lượng lực mạnh trong proton, neutron.", "Electron có khối lượng thì nguyên tử mới tồn tại được."],
         quiz: [
           { q: "Boson Higgs được công bố tìm thấy năm nào, ở đâu?", o: ["1964, Mỹ", "2012, CERN", "1983, CERN", "1995, Fermilab"], a: 1, e: "Ngày 4/7/2012, tại máy gia tốc LHC của CERN (thí nghiệm ATLAS và CMS)." },
@@ -330,7 +327,7 @@ ${moi(["<b>Phản hạt</b> (antiparticle): hạt cùng khối lượng nhưng n
 <tr><td>proton p</td><td>phản proton p̄ (1955)</td><td>−1</td></tr>
 <tr><td>neutron n</td><td>phản neutron n̄ (1956)</td><td>0 (gồm các phản quark)</td></tr>
 <tr><td>quark u</td><td>phản quark ū</td><td>−⅔</td></tr></table>
-<p>Một số hạt là phản hạt của chính mình: photon, boson Z, boson Higgs. Neutrino có như vậy không? Chưa biết (bài 11).</p>
+<p>Một số hạt là phản hạt của chính mình: photon, boson Z, boson Higgs. Neutrino có như vậy không? Chưa biết (lớp 1B).</p>
 <p>Năm 1995, CERN tạo được những nguyên tử <b>phản hydrogen</b> đầu tiên (một phản proton + một positron); năm 2023, thí nghiệm ALPHA-g cho thấy phản hydrogen <b>rơi xuống</b> giống vật chất thường ${OK}.</p>
 <h2>2. Huỷ cặp: E = mc² trọn vẹn</h2>
 ${w("annihil", {}, "Bấm “Cho gặp nhau” để xem electron và positron biến thành hai photon.")}
@@ -344,9 +341,8 @@ ${w("annihil", {}, "Bấm “Cho gặp nhau” để xem electron và positron b
 </ul>
 <h2>4. Mạnh đến đâu?</h2>
 <p>Huỷ 1 g phản vật chất với 1 g vật chất: E = mc² = 0,002 kg × (3×10⁸ m/s)² = <b>1,8×10¹⁴ J</b> – khoảng 3 lần năng lượng quả bom nguyên tử ở Hiroshima. Nhưng đừng lo: mọi phản vật chất CERN tạo ra từ trước tới nay cộng lại chỉ đủ thắp sáng một bóng đèn trong vài phút. Tạo ra nó tốn năng lượng hơn rất nhiều so với năng lượng thu lại.</p>
-<h2>5. Bí ẩn lớn: phản vật chất đi đâu hết?</h2>
-<p>Theo hiểu biết hiện nay, Vụ Nổ Lớn lẽ ra tạo ra vật chất và phản vật chất bằng nhau – rồi chúng huỷ nhau hết, để lại một vũ trụ chỉ có ánh sáng. Nhưng vũ trụ lại đầy vật chất: cứ khoảng một tỉ cặp thì dư ra một hạt vật chất, và phần dư đó làm nên mọi ngôi sao, hành tinh và chúng ta.</p>
-<p>Người ta đã thấy vật chất và phản vật chất cư xử hơi khác nhau ${OK} (từ năm 1964), nhưng mức khác biệt đo được <b>quá nhỏ</b> để giải thích. Nguyên nhân thật sự vẫn là câu hỏi mở ${HYP}.</p>`,
+<h2>5. Vũ trụ hầu như chỉ có vật chất</h2>
+<p>Nếu ở đâu đó có cả thiên hà làm bằng phản vật chất, vùng ranh giới giữa nó và thiên hà thường sẽ liên tục huỷ cặp và phát ra tia gamma đặc trưng. Kính thiên văn không thấy điều đó: vũ trụ quan sát được gần như chỉ có vật chất ${OK}. Người ta cũng đã đo được vật chất và phản vật chất cư xử hơi khác nhau (vi phạm CP, bài 13) ${OK}. Còn <i>vì sao</i> vật chất “thắng” – đó là một trong những câu hỏi lớn nhất, nằm ở lớp 1B.</p>`,
         key: ["Mỗi hạt có phản hạt cùng khối lượng, ngược dấu điện tích; positron (e⁺) là phản electron (Dirac dự đoán 1928, Anderson tìm thấy 1932).", "Huỷ cặp: e⁻ + e⁺ → 2 photon × 511 keV; ngược lại, năng lượng có thể tạo cặp hạt – phản hạt.", "Ứng dụng: chụp PET dùng positron từ fluorine-18.", "1 g + 1 g phản vật chất → 1,8×10¹⁴ J.", "Vì sao vũ trụ chỉ còn vật chất là câu hỏi chưa có lời giải."],
         quiz: [
           { q: "Positron là:", o: ["Phản hạt của proton", "Phản hạt của electron, điện tích +1", "Một loại quark", "Một photon"], a: 1, e: "Positron giống electron về mọi mặt trừ điện tích: +1 thay vì −1." },
@@ -378,7 +374,8 @@ ${w("orbital", { orb: "1s" }, "Đám mây xác suất của electron trong nguy�
 <tr><td>Ví dụ</td><td>quark, electron, neutrino (hạt vật chất)</td><td>photon, gluon, W, Z, Higgs (hạt truyền lực)</td></tr>
 <tr><td>Tính cách</td><td><b>“Khó gần”</b>: hai fermion giống nhau không được ở cùng một trạng thái</td><td><b>“Thích tụ tập”</b>: vô số boson có thể cùng một trạng thái</td></tr>
 <tr><td>Hệ quả</td><td>electron xếp thành từng lớp → bảng tuần hoàn; vật chất không bị “sụp” vào nhau</td><td>tia laser (vô số photon giống hệt nhau), siêu dẫn</td></tr></table>
-<div class="callout key"><b>Nguyên lí Pauli – nền móng của hoá học</b>Năm 1925 Wolfgang Pauli phát biểu: hai electron trong một nguyên tử không thể giống nhau hoàn toàn. Mỗi “chỗ” (orbital) chỉ chứa tối đa 2 electron với spin ngược nhau. Không có nguyên lí này, mọi electron sẽ dồn xuống mức thấp nhất, mọi nguyên tố sẽ gần giống nhau – sẽ không có hoá học.</div>`,
+<div class="callout key"><b>Nguyên lí Pauli – nền móng của hoá học</b>Năm 1925 Wolfgang Pauli phát biểu: hai electron trong một nguyên tử không thể giống nhau hoàn toàn. Mỗi “chỗ” (orbital) chỉ chứa tối đa 2 electron với spin ngược nhau. Không có nguyên lí này, mọi electron sẽ dồn xuống mức thấp nhất, mọi nguyên tố sẽ gần giống nhau – sẽ không có hoá học.</div>
+<p class="hint">Phần “công thức” của luật chơi lượng tử – hàm sóng, phương trình Schrödinger và Dirac, rối lượng tử – ở bài 11.</p>`,
         key: ["Lượng tử: năng lượng đến theo từng gói; electron trong nguyên tử chỉ có những mức năng lượng nhất định.", "Lưỡng tính sóng – hạt: electron tạo vân giao thoa như sóng.", "Electron trong nguyên tử là đám mây xác suất (orbital); nguyên lí bất định Heisenberg.", "Spin: tính chất bẩm sinh như nam châm tí hon; electron có spin ½ (lên/xuống).", "Fermion (spin lẻ ½, hạt vật chất) tuân nguyên lí Pauli → lớp electron, bảng tuần hoàn; boson (spin nguyên, hạt truyền lực) có thể tụ cùng trạng thái → laser."],
         quiz: [
           { q: "“Lượng tử” nghĩa là:", o: ["Một lượng rất lớn", "“Gói” nhỏ nhất, không chia được, của một đại lượng như năng lượng", "Một loại quark", "Một đơn vị đo chiều dài"], a: 1, e: "Năng lượng (của ánh sáng, của electron trong nguyên tử…) đến theo từng gói – lượng tử." },
@@ -418,15 +415,15 @@ ${w("particles", {}, "Mô hình Chuẩn: quark (tím), lepton (xanh lá), boson 
 <tr><td>Neutrino tau</td><td>2000, Fermilab</td></tr>
 <tr><td>Boson Higgs</td><td>2012, CERN</td></tr></table>
 <p>Đỉnh cao: lí thuyết tính ra độ “nam châm” của electron, khớp với thí nghiệm tới khoảng <b>một phần tỉ</b> – một trong những phép so sánh lí thuyết – thực nghiệm chính xác nhất của khoa học.</p>
-<h2>4. Những gì Mô hình Chuẩn chưa giải thích</h2>
+<h2>4. Những gì Mô hình Chuẩn chưa giải thích <small>(chi tiết ở lớp 1B)</small></h2>
 <ul>
 <li><b>Lực hấp dẫn</b> – hoàn toàn nằm ngoài.</li>
-<li><b>Vật chất tối</b> và <b>năng lượng tối</b> – chiếm khoảng 95% “nội dung” vũ trụ ${MID}.</li>
+<li><b>Vật chất tối</b> và <b>năng lượng tối</b> – chiếm khoảng 95% “nội dung” vũ trụ.</li>
 <li><b>Khối lượng neutrino</b> – phải bổ sung thêm vào lí thuyết.</li>
 <li><b>Vì sao vật chất nhiều hơn phản vật chất</b>.</li>
 <li><b>Vì sao các khối lượng lại có giá trị như vậy</b> – có gần 20 con số phải đo chứ không suy ra được.</li>
 </ul>
-<div class="callout key"><b>Rất đúng, nhưng chưa trọn vẹn</b>Mô hình Chuẩn chưa từng sai ở bất kì thí nghiệm nào trong phạm vi của nó, nhưng các nhà vật lí tin rằng nó là một phần của một bức tranh lớn hơn – bài tiếp theo là những ứng viên cho bức tranh ấy.</div>`,
+<div class="callout key"><b>Rất đúng, nhưng chưa trọn vẹn</b>Mô hình Chuẩn chưa từng sai ở bất kì thí nghiệm nào trong phạm vi của nó, nhưng các nhà vật lí tin rằng nó là một phần của một bức tranh lớn hơn – các ứng viên cho bức tranh ấy nằm ở lớp 1B. Trước đó, các bài 11–17 đi sâu vào từng mảnh đã được chứng minh của Mô hình Chuẩn.</div>`,
         key: ["Mô hình Chuẩn: 17 hạt – 12 fermion (6 quark, 6 lepton), 4 boson truyền lực (gluon, photon, Z, W), 1 boson Higgs.", "3 thế hệ hạt vật chất; vật chất thường chỉ cần thế hệ I (u, d, electron).", "Dự đoán thành công W, Z, quark top, Higgs; khớp thí nghiệm cực kì chính xác.", "Chưa giải thích: hấp dẫn, vật chất tối, năng lượng tối, khối lượng neutrino, bất đối xứng vật chất – phản vật chất."],
         quiz: [
           { q: "Theo cách đếm thông thường, Mô hình Chuẩn có bao nhiêu hạt cơ bản?", num: 17, tol: 0, e: "6 quark + 6 lepton + 4 boson truyền lực + 1 boson Higgs = 17." },
@@ -434,102 +431,6 @@ ${w("particles", {}, "Mô hình Chuẩn: quark (tím), lepton (xanh lá), boson 
           { q: "Mô hình Chuẩn <b>chưa</b> mô tả lực nào?", o: ["Điện từ", "Lực mạnh", "Lực yếu", "Hấp dẫn"], a: 3, e: "Hấp dẫn nằm ngoài Mô hình Chuẩn; kết hợp hấp dẫn với lượng tử là bài toán lớn còn bỏ ngỏ." },
           { q: "Mô hình Chuẩn đã dự đoán boson Higgs và quark top trước khi chúng được tìm thấy.", tf: true, e: "Đúng – giống như Mendeleev để trống ô cho các nguyên tố chưa biết." },
           { q: "Có bao nhiêu thế hệ hạt vật chất?", o: ["1", "2", "3", "6"], a: 2, e: "Ba thế hệ; phép đo năm 1989 cho thấy chỉ có 3 loại neutrino nhẹ." }
-        ]
-      },
-      /* ---------- 11 ---------- */
-      {
-        title: "Biên giới hiểu biết: giả thuyết & câu hỏi chưa có lời giải", level: "NM", min: 12,
-        tags: "gia thuyet vat chat toi nang luong toi graviton sieu doi xung ly thuyet day do dai Planck phan ra proton don cuc tu preon axion WIMP Majorana",
-        lead: "Đây là nơi bản đồ hết đường kẻ. Những ý tưởng dưới đây có thể làm nên cuộc cách mạng tiếp theo – hoặc bị loại bỏ. Mỗi ý tưởng đều được ghi rõ: đã biết đến đâu.",
-        body: `
-${moi(["<b>Vật chất tối</b> (dark matter): thứ có lực hấp dẫn nhưng không phát sáng; chưa biết là gì.", "<b>Siêu đối xứng</b> (supersymmetry): giả thuyết mỗi hạt có một “bạn đời” nặng hơn.", "<b>Lý thuyết dây</b> (string theory): giả thuyết mọi hạt là những sợi dây rung cực nhỏ.", "<b>Độ dài Planck</b> (Planck length): ≈ 1,6×10⁻³⁵ m – thang đo mà có lẽ không gian thôi “trơn”."])}
-<p>Nhắc lại nhãn: ${OK} đã kiểm chứng · ${MID} thấy tác động nhưng chưa rõ bản chất · ${HYP} chưa có bằng chứng.</p>
-<h2>1. Vật chất tối ${MID}</h2>
-<p>Các thiên hà quay nhanh đến mức lẽ ra phải văng ra từng mảnh – trừ khi có thêm rất nhiều khối lượng không nhìn thấy giữ chúng lại. Ánh sáng từ thiên hà xa bị bẻ cong nhiều hơn mức vật chất nhìn thấy gây ra. Bức xạ còn sót lại từ Vụ Nổ Lớn cũng cần thêm khối lượng đó. Kết luận: có một dạng vật chất <b>không phát sáng, không hấp thụ ánh sáng</b>, nặng gấp khoảng 5 lần mọi nguyên tử cộng lại.</p>
-<table><tr><th>“Nội dung” của vũ trụ</th><th>Tỉ lệ</th></tr>
-<tr><td>Vật chất thường (mọi nguyên tử, mọi ngôi sao, chúng ta)</td><td>≈ 5%</td></tr>
-<tr><td>Vật chất tối</td><td>≈ 27%</td></tr>
-<tr><td>Năng lượng tối (làm vũ trụ giãn nở ngày càng nhanh – lớp 8)</td><td>≈ 68%</td></tr></table>
-<p>Vật chất tối là gì? Các ứng viên đều là ${HYP}: <b>WIMP</b> (hạt nặng tương tác yếu), <b>axion</b> (hạt cực nhẹ), neutrino “trơ”, lỗ đen nguyên thuỷ… Các bể chứa hàng tấn xenon lỏng sâu dưới lòng đất đang chờ một hạt vật chất tối va vào – đến nay chưa thấy.</p>
-<h2>2. Graviton & hấp dẫn lượng tử ${HYP}</h2>
-<p>Ba lực kia có hạt truyền lực, nên có lẽ hấp dẫn cũng có: <b>graviton</b> (dự đoán spin 2, không khối lượng). Sóng hấp dẫn đã được đo năm 2015 ${OK} (giải Nobel 2017), nhưng bắt từng graviton riêng lẻ gần như là bất khả thi với công nghệ hiện nay. Chưa có lí thuyết nào kết hợp trọn vẹn hấp dẫn với lượng tử được thực nghiệm xác nhận.</p>
-<h2>3. Lý thuyết dây ${HYP}</h2>
-<p>Ý tưởng: ở tầng sâu nhất, mọi hạt không phải là điểm mà là những <b>sợi dây</b> cực nhỏ (cỡ độ dài Planck) đang rung; mỗi kiểu rung là một loại hạt, giống như một dây đàn cho nhiều nốt. Lí thuyết này tự nhiên chứa graviton, nhưng cần không gian có tới <b>10 chiều</b> (6 chiều cuộn lại quá nhỏ để thấy). Đến nay <b>chưa có thí nghiệm nào</b> kiểm tra được.</p>
-<h2>4. Siêu đối xứng ${HYP}</h2>
-<p>Mỗi fermion có một “bạn đời” boson và ngược lại (electron ↔ “selectron”…). Nếu đúng, nó giúp các lực hợp nhất đẹp hơn và có thể cung cấp vật chất tối. Máy LHC đã tìm rất kĩ nhưng <b>chưa thấy</b> hạt siêu đối xứng nào.</p>
-<h2>5. Bảng tổng hợp các ý tưởng ở biên giới</h2>
-<table><tr><th>Ý tưởng</th><th>Nói gì</th><th>Trạng thái</th></tr>
-<tr><td>Thuyết thống nhất lớn</td><td>lực mạnh, yếu, điện từ là một lực ở năng lượng cực cao; dự đoán proton có thể phân rã</td><td>${HYP}</td></tr>
-<tr><td>Phân rã proton</td><td>bể 50 000 tấn nước Super-Kamiokande (Nhật) chưa thấy proton nào phân rã: proton sống <b>&gt; 10³⁴ năm</b> (vũ trụ mới 1,4×10¹⁰ năm)</td><td>${HYP} (chưa thấy)</td></tr>
-<tr><td>Đơn cực từ</td><td>nam châm chỉ có một cực Bắc hoặc Nam</td><td>${HYP} (chưa thấy)</td></tr>
-<tr><td>Preon</td><td>quark và electron được ghép từ hạt nhỏ hơn nữa</td><td>${HYP} (không có dấu hiệu)</td></tr>
-<tr><td>Neutrino Majorana</td><td>neutrino là phản hạt của chính nó</td><td>${HYP} (đang kiểm tra)</td></tr>
-<tr><td>Khối lượng neutrino</td><td>neutrino có khối lượng, nhưng chưa biết chính xác bao nhiêu</td><td>${OK} có khối lượng · giá trị chưa biết</td></tr>
-<tr><td>Bất đối xứng vật chất – phản vật chất</td><td>vũ trụ dư vật chất; nguyên nhân chưa rõ</td><td>${OK} hiện tượng · ${HYP} nguyên nhân</td></tr>
-<tr><td>Chiều không gian phụ</td><td>không gian có thêm chiều cuộn nhỏ</td><td>${HYP}</td></tr>
-<tr><td>Hấp dẫn lượng tử vòng</td><td>chính không gian được “dệt” từ những hạt nhỏ li ti</td><td>${HYP}</td></tr>
-<tr><td>Tachyon</td><td>hạt nhanh hơn ánh sáng</td><td>${HYP} – đa số nhà vật lí cho là không tồn tại</td></tr>
-<tr><td>Chân không không trống rỗng</td><td>chân không vẫn “sôi” những dao động lượng tử; đo được lực Casimir giữa hai tấm kim loại rất gần nhau</td><td>${OK}</td></tr>
-<tr><td>Độ dài Planck là “độ dài nhỏ nhất”</td><td>dưới 1,6×10⁻³⁵ m khái niệm khoảng cách có thể mất nghĩa</td><td>${HYP}</td></tr></table>
-${w("zoom", { at: -30 }, "Từ thứ nhỏ nhất đã đo (≈ 10⁻¹⁸ m) đến độ dài Planck (≈ 10⁻³⁵ m) còn 17 nấc số mũ chưa ai khám phá – vùng đất của giả thuyết.")}
-<div class="callout key"><b>Cách đọc tin khoa học</b>Khi đọc “các nhà khoa học phát hiện…”, hãy hỏi: đã có thí nghiệm độc lập xác nhận chưa? Đó là đo đạc trực tiếp hay suy luận? Biên giới là nơi thú vị nhất, nhưng cũng là nơi dễ nhầm nhất.</div>`,
-        key: ["Vật chất thường ≈ 5%, vật chất tối ≈ 27%, năng lượng tối ≈ 68% vũ trụ; vật chất tối có bằng chứng gián tiếp mạnh nhưng chưa biết là gì.", "Graviton, lý thuyết dây, siêu đối xứng, thống nhất lớn, đơn cực từ, preon: đều là giả thuyết, chưa có bằng chứng.", "Proton sống > 10³⁴ năm (chưa thấy phân rã).", "Sóng hấp dẫn, khối lượng neutrino, dao động chân không (lực Casimir): đã xác nhận.", "Vùng từ 10⁻¹⁸ m đến độ dài Planck 10⁻³⁵ m vẫn chưa được khám phá."],
-        quiz: [
-          { q: "Vật chất thường (mọi nguyên tử) chiếm khoảng bao nhiêu phần trăm “nội dung” vũ trụ?", o: ["≈ 5%", "≈ 27%", "≈ 68%", "≈ 100%"], a: 0, e: "Chỉ khoảng 5%; còn lại là vật chất tối (~27%) và năng lượng tối (~68%)." },
-          { q: "Lý thuyết dây đã được thí nghiệm xác nhận.", tf: false, e: "Chưa – lý thuyết dây vẫn là giả thuyết, chưa có thí nghiệm nào kiểm tra được." },
-          { q: "Bằng chứng nào cho thấy có vật chất tối?", o: ["Đã bắt được hạt vật chất tối trong phòng thí nghiệm", "Thiên hà quay nhanh hơn mức mà vật chất nhìn thấy được có thể giữ lại", "Nhìn thấy nó bằng kính hiển vi", "Vật chất tối phát sáng"], a: 1, e: "Bằng chứng là gián tiếp, qua lực hấp dẫn: thiên hà quay quá nhanh, ánh sáng bị bẻ cong quá nhiều." },
-          { q: "Thí nghiệm Super-Kamiokande cho biết gì về thời gian sống của proton?", o: ["Ngắn hơn 1 giây", "Khoảng 15 phút", "Lớn hơn 10³⁴ năm – chưa thấy proton nào phân rã", "Đúng bằng tuổi vũ trụ"], a: 2, e: "Theo dõi khối nước khổng lồ nhiều năm mà không thấy proton phân rã, nên proton sống ít nhất 10³⁴ năm." },
-          { q: "Điều nào dưới đây <b>đã được xác nhận</b> bằng thí nghiệm?", o: ["Graviton", "Sóng hấp dẫn", "Đơn cực từ", "Hạt siêu đối xứng"], a: 1, e: "Sóng hấp dẫn được LIGO đo năm 2015. Ba ý còn lại vẫn là giả thuyết." }
-        ]
-      },
-      /* ---------- 12 ---------- */
-      {
-        title: "Tổng kết lớp 1: bản đồ khái niệm", level: "NM", min: 7,
-        tags: "tong ket lop 1 ban do khai niem hat co ban on tap",
-        lead: "Nhìn lại toàn bộ lớp 1 trên một trang, rồi bước lên lớp 2: quark và gluon kết lại thành proton, neutron và hạt nhân.",
-        body: `
-<h2>1. Câu chuyện lớp 1 trong 6 câu</h2>
-<ol>
-<li>Mọi vật chất đã biết được ghép từ <b>quark</b> và <b>lepton</b> (như electron) – những hạt chưa thấy có cấu trúc bên trong.</li>
-<li>Chúng tác động lên nhau qua <b>bốn lực</b>; ba lực có hạt truyền (gluon, photon, W/Z), lực thứ tư (hấp dẫn) thì chưa rõ.</li>
-<li><b>Lực mạnh</b> nhốt quark trong proton và neutron; năng lượng bị nhốt đó tạo nên gần hết khối lượng của mọi vật.</li>
-<li><b>Trường Higgs</b> cho các hạt cơ bản khối lượng – nhờ đó electron mới bị giữ lại thành nguyên tử.</li>
-<li>Mỗi hạt có <b>phản hạt</b>; gặp nhau thì huỷ thành năng lượng. Vì sao vũ trụ còn lại vật chất – chưa ai biết.</li>
-<li>Luật chơi ở đây là <b>lượng tử</b>: năng lượng theo gói, hạt như sóng, và fermion “khó gần” – lí do electron xếp lớp, lí do có hoá học.</li>
-</ol>
-<h2>2. Bản đồ khái niệm</h2>
-<table><tr><th>Khái niệm</th><th>Một câu</th><th>Trạng thái</th><th>Bài</th></tr>
-<tr><td>Luỹ thừa của 10</td><td>mỗi nấc ×10</td><td>—</td><td>1</td></tr>
-<tr><td>Hạt cơ bản</td><td>không ghép từ gì nhỏ hơn (đến nay)</td><td>${OK}</td><td>2</td></tr>
-<tr><td>Điện tích, bảo toàn điện tích</td><td>trái dấu hút, cùng dấu đẩy</td><td>${OK}</td><td>2</td></tr>
-<tr><td>E = mc², eV</td><td>khối lượng là năng lượng cô đặc</td><td>${OK}</td><td>2</td></tr>
-<tr><td>Electron</td><td>−1, 0,511 MeV, hạt của hoá học</td><td>${OK}</td><td>3</td></tr>
-<tr><td>Lepton, muon, tau, neutrino</td><td>6 hạt nhẹ, không chịu lực mạnh</td><td>${OK}</td><td>3</td></tr>
-<tr><td>Quark (6 loại), proton = uud, neutron = udd</td><td>điện tích +⅔, −⅓</td><td>${OK}</td><td>4</td></tr>
-<tr><td>Hadron: baryon, meson, tetra-/pentaquark</td><td>hạt ghép từ quark</td><td>${OK}</td><td>4</td></tr>
-<tr><td>Bốn lực cơ bản, hạt truyền lực</td><td>mạnh, điện từ, yếu, hấp dẫn</td><td>${OK}</td><td>5</td></tr>
-<tr><td>Graviton</td><td>hạt truyền hấp dẫn</td><td>${HYP}</td><td>5, 11</td></tr>
-<tr><td>Gluon, tích màu, giam hãm</td><td>quark bị nhốt vĩnh viễn</td><td>${OK} (chưa có chứng minh toán học)</td><td>6</td></tr>
-<tr><td>Plasma quark – gluon</td><td>“súp” quark ở hàng nghìn tỉ độ</td><td>${OK}</td><td>6</td></tr>
-<tr><td>Trường, trường Higgs, boson Higgs</td><td>nguồn gốc khối lượng hạt cơ bản</td><td>${OK}</td><td>7</td></tr>
-<tr><td>Phản hạt, positron, huỷ cặp</td><td>e⁻ + e⁺ → 2γ</td><td>${OK}</td><td>8</td></tr>
-<tr><td>Lượng tử, sóng – hạt, bất định</td><td>luật chơi của thế giới hạt</td><td>${OK}</td><td>9</td></tr>
-<tr><td>Spin, fermion, boson, nguyên lí Pauli</td><td>hai “tính cách” hạt</td><td>${OK}</td><td>9</td></tr>
-<tr><td>Mô hình Chuẩn, 3 thế hệ</td><td>17 hạt, 3 lực</td><td>${OK}</td><td>10</td></tr>
-<tr><td>Vật chất tối, năng lượng tối</td><td>95% vũ trụ chưa biết là gì</td><td>${MID}</td><td>11</td></tr>
-<tr><td>Lý thuyết dây, siêu đối xứng, thống nhất lớn, preon, đơn cực từ</td><td>những bức tranh lớn hơn</td><td>${HYP}</td><td>11</td></tr></table>
-<h2>3. Bước lên lớp 2</h2>
-${w("roadmap", { at: 1 })}
-<p>Câu hỏi mở màn lớp 2: hạt nhân chứa nhiều proton, mà proton đều mang điện dương và <b>đẩy nhau rất mạnh</b> ở khoảng cách gần như thế. Vậy cái gì giữ hạt nhân không nổ tung? Câu trả lời nằm ở phần “rò rỉ” của lực mạnh – cùng với đồng vị, năng lượng liên kết và phóng xạ.</p>
-<p class="hint">Lớp 2 đang được soạn. Trong lúc chờ, bạn có thể xem chương “Nguyên tử” và “Hoá học hạt nhân” ở các phần sau.</p>`,
-        key: ["Quark + lepton là viên gạch; bốn lực là chất keo; trường Higgs cho khối lượng; luật chơi là lượng tử.", "≈ 99% khối lượng vật chất thường là năng lượng lực mạnh trong proton và neutron.", "Phân biệt rõ: đã xác nhận (Mô hình Chuẩn) – bằng chứng gián tiếp (vật chất tối) – giả thuyết (graviton, dây, siêu đối xứng…).", "Lớp 2: vì sao proton dương không đẩy hạt nhân nổ tung?"],
-        quiz: [
-          { q: "Thứ tự nào đi từ <b>nhỏ đến lớn</b>?", o: ["quark → proton → hạt nhân → nguyên tử", "proton → quark → nguyên tử → hạt nhân", "nguyên tử → hạt nhân → proton → quark", "quark → nguyên tử → proton → hạt nhân"], a: 0, e: "Quark ghép thành proton, proton và neutron ghép thành hạt nhân, hạt nhân giữ electron thành nguyên tử." },
-          { q: "Hạt nào mang điện −1 và quyết định tính chất hoá học?", o: ["Neutrino", "Electron", "Quark up", "Gluon"], a: 1, e: "Electron – liên kết hoá học là chuyện electron lớp ngoài." },
-          { q: "Hạt truyền lực mạnh là:", o: ["Photon", "Gluon", "Boson W", "Boson Higgs"], a: 1, e: "Gluon “dán” các quark lại với nhau." },
-          { q: "Mọi khối lượng trong cơ thể bạn đều do trường Higgs trực tiếp tạo ra.", tf: false, e: "Không: Higgs trực tiếp chỉ cho khoảng 1%; ≈ 99% là năng lượng lực mạnh bên trong proton và neutron." },
-          { q: "Điều nào <b>vẫn là giả thuyết</b>?", o: ["Positron", "Boson Higgs", "Graviton", "Quark top"], a: 2, e: "Positron, Higgs và quark top đều đã được tìm thấy; graviton thì chưa." },
-          { q: "Điện tích của tổ hợp uud bằng bao nhiêu (theo điện tích proton)?", num: 1, tol: 0, e: "(+⅔) + (+⅔) + (−⅓) = +1 – đó là proton." }
         ]
       }
     ]
