@@ -167,6 +167,18 @@
     ["hiệu ứng lượng tử", "quantum effect"], ["ống nano carbon", "carbon nanotube"], ["khung hữu cơ – kim loại", "metal–organic framework"], ["hoá học click", "click chemistry"],
     ["điều kiện chuẩn", "standard conditions"], ["sự oxi hoá", "oxidation"], ["sự khử", "reduction"], ["thăng bằng electron", "electron-balance method"],
     ["thụ động hoá", "passivation"], ["chu trình nitrogen", "nitrogen cycle"],
+    /* Lộ trình nhập môn · lớp 1: hạt cơ bản */
+    ["hạt cơ bản", "elementary particle"], ["hạt truyền lực", "force carrier"], ["lực cơ bản", "fundamental force"],
+    ["lực điện từ", "electromagnetic force"], ["lực hấp dẫn", "gravitational force"], ["lực mạnh", "strong force"], ["lực yếu", "weak force"],
+    ["lực điện – yếu", "electroweak force"], ["tích màu", "colour charge"], ["sự giam hãm", "(colour) confinement"], ["tự do tiệm cận", "asymptotic freedom"],
+    ["plasma quark – gluon", "quark–gluon plasma"], ["trường Higgs", "Higgs field"], ["boson Higgs", "Higgs boson"], ["Mô hình Chuẩn", "Standard Model"],
+    ["thế hệ hạt", "particle generation"], ["phản vật chất", "antimatter"], ["phản hạt", "antiparticle"], ["phản quark", "antiquark"], ["huỷ cặp", "annihilation"],
+    ["phản hydrogen", "antihydrogen"], ["phản proton", "antiproton"], ["dao động neutrino", "neutrino oscillation"], ["vật chất tối", "dark matter"],
+    ["năng lượng tối", "dark energy"], ["siêu đối xứng", "supersymmetry"], ["lý thuyết dây", "string theory"], ["độ dài Planck", "Planck length"],
+    ["hấp dẫn lượng tử vòng", "loop quantum gravity"], ["hấp dẫn lượng tử", "quantum gravity"], ["sóng hấp dẫn", "gravitational wave"], ["đơn cực từ", "magnetic monopole"],
+    ["phân rã proton", "proton decay"], ["thuyết thống nhất lớn", "grand unified theory"], ["chiều không gian phụ", "extra dimension"],
+    ["nguyên lí bất định", "uncertainty principle"], ["bảo toàn điện tích", "conservation of charge"], ["luỹ thừa của 10", "power of ten"],
+    ["vũ trụ quan sát được", "observable universe"], ["năm ánh sáng", "light-year"], ["Vụ Nổ Lớn", "Big Bang"], ["vật chất", "matter"]
   ];
 
   /** Chữ viết tắt → tên đầy đủ tiếng Anh (khớp phân biệt hoa/thường, chỉ lần đầu trong mỗi bài) */
@@ -193,7 +205,8 @@
     ["PE", "polyethylene"], ["PMMA", "poly(methyl methacrylate)"], ["PLA", "polylactic acid"], ["PAC", "polyaluminium chloride"],
     ["LNG", "liquefied natural gas"], ["LPG", "liquefied petroleum gas"], ["RON", "research octane number"], ["BTX", "benzene, toluene, xylenes"],
     ["GWP", "global warming potential"], ["BOD", "biochemical oxygen demand"], ["COD", "chemical oxygen demand"], ["DAP", "diammonium phosphate"],
-    ["Ni–MH", "nickel–metal hydride"]
+    ["Ni–MH", "nickel–metal hydride"],
+    ["LHC", "Large Hadron Collider"], ["CERN", "European Organization for Nuclear Research"], ["keV", "kilo-electronvolt"], ["MeV", "mega-electronvolt"], ["GeV", "giga-electronvolt"], ["eV", "electronvolt"], ["WIMP", "weakly interacting massive particle"]
   ];
 
   var LETTER = /[\p{L}\p{N}]/u;
@@ -221,7 +234,15 @@
     for (var n = walker.nextNode(); n; n = walker.nextNode()) {
       if (n.parentElement && !n.parentElement.closest(SKIP)) nodes.push(n);
     }
-    function scan(text, re, map, ci, cuts, around) {
+    /* Chữ đứng ngay sau nút văn bản (kể cả khi thuật ngữ nằm trong <b>…</b> và phần “(tiếng Anh)” ở ngoài thẻ) */
+    function followText(n) {
+      for (var k = 0; k < 3 && n; k++) {
+        if (n.nextSibling) return (n.nextSibling.textContent || "").replace(/^[\s\u00a0]+/, "");
+        n = n.parentNode;
+      }
+      return "";
+    }
+    function scan(text, re, map, ci, cuts, around, after) {
       var m;
       re.lastIndex = 0;
       while ((m = re.exec(text))) {
@@ -230,7 +251,7 @@
         var key = ci ? m[0].toLowerCase() : m[0], en = map[key];
         if (!en || used["k:" + key]) continue;
         used["k:" + key] = 1;
-        var rest = text.slice(b).replace(/^[\s\u00a0]+/, "");
+        var rest = text.slice(b).replace(/^[\s\u00a0]+/, "") || after;
         if (rest[0] === "(") continue;
         if (around.indexOf(norm(en)) >= 0) continue;
         cuts.push([b, en]);
@@ -239,8 +260,9 @@
     nodes.forEach(function (node) {
       var text = node.nodeValue, cuts = [];
       var par = node.parentElement, around = norm((par && par.textContent) || text);
-      scan(text, RE, MAP, true, cuts, around);
-      scan(text, RA, MAPA, false, cuts, around);
+      var after = followText(node);
+      scan(text, RE, MAP, true, cuts, around, after);
+      scan(text, RA, MAPA, false, cuts, around, after);
       if (!cuts.length) return;
       cuts.sort(function (x, y) { return x[0] - y[0]; });
       var frag = document.createDocumentFragment(), pos = 0;

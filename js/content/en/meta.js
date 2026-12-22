@@ -3,6 +3,7 @@
   var EN = window.Chem.EN;
 
   EN.chapters = {
+    hatcoban: "The real starting point: the smallest things we know – quarks, electrons, neutrinos – the forces that hold them together, antimatter, the quantum rules, the Standard Model, and the hypotheses that are not yet proven.",
     dolong: "The scientific method, laboratory safety, SI units, significant figures, uncertainty and dimensional analysis – the first tools of every chemist.",
     chat: "The starting point: what chemistry studies, the states of matter, mixtures and how to separate them, and how physical changes differ from chemical ones.",
     nguyentu: "Inside every substance are atoms: protons, neutrons and electrons. Atomic number, mass number, isotopes and the story of how atomic structure was discovered.",

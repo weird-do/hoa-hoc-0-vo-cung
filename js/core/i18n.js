@@ -43,6 +43,7 @@
   Chem.chDesc = function (ch) { return Chem.isEN() && Chem.EN.chapters[ch.id] ? Chem.EN.chapters[ch.id] : ch.desc; };
   var ROMAN = ["I", "II", "III", "IV", "V", "VI"];
   var PART_SUB_EN = {
+    p0: "For complete beginners: layer by layer, from quarks to galaxies – only a few new ideas per lesson, hypotheses clearly labelled",
     p1: "Measurement, matter, atoms, the periodic table, bonding, reactions and stoichiometry",
     p2: "Quantum theory, thermochemistry, gases, liquids & solids, solutions, kinetics, equilibrium, thermodynamics, electrochemistry, nuclear chemistry",
     p3: "Main-group elements, metals, coordination and organometallic compounds",
@@ -50,7 +51,7 @@
     p5: "Nucleic acids, enzymes, metabolism, medicinal chemistry, food chemistry, environmental chemistry",
     p6: "Analytical chemistry, physical chemistry, materials chemistry and new research directions – towards infinity"
   };
-  Chem.partTitle = function (p) { return Chem.isEN() ? "Part " + ROMAN[Chem.PARTS.indexOf(p)] + " · " + p.en : p.title; };
+  Chem.partTitle = function (p) { return Chem.isEN() ? (p.id === "p0" ? p.en : "Part " + ROMAN[+p.id.slice(1) - 1] + " · " + p.en) : p.title; };
   Chem.partSub = function (p) { return Chem.isEN() ? PART_SUB_EN[p.id] || "" : p.sub; };
   var LEVEL_EN = { NM: "Intro", PT: "High school", DC: "General", CN: "Advanced" };
   var LEVEL_INFO_EN = {

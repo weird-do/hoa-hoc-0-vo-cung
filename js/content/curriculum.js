@@ -16,6 +16,7 @@
   };
 
   Chem.PARTS = [
+    { id: "p0", title: "Lộ trình nhập môn · Từ hạt nhỏ nhất đến vũ trụ", en: "Beginner Path: From the Smallest Particles to the Universe", sub: "Cho người chưa biết gì: đi từng lớp, từ quark đến thiên hà – mỗi bài chỉ vài khái niệm mới, giả thuyết được ghi rõ" },
     { id: "p1", title: "Phần I · Nền tảng", en: "Foundations", sub: "Đo lường, chất, nguyên tử, bảng tuần hoàn, liên kết, phản ứng và tỉ lượng" },
     { id: "p2", title: "Phần II · Hoá đại cương", en: "General Chemistry", sub: "Lượng tử, nhiệt hoá học, chất khí, lỏng – rắn, dung dịch, động học, cân bằng, nhiệt động, điện hoá, hạt nhân" },
     { id: "p3", title: "Phần III · Hoá vô cơ", en: "Inorganic Chemistry", sub: "Nguyên tố nhóm chính, kim loại, phức chất và hợp chất cơ kim" },
@@ -26,6 +27,8 @@
 
   /** id chương → [phần, thứ tự, tên tiếng Anh] */
   Chem.LAYOUT = {
+    hatcoban: ["p0", 0, "Layer 1 · Elementary Particles: Quarks, Electrons & Forces"],
+
     dolong: ["p1", 1, "Measurement & the Scientific Method"],
     chat: ["p1", 2, "Matter and Its Changes"],
     nguyentu: ["p1", 3, "Atoms"],
