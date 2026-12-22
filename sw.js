@@ -2,7 +2,7 @@
  * Khi sửa nội dung, tăng VERSION để thiết bị tải bản mới.
  * Kho hợp chất (js/data/compounds/) nằm ở bộ đệm riêng DATA – không bị xoá khi cập nhật app;
  * chỉ tăng DATA khi sinh lại kho bằng tools/gen_compounds.py. */
-var VERSION = "hoahoc-v3.1.0-draft";
+var VERSION = "hoahoc-v3.1.0";
 var DATA = "hoahoc-data-v1";
 var ASSETS = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
