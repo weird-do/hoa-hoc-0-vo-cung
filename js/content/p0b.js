@@ -4,7 +4,7 @@
  * 1B: CHƯA CHỨNG MINH – câu hỏi mở, giả thuyết về hạt mới, giả thuyết về khung lí thuyết, danh mục.
  * Số liệu hạt đối chiếu với bảng khối lượng – độ rộng của Particle Data Group (Review of Particle Physics, bản 2026). */
 (function () {
-  var Chem = window.Chem, w = Chem.w;
+  var Chem = window.Chem, w = Chem.w, f = Chem.f;
   var OK = '<span class="st st-ok">Đã xác nhận</span>',
     MID = '<span class="st st-mid">Có bằng chứng gián tiếp</span>',
     HYP = '<span class="st st-hyp">Giả thuyết</span>',
@@ -26,28 +26,38 @@
 ${moi(["<b>Hàm sóng</b> ψ (wave function): hàm toán học chứa mọi thông tin về trạng thái của hạt.", "<b>Phương trình Schrödinger</b> (Schrödinger equation): phương trình cho biết hàm sóng thay đổi thế nào.", "<b>Chồng chập</b> (superposition): hạt có thể ở “nhiều trạng thái cùng lúc” cho đến khi được đo.", "<b>Xuyên hầm</b> (tunnelling): hạt đi qua được rào chắn mà theo vật lí cổ điển nó không đủ sức vượt.", "<b>Rối lượng tử</b> (entanglement): hai hạt chia chung một hàm sóng dù ở xa nhau."])}
 <h2>1. Hàm sóng và xác suất</h2>
 <p>Năm 1926, Erwin Schrödinger mô tả electron bằng một <b>hàm sóng</b> ψ. Cùng năm, Max Born chỉ ra ý nghĩa của nó: <b>|ψ|²</b> (bình phương độ lớn) cho biết <b>xác suất</b> tìm thấy hạt ở mỗi nơi ${OK}. Đám mây orbital bạn thấy ở bài 9 chính là hình vẽ của |ψ|².</p>
+${f("psi")}
 ${w("orbital", { orb: "2p_z" }, "Orbital 2p của hydrogen: hai thuỳ là nơi |ψ|² lớn; mặt phẳng giữa là nơi xác suất bằng 0. Màu khác nhau = ψ mang dấu khác nhau.")}
 <h2>2. Phương trình Schrödinger</h2>
 <p class="eq">iħ ∂ψ/∂t = Ĥψ</p>
 <p>Đọc nôm na: “năng lượng của hệ quyết định hàm sóng thay đổi theo thời gian thế nào”. Với trạng thái không đổi theo thời gian, phương trình thành <b>Ĥψ = Eψ</b>. Giải nó cho nguyên tử hydrogen ra đúng các mức năng lượng đo được ${OK}:</p>
 <p class="eq">Eₙ = −13,6 eV / n²  (n = 1, 2, 3…)</p>
 <p>Vì sao năng lượng chỉ nhận những giá trị rời rạc? Giống dây đàn guitar: dây bị giữ hai đầu chỉ rung được những nốt nhất định. Electron bị hạt nhân “giữ” nên sóng của nó cũng chỉ có những kiểu rung nhất định – đó là nguồn gốc của các lớp electron và của toàn bộ hoá học (lớp 3).</p>
+${f("guitar")}
+${f("levels")}
 <h2>3. Những hằng số và hệ thức nền</h2>
 <table><tr><th>Hệ thức</th><th>Ý nghĩa</th></tr>
 <tr><td>h = 6,626 070 15×10⁻³⁴ J·s (hằng số Planck); ħ = h/2π</td><td>“cỡ hạt” của mọi hiệu ứng lượng tử</td></tr>
 <tr><td>E = h·f</td><td>năng lượng một photon tỉ lệ với tần số ánh sáng (Planck 1900, Einstein 1905)</td></tr>
 <tr><td>λ = h/p</td><td>mọi hạt có bước sóng de Broglie (1924); hạt càng nhanh, bước sóng càng ngắn</td></tr>
 <tr><td>Δx·Δp ≥ ħ/2</td><td>nguyên lí bất định Heisenberg (1927)</td></tr></table>
+${f("ehf")}
+${f("dbro")}
 <h2>4. Chồng chập và phép đo</h2>
 <p>Hàm sóng có thể là tổng của nhiều trạng thái – ví dụ spin vừa “lên” vừa “xuống”. Khi đo, ta chỉ nhận được <b>một</b> kết quả, với xác suất do |ψ|² quy định ${OK}. Máy tính lượng tử khai thác chính sự chồng chập này. (Còn <i>bản chất</i> của việc “đo làm hàm sóng chọn một kết quả” là gì thì vẫn là câu hỏi mở – phần 1B.)</p>
+${f("superp")}
 <h2>5. Xuyên hầm</h2>
 <p>Sóng không dừng đột ngột ở bức tường mà “rò” sang bên kia một chút. Vì thế hạt có xác suất nhỏ xuất hiện ở phía bên kia một rào chắn mà lẽ ra nó không đủ năng lượng vượt qua ${OK}. Xuyên hầm giải thích phân rã alpha (Gamow, 1928), giúp Mặt Trời tổng hợp hạt nhân ở nhiệt độ “thấp” hơn mức cổ điển đòi hỏi, và là nguyên lí của kính hiển vi quét xuyên hầm (1981) – thiết bị đầu tiên chụp được từng nguyên tử trên bề mặt.</p>
+${f("tunnel")}
 <h2>6. Phương trình Dirac: thêm thuyết tương đối</h2>
 <p>Phương trình Schrödinger không tính tới thuyết tương đối của Einstein. Năm 1928, Paul Dirac viết phương trình cho electron chuyển động nhanh. Từ đó <b>tự động</b> xuất hiện hai điều: electron phải có spin ½, và phải tồn tại phản electron (positron, tìm thấy 1932) ${OK}. Hạt spin 0 được mô tả bằng phương trình Klein–Gordon.</p>
+${f("dirac")}
 <h2>7. Rối lượng tử</h2>
 <p>Hai hạt sinh ra cùng nhau có thể chia chung một hàm sóng: đo hạt này lập tức cho biết kết quả đo hạt kia, dù chúng cách nhau rất xa. Năm 1964, John Bell đưa ra một bất đẳng thức để phân biệt điều này với “thông tin giấu sẵn từ đầu”. Các thí nghiệm của Clauser, Aspect (1982), Zeilinger và thí nghiệm không kẽ hở năm 2015 cho thấy tự nhiên vi phạm bất đẳng thức Bell – rối lượng tử là thật ${OK} (giải Nobel 2022). Nhưng rối lượng tử <b>không</b> cho phép gửi tin nhanh hơn ánh sáng.</p>
+${f("entang")}
 <h2>8. Spin và thống kê</h2>
-<p>Định lí spin – thống kê (Pauli, 1940) chứng minh: hạt spin bán nguyên (½, 3/2…) bắt buộc là fermion, tuân nguyên lí Pauli; hạt spin nguyên (0, 1, 2) bắt buộc là boson ${OK}. Đây là lí do sâu xa vì sao electron xếp lớp còn photon thì tụ được thành tia laser.</p>`,
+<p>Định lí spin – thống kê (Pauli, 1940) chứng minh: hạt spin bán nguyên (½, 3/2…) bắt buộc là fermion, tuân nguyên lí Pauli; hạt spin nguyên (0, 1, 2) bắt buộc là boson ${OK}. Đây là lí do sâu xa vì sao electron xếp lớp còn photon thì tụ được thành tia laser.</p>
+${f("spinst")}`,
       key: ["Hàm sóng ψ mô tả trạng thái hạt; |ψ|² là xác suất (Born 1926).", "Phương trình Schrödinger cho năng lượng rời rạc, ví dụ hydrogen Eₙ = −13,6 eV/n².", "h = 6,626×10⁻³⁴ J·s; E = hf; λ = h/p; Δx·Δp ≥ ħ/2.", "Chồng chập, xuyên hầm, rối lượng tử (thí nghiệm Bell, Nobel 2022) đều đã được xác nhận.", "Phương trình Dirac (1928) dự đoán spin ½ và phản vật chất; định lí spin – thống kê nối spin với fermion/boson."],
       quiz: [
         { q: "|ψ|² (bình phương độ lớn hàm sóng) cho biết điều gì?", o: ["Khối lượng của hạt", "Xác suất tìm thấy hạt ở mỗi vị trí", "Điện tích của hạt", "Tốc độ ánh sáng"], a: 1, e: "Theo Max Born (1926), |ψ|² là mật độ xác suất – chính là “đám mây” orbital." },
@@ -71,10 +81,13 @@ ${moi(["<b>Số lượng tử</b> (quantum number): một “nhãn” số của
 <tr><td>Tích màu</td><td>hạt tự do luôn “trắng”</td><td>${OK}</td></tr>
 <tr><td>Số baryon B</td><td>p, n: +1; p̄: −1; electron: 0</td><td>${OK} chưa từng thấy vi phạm</td></tr>
 <tr><td>Số lepton L</td><td>e⁻, νₑ: +1; e⁺, ν̄ₑ: −1</td><td>${OK} chưa từng thấy vi phạm</td></tr></table>
-<p>Số lepton còn được tính riêng cho từng loại: Lₑ (electron), L_μ (muon), L_τ (tau). Các số riêng này được bảo toàn trong mọi phản ứng đã quan sát – ngoại trừ khi neutrino “đổi loại” lúc bay (dao động neutrino, bài 14).</p>
+${f("tags")}
+<p>Số lepton còn được tính riêng cho từng loại: Lₑ (electron), L<sub>μ</sub> (muon), L<sub>τ</sub> (tau). Các số riêng này được bảo toàn trong mọi phản ứng đã quan sát – ngoại trừ khi neutrino “đổi loại” lúc bay (dao động neutrino, bài 14).</p>
 ${w("conserve", { r: 0 }, "Chọn một phản ứng: bảng sẽ cộng các nhãn trước và sau. Chỉ cần một dòng ❌ là phản ứng bị cấm.")}
 <h2>2. Những nhãn chỉ được bảo toàn “một phần”</h2>
 <p>Mỗi loại quark có nhãn riêng: <b>số lạ</b> S (quark s: −1), <b>số duyên</b> C, <b>số đáy</b> B′, <b>số đỉnh</b> T; proton và neutron còn được xem như hai trạng thái của cùng một “nucleon” qua nhãn <b>isospin</b> (Heisenberg, 1932). Lực mạnh và lực điện từ giữ nguyên các nhãn này; <b>lực yếu thì không</b> – nó đổi được loại quark ${OK}. Vì thế các hạt “lạ” sinh ra rất nhanh (lực mạnh, theo cặp) nhưng phân rã rất chậm (phải chờ lực yếu) – điều đã làm các nhà vật lí thập niên 1950 thấy “lạ”, và là nguồn gốc của cái tên.</p>
+${f("strange")}
+${f("isospin")}
 <table><tr><th>Nhãn</th><th>Lực mạnh</th><th>Điện từ</th><th>Lực yếu</th></tr>
 <tr><td>Q, B, L, năng lượng</td><td>✅</td><td>✅</td><td>✅</td></tr>
 <tr><td>Loại quark (S, C, B′, T)</td><td>✅</td><td>✅</td><td>❌</td></tr>
@@ -86,8 +99,10 @@ ${w("conserve", { r: 0 }, "Chọn một phản ứng: bảng sẽ cộng các nh
 <tr><td>Định luật vật lí ở đây giống ở kia</td><td>động lượng</td></tr>
 <tr><td>Định luật vật lí không phụ thuộc hướng quay</td><td>mômen động lượng</td></tr>
 <tr><td>Đối xứng “pha” của trường điện từ</td><td>điện tích</td></tr></table>
-<div class="callout key"><b>Liên hệ với hoá học</b>Định luật bảo toàn khối lượng và bảo toàn nguyên tố khi cân bằng phương trình hoá học (lớp 5) là hệ quả “cỡ lớn” của các định luật này: phản ứng hoá học không đủ năng lượng để đổi proton thành neutron, nên số proton – tức nguyên tố – giữ nguyên.</div>`,
-      key: ["Luôn bảo toàn: năng lượng, động lượng, mômen động lượng, điện tích, tích màu; số baryon và số lepton chưa từng thấy bị vi phạm.", "Số lepton riêng từng loại (Lₑ, L_μ, L_τ) bảo toàn, trừ dao động neutrino.", "Loại quark (lạ, duyên, đáy, đỉnh) được lực mạnh và điện từ giữ nguyên, lực yếu thì đổi được.", "Định lí Noether (1918): mỗi đối xứng ứng với một đại lượng bảo toàn."],
+${f("noether")}
+<div class="callout key"><b>Liên hệ với hoá học</b>Định luật bảo toàn khối lượng và bảo toàn nguyên tố khi cân bằng phương trình hoá học (lớp 5) là hệ quả “cỡ lớn” của các định luật này: phản ứng hoá học không đủ năng lượng để đổi proton thành neutron, nên số proton – tức nguyên tố – giữ nguyên.</div>
+${f("atomsk")}`,
+      key: ["Luôn bảo toàn: năng lượng, động lượng, mômen động lượng, điện tích, tích màu; số baryon và số lepton chưa từng thấy bị vi phạm.", "Số lepton riêng từng loại (Lₑ, L<sub>μ</sub>, L<sub>τ</sub>) bảo toàn, trừ dao động neutrino.", "Loại quark (lạ, duyên, đáy, đỉnh) được lực mạnh và điện từ giữ nguyên, lực yếu thì đổi được.", "Định lí Noether (1918): mỗi đối xứng ứng với một đại lượng bảo toàn."],
       quiz: [
         { q: "Số baryon của proton bằng bao nhiêu?", num: 1, tol: 0, e: "Proton gồm 3 quark, mỗi quark +⅓ ⇒ B = +1." },
         { q: "Vì sao chưa từng thấy p → e⁺ + γ, dù điện tích vẫn cân bằng (+1 = +1)?", o: ["Vì vi phạm bảo toàn số baryon và số lepton", "Vì photon quá nặng", "Vì positron không tồn tại", "Vì proton không mang điện"], a: 0, e: "Trước: B = 1, L = 0. Sau: B = 0, L = −1. Hai nhãn đều không cân bằng." },
@@ -105,17 +120,24 @@ ${w("conserve", { r: 0 }, "Chọn một phản ứng: bảng sẽ cộng các nh
 ${moi(["<b>P – đối xứng chẵn lẻ</b> (parity): lật mọi thứ như nhìn trong gương.", "<b>C – liên hợp điện tích</b> (charge conjugation): đổi mọi hạt thành phản hạt.", "<b>T – đảo thời gian</b> (time reversal): cho “cuộn phim” chạy ngược.", "<b>Định lí CPT</b> (CPT theorem): làm cả ba phép cùng lúc thì định luật vật lí luôn giữ nguyên."])}
 <h2>1. Gương bị vỡ (1956–1957)</h2>
 <p>Trước 1956, ai cũng tin tự nhiên không phân biệt trái – phải. Tsung-Dao Lee và Chen-Ning Yang nhận ra chưa ai kiểm tra điều đó với lực yếu. Năm 1957, bà Ngô Kiện Hùng (Chien-Shiung Wu) làm lạnh cobalt-60 trong từ trường: electron phân rã beta bay ra <b>ưu tiên một phía</b> – thế giới trong gương sẽ cho kết quả ngược lại. Lực yếu <b>vi phạm đối xứng P</b> ${OK}. Lee và Yang nhận giải Nobel ngay năm đó.</p>
+${f("wu")}
 <p>Hệ quả: neutrino luôn “xoay trái” (spin ngược chiều chuyển động), phản neutrino luôn “xoay phải” ${OK} (đo năm 1958). Lực yếu chỉ tác dụng lên hạt “xoay trái”.</p>
+${f("helic")}
 <h2>2. CP – và vết nứt thứ hai (1964)</h2>
+${f("cpsq")}
 <p>Lực yếu cũng vi phạm C. Người ta hi vọng ít nhất <b>CP</b> (đổi hạt thành phản hạt <i>và</i> soi gương) được giữ nguyên. Năm 1964, James Cronin và Val Fitch phát hiện kaon trung hoà vi phạm CP một chút ${OK} (Nobel 1980). Sau đó vi phạm CP được thấy ở meson B (2001), meson D (2019) và cả ở baryon (2025) ${OK}. Trong Mô hình Chuẩn, vi phạm CP đến từ một “pha” trong ma trận CKM (bài 14).</p>
+${f("kaon")}
 <h2>3. T và định lí CPT</h2>
 <p>Vi phạm đối xứng đảo thời gian T được đo trực tiếp năm 2012 ở meson B ${OK}. Nhưng <b>CPT</b> – làm cả ba phép cùng lúc – được một định lí toán học bảo đảm cho mọi lí thuyết lượng tử tuân theo thuyết tương đối. Hệ quả: hạt và phản hạt có <b>khối lượng và thời gian sống đúng bằng nhau</b>. Thí nghiệm kiểm tra rất gắt gao: phổ của phản hydrogen trùng với hydrogen tới vài phần nghìn tỉ; tỉ số điện tích/khối lượng của proton và phản proton bằng nhau tới vài chục phần nghìn tỉ ${OK}. Chưa từng thấy vi phạm CPT.</p>
+${f("trev")}
+${f("cpt")}
 <table><tr><th>Phép</th><th>Lực mạnh</th><th>Điện từ</th><th>Lực yếu</th></tr>
 <tr><td>P</td><td>✅</td><td>✅</td><td>❌ (tối đa)</td></tr>
 <tr><td>C</td><td>✅</td><td>✅</td><td>❌ (tối đa)</td></tr>
 <tr><td>CP và T</td><td>✅</td><td>✅</td><td>❌ (rất nhỏ)</td></tr>
 <tr><td>CPT</td><td>✅</td><td>✅</td><td>✅</td></tr></table>
-<div class="callout key"><b>Vì sao điều này quan trọng?</b>Năm 1967, Andrei Sakharov chỉ ra: muốn vũ trụ sinh ra nhiều vật chất hơn phản vật chất thì cần vi phạm CP. Vi phạm CP là có thật – nhưng mức đo được trong Mô hình Chuẩn quá nhỏ để giải thích lượng vật chất ta thấy. Phần còn thiếu là câu hỏi mở ở phần 1B.</div>`,
+<div class="callout key"><b>Vì sao điều này quan trọng?</b>Năm 1967, Andrei Sakharov chỉ ra: muốn vũ trụ sinh ra nhiều vật chất hơn phản vật chất thì cần vi phạm CP. Vi phạm CP là có thật – nhưng mức đo được trong Mô hình Chuẩn quá nhỏ để giải thích lượng vật chất ta thấy. Phần còn thiếu là câu hỏi mở ở phần 1B.</div>
+${f("sakh")}`,
       key: ["P: gương; C: hạt ↔ phản hạt; T: đảo thời gian.", "Lực yếu vi phạm P (Wu, 1957) và C; neutrino luôn xoay trái.", "Vi phạm CP: kaon 1964, meson B 2001, meson D 2019, baryon 2025; vi phạm T đo trực tiếp 2012.", "CPT luôn được bảo toàn (định lí CPT): hạt và phản hạt có cùng khối lượng, thời gian sống."],
       quiz: [
         { q: "Thí nghiệm của bà Ngô Kiện Hùng (Wu) năm 1957 cho thấy điều gì?", o: ["Lực yếu vi phạm đối xứng gương (P)", "Electron có spin", "Proton gồm 3 quark", "Ánh sáng có hạt"], a: 0, e: "Electron từ cobalt-60 bay ưu tiên về một phía – thế giới trong gương sẽ khác." },
@@ -137,18 +159,26 @@ ${moi(["<b>Dòng mang điện</b> (charged current): tương tác qua W⁺/W⁻,
 <tr><td>β⁻</td><td>n → p + e⁻ + ν̄ₑ</td><td>d → u + W⁻, rồi W⁻ → e⁻ + ν̄ₑ</td></tr>
 <tr><td>β⁺ (trong hạt nhân)</td><td>p → n + e⁺ + νₑ</td><td>u → d + W⁺, rồi W⁺ → e⁺ + νₑ</td></tr>
 <tr><td>Bắt electron</td><td>p + e⁻ → n + νₑ</td><td>u + e⁻ → d + νₑ (qua W)</td></tr></table>
+${f("beta3")}
 ${w("feynman", { d: "beta", only: ["beta", "z", "qed"] }, "Giản đồ Feynman của phân rã beta: quark d phát ra W⁻ và hoá thành quark u.")}
 <h2>2. Vì sao lực yếu “yếu”?</h2>
-<p>Năm 1933, Enrico Fermi viết lí thuyết đầu tiên của phân rã beta với một hằng số G_F ≈ 1,166×10⁻⁵ GeV⁻². Ngày nay ta hiểu: lực yếu không thật sự yếu, mà hạt truyền của nó – <b>W (80,4 GeV)</b> và <b>Z (91,2 GeV)</b> – <b>rất nặng</b>. Hạt ảo nặng chỉ “mượn” được năng lượng trong thời gian cực ngắn, nên lực chỉ với tới khoảng 10⁻¹⁸ m và hiếm khi tác dụng ở năng lượng thấp. Ở năng lượng cỡ 100 GeV, lực yếu mạnh ngang lực điện từ ${OK}.</p>
+<p>Năm 1933, Enrico Fermi viết lí thuyết đầu tiên của phân rã beta với một hằng số G<sub>F</sub> ≈ 1,166×10⁻⁵ GeV⁻². Ngày nay ta hiểu: lực yếu không thật sự yếu, mà hạt truyền của nó – <b>W (80,4 GeV)</b> và <b>Z (91,2 GeV)</b> – <b>rất nặng</b>. Hạt ảo nặng chỉ “mượn” được năng lượng trong thời gian cực ngắn, nên lực chỉ với tới khoảng 10⁻¹⁸ m và hiếm khi tác dụng ở năng lượng thấp. Ở năng lượng cỡ 100 GeV, lực yếu mạnh ngang lực điện từ ${OK}.</p>
+${f("heavyw")}
 <h2>3. Dòng mang điện và dòng trung hoà</h2>
 <p>Trao đổi W đổi loại hạt và chuyển điện tích (phân rã beta). Trao đổi Z thì không đổi gì cả – neutrino có thể chỉ “va” vào electron rồi bay tiếp. Dòng trung hoà được phát hiện năm 1973 ở CERN; chính W và Z được tìm thấy năm 1983 ${OK} (Nobel 1984). Máy LEP sau đó tạo ra hàng triệu hạt Z và đo các tính chất của lực yếu cực kì chính xác.</p>
+${f("ccnc")}
 <h2>4. Quark trộn lẫn: ma trận CKM</h2>
 <p>Khi phát ra W, quark u không nhất thiết biến thành d; đôi khi nó biến thành s, hiếm hơn thành b. Năm 1963, Nicola Cabibbo mô tả điều này bằng một góc trộn (≈ 13°). Năm 1973, Makoto Kobayashi và Toshihide Maskawa mở rộng thành ma trận 3×3 và chỉ ra: muốn có vi phạm CP thì <b>phải có ít nhất 3 thế hệ quark</b> – khi đó mới biết 2 thế hệ. Quark b (1977) và t (1995) được tìm thấy đúng như vậy ${OK} (Nobel 2008).</p>
+${f("ckm")}
 <h2>5. Neutrino trộn lẫn: ma trận PMNS và dao động</h2>
 <p>Với lepton cũng có một bảng trộn tương tự (ma trận PMNS). Hệ quả: neutrino sinh ra là loại electron có thể đến nơi dưới dạng loại muon hay tau. Super-Kamiokande (1998, neutrino từ khí quyển) và SNO (2001, neutrino Mặt Trời) xác nhận điều này ${OK} (Nobel 2015). Dao động chỉ xảy ra nếu neutrino có khối lượng; đã đo được <i>hiệu</i> các bình phương khối lượng, nhưng chưa biết khối lượng tuyệt đối (phần 1B).</p>
+${f("oscp")}
 <h2>6. Điện – yếu và cơ chế Higgs</h2>
-<p>Lí thuyết điện – yếu (Glashow, Weinberg, Salam) cho rằng ở năng lượng rất cao, lực điện từ và lực yếu là một, với bốn hạt truyền không khối lượng. Trường Higgs “đông cứng” lại khi vũ trụ nguội đi – <b>phá vỡ đối xứng tự phát</b>, giống như nước đông thành băng chọn một hướng tinh thể dù định luật vật lí không ưu tiên hướng nào. Kết quả: ba hạt (W⁺, W⁻, Z) trở nên nặng, một hạt (photon) vẫn không khối lượng ${OK}. Tỉ lệ pha trộn được mô tả bằng góc Weinberg, sin²θ_W ≈ 0,23.</p>
-<div class="callout fun"><b>Lực yếu quanh ta</b>Mặt Trời: bước p + p → ²H + e⁺ + νₑ cần lực yếu nên diễn ra rất chậm – nhờ vậy Mặt Trời cháy được hàng tỉ năm. Định tuổi bằng carbon-14 (β⁻), chụp PET (β⁺). Năm 1987, các máy dò trên Trái Đất bắt được khoảng 24 neutrino từ một siêu tân tinh cách 168 000 năm ánh sáng.</div>`,
+<p>Lí thuyết điện – yếu (Glashow, Weinberg, Salam) cho rằng ở năng lượng rất cao, lực điện từ và lực yếu là một, với bốn hạt truyền không khối lượng. Trường Higgs “đông cứng” lại khi vũ trụ nguội đi – <b>phá vỡ đối xứng tự phát</b>, giống như nước đông thành băng chọn một hướng tinh thể dù định luật vật lí không ưu tiên hướng nào. Kết quả: ba hạt (W⁺, W⁻, Z) trở nên nặng, một hạt (photon) vẫn không khối lượng ${OK}. Tỉ lệ pha trộn được mô tả bằng góc Weinberg, sin²θ<sub>W</sub> ≈ 0,23.</p>
+${f("hat")}
+<div class="callout fun"><b>Lực yếu quanh ta</b>Mặt Trời: bước p + p → ²H + e⁺ + νₑ cần lực yếu nên diễn ra rất chậm – nhờ vậy Mặt Trời cháy được hàng tỉ năm. Định tuổi bằng carbon-14 (β⁻), chụp PET (β⁺). Năm 1987, các máy dò trên Trái Đất bắt được khoảng 24 neutrino từ một siêu tân tinh cách 168 000 năm ánh sáng.</div>
+${f("sunpp")}
+${f("sn87")}`,
       key: ["Phân rã β⁻: d → u + W⁻ → u + e⁻ + ν̄ₑ; còn có β⁺ và bắt electron.", "Lực yếu yếu vì W (80,4 GeV) và Z (91,2 GeV) rất nặng; dòng trung hoà (1973), W và Z (1983).", "Ma trận CKM: quark trộn loại; cần ≥ 3 thế hệ để có vi phạm CP (Kobayashi – Maskawa).", "Ma trận PMNS và dao động neutrino ⇒ neutrino có khối lượng.", "Điện – yếu: trường Higgs phá vỡ đối xứng tự phát, cho W, Z khối lượng, photon vẫn không khối lượng."],
       quiz: [
         { q: "Ở cấp độ quark, phân rã β⁻ là:", o: ["u → d + W⁺", "d → u + W⁻, rồi W⁻ → e⁻ + ν̄ₑ", "Proton tách thành 3 quark", "Electron biến thành photon"], a: 1, e: "Một quark d hoá thành u bằng cách phát ra W⁻; neutron (udd) thành proton (uud)." },
@@ -167,15 +197,19 @@ ${w("feynman", { d: "beta", only: ["beta", "z", "qed"] }, "Giản đồ Feynman 
 ${moi(["<b>Lí thuyết trường lượng tử</b> (quantum field theory, QFT): cơ học lượng tử + thuyết tương đối + trường.", "<b>Đối xứng chuẩn</b> (gauge symmetry): đòi hỏi định luật không đổi khi “xoay pha” ở từng điểm – sinh ra các hạt truyền lực.", "<b>Giản đồ Feynman</b> (Feynman diagram): hình vẽ biểu diễn một khả năng tương tác của các hạt.", "<b>Hạt ảo</b> (virtual particle): hạt xuất hiện bên trong tương tác, không bay ra ngoài để đo được trực tiếp."])}
 <h2>1. Lí thuyết trường lượng tử</h2>
 <p>Như bài 7, mỗi hạt là gợn sóng của một trường. QFT là bộ toán học mô tả các trường đó, cách chúng sinh ra, huỷ đi và tác động lên nhau ${OK}. Nó giải thích vì sao mọi electron giống hệt nhau (cùng là gợn của một trường) và vì sao hạt có thể sinh ra từ năng lượng.</p>
+${f("fields")}
 <h2>2. Đối xứng chuẩn: lực sinh ra từ đối xứng</h2>
 <p>Ý tưởng sâu sắc nhất của vật lí thế kỉ 20: nếu đòi hỏi định luật giữ nguyên khi ta “xoay pha” hàm sóng một cách <i>khác nhau ở từng điểm</i>, thì bắt buộc phải có thêm một trường để “bù” lại – và trường đó chính là một lực. Mỗi nhóm đối xứng cho một lực:</p>
+${f("gauge")}
 <table><tr><th>Nhóm đối xứng</th><th>Lực</th><th>Số hạt truyền</th></tr>
 <tr><td>SU(3)</td><td>lực mạnh</td><td>8 gluon</td></tr>
 <tr><td>SU(2) × U(1)</td><td>điện – yếu</td><td>4: W⁺, W⁻, Z, photon</td></tr></table>
 <p>Mô hình Chuẩn = <b>SU(3) × SU(2) × U(1)</b> ${OK}. Hấp dẫn không nằm trong đó.</p>
+${f("sm3")}
 <h2>3. Giản đồ Feynman</h2>
 ${w("feynman", { d: "qed" }, "Chọn từng giản đồ để xem cách đọc. Mỗi hình là một “cách” để các hạt tương tác; cộng mọi cách lại sẽ ra xác suất của quá trình.")}
 <p>Richard Feynman nghĩ ra các hình vẽ này năm 1948. Mỗi hình tương ứng với một biểu thức toán chính xác. Hạt ảo (đường nằm giữa hai đỉnh) không tuân theo quan hệ năng lượng – khối lượng như hạt thật và không bao giờ bay ra để máy dò bắt được, nhưng tác động của chúng đo được rất rõ ${OK}.</p>
+${f("fread")}
 <h2>4. QED – điện động lực học lượng tử</h2>
 <p>Lí thuyết của electron và photon, hoàn thiện cuối thập niên 1940 bởi Feynman, Schwinger, Tomonaga (Nobel 1965) và Dyson. Độ mạnh của mỗi đỉnh liên quan đến <b>hằng số cấu trúc tinh tế α ≈ 1/137,036</b>. Vì α nhỏ, các giản đồ phức tạp đóng góp rất ít và QED tính được cực kì chính xác ${OK}:</p>
 <ul>
@@ -183,13 +217,19 @@ ${w("feynman", { d: "qed" }, "Chọn từng giản đồ để xem cách đọc.
 <li>Dịch chuyển Lamb (1947): hai mức năng lượng của hydrogen lẽ ra bằng nhau lại lệch nhau một chút – do electron tương tác với các dao động của chân không.</li>
 <li>Hiệu ứng Casimir: hai tấm kim loại rất gần nhau trong chân không bị đẩy lại gần, do dao động lượng tử của trường điện từ – đo được năm 1997.</li>
 </ul>
+${f("lamb")}
+${f("casi")}
 <h2>5. QCD – sắc động lực học lượng tử</h2>
-<p>Lí thuyết của quark và gluon (1973). Hằng số tương tác α_s ≈ 0,118 ở năng lượng cỡ Z, và <b>thay đổi theo năng lượng</b>: nhỏ ở năng lượng cao (tự do tiệm cận – Gross, Politzer, Wilczek, Nobel 2004), lớn ở năng lượng thấp (giam hãm). Khi α_s lớn, không thể tính từng giản đồ; người ta chia không – thời gian thành lưới và tính bằng siêu máy tính (<b>QCD mạng</b>, Wilson 1974) – cách này đã tính ra khối lượng proton và neutron khớp thực nghiệm ${OK}.</p>
+<p>Lí thuyết của quark và gluon (1973). Hằng số tương tác αₛ ≈ 0,118 ở năng lượng cỡ Z, và <b>thay đổi theo năng lượng</b>: nhỏ ở năng lượng cao (tự do tiệm cận – Gross, Politzer, Wilczek, Nobel 2004), lớn ở năng lượng thấp (giam hãm). Khi αₛ lớn, không thể tính từng giản đồ; người ta chia không – thời gian thành lưới và tính bằng siêu máy tính (<b>QCD mạng</b>, Wilson 1974) – cách này đã tính ra khối lượng proton và neutron khớp thực nghiệm ${OK}.</p>
+${f("runs")}
+${f("latt")}
 <h2>6. Lí thuyết điện – yếu</h2>
 <p>Glashow (1961), Weinberg (1967), Salam (1968) hợp nhất lực điện từ và lực yếu; ’t Hooft và Veltman (1971) chứng minh lí thuyết cho kết quả hữu hạn, tính được (Nobel 1999) ${OK}. Nó dự đoán dòng trung hoà, W, Z và boson Higgs – tất cả đều đã được tìm thấy (bài 14, 7).</p>
+${f("ewpred")}
 <h2>7. Tái chuẩn hoá và hằng số “chạy”</h2>
-<p>Tính thẳng các giản đồ có vòng kín thường ra vô hạn. <b>Tái chuẩn hoá</b> là kĩ thuật gom các vô hạn đó vào vài đại lượng đo được (khối lượng, điện tích), để lại dự đoán hữu hạn và chính xác ${OK}. Hệ quả: “hằng số” tương tác thực ra phụ thuộc vào năng lượng ta dùng để đo – α của QED tăng từ 1/137 lên khoảng 1/128 ở năng lượng cỡ hạt Z.</p>`,
-      key: ["QFT: mỗi hạt là gợn sóng của trường; giải thích sinh – huỷ hạt.", "Đối xứng chuẩn sinh ra lực; Mô hình Chuẩn = SU(3) × SU(2) × U(1): 8 gluon + W⁺, W⁻, Z, photon.", "Giản đồ Feynman: thời gian trái → phải, đỉnh = tương tác, đường giữa hai đỉnh = hạt ảo.", "QED (α ≈ 1/137): chính xác nhất (mômen từ electron, dịch chuyển Lamb, hiệu ứng Casimir).", "QCD: α_s chạy theo năng lượng (tự do tiệm cận ↔ giam hãm), QCD mạng; điện – yếu (Glashow – Weinberg – Salam); tái chuẩn hoá."],
+<p>Tính thẳng các giản đồ có vòng kín thường ra vô hạn. <b>Tái chuẩn hoá</b> là kĩ thuật gom các vô hạn đó vào vài đại lượng đo được (khối lượng, điện tích), để lại dự đoán hữu hạn và chính xác ${OK}. Hệ quả: “hằng số” tương tác thực ra phụ thuộc vào năng lượng ta dùng để đo – α của QED tăng từ 1/137 lên khoảng 1/128 ở năng lượng cỡ hạt Z.</p>
+${f("screen")}`,
+      key: ["QFT: mỗi hạt là gợn sóng của trường; giải thích sinh – huỷ hạt.", "Đối xứng chuẩn sinh ra lực; Mô hình Chuẩn = SU(3) × SU(2) × U(1): 8 gluon + W⁺, W⁻, Z, photon.", "Giản đồ Feynman: thời gian trái → phải, đỉnh = tương tác, đường giữa hai đỉnh = hạt ảo.", "QED (α ≈ 1/137): chính xác nhất (mômen từ electron, dịch chuyển Lamb, hiệu ứng Casimir).", "QCD: αₛ chạy theo năng lượng (tự do tiệm cận ↔ giam hãm), QCD mạng; điện – yếu (Glashow – Weinberg – Salam); tái chuẩn hoá."],
       quiz: [
         { q: "Trong giản đồ Feynman, đường lượn sóng thường biểu diễn:", o: ["Electron", "Photon (hoặc W, Z)", "Quark", "Proton"], a: 1, e: "Lượn sóng: photon, W, Z; xoắn: gluon; thẳng có mũi tên: fermion; đứt nét: Higgs." },
         { q: "Hằng số cấu trúc tinh tế α ≈ 1/? (số nguyên gần đúng)", num: 137, tol: 0.01, e: "α ≈ 1/137,036 – độ mạnh của lực điện từ ở năng lượng thấp." },
@@ -207,6 +247,8 @@ ${w("feynman", { d: "qed" }, "Chọn từng giản đồ để xem cách đọc.
 ${moi(["<b>Baryon</b>: hadron gồm 3 quark (proton, neutron…).", "<b>Meson</b>: hadron gồm 1 quark + 1 phản quark (pion, kaon…).", "<b>Cộng hưởng</b> (resonance): hạt sống cực ngắn, chỉ thấy như một “đỉnh” trong đồ thị năng lượng.", "<b>Tia hạt</b> (jet): chùm hadron bay cùng hướng, sinh ra từ một quark hay gluon năng lượng cao."])}
 <h2>1. Từ vườn thú đến trật tự</h2>
 <p>Năm 1961, Murray Gell-Mann và Yuval Ne’eman sắp các hadron thành những nhóm 8 và 10 hạt theo điện tích và số lạ (“con đường bát phân”). Nhóm 10 còn thiếu một ô; Gell-Mann dự đoán hạt Ω⁻ với khối lượng và tính chất cụ thể – năm 1964 nó được tìm thấy ở Brookhaven (Mỹ) ${OK}. Giống như Mendeleev đoán trước gallium và germanium.</p>
+${f("octet")}
+${f("decu")}
 <h2>2. Baryon tiêu biểu</h2>
 <table><tr><th>Hạt</th><th>Quark</th><th>Khối lượng (MeV)</th></tr>
 <tr><td>proton p, neutron n</td><td>uud, udd</td><td>938,3; 939,6</td></tr>
@@ -216,6 +258,7 @@ ${moi(["<b>Baryon</b>: hadron gồm 3 quark (proton, neutron…).", "<b>Meson</b
 <tr><td>Ξ⁰, Ξ⁻</td><td>uss, dss</td><td>1315; 1322</td></tr>
 <tr><td>Ω⁻</td><td>sss</td><td>1672,5</td></tr>
 <tr><td>Λc⁺ (duyên), Λb⁰ (đáy)</td><td>udc, udb</td><td>2286,5; 5619,6</td></tr></table>
+${f("barpic")}
 <h2>3. Meson tiêu biểu</h2>
 <table><tr><th>Hạt</th><th>Quark</th><th>Khối lượng (MeV)</th></tr>
 <tr><td>pion π⁺, π⁰, π⁻</td><td>ud̄, (uū, dd̄), dū</td><td>139,6; 135,0</td></tr>
@@ -227,20 +270,26 @@ ${moi(["<b>Baryon</b>: hadron gồm 3 quark (proton, neutron…).", "<b>Meson</b
 <tr><td>B⁺, B⁰</td><td>ub̄, db̄</td><td>5279,4; 5279,7</td></tr>
 <tr><td>Υ (1977)</td><td>bb̄</td><td>9460,4</td></tr></table>
 <p class="hint">Số liệu theo bảng của Particle Data Group (bản 2026). Quark top không tạo hadron: nó phân rã trước khi kịp kết hợp.</p>
+${f("mespic")}
 ${w("hadron", { mode: "m", q: ["u", "u", "d"] }, "Chuyển sang “quark + phản quark” để tự lắp các meson.")}
 <h2>4. Cộng hưởng và độ rộng</h2>
 <p>Nhiều hadron sống chỉ cỡ 10⁻²³ giây – không kịp để lại vết trong máy dò. Ta chỉ thấy chúng như một <b>đỉnh</b> khi vẽ số va chạm theo năng lượng. Đỉnh càng rộng thì hạt sống càng ngắn: thời gian sống τ ≈ ħ/Γ (Γ là độ rộng của đỉnh) ${OK}. Ví dụ Δ có Γ ≈ 117 MeV ⇒ τ ≈ 6×10⁻²⁴ s.</p>
+${f("width")}
 <h2>5. Hai khối lượng của một quark</h2>
 <p>Quark u “trần” chỉ nặng ~2 MeV, nhưng bên trong proton nó cư xử như nặng ~300 MeV, vì kéo theo cả đám gluon và cặp quark – phản quark quanh nó. Người ta gọi hai con số này là khối lượng “dòng” và khối lượng “thành phần” ${OK}.</p>
+${f("dress")}
 <h2>6. Hadron lạ thường</h2>
 <ul>
-<li><b>Tetraquark</b> (2 quark + 2 phản quark): X(3872) thấy năm 2003; T_cc⁺ năm 2021 ${OK}.</li>
+<li><b>Tetraquark</b> (2 quark + 2 phản quark): X(3872) thấy năm 2003; T<sub>cc</sub>⁺ năm 2021 ${OK}.</li>
 <li><b>Pentaquark</b> (4 quark + 1 phản quark): LHCb công bố năm 2015 ${OK}.</li>
 <li>Baryon có hai quark duyên Ξcc⁺⁺: 2017 ${OK}.</li>
 <li><b>Glueball</b> (hạt chỉ gồm gluon): QCD dự đoán, có ứng viên nhưng chưa xác nhận chắc chắn – xem phần 1B.</li>
 </ul>
+${f("exot")}
 <h2>7. Bên trong proton thật sự có gì?</h2>
-<p>Bắn electron năng lượng rất cao vào proton (từ 1968) cho thấy: ngoài 3 quark “hoá trị” uud còn vô số cặp <b>quark – phản quark</b> liên tục sinh ra rồi mất đi (“biển quark”) và rất nhiều gluon. Gluon mang khoảng <b>một nửa</b> động lượng của proton ${OK}. Feynman gọi chung các thành phần này là “parton”. Khi một quark hay gluon bị đánh văng ra, nó kéo theo cặp mới và hoá thành một <b>tia hạt</b> (jet); sự kiện ba tia năm 1979 là bằng chứng gluon tồn tại.</p>`,
+<p>Bắn electron năng lượng rất cao vào proton (từ 1968) cho thấy: ngoài 3 quark “hoá trị” uud còn vô số cặp <b>quark – phản quark</b> liên tục sinh ra rồi mất đi (“biển quark”) và rất nhiều gluon. Gluon mang khoảng <b>một nửa</b> động lượng của proton ${OK}. Feynman gọi chung các thành phần này là “parton”. Khi một quark hay gluon bị đánh văng ra, nó kéo theo cặp mới và hoá thành một <b>tia hạt</b> (jet); sự kiện ba tia năm 1979 là bằng chứng gluon tồn tại.</p>
+${f("sea")}
+${f("jets")}`,
       key: ["Con đường bát phân (1961) xếp hadron thành nhóm; dự đoán Ω⁻, tìm thấy 1964.", "Baryon = 3 quark (p, n, Δ, Λ, Σ, Ξ, Ω, Λc, Λb); meson = quark + phản quark (π, K, η, ρ, ω, φ, J/ψ, D, B, Υ).", "Cộng hưởng: τ ≈ ħ/Γ; khối lượng quark “dòng” ~2 MeV vs “thành phần” ~300 MeV.", "Tetraquark, pentaquark, Ξcc⁺⁺ đã quan sát; glueball chưa xác nhận.", "Trong proton: quark hoá trị, biển quark, gluon (~½ động lượng); jet."],
       quiz: [
         { q: "Hạt Ω⁻ (sss) quan trọng trong lịch sử vì:", o: ["Nó là hạt nhẹ nhất", "Gell-Mann dự đoán trước rồi mới tìm thấy (1964)", "Nó không có quark", "Nó là phản proton"], a: 1, e: "Ô trống trong nhóm 10 hạt được lấp đúng như dự đoán – chiến thắng của mô hình quark." },
@@ -259,6 +308,7 @@ ${w("hadron", { mode: "m", q: ["u", "u", "d"] }, "Chuyển sang “quark + phả
 ${moi(["<b>Tia vũ trụ</b> (cosmic rays): hạt năng lượng cao từ vũ trụ liên tục đập vào khí quyển.", "<b>Máy gia tốc</b> (particle accelerator) và <b>máy va chạm</b> (collider): tăng tốc hạt rồi cho chúng đâm nhau.", "<b>Khối lượng bất biến</b> (invariant mass): khối lượng của “hạt mẹ” tính ngược từ các mảnh phân rã.", "<b>5 sigma</b> (5σ): ngưỡng thống kê để tuyên bố một phát hiện."])}
 <h2>1. Tia vũ trụ – máy gia tốc miễn phí</h2>
 <p>Năm 1912, Victor Hess mang máy đo phóng xạ lên khinh khí cầu và thấy bức xạ <b>tăng</b> theo độ cao: nó đến từ vũ trụ ${OK} (Nobel 1936). Khoảng 90% tia vũ trụ là proton, khoảng 9% là hạt nhân helium. Khi đâm vào khí quyển chúng tạo “mưa” hạt thứ cấp. Positron (1932), muon (1936), pion và kaon (1947) đều được tìm thấy trong tia vũ trụ. Hạt mạnh nhất từng ghi nhận (1991) mang khoảng 3,2×10²⁰ eV – năng lượng của một quả bóng chày ném mạnh dồn vào một hạt duy nhất.</p>
+${f("hess")}
 <h2>2. Nhìn thấy vết của hạt</h2>
 <table><tr><th>Máy dò</th><th>Năm</th><th>Nguyên lí</th></tr>
 <tr><td>Buồng mây (Wilson)</td><td>1911</td><td>hạt mang điện để lại vệt sương trong hơi bão hoà</td></tr>
@@ -266,7 +316,9 @@ ${moi(["<b>Tia vũ trụ</b> (cosmic rays): hạt năng lượng cao từ vũ tr
 <tr><td>Buồng bọt (Glaser)</td><td>1952</td><td>chuỗi bọt li ti trong chất lỏng quá nhiệt</td></tr>
 <tr><td>Buồng dây (Charpak)</td><td>1968</td><td>tín hiệu điện, đọc bằng máy tính</td></tr>
 <tr><td>Máy dò silicon, nhiệt lượng kế, buồng muon</td><td>nay</td><td>đo vết, năng lượng, nhận diện từng loại hạt</td></tr></table>
+${f("chamb")}
 <p>Đặt máy dò trong từ trường: hạt mang điện đi theo đường cong – cong về phía nào cho biết dấu điện tích, cong nhiều hay ít cho biết động lượng.</p>
+${f("bfield")}
 <h2>3. Máy gia tốc</h2>
 <ul>
 <li>1932: Cockcroft và Walton dùng proton được gia tốc để lần đầu tách hạt nhân lithium.</li>
@@ -275,9 +327,13 @@ ${moi(["<b>Tia vũ trụ</b> (cosmic rays): hạt năng lượng cao từ vũ tr
 <li>Máy gia tốc thẳng SLAC (Mỹ) dài 3,2 km – nơi lần đầu “thấy” quark (1968).</li>
 <li>Máy va chạm: LEP (CERN, 1989–2000), Tevatron (Fermilab, tìm ra quark top 1995), <b>LHC</b> (CERN, từ 2008): vòng 27 km, năng lượng va chạm 13,6 TeV, hơn 1 200 nam châm siêu dẫn làm lạnh tới 1,9 K – lạnh hơn khoảng không vũ trụ.</li>
 </ul>
+${f("cyc")}
+${f("linring")}
 <p>Máy dò khổng lồ của LHC: ATLAS (dài 46 m, nặng khoảng 7 000 tấn), CMS (khoảng 14 000 tấn), LHCb (chuyên vật chất – phản vật chất), ALICE (plasma quark – gluon).</p>
+${f("onion")}
 <h2>4. Bắt neutrino</h2>
 <p>Neutrino gần như không tương tác nên cần máy dò khổng lồ: Super-Kamiokande (Nhật) chứa 50 000 tấn nước siêu sạch với hơn 11 000 ống nhân quang; IceCube dùng một khối băng 1 km³ ở Nam Cực; KATRIN (Đức) cân khối lượng neutrino; JUNO (Trung Quốc, bắt đầu 2025) đo thứ tự khối lượng neutrino.</p>
+${f("superk")}
 <h2>5. Phát hiện một hạt mới như thế nào?</h2>
 ${w("peak", { m: 125 }, "Mô phỏng đơn giản hoá cách tìm boson Higgs năm 2012: bấm “Thu dữ liệu” và quan sát đỉnh ở 125 GeV dần nổi lên.")}
 <ul>
@@ -287,6 +343,9 @@ ${w("peak", { m: 125 }, "Mô phỏng đơn giản hoá cách tìm boson Higgs n�
 <li><b>Xác nhận độc lập</b>: Higgs được công bố khi cả ATLAS và CMS – hai nhóm, hai máy dò khác nhau – cùng thấy.</li>
 <li>Các đại lượng khác: <b>tiết diện</b> (khả năng xảy ra một phản ứng, đơn vị barn = 10⁻²⁸ m²), <b>độ sáng</b> (số va chạm mỗi giây), <b>tỉ lệ phân nhánh</b> (hạt phân rã theo kiểu nào bao nhiêu phần trăm).</li>
 </ul>
+${f("invm")}
+${f("xsec")}
+${f("sigma")}
 <div class="callout key"><b>Nguồn số liệu chuẩn</b>Mọi khối lượng, thời gian sống trong lớp này được đối chiếu với <i>Review of Particle Physics</i> của Particle Data Group (PDG) – bộ tổng hợp quốc tế được cập nhật hai năm một lần từ mọi thí nghiệm trên thế giới.</div>`,
       key: ["Tia vũ trụ (Hess 1912): nơi tìm ra positron, muon, pion, kaon.", "Máy dò: buồng mây, nhũ tương, buồng bọt, buồng dây, silicon, nhiệt lượng kế; từ trường bẻ cong vết.", "Máy gia tốc: Cockcroft–Walton, cyclotron, synchrotron, SLAC; máy va chạm LEP, Tevatron, LHC (27 km, 13,6 TeV).", "Máy dò neutrino: Super-Kamiokande, IceCube, KATRIN, JUNO.", "Phát hiện = đỉnh khối lượng bất biến trên nền, đạt 5σ, được xác nhận độc lập."],
       quiz: [
@@ -312,6 +371,7 @@ ${w("peak", { m: 125 }, "Mô phỏng đơn giản hoá cách tìm boson Higgs n�
 <li><b>Đối xứng</b> quyết định cái gì được bảo toàn (định lí Noether); lực yếu phá vỡ đối xứng gương và CP.</li>
 <li>Tất cả được kiểm chứng bằng tia vũ trụ, máy gia tốc và tiêu chuẩn 5σ.</li>
 </ol>
+${f("map1a")}
 <h2>2. Danh mục khái niệm</h2>
 <table><tr><th>Nhóm</th><th>Khái niệm</th><th>Bài</th></tr>
 <tr><td>Thang đo & đại lượng</td><td>luỹ thừa của 10, bậc độ lớn, khối lượng, điện tích, điện tích nguyên tố, năng lượng, E = mc², electronvolt (eV, keV, MeV, GeV, TeV)</td><td>1, 2</td></tr>
@@ -326,7 +386,7 @@ ${w("peak", { m: 125 }, "Mô phỏng đơn giản hoá cách tìm boson Higgs n�
 <tr><td>Lực hấp dẫn</td><td>lực hấp dẫn, sóng hấp dẫn (đo 2015)</td><td>5</td></tr>
 <tr><td>Phản vật chất</td><td>phản hạt, positron, phản proton, phản neutron, phản hydrogen, huỷ cặp, tạo cặp</td><td>8</td></tr>
 <tr><td>Lượng tử</td><td>lượng tử, hằng số Planck, lưỡng tính sóng – hạt, bước sóng de Broglie, hàm sóng, quy tắc Born, phương trình Schrödinger, Dirac, Klein–Gordon, chồng chập, nguyên lí bất định, xuyên hầm, rối lượng tử, bất đẳng thức Bell, spin, fermion, boson, định lí spin – thống kê, nguyên lí Pauli</td><td>9, 11</td></tr>
-<tr><td>Đối xứng & bảo toàn</td><td>bảo toàn năng lượng, động lượng, mômen động lượng, điện tích, màu, số baryon, số lepton (Lₑ, L_μ, L_τ), số lạ/duyên/đáy/đỉnh, định lí Noether, P, C, T, vi phạm P, vi phạm CP, vi phạm T, định lí CPT, đối xứng chuẩn SU(3) × SU(2) × U(1)</td><td>12, 13, 15</td></tr>
+<tr><td>Đối xứng & bảo toàn</td><td>bảo toàn năng lượng, động lượng, mômen động lượng, điện tích, màu, số baryon, số lepton (Lₑ, L<sub>μ</sub>, L<sub>τ</sub>), số lạ/duyên/đáy/đỉnh, định lí Noether, P, C, T, vi phạm P, vi phạm CP, vi phạm T, định lí CPT, đối xứng chuẩn SU(3) × SU(2) × U(1)</td><td>12, 13, 15</td></tr>
 <tr><td>Lí thuyết</td><td>lí thuyết trường lượng tử, giản đồ Feynman, hạt ảo, tái chuẩn hoá, hằng số chạy, Mô hình Chuẩn, 3 thế hệ</td><td>10, 15</td></tr>
 <tr><td>Công cụ</td><td>tia vũ trụ, buồng mây, buồng bọt, máy gia tốc, cyclotron, synchrotron, máy va chạm (LEP, Tevatron, LHC), máy dò (ATLAS, CMS, LHCb, ALICE), máy dò neutrino, khối lượng bất biến, tiết diện, độ rộng, tỉ lệ phân nhánh, 5σ, PDG</td><td>17</td></tr></table>
 <h2>3. Các hằng số cơ bản</h2>
@@ -336,7 +396,7 @@ ${w("peak", { m: 125 }, "Mô phỏng đơn giản hoá cách tìm boson Higgs n�
 <tr><td>Điện tích nguyên tố e</td><td>1,602 176 634×10⁻¹⁹ C (chính xác)</td></tr>
 <tr><td>Hằng số cấu trúc tinh tế α</td><td>≈ 1/137,036</td></tr>
 <tr><td>Hằng số hấp dẫn G</td><td>≈ 6,674×10⁻¹¹ N·m²/kg²</td></tr>
-<tr><td>Hằng số Fermi G_F</td><td>≈ 1,166×10⁻⁵ GeV⁻²</td></tr>
+<tr><td>Hằng số Fermi G<sub>F</sub></td><td>≈ 1,166×10⁻⁵ GeV⁻²</td></tr>
 <tr><td>Khối lượng electron / proton / neutron</td><td>0,511 / 938,272 / 939,565 MeV</td></tr>
 <tr><td>Độ dài Planck (tính từ G, ħ, c)</td><td>≈ 1,616×10⁻³⁵ m – con số đã biết; ý nghĩa “độ dài nhỏ nhất” là giả thuyết (1B)</td></tr></table>
 <p>Tiếp theo, ngay bên dưới: <b>Lớp 1B – câu hỏi mở và giả thuyết</b>.</p>`,

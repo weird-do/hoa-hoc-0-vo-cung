@@ -98,6 +98,8 @@ js/data/elements.js      118 nguyên tố + cấu hình electron
 js/data/molecules.js     75 phân tử 3D (sinh bởi tools/gen_molecules.py)
 js/data/compounds/       Kho ~9.000 hợp chất: index.json + d/000–089.json (sinh bởi tools/gen_compounds.py)
 js/widgets/*.js          Các widget trực quan hoá
+js/widgets/fig.js        Bộ vẽ hình minh hoạ SVG (chạy offline, tự đổi sáng/tối)
+js/content/fig1a*.js     122 hình minh hoạ của lớp 1A, chèn vào bài bằng ${f("mã hình")}
 js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)

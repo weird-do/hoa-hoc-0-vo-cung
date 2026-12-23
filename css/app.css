@@ -147,6 +147,11 @@ sub, sup { line-height: 0; }
 /* ====== Widget ====== */
 .wfig { margin: 16px 0; }
 .wfig figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-top: 6px; }
+/* Hình minh hoạ SVG (js/widgets/fig.js) */
+.ill { margin: 14px 0 18px; }
+.ill [data-w] { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px; }
+.ill svg { display: block; width: 100%; max-width: 520px; margin: 0 auto; height: auto; font-family: inherit; }
+.ill figcaption { padding: 0 6px; line-height: 1.4; }
 .widget { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; position: relative; }
 .widget .wt { font-weight: 700; font-size: 15px; margin-bottom: 8px; line-height: 1.35; }
 .widget .wt small { font-weight: 500; color: var(--muted); }

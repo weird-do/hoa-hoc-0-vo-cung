@@ -5,10 +5,10 @@
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const root = path.join(__dirname, '..');
 const ctx = { window: {}, console };
-ctx.window.Chem = { EN: { lessons: {}, chapters: {}, molecules: {}, notes: {} }, w: (n, p, c) => `<figure class="wfig"><div data-w="${n}" data-p='${JSON.stringify(p || {})}'></div>${c ? '<figcaption>' + c + '</figcaption>' : ''}</figure>` };
+ctx.window.Chem = { W: {}, EN: { lessons: {}, chapters: {}, molecules: {}, notes: {} }, w: (n, p, c) => `<figure class="wfig"><div data-w="${n}" data-p='${JSON.stringify(p || {})}'></div>${c ? '<figcaption>' + c + '</figcaption>' : ''}</figure>` };
 vm.createContext(ctx);
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const files = [...html.matchAll(/src="(js\/content\/[^"]+)"/g)].map(m => m[1]);
+const files = [...html.matchAll(/src="(js\/(?:content\/|widgets\/fig)[^"]+)"/g)].map(m => m[1]);
 for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, { filename: f });
 const C = ctx.window.Chem; C.finalizeCurriculum();
 const VI = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđĐ]/;
