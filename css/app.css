@@ -147,6 +147,24 @@ sub, sup { line-height: 0; }
 /* ====== Widget ====== */
 .wfig { margin: 16px 0; }
 .wfig figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-top: 6px; }
+/* Hình minh hoạ SVG (js/widgets/fig.js) */
+.ill { margin: 14px 0 18px; }
+.ill [data-w] { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px; }
+.ill svg { display: block; width: 100%; max-width: 520px; margin: 0 auto; height: auto; font-family: inherit; }
+.ill figcaption { padding: 0 6px; line-height: 1.4; }
+/* Ảnh thật (js/widgets/photo.js) */
+.pg { display: grid; gap: 8px; justify-content: center; }
+.pg2, .pg4, .pg6 { grid-template-columns: 1fr 1fr; }
+.pg3 { grid-template-columns: 1fr 1fr 1fr; }
+.pi { min-width: 0; text-align: center; }
+.pi img { display: block; width: 100%; height: auto; border-radius: 9px; margin: 0 auto; background: var(--card2); }
+.pi b { display: block; font-size: 12.5px; line-height: 1.3; margin-top: 5px; }
+.pg2 img, .pg3 img, .pg4 img, .pg6 img { aspect-ratio: 1; object-fit: cover; }
+.pg1 .pi { max-width: 560px; }
+.pg1.small .pi { max-width: 170px; }
+.pg1.mid .pi { max-width: 300px; }
+.psrc { font-size: 11px; line-height: 1.35; color: var(--muted); text-align: center; margin-top: 7px; }
+.psrc a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .widget { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; position: relative; }
 .widget .wt { font-weight: 700; font-size: 15px; margin-bottom: 8px; line-height: 1.35; }
 .widget .wt small { font-weight: 500; color: var(--muted); }

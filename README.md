@@ -98,6 +98,11 @@ js/data/elements.js      118 nguyên tố + cấu hình electron
 js/data/molecules.js     75 phân tử 3D (sinh bởi tools/gen_molecules.py)
 js/data/compounds/       Kho ~9.000 hợp chất: index.json + d/000–089.json (sinh bởi tools/gen_compounds.py)
 js/widgets/*.js          Các widget trực quan hoá
+js/widgets/fig.js        Bộ vẽ hình minh hoạ SVG (chạy offline, tự đổi sáng/tối)
+js/widgets/photo.js      Ảnh thật trong bài: chèn bằng ${ph("mã", "chú thích")}, tự ghi tác giả và giấy phép dưới ảnh
+js/data/photos.js        Danh sách ảnh, tác giả, giấy phép (sinh bởi tools/gen_photos.py)
+img/p/*.webp             48 ảnh thật đã thu nhỏ (≈1,4 MB), nằm trong bộ đệm offline riêng
+js/content/fig1a*.js     121 hình minh hoạ của lớp 1A, chèn vào bài bằng ${f("mã hình")}
 js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)
@@ -183,5 +188,7 @@ Tên tiếng Việt của các chất phổ biến nằm trong `tools/compounds_
 - **Hợp chất**: gói Python [`chemicals`](https://github.com/CalebBell/chemicals) 1.5.2 (giấy phép MIT), tổng hợp từ PubChem (định danh, tên, công thức), CRC Handbook of Chemistry and Physics (hằng số vật lí, nhiệt động chuẩn), Wikidata và CAS Common Chemistry. Cấu trúc 2D (CoordGen) và 3D (ETKDG v3 + MMFF94) được tính bằng RDKit. Một số bảng gốc (CRC, CAS) có điều khoản riêng: dữ liệu ở đây phục vụ học tập cá nhân, phi thương mại.
 - **Nguyên tố**: giá trị IUPAC/NIST thông dụng.
 - **Nội dung bài học**: biên soạn theo cách tổ chức của OpenStax *Chemistry 2e* (CC BY 4.0), IB/AP/A-level và giáo trình đại học phương Tây; danh pháp theo khuyến nghị IUPAC.
+
+- **Ảnh thật** (`img/p/`): lấy từ Wikimedia Commons, chỉ nhận ảnh phạm vi công cộng hoặc CC0 / CC BY / CC BY-SA; đã cắt, thu nhỏ và nén lại. Tác giả, giấy phép và liên kết tới ảnh gốc ghi ngay dưới từng ảnh và trong `js/data/photos.js`. Ảnh CC BY-SA (kể cả bản đã cắt/thu nhỏ ở đây) giữ nguyên giấy phép CC BY-SA.
 
 Dữ liệu chỉ dùng để học tập. Không dùng thông tin an toàn trong app thay cho phiếu an toàn hoá chất (SDS) chính thức của nhà cung cấp.
