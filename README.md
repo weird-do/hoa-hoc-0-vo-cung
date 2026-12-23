@@ -104,6 +104,8 @@ js/widgets/photo.js      Ảnh thật trong bài: chèn bằng ${ph("mã", "chú
 js/data/photos.js        Danh sách ảnh, tác giả, giấy phép (sinh bởi tools/gen_photos.py)
 img/p/*.webp             48 ảnh thật đã thu nhỏ (≈1,4 MB), nằm trong bộ đệm offline riêng
 js/content/fig1a*.js     121 hình minh hoạ của lớp 1A, chèn vào bài bằng ${f("mã hình")}
+js/content/fig1b*.js     82 hình của lớp 1B; fig1b.js có Chem.figGrid (bảng hình nhỏ cho các danh mục) và Chem.figBits (mảnh ghép dùng chung)
+js/content/fig2*.js      141 hình của lớp 2 (2a, 2b: phần đã chứng minh; 2c: câu hỏi mở và giả thuyết). Phải nạp sau fig1b.js
 js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)

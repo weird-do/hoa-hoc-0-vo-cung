@@ -1,7 +1,7 @@
 /* LỘ TRÌNH NHẬP MÔN · LỚP 2B: câu hỏi mở, giả thuyết và ý tưởng đã bị bác bỏ về hạt nhân.
  * Danh mục lấy từ hypo2.js (Chem.HYPO2) để bài học và bộ tra cứu luôn khớp nhau. */
 (function () {
-  var Chem = window.Chem, w = Chem.w, moi = Chem.newWords, H = Chem.HYPO2.list;
+  var Chem = window.Chem, w = Chem.w, f = Chem.f, ph = Chem.ph, moi = Chem.newWords, H = Chem.HYPO2.list;
 
   Chem.chapter({
     id: "nhangt", icon: "🔭", title: "Lớp 2B · Hạt nhân: câu hỏi mở & giả thuyết",
@@ -14,10 +14,16 @@
 ${moi(["<b>Câu hỏi mở</b> (open question): hiện tượng đo được rõ ràng nhưng chưa có lời giải được đồng thuận.", "<b>σ (sigma)</b>: mức chắc chắn của một phép đo; 3σ là “có bằng chứng”, 5σ mới gọi là “phát hiện”."])}
 <h2>1. Bên trong proton và neutron</h2>
 <p>Ta biết proton có spin ½, nhưng cộng spin của các quark lại chỉ được khoảng 30 %. Phần còn lại phải đến từ gluon và chuyển động quay của chúng. Máy va chạm electron – ion (Electron–Ion Collider) đang được xây ở Brookhaven để đo điều này.</p>
+${f("spin3")}
+${f("nuc8")}
 ${H("nuc")}
 <h2>2. Lực hạt nhân & cấu trúc</h2>
+${f("emc2")}
+${f("str10")}
 ${H("str2")}
 <h2>3. Hạt nhân trong vũ trụ</h2>
+${f("lith")}
+${f("ast10")}
 ${H("ast")}
 <div class="callout key"><b>Vì sao điều này quan trọng?</b>Nhiều câu hỏi nối hạt nhân với bầu trời: lớp da neutron của chì cho biết sao neutron to bao nhiêu; phản ứng ¹²C + α quyết định vũ trụ có bao nhiêu carbon và oxygen.</div>`,
         key: ["Spin của các quark chỉ góp khoảng 30 % spin proton.", "Hai cách đo tuổi thọ neutron cho hai đáp số, 878 s và 888 s, chưa rõ vì sao.", "Vụ Nổ Lớn đáng ra phải tạo lithium-7 nhiều gấp khoảng 3 lần lượng thấy được.", "Câu đố bán kính proton gần như đã giải xong: 0,84 fm."],
@@ -36,11 +42,15 @@ ${H("ast")}
 ${moi(["<b>Đảo bền</b> (island of stability): vùng hạt nhân siêu nặng được dự đoán bền hơn hẳn xung quanh.", "<b>Vỏ đầy kế tiếp</b>: sau 82 proton và 126 neutron, số ma thuật tiếp theo có thể là 114, 120 hoặc 126 proton và 184 neutron."])}
 <h2>1. Vì sao có thể có một hòn đảo?</h2>
 <p>Hạt nhân nặng muốn vỡ vì lực đẩy điện. Nhưng nếu số proton và neutron làm đầy vỏ, liên kết thêm đủ để chống lại. Các hạt nhân đã tạo ra cho thấy đúng xu hướng: càng thêm neutron về phía 184, càng sống lâu. ²⁷⁷Cn sống chưa tới 1 mili giây, ²⁸⁵Cn cỡ nửa phút.</p>
+${f("island")}
 ${w("nucmap", { Z: 112, A: 285, view: "d", by: "t" }, "Bật chế độ bán rã và nhìn góc trên bên phải: đi sang phải (thêm neutron), màu chuyển dần về phía sống lâu.")}
+${f("cnlive")}
 <h2>2. Danh mục</h2>
+${f("she15")}
 ${H("she")}
 <h2>3. Khó ở chỗ nào?</h2>
-<p>Muốn tới 184 neutron cần nhiên liệu rất giàu neutron, mà các hạt nhân đem bắn vào nhau đều thiếu neutron. Xác suất thành công cũng cực nhỏ: tạo nguyên tố 118 có khi phải bắn hàng tháng mới được một nguyên tử.</p>`,
+<p>Muốn tới 184 neutron cần nhiên liệu rất giàu neutron, mà các hạt nhân đem bắn vào nhau đều thiếu neutron. Xác suất thành công cũng cực nhỏ: tạo nguyên tố 118 có khi phải bắn hàng tháng mới được một nguyên tử.</p>
+${f("neutdef")}`,
         key: ["Xu hướng sống lâu dần khi thêm neutron ủng hộ ý tưởng đảo bền, nhưng chưa ai tới được tâm đảo.", "Tâm đảo có thể ở Z = 114, 120 hoặc 126, N ≈ 184, tuỳ mô hình.", "Nguyên tố 119 và 120 đang được tìm, tới 2026 chưa công bố thành công.", "Giới hạn cuối cùng của bảng tuần hoàn vẫn chưa biết."],
         quiz: [
           { q: "Số neutron nào được dự đoán là tâm của đảo bền?", num: 184, tol: 0, e: "Hầu hết mô hình cho N = 184 là vỏ đầy tiếp theo." },
@@ -57,11 +67,15 @@ ${H("she")}
 ${moi(["<b>Cộng hưởng</b> (resonance): trạng thái tồn tại trong chớp mắt, hiện ra như một đỉnh trong dữ liệu.", "<b>Trạng thái liên kết</b> (bound state): dính nhau thật sự, cần năng lượng mới tách ra được."])}
 <h2>1. Chỉ có neutron</h2>
 <p>Năm 2022, một nhóm bắn ⁸He vào proton và thấy bốn neutron bay ra cùng nhau với một đỉnh rõ ở 2,37 MeV. Đỉnh thì chắc chắn; đó có phải là một “hạt” bốn neutron hay chỉ là chúng kéo nhau lúc rời đi thì các nhà lí thuyết chưa thống nhất.</p>
+${f("tetra")}
+${f("neu5")}
 ${H("neu")}
 <h2>2. Hình dạng & trạng thái lạ</h2>
+${f("shp10")}
 ${H("shp")}
 <h2>3. Kiểu phân rã chưa ai thấy</h2>
 <p>Nhiều hạt nhân ta gọi là “bền” chỉ đơn giản là chưa ai thấy chúng rã. Danh sách dưới đây gồm cả những phân rã gần như chắc chắn có mà chưa đủ kiên nhẫn để bắt gặp.</p>
+${f("dec8")}
 ${H("dec")}`,
         key: ["Hai neutron không liên kết; bốn neutron cho đỉnh rõ (2022) nhưng bản chất còn tranh luận.", "Vài hình dạng lạ có bằng chứng (bong bóng ³⁴Si), vài hình chỉ là dự đoán (bốn mặt, siêu biến dạng bậc ba).", "Phân rã hai beta không neutrino nếu tìm thấy sẽ chứng minh neutrino là phản hạt của chính nó.", "“Bền” đôi khi chỉ có nghĩa là chưa ai thấy nó rã."],
         quiz: [
@@ -78,10 +92,14 @@ ${H("dec")}`,
         body: `
 ${moi(["<b>Dibaryon</b>: hạt gồm sáu quark.", "<b>Vật chất quark lạ</b> (strange quark matter): “súp” quark u, d, s.", "<b>Phương trình trạng thái</b> (equation of state): vật chất chống lại sức nén mạnh đến đâu."])}
 <h2>1. Hạt nhân có hạt lạ & nhiều quark</h2>
+${f("sqmat")}
+${f("sqm13")}
 ${H("sqm")}
 <div class="callout key"><b>Strangelet có nguy hiểm không?</b>Trước khi bật RHIC và LHC, các nhà vật lí đã xem xét khả năng này và kết luận là an toàn: tia vũ trụ đã va vào Mặt Trăng với năng lượng lớn hơn suốt hàng tỉ năm mà Mặt Trăng vẫn còn đó.</div>
 <h2>2. Vật chất cực đặc & cực nóng</h2>
 <p>Sóng hấp dẫn, kính tia X NICER và va chạm hạt nhân đang cùng nhau thu hẹp các đáp án về lõi sao neutron.</p>
+${f("phase")}
+${f("dns12")}
 ${H("dns")}`,
         key: ["Hạt H, strangelet, sao quark đều là giả thuyết; strangelet đã tìm nhiều nơi mà không thấy.", "Bí ẩn hyperon: hyperon phải làm sao neutron mềm đi, nhưng có sao nặng trên 2 lần Mặt Trời.", "Mì hạt nhân được mọi tính toán dự đoán, nhưng chưa ai thấy trực tiếp.", "Điểm tới hạn của QCD đang được tìm ở RHIC."],
         quiz: [
@@ -99,10 +117,14 @@ ${H("dns")}`,
 ${moi(["<b>Hoà vốn</b> (break-even): thu về bằng năng lượng đã cấp.", "<b>LNT</b> (linear no-threshold): giả định rằng liều nhỏ đến đâu cũng có rủi ro, tỉ lệ thuận với liều."])}
 <h2>1. Những luật đang được thử</h2>
 <p>Lò tự nhiên Oklo là một phép thử bất ngờ: tỉ lệ đồng vị samari để lại cho thấy hằng số cấu trúc tinh tế 2 tỉ năm trước gần như y hệt ngày nay.</p>
+${f("okloc")}
+${f("law6")}
 ${H("law")}
 <h2>2. Công nghệ chưa thành</h2>
+${f("tec8")}
 ${H("tec")}
-<div class="callout key"><b>Đọc tin tức cho đúng</b>Khi báo viết “nhiệt hạch đã có lãi”, hãy hỏi: lãi so với cái gì? Năng lượng laser chiếu vào, hay toàn bộ điện của nhà máy? Hai câu trả lời khác nhau khoảng trăm lần.</div>`,
+<div class="callout key"><b>Đọc tin tức cho đúng</b>Khi báo viết “nhiệt hạch đã có lãi”, hãy hỏi: lãi so với cái gì? Năng lượng laser chiếu vào, hay toàn bộ điện của nhà máy? Hai câu trả lời khác nhau khoảng trăm lần.</div>
+${f("qprof")}`,
         key: ["Chưa thấy hằng số tự nhiên nào thay đổi theo thời gian.", "Rủi ro của liều bức xạ rất thấp (dưới khoảng 100 mSv) quá nhỏ để đo chắc; luật lệ chọn cách thận trọng.", "Nhiệt hạch đã thu hơn năng lượng laser, nhưng chưa có nhà máy điện.", "Nhiệt hạch nhờ muon có thật nhưng không có lãi."],
         quiz: [
           { q: "Lò tự nhiên Oklo giúp kiểm tra điều gì?", o: ["hằng số tự nhiên có đổi theo thời gian không", "tuổi của Mặt Trời", "vận tốc ánh sáng trong nước", "khối lượng electron"], a: 0, e: "Tỉ lệ đồng vị samari ở đó rất nhạy với các hằng số." },
@@ -119,12 +141,16 @@ ${H("tec")}
 ${moi(["<b>Tái lập</b> (reproducibility): người khác làm lại thí nghiệm và thấy cùng kết quả.", "<b>Bị rút lại</b> (retracted): tác giả hoặc tạp chí thu hồi công bố."])}
 <h2>1. Ý tưởng lịch sử đã bị thay thế</h2>
 <p>Những ý tưởng này từng hợp lí với dữ liệu thời đó. Chúng được thay khi có thí nghiệm tốt hơn.</p>
+${f("his6")}
 ${H("his")}
 <h2>2. Tuyên bố không lặp lại được</h2>
+${f("cla10")}
 ${H("cla")}
 <div class="callout key"><b>Chuyện nhiệt hạch lạnh, bản mới</b>Năm 2025, một nhóm ở Canada công bố trên Nature rằng nạp thêm deuterium vào palladium bằng điện hoá làm phản ứng nhiệt hạch tăng khoảng 15 %. Nhưng họ <b>bắn chùm ion</b> vào kim loại, và năng lượng thu vẫn nhỏ hơn cấp rất nhiều. Đó là nhiệt hạch bình thường, không phải “nhiệt hạch lạnh” của năm 1989.</div>
+${f("d2025")}
 <h2>3. Cách phân biệt</h2>
-<ol><li>Nhóm khác có làm lại được không?</li><li>Phép đo có đủ nhạy, có đối chứng không?</li><li>Dữ liệu gốc có mở cho người khác xem không?</li><li>Kết quả có mạnh lên khi thêm dữ liệu, hay yếu đi?</li></ol>`,
+<ol><li>Nhóm khác có làm lại được không?</li><li>Phép đo có đủ nhạy, có đối chứng không?</li><li>Dữ liệu gốc có mở cho người khác xem không?</li><li>Kết quả có mạnh lên khi thêm dữ liệu, hay yếu đi?</li></ol>
+${f("check4")}`,
         key: ["Một kết quả chỉ được tin khi nhóm khác lặp lại được.", "Nhiệt hạch lạnh (1989) không lặp lại được, kể cả trong lần thử công phu công bố năm 2019.", "Công bố nguyên tố 118 năm 1999 bị rút lại; nguyên tố thật được tạo ở Dubna từ 2002."],
         quiz: [
           { q: "Vì sao nhiệt hạch lạnh 1989 bị bác?", o: ["quá đắt", "không ai lặp lại được một cách tin cậy", "vì nguy hiểm", "vì dùng uranium"], a: 1, e: "Nhóm do Google tài trợ thử lại, công bố năm 2019, cũng không thấy bằng chứng." },
@@ -136,7 +162,8 @@ ${H("cla")}
       {
         title: "Tổng kết 2B: tra cứu mọi câu hỏi mở & giả thuyết", level: "NM", min: 8, tags: "tong ket lop 2B tra cuu gia thuyet danh muc hat nhan",
         lead: "Mọi câu hỏi mở, giả thuyết và tuyên bố đã bị bác bỏ của lớp 2B, trong một bộ tra cứu.",
-        body: `
+        body: `${f("map2b")}
+
 <h2>1. Bộ tra cứu</h2>
 ${w("hypo", { set: 2 }, "Gõ tiếng Việt (có dấu hoặc không) hay tiếng Anh. Chạm tên nhóm để mở bài học.")}
 <h2>2. Đọc nhãn thế nào</h2>

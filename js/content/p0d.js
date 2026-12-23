@@ -1,6 +1,6 @@
 /* LỘ TRÌNH NHẬP MÔN · LỚP 2A (bài 12–21): vì sao hạt nhân rã, phản ứng, phân hạch, nhiệt hạch, nguồn gốc nguyên tố, siêu nặng, bức xạ, ứng dụng. */
 (function () {
-  var Chem = window.Chem, w = Chem.w, moi = Chem.newWords;
+  var Chem = window.Chem, w = Chem.w, f = Chem.f, ph = Chem.ph, moi = Chem.newWords;
 
   Chem.extendChapter("nhan", [
       /* 12 */
@@ -11,17 +11,24 @@
 ${moi(["<b>Rào thế</b> (potential barrier): “bức tường” năng lượng quanh hạt nhân.", "<b>Hiệu ứng đường hầm</b> (quantum tunnelling): hạt lượng tử có xác suất nhỏ xuất hiện ở bên kia tường.", "<b>Giá trị Q</b> (Q value): năng lượng toả ra trong phân rã hay phản ứng."])}
 <h2>1. α: chui qua tường</h2>
 <p>Trong ²³⁸U, hạt α có 4,3 MeV nhưng bức tường cao khoảng 30 MeV. Theo vật lí cổ điển thì nó kẹt mãi. Năm 1928, George <b>Gamow</b>, và độc lập là Gurney với Condon, chỉ ra rằng sóng của hạt α vẫn lọt một phần cực nhỏ ra ngoài. Hạt α va vào tường khoảng 10²¹ lần mỗi giây, và trung bình phải thử hàng tỉ năm mới thoát.</p>
+${f("tunn2")}
 <p>Chỉ cần nhiều năng lượng hơn một chút là tường mỏng đi rất nhiều. Đó là <b>luật Geiger – Nuttall</b> (1911): Q tăng gấp đôi, T½ có thể giảm hơn 10²⁰ lần.</p>
+${f("gnlaw")}
 ${w("geiger", { Z: 92 })}
 <h2>2. β: lực yếu đổi loại quark</h2>
 <p>Trong β⁻, một quark d thành quark u nhờ boson W. Lực này rất yếu, nên phân rã β chậm: từ mili giây tới hàng tỉ năm.</p>
+${f("betaq")}
 <p>Electron bay ra với <b>mọi</b> năng lượng từ 0 tới một giá trị lớn nhất. Năng lượng thiếu đi đâu? Năm 1930, <b>Pauli</b> đoán có một hạt vô hình mang nó đi: <b>neutrino</b>. Năm 1934, <b>Fermi</b> viết lí thuyết hoàn chỉnh; năm 1956, Cowan và Reines bắt được neutrino cạnh lò phản ứng.</p>
+${f("bspec")}
 <h2>3. Tự nhiên phân biệt trái và phải</h2>
 <p>Năm 1957, <b>Ngô Kiện Hùng</b> (Chien-Shiung Wu) xếp các hạt nhân ⁶⁰Co quay cùng chiều và thấy electron bay ra nhiều hơn về một phía. Lực yếu <b>không đối xứng gương</b>.</p>
+${f("wu2")}
 <h2>4. Dễ hay khó: chuyển dời được phép và bị cấm</h2>
 <p>Phân rã β nhanh nhất khi spin hạt nhân đổi ít. Loại <b>Fermi</b> không đổi spin, loại <b>Gamow – Teller</b> đổi tối đa 1. Loại đổi nhiều spin gọi là “bị cấm” (forbidden): vẫn xảy ra, nhưng chậm hơn hàng tỉ lần. ⁴⁰K sống 1,25 tỉ năm là vì vậy.</p>
+${f("forb")}
 <h2>5. Hai beta cùng lúc</h2>
-<p>Có hạt nhân không thể β một lần (hạt nhân kế bên nặng hơn) nhưng β <b>hai lần</b> thì được. Phân rã này được dự đoán năm 1935, đo trực tiếp năm 1987 ở ⁸²Se, và là loại phóng xạ chậm nhất: 10¹⁸–10²⁴ năm. Kiểu <i>không</i> nhả neutrino thì chưa ai thấy; xem lớp 2B.</p>`,
+<p>Có hạt nhân không thể β một lần (hạt nhân kế bên nặng hơn) nhưng β <b>hai lần</b> thì được. Phân rã này được dự đoán năm 1935, đo trực tiếp năm 1987 ở ⁸²Se, và là loại phóng xạ chậm nhất: 10¹⁸–10²⁴ năm. Kiểu <i>không</i> nhả neutrino thì chưa ai thấy; xem lớp 2B.</p>
+${f("dbeta")}`,
         key: ["α thoát ra nhờ hiệu ứng đường hầm (Gamow, 1928).", "Luật Geiger – Nuttall: Q càng lớn, T½ càng ngắn, chênh nhau rất nhiều bậc.", "β do lực yếu; neutrino mang phần năng lượng thiếu (Pauli 1930, Fermi 1934, phát hiện 1956).", "Thí nghiệm Wu (1957): lực yếu phân biệt trái và phải.", "Hai beta kèm hai neutrino là loại phóng xạ chậm nhất đã đo."],
         quiz: [
           { q: "Hạt α thoát khỏi hạt nhân nhờ:", o: ["nhiệt độ cao", "hiệu ứng đường hầm lượng tử", "electron kéo ra", "trọng lực"], a: 1, e: "Nó không đủ năng lượng để vượt tường, nhưng có xác suất nhỏ xuất hiện ở bên kia." },
@@ -40,8 +47,10 @@ ${moi(["<b>Phản ứng hạt nhân</b> (nuclear reaction): hai hạt nhân (ho�
 <h2>1. Cách viết</h2>
 <div class="eq">¹⁴N + ⁴He → ¹⁷O + p &nbsp;&nbsp; viết gọn: ¹⁴N(α, p)¹⁷O</div>
 <p>Đây là phản ứng nhân tạo đầu tiên, do Rutherford thực hiện (1917–1919). Năm 1932, Cockcroft và Walton dùng máy gia tốc bắn proton tách đôi lithium.</p>
+${f("react1")}
 <h2>2. Toả hay thu năng lượng</h2>
 <p><b>Q &gt; 0</b>: toả năng lượng. <b>Q &lt; 0</b>: phải cấp năng lượng thì mới xảy ra. Chỉ cần biết khối lượng trước và sau là tính được Q.</p>
+${f("qpm")}
 ${w("qval", { i: 0 })}
 <h2>3. Các loại phản ứng</h2>
 <table><tr><th>Loại</th><th>Chuyện gì xảy ra</th></tr>
@@ -52,10 +61,14 @@ ${w("qval", { i: 0 })}
 <tr><td><b>Phản ứng quang hạt nhân</b> (photonuclear)</td><td>gamma đánh bật nucleon</td></tr>
 <tr><td><b>Bắn vỡ</b> (spallation), <b>phân mảnh</b> (fragmentation)</td><td>hạt rất nhanh làm hạt nhân văng nhiều mảnh</td></tr>
 <tr><td><b>Phân hạch</b>, <b>nhiệt hạch</b></td><td>tách đôi, hoặc ghép lại (hai bài sau)</td></tr></table>
+${f("rtyp")}
 <h2>4. Vì sao neutron rất hữu ích?</h2>
 <p>Neutron không mang điện nên không bị đẩy. Neutron <b>chậm</b> (neutron nhiệt, khoảng 0,025 eV) thường dễ bị bắt hơn neutron nhanh, vì nó ở lại gần hạt nhân lâu hơn. Fermi phát hiện điều này năm 1934. Vài hạt nhân có tiết diện khổng lồ: ¹³⁵Xe khoảng 2,6 triệu barn, nên nó “ăn” neutron trong lò phản ứng.</p>
+${f("slown")}
+${f("barn")}
 <h2>5. Chì thành vàng, thật sự</h2>
-<p>Ở LHC, khi hai hạt nhân chì lướt sát nhau, điện trường cực mạnh có thể đánh bật 3 proton khỏi chì (82 → 79). Thí nghiệm ALICE công bố năm 2025: khoảng 86 tỉ hạt nhân vàng được tạo ra trong đợt chạy 2015–2018, tổng cộng chừng 29 phần nghìn tỉ gam, và chúng tan ngay sau đó.</p>`,
+<p>Ở LHC, khi hai hạt nhân chì lướt sát nhau, điện trường cực mạnh có thể đánh bật 3 proton khỏi chì (82 → 79). Thí nghiệm ALICE công bố năm 2025: khoảng 86 tỉ hạt nhân vàng được tạo ra trong đợt chạy 2015–2018, tổng cộng chừng 29 phần nghìn tỉ gam, và chúng tan ngay sau đó.</p>
+${f("pbau")}`,
         key: ["Phản ứng hạt nhân bảo toàn A và điện tích; Q tính từ chênh lệch khối lượng.", "Tiết diện (barn) cho biết phản ứng dễ xảy ra đến đâu.", "Neutron chậm rất dễ bị bắt vì không bị lực điện đẩy.", "Các loại: bắt neutron, hạt nhân hợp phần, trực tiếp, bắn vỡ, phân hạch, nhiệt hạch."],
         quiz: [
           { q: "Trong ⁹Be + ⁴He → ¹²C + X, X là:", o: ["proton", "neutron", "electron", "hạt α"], a: 1, e: "A: 9 + 4 − 12 = 1; Z: 4 + 2 − 6 = 0 ⇒ neutron. Chadwick tìm ra neutron bằng phản ứng này." },
@@ -73,22 +86,31 @@ ${w("qval", { i: 0 })}
 ${moi(["<b>Phân hạch</b> (fission): hạt nhân nặng vỡ thành hai mảnh lớn.", "<b>Phản ứng dây chuyền</b> (chain reaction): neutron từ lần vỡ này gây ra lần vỡ sau.", "<b>Chất làm chậm</b> (moderator): chất hãm neutron, như nước hoặc than chì."])}
 <h2>1. Khám phá</h2>
 <p>Cuối năm 1938, Otto <b>Hahn</b> và Fritz <b>Strassmann</b> bắn neutron vào uranium và tìm thấy bari, nhẹ hơn gần một nửa. Lise <b>Meitner</b> và Otto <b>Frisch</b> giải thích: hạt nhân đã vỡ đôi như giọt chất lỏng. Chỉ Hahn được Nobel; việc bỏ sót Meitner nay được xem là bất công.</p>
+${f("fiss4")}
 <h2>2. Chuyện gì xảy ra</h2>
 <div class="eq">²³⁵U + n → ²³⁶U* → ¹⁴¹Ba + ⁹²Kr + 3n &nbsp;&nbsp; (một trong hàng trăm cách vỡ)</div>
 <table><tr><th>Năng lượng một lần vỡ</th><th>≈ 200 MeV</th></tr>
 <tr><td>Hai mảnh bay ra</td><td>≈ 170 MeV</td></tr><tr><td>Neutron, gamma</td><td>≈ 12 MeV</td></tr><tr><td>Mảnh phóng xạ β, γ về sau</td><td>≈ 13 MeV</td></tr><tr><td>Neutrino (bay mất)</td><td>≈ 9 MeV</td></tr></table>
+${f("fise")}
 <p>Hai mảnh thường <b>không bằng nhau</b>: một mảnh quanh A ≈ 95, một mảnh quanh A ≈ 140, do các vỏ của mẫu vỏ. Trung bình có <b>2,4 neutron</b> bay ra.</p>
+${f("fisy")}
 <h2>3. Dây chuyền có kiểm soát</h2>
 <p>Gọi k là số neutron của lần vỡ này gây ra lần vỡ kế tiếp. k &lt; 1: tắt dần. <b>k = 1</b>: chạy đều, đó là lò phản ứng. k &gt; 1: tăng lên.</p>
+${f("chaink")}
 <p>Lò điều khiển được nhờ <b>neutron trễ</b> (delayed neutrons): khoảng 0,65 % neutron đến muộn vài giây tới cả phút, từ các mảnh vỡ như ⁸⁷Br. Nhờ chút trễ đó, thanh điều khiển kịp di chuyển.</p>
+${f("delay")}
 <ul>
 <li>Lò đầu tiên: Chicago Pile-1, ngày 2/12/1942, nhóm Fermi.</li>
 <li>Chỉ ²³⁵U (0,72 % uranium tự nhiên), ²³³U, ²³⁹Pu, ²⁴¹Pu vỡ dễ với neutron chậm: gọi là <b>fissile</b>. ²³⁸U và ²³²Th có thể nuốt neutron để thành chất đó: gọi là <b>fertile</b>.</li>
 <li>Hiện nay có khoảng 440 lò, cho chừng 9 % điện thế giới.</li></ul>
+${f("reactor")}
+${f("fertile")}
 <h2>4. Lò phản ứng của tự nhiên</h2>
 <p>Ở <b>Oklo</b> (Gabon), khoảng 2 tỉ năm trước, quặng uranium ngập nước đã tự chạy phản ứng dây chuyền suốt hàng trăm nghìn năm. Khi đó ²³⁵U còn chiếm khoảng 3 %. Người ta nhận ra năm 1972 vì quặng ở đây thiếu ²³⁵U.</p>
+${f("oklo")}
 <h2>5. Phân hạch không cần neutron</h2>
-<p>Hạt nhân rất nặng tự vỡ được (Flerov và Petrzhak, 1940). Với ²³⁸U chuyện này cực hiếm, còn ²⁵²Cf thì khoảng 3 % số lần phân rã. Đây cũng là một lí do bảng tuần hoàn có giới hạn.</p>`,
+<p>Hạt nhân rất nặng tự vỡ được (Flerov và Petrzhak, 1940). Với ²³⁸U chuyện này cực hiếm, còn ²⁵²Cf thì khoảng 3 % số lần phân rã. Đây cũng là một lí do bảng tuần hoàn có giới hạn.</p>
+${f("sfis")}`,
         key: ["Neutron chậm làm ²³⁵U vỡ thành hai mảnh, toả ≈ 200 MeV và ≈ 2,4 neutron.", "Lò phản ứng giữ k = 1; neutron trễ (≈ 0,65 %) giúp điều khiển được.", "Fissile: ²³³U, ²³⁵U, ²³⁹Pu, ²⁴¹Pu. Fertile: ²³²Th, ²³⁸U.", "Oklo là lò phân hạch tự nhiên cách đây khoảng 2 tỉ năm."],
         quiz: [
           { q: "Ai giải thích rằng uranium đã vỡ đôi?", o: ["Meitner và Frisch", "Curie", "Rutherford", "Einstein"], a: 0, e: "Hahn và Strassmann làm thí nghiệm hoá học; Meitner và Frisch giải thích bằng vật lí đầu năm 1939." },
@@ -106,15 +128,20 @@ ${moi(["<b>Phân hạch</b> (fission): hạt nhân nặng vỡ thành hai mảnh
 ${moi(["<b>Nhiệt hạch</b> (fusion): hai hạt nhân nhẹ ghép thành hạt nhân nặng hơn.", "<b>Plasma</b>: khí nóng đến mức electron tách khỏi hạt nhân.", "<b>Tokamak</b>: bình hình bánh vòng giữ plasma bằng từ trường."])}
 <h2>1. Vì sao phải nóng?</h2>
 <p>Hai hạt nhân dương đẩy nhau. Phải nóng hàng chục triệu độ chúng mới lao đủ gần. Ngay cả ở tâm Mặt Trời (15,7 triệu K), năng lượng trung bình vẫn thấp hơn rào Coulomb khoảng 1 000 lần. Phản ứng chạy được nhờ <b>hiệu ứng đường hầm</b> và nhờ một số ít hạt rất nhanh; vùng năng lượng thuận lợi nhất gọi là <b>đỉnh Gamow</b>.</p>
+${f("coul")}
+${f("gampk")}
 <h2>2. Mặt Trời chạy bằng gì</h2>
 <div class="eq">4 ¹H → ⁴He + 2 e⁺ + 2 νₑ &nbsp;&nbsp; (26,7 MeV)</div>
 <ul>
 <li><b>Chuỗi proton – proton</b> (pp chain): khoảng 99 % năng lượng của Mặt Trời. Bước đầu p + p cần lực yếu nên cực chậm: một proton trung bình phải đợi hàng tỉ năm. Vì vậy Mặt Trời cháy từ từ.</li>
 <li><b>Chu trình CNO</b>: carbon làm “chất xúc tác”; chiếm ưu thế ở sao nặng hơn Mặt Trời. Neutrino của nó được Borexino bắt năm 2020.</li></ul>
+${f("ppc")}
+${f("cno")}
 <h2>3. Trên Trái Đất: deuterium + tritium</h2>
 <div class="eq">²H + ³H → ⁴He (3,5 MeV) + n (14,1 MeV)</div>
 ${w("qval", { i: 0 }, "Thử so D + T với p + ¹¹B và với phân hạch uranium.")}
 <p>Cần khoảng 150 triệu độ, nóng gấp 10 lần tâm Mặt Trời, vì trên Trái Đất plasma loãng hơn nhiều. <b>Tiêu chuẩn Lawson</b> nói rằng tích của mật độ, nhiệt độ và thời gian giữ nhiệt phải đủ lớn.</p>
+${f("dt")}
 <h2>4. Đã làm được đến đâu</h2>
 <table><tr><th>Máy</th><th>Kết quả</th></tr>
 <tr><td>NIF (Mỹ, laser)</td><td>12/2022: thu 3,15 MJ từ 2,05 MJ laser, lần đầu “có lãi” ở viên nhiên liệu; 4/2025: 8,6 MJ từ 2,08 MJ</td></tr>
@@ -122,11 +149,14 @@ ${w("qval", { i: 0 }, "Thử so D + T với p + ¹¹B và với phân hạch ura
 <tr><td>WEST (Pháp, tokamak)</td><td>12/2/2025: giữ plasma 1 337 giây</td></tr>
 <tr><td>Wendelstein 7-X (Đức, stellarator)</td><td>2025: giữ plasma nóng, đặc suốt 43 giây ở mức kỉ lục</td></tr>
 <tr><td>ITER (Pháp)</td><td>đang xây</td></tr></table>
+${f("fusdev")}
 <div class="callout key"><b>Chưa phải nhà máy điện</b>“Có lãi” ở NIF chỉ tính so với năng lượng laser chiếu vào viên nhiên liệu. Cả hệ thống laser tiêu thụ điện nhiều hơn khoảng 100 lần. Chưa nơi nào phát điện từ nhiệt hạch.</div>
+${f("nifg")}
 <h2>5. Hai cách khác đã thấy</h2>
 <ul>
 <li><b>Nhiệt hạch nhờ muon</b> (muon-catalysed fusion): thay electron bằng muon nặng hơn 207 lần, hai hạt nhân gần nhau đến mức tự ghép, ngay ở nhiệt độ thường. Có thật từ 1956, nhưng tạo muon tốn hơn năng lượng thu về.</li>
-<li><b>Bắn chùm hạt</b> vào bia: dễ làm, dùng để tạo neutron, nhưng luôn lỗ năng lượng.</li></ul>`,
+<li><b>Bắn chùm hạt</b> vào bia: dễ làm, dùng để tạo neutron, nhưng luôn lỗ năng lượng.</li></ul>
+${f("mucf")}`,
         key: ["Nhiệt hạch cần nhiệt độ rất cao để thắng lực đẩy điện, và nhờ thêm hiệu ứng đường hầm.", "Mặt Trời: 4 ¹H → ⁴He, 26,7 MeV; chủ yếu qua chuỗi pp.", "Trên Trái Đất: D + T → ⁴He + n, 17,6 MeV, cần ≈ 150 triệu độ.", "NIF đã thu hơn năng lượng laser (2022), nhưng chưa có điện nhiệt hạch."],
         quiz: [
           { q: "Phản ứng nào dễ nhất cho lò nhiệt hạch hiện nay?", o: ["p + ¹¹B", "D + T", "He + He", "U + n"], a: 1, e: "D + T có tiết diện lớn nhất ở nhiệt độ thấp nhất." },
@@ -144,6 +174,8 @@ ${w("qval", { i: 0 }, "Thử so D + T với p + ¹¹B và với phân hạch ura
 ${moi(["<b>Tổng hợp hạt nhân</b> (nucleosynthesis): quá trình tạo ra các hạt nhân mới.", "<b>Quá trình s</b> (slow) và <b>r</b> (rapid): hạt nhân nuốt neutron chậm hoặc nhanh để lớn dần.", "<b>Kilonova</b>: vụ nổ sáng khi hai sao neutron nhập vào nhau."])}
 <h2>1. Ba phút đầu tiên</h2>
 <p>Từ khoảng 10 giây tới 20 phút sau Vụ Nổ Lớn, vũ trụ đủ nóng để ghép hạt nhân: thành <b>75 % hydrogen, 25 % heli</b> theo khối lượng, cùng chút ít deuterium, heli-3, lithium. Rồi nó nguội đi và dừng lại. Không có hạt nhân bền nào có A = 5 hoặc A = 8, nên con đường lên cao bị đứt.</p>
+${f("bbn3")}
+${f("gap58")}
 <h2>2. Các ngôi sao nấu tiếp</h2>
 <table><tr><th>Giai đoạn</th><th>Nhiệt độ</th><th>Tạo ra</th></tr>
 <tr><td>Đốt hydrogen</td><td>≈ 15 triệu K</td><td>He</td></tr>
@@ -151,6 +183,7 @@ ${moi(["<b>Tổng hợp hạt nhân</b> (nucleosynthesis): quá trình tạo ra 
 <tr><td>Đốt carbon, neon, oxygen</td><td>≈ 0,6 – 2 tỉ K</td><td>Ne, Na, Mg, Si, S…</td></tr>
 <tr><td>Đốt silicon</td><td>≈ 3 tỉ K</td><td>tới vùng Fe, Ni</td></tr></table>
 <p>Với sao rất nặng, giai đoạn silicon chỉ kéo dài khoảng một ngày. Đến sắt – nickel thì ghép thêm không toả năng lượng nữa: lõi sụp, và sao nổ thành <b>siêu tân tinh</b>.</p>
+${f("starlay")}
 <h2>3. Nặng hơn sắt: nuốt neutron</h2>
 <table><tr><th>Quá trình</th><th>Ở đâu</th><th>Tạo ra</th></tr>
 <tr><td><b>s</b> – chậm</td><td>sao khổng lồ già</td><td>Sr, Ba, Pb… khoảng một nửa số hạt nhân nặng</td></tr>
@@ -158,10 +191,13 @@ ${moi(["<b>Tổng hợp hạt nhân</b> (nucleosynthesis): quá trình tạo ra 
 <tr><td><b>γ</b> (p-process)</td><td>siêu tân tinh</td><td>vài hạt nhân hiếm giàu proton</td></tr>
 <tr><td><b>rp</b> – nuốt proton nhanh</td><td>bùng nổ tia X trên sao neutron</td><td>hạt nhân giàu proton tới khoảng A ≈ 100</td></tr>
 <tr><td><b>Tia vũ trụ bắn vỡ</b></td><td>khoảng không giữa các sao</td><td>phần lớn Li, Be, B</td></tr></table>
+${f("heavy5")}
+${f("rsproc")}
 <p>Bằng chứng: năm 1952 người ta thấy <b>technetium</b> trong sao, một nguyên tố chỉ sống tối đa vài triệu năm, nên sao phải đang tạo ra nó. Ngày 17/8/2017, sóng hấp dẫn và ánh sáng của hai sao neutron nhập nhau (GW170817) cho thấy nguyên tố nặng mới sinh, trong đó có <b>strontium</b>. Năm 2025, phân tích lại một loé khổng lồ năm 2004 của sao từ SGR 1806−20 cho thấy nó cũng tạo nguyên tố nặng.</p>
 <h2>4. Cơ thể bạn từ đâu mà ra</h2>
 <table><tr><th>Nguyên tố</th><th>Nguồn chính</th></tr>
 <tr><td>H</td><td>Vụ Nổ Lớn</td></tr><tr><td>C, N</td><td>sao nhẹ và vừa lúc về già</td></tr><tr><td>O, Mg, Na</td><td>sao nặng</td></tr><tr><td>Ca, Fe</td><td>siêu tân tinh, nhất là loại Ia với sắt</td></tr><tr><td>I</td><td>phần lớn từ quá trình r</td></tr></table>
+${f("bodyel")}
 <div class="callout fun"><b>Bạn là bụi sao</b>Trừ hydrogen, gần như mọi nguyên tử trong cơ thể bạn từng ở trong một ngôi sao.</div>`,
         key: ["Vụ Nổ Lớn tạo H, He và chút Li; sao tạo từ C tới Fe – Ni.", "Nặng hơn sắt chủ yếu nhờ nuốt neutron: quá trình s (chậm) và r (nhanh).", "GW170817 (2017) xác nhận sao neutron nhập nhau tạo nguyên tố nặng.", "Li, Be, B phần lớn do tia vũ trụ bắn vỡ hạt nhân khác."],
         quiz: [
@@ -184,6 +220,7 @@ ${moi(["<b>Nguyên tố siêu urani</b> (transuranium element): Z lớn hơn 92.
 <li><b>95–103</b>: nuốt neutron trong lò, hoặc bắn hạt nhẹ; ²⁵⁴Es và ²⁵⁷Fm là gần tới giới hạn của cách nuốt neutron.</li>
 <li><b>104–113</b>: bắn ion nặng vào chì, bismuth (“nhiệt hạch nguội”, cold fusion theo nghĩa hạt nhân nguội) hoặc vào actinide.</li>
 <li><b>112–118</b>: bắn ⁴⁸Ca vào các actinide như Pu, Cm, Bk, Cf.</li></ul>
+${f("ladd")}
 <table><tr><th>Z</th><th>Tên</th><th>Đồng vị sống lâu (đã biết)</th></tr>
 <tr><td>112</td><td>copernicium</td><td>²⁸⁵Cn, cỡ nửa phút</td></tr>
 <tr><td>113</td><td>nihonium</td><td>²⁸⁶Nh, cỡ 10 giây</td></tr>
@@ -192,14 +229,19 @@ ${moi(["<b>Nguyên tố siêu urani</b> (transuranium element): Z lớn hơn 92.
 <tr><td>116</td><td>livermorium</td><td>²⁹³Lv, cỡ 0,07 giây</td></tr>
 <tr><td>117</td><td>tennessine</td><td>²⁹⁴Ts, cỡ 0,07 giây</td></tr>
 <tr><td>118</td><td>oganesson</td><td>²⁹⁴Og, dưới 1 mili giây</td></tr></table>
+${f("shemake")}
 ${w("chain", { i: 10 }, "Các nguyên tố siêu nặng được nhận ra nhờ chuỗi α của chúng. Đây là chuỗi của ²⁹⁴Og.")}
 <p class="hint">Bảng nuclide trong app còn ghi ²⁹⁵Og theo bộ số liệu NUBASE2020; dấu hiệu của nó chưa được xác nhận.</p>
 <h2>2. Chuỗi 113–118 có tên từ 2012–2016</h2>
 <p>Flerovium và livermorium được đặt tên năm 2012; nihonium, moscovium, tennessine, oganesson năm 2016. Hàng thứ bảy của bảng tuần hoàn đầy kín. Năm 2024, Berkeley tạo nguyên tố 116 bằng chùm <b>titanium-50</b> thay cho ⁴⁸Ca: chỉ hai nguyên tử sau 22 ngày, nhưng mở đường cho nguyên tố 120.</p>
+${f("row7")}
 <h2>3. Mép neutron và mép proton</h2>
 <p>Thêm quá nhiều proton hay neutron thì chúng “nhỏ giọt” ra ngoài. Mép phía proton đã được đo tới tận các nguyên tố nặng. Mép phía neutron mới biết chắc tới <b>neon</b> (Z = 10). Vẽ tiếp mép này là một mục tiêu lớn của vật lí hạt nhân.</p>
+${f("drip2")}
 <h2>4. Săn hạt nhân hiếm</h2>
-<p>Các máy như FRIB (Mỹ), RIBF (Nhật), GSI/FAIR (Đức), ISOLDE (CERN), GANIL (Pháp), HIRFL (Trung Quốc) bắn vỡ hạt nhân nặng rồi lọc lấy mảnh lạ trong vài phần triệu giây. Riêng năm 2025 có ²⁰Al (nhả ba proton), ¹⁸⁸At (nhả proton) và ²⁵⁷Sg. Khối lượng của chúng được cân trong <b>bẫy Penning</b> hoặc vòng lưu trữ, chính xác tới phần tỉ.</p>`,
+<p>Các máy như FRIB (Mỹ), RIBF (Nhật), GSI/FAIR (Đức), ISOLDE (CERN), GANIL (Pháp), HIRFL (Trung Quốc) bắn vỡ hạt nhân nặng rồi lọc lấy mảnh lạ trong vài phần triệu giây. Riêng năm 2025 có ²⁰Al (nhả ba proton), ¹⁸⁸At (nhả proton) và ²⁵⁷Sg. Khối lượng của chúng được cân trong <b>bẫy Penning</b> hoặc vòng lưu trữ, chính xác tới phần tỉ.</p>
+${f("frag")}
+${f("penn")}`,
         key: ["Nguyên tố 93–118 được tìm ra nhờ con người tạo chúng (tự nhiên chỉ có vết neptunium, plutonium); 113, 115, 117, 118 được đặt tên năm 2016.", "Phần lớn nguyên tố 112–118 tạo bằng cách bắn ⁴⁸Ca vào actinide.", "Càng lên cao hạt nhân càng chóng rã: ²⁹⁴Og sống dưới 1 mili giây.", "Đường giới hạn neutron mới biết chắc tới neon."],
         quiz: [
           { q: "Nguyên tố nặng nhất đã được công nhận có Z bằng:", num: 118, tol: 0, e: "Oganesson (Og)." },
@@ -221,9 +263,11 @@ ${moi(["<b>Bức xạ ion hoá</b> (ionising radiation): đủ năng lượng đ
 <tr><td>β</td><td>vài mm nhôm hoặc nhựa</td><td>có thể bỏng da</td></tr>
 <tr><td>γ, tia X</td><td>chì, bê tông dày</td><td>giảm dần, không bao giờ hết hẳn</td></tr>
 <tr><td>neutron</td><td>nước, paraffin, bê tông</td><td>có thể làm vật khác thành phóng xạ</td></tr></table>
+${f("shield")}
 <h2>2. Hệ số tác hại</h2>
 <p>Cùng một gray, hạt α gây hại hơn vì nó dồn năng lượng vào quãng rất ngắn. Hệ số: γ, X, β là 1; proton 2; neutron 2,5–20 tuỳ năng lượng; <b>α là 20</b>.</p>
 <div class="eq">Liều tương đương (Sv) = liều hấp thụ (Gy) × hệ số</div>
+${f("wfac")}
 <h2>3. Bao nhiêu là nhiều?</h2>
 <table><tr><th>Nguồn</th><th>Liều (mSv)</th></tr>
 <tr><td>Chụp X-quang ngực</td><td>≈ 0,02–0,1</td></tr>
@@ -234,8 +278,10 @@ ${moi(["<b>Bức xạ ion hoá</b> (ionising radiation): đủ năng lượng đ
 <tr><td>Giới hạn cho nhân viên bức xạ, trung bình mỗi năm</td><td>20</td></tr>
 <tr><td>Một lần gây bệnh phóng xạ cấp</td><td>từ ≈ 1 000</td></tr>
 <tr><td>Một lần, không chữa trị, khoảng nửa số người tử vong</td><td>≈ 4 000–5 000</td></tr></table>
+${f("dose")}
 <h2>4. Tự bảo vệ: ba chữ</h2>
 <p><b>Thời gian</b> ngắn, <b>khoảng cách</b> xa, <b>che chắn</b> dày. Ra xa gấp đôi thì liều từ một nguồn nhỏ giảm bốn lần.</p>
+${f("alara")}
 <div class="callout key"><b>Nhiễm xạ khác với bị chiếu xạ</b>Bị chiếu xạ (irradiated) giống như được rọi đèn: tắt đèn là hết. Nhiễm xạ (contaminated) là dính chất phóng xạ: phải rửa đi. Chụp X-quang không làm bạn thành phóng xạ.</div>
 <h2>5. Nhìn thấy thứ vô hình</h2>
 <ul>
@@ -243,7 +289,8 @@ ${moi(["<b>Bức xạ ion hoá</b> (ionising radiation): đủ năng lượng đ
 <li><b>Đầu dò nhấp nháy</b> (scintillator): biến tia thành ánh sáng.</li>
 <li><b>Đầu dò germani</b>: đo năng lượng gamma rất chính xác, nhận ra từng đồng vị.</li>
 <li><b>Buồng mây</b> (cloud chamber): thấy vệt bay của hạt, có thể tự làm bằng đá khô và cồn.</li>
-<li><b>Ánh sáng Cherenkov</b>: quầng xanh trong bể nước lò phản ứng, phát khi hạt bay nhanh hơn ánh sáng <i>trong nước</i>.</li></ul>`,
+<li><b>Ánh sáng Cherenkov</b>: quầng xanh trong bể nước lò phản ứng, phát khi hạt bay nhanh hơn ánh sáng <i>trong nước</i>.</li></ul>
+${f("detec")}`,
         key: ["α chặn bằng giấy, β bằng nhôm, γ bằng chì hoặc bê tông, neutron bằng nước.", "Gray đo năng lượng nhận vào; sievert có tính tác hại (α nhân 20).", "Nền tự nhiên ≈ 2,4 mSv mỗi năm.", "Bảo vệ: thời gian ngắn, khoảng cách xa, che chắn dày."],
         quiz: [
           { q: "Cùng 1 gray, tia nào gây hại sinh học nhiều nhất?", o: ["γ", "β", "α", "tia X"], a: 2, e: "Hệ số của α là 20, còn γ, X và β là 1." },
@@ -267,17 +314,22 @@ ${moi(["<b>Chất đánh dấu</b> (tracer): chất có gắn đồng vị phón
 <tr><td>Thuốc phóng xạ “tìm và diệt” (theranostics)</td><td>¹⁷⁷Lu, ²²⁵Ac, ²²³Ra gắn vào phân tử bám khối u</td></tr>
 <tr><td>Xạ trị proton và ion carbon</td><td>dồn liều vào đúng độ sâu, gọi là <b>đỉnh Bragg</b></td></tr>
 <tr><td>Khử trùng dụng cụ</td><td>⁶⁰Co</td></tr></table>
+${f("petf")}
+${f("medi")}
 <h2>2. Đồng hồ của thời gian</h2>
 <table><tr><th>Đồng hồ</th><th>T½</th><th>Định tuổi</th></tr>
 <tr><td>¹⁴C → ¹⁴N</td><td>≈ 5 700 năm</td><td>gỗ, xương, vải: tới ≈ 50 000 năm</td></tr>
 <tr><td>⁴⁰K → ⁴⁰Ar</td><td>1,25 tỉ năm</td><td>đá núi lửa</td></tr>
 <tr><td>²³⁸U → ²⁰⁶Pb và ²³⁵U → ²⁰⁷Pb</td><td>4,46 và 0,70 tỉ năm</td><td>khoáng zircon; hai đồng hồ tự kiểm tra nhau</td></tr>
 <tr><td>⁸⁷Rb → ⁸⁷Sr</td><td>≈ 50 tỉ năm</td><td>đá rất cổ, thiên thạch</td></tr></table>
+${f("c14")}
+${f("clocks")}
 <p>Nhờ thiên thạch và chì, ta biết Trái Đất khoảng <b>4,54 tỉ năm tuổi</b>. Mẩu khoáng cổ nhất đã biết, một hạt zircon ở Úc, khoảng 4,4 tỉ năm.</p>
 <h2>3. Năng lượng</h2>
 <ul>
 <li>Lò phân hạch: điện, tàu ngầm, tàu phá băng.</li>
 <li><b>Pin đồng vị</b> (radioisotope thermoelectric generator, RTG): nhiệt từ ²³⁸Pu (T½ 88 năm) nuôi Voyager từ 1977, và các xe tự hành Curiosity, Perseverance trên Sao Hoả.</li></ul>
+${f("rtg")}
 <h2>4. Công nghiệp, khoa học, đời sống</h2>
 <ul>
 <li>Báo khói dùng một chút ²⁴¹Am.</li>
@@ -286,6 +338,7 @@ ${moi(["<b>Chất đánh dấu</b> (tracer): chất có gắn đồng vị phón
 <li><b>Tán xạ neutron</b>: nhìn vị trí nguyên tử hydrogen và từ tính trong vật liệu.</li>
 <li>Theo dõi nước ngầm, dòng hải lưu, phân bón trong đất.</li>
 <li>Diệt khuẩn thực phẩm, tạo giống cây mới.</li></ul>
+${f("indus")}
 <div class="callout key"><b>Chọn đồng vị thế nào?</b>Cho chụp hình: T½ vài giờ, nhả gamma, ít gây hại. Cho điều trị: nhả α hoặc β để dồn năng lượng tại chỗ. Cho định tuổi: T½ cùng cỡ với tuổi cần đo.</div>`,
         key: ["Y học: ⁹⁹ᵐTc và ¹⁸F để chụp; ¹³¹I, ¹⁷⁷Lu, ²²⁵Ac để trị.", "Định tuổi: ¹⁴C cho vài chục nghìn năm, U – Pb cho hàng tỉ năm; Trái Đất ≈ 4,54 tỉ năm.", "RTG dùng ²³⁸Pu cấp điện cho tàu vũ trụ.", "Chọn đồng vị theo T½ và loại tia phù hợp với việc cần làm."],
         quiz: [
@@ -304,21 +357,28 @@ ${moi(["<b>Chất đánh dấu</b> (tracer): chất có gắn đồng vị phón
 ${moi(["<b>Siêu hạt nhân</b> (hypernucleus): hạt nhân có thêm một hyperon, hạt chứa quark lạ.", "<b>Plasma quark – gluon</b> (quark–gluon plasma): vật chất nóng đến mức nucleon tan ra.", "<b>Sao neutron</b> (neutron star): lõi sao sụp lại, gần như một hạt nhân khổng lồ."])}
 <h2>1. Siêu hạt nhân</h2>
 <p>Năm 1952, Marian Danysz và Jerzy Pniewski thấy trong tia vũ trụ một hạt nhân chứa hạt <b>Λ</b> (uds). Vì Λ không phải proton hay neutron, nó chui được vào tận tâm hạt nhân. Đến nay có vài chục loại, gồm cả loại chứa <b>hai Λ</b> (sự kiện Nagara, 2001) và chứa hạt <b>Ξ</b>. Chúng sống khoảng 2×10⁻¹⁰ s.</p>
+${f("hyper")}
 <h2>2. Phản hạt nhân</h2>
 <table><tr><th>Phản hạt nhân</th><th>Năm</th></tr>
 <tr><td>phản deuteron</td><td>1965</td></tr><tr><td>phản heli-3</td><td>1970</td></tr><tr><td>phản siêu triton (có phản Λ)</td><td>2010</td></tr><tr><td>phản heli-4</td><td>2011, 18 hạt nhân ở RHIC</td></tr><tr><td>phản hyperhydrogen-4</td><td>2024, khoảng 16 hạt nhân ở RHIC</td></tr></table>
+${f("antin")}
 <h2>3. Tan nucleon thành “súp” quark</h2>
 <p>Va chạm hai hạt nhân vàng hoặc chì ở RHIC (từ 2000) và LHC (từ 2010) tạo ra <b>plasma quark – gluon</b>, nóng khoảng 2 nghìn tỉ độ trở lên. Đây là trạng thái của vũ trụ trong vài phần triệu giây đầu tiên. Bất ngờ lớn: nó chảy như một <b>chất lỏng gần hoàn hảo</b>, nhớt ít nhất từng đo, chứ không loãng như khí.</p>
+${f("qgps")}
 <h2>4. Hạt nhân cũng sôi được</h2>
 <p>Nung hạt nhân tới khoảng 5 MeV (khoảng 60 tỉ độ) thì nó vỡ thành nhiều mảnh, giống nước sôi: <b>chuyển pha lỏng – khí</b> của vật chất hạt nhân (nuclear liquid–gas transition).</p>
+${f("boiln")}
 <h2>5. Sao neutron</h2>
 <p>Phát hiện năm 1967 nhờ pulsar (Jocelyn Bell Burnell). Nặng 1–2 lần Mặt Trời, bán kính khoảng 12 km. Lớp vỏ là hạt nhân rất giàu neutron, phía dưới gần như toàn neutron. Ngôi sao nặng nhất được cân chắc chắn là khoảng <b>2,1 lần Mặt Trời</b> (PSR J0740+6620). Lõi trong cùng là gì thì chưa biết: xem lớp 2B.</p>
+${f("nstar")}
 <h2>6. Nguyên tử với hạt khác thay electron</h2>
 <p>Muon, pion, kaon hay phản proton đều có thể quay quanh hạt nhân. Vì nặng hơn electron, chúng ở rất gần và “sờ” được hình dạng hạt nhân. Nguyên tử muon chính là thứ đã cho bán kính proton 0,84 fm.</p>
+${f("exoat")}
 <h2>7. Hai sự thật về nucleon bên trong hạt nhân</h2>
 <ul>
 <li><b>Cặp tương quan tầm ngắn</b> (short-range correlations): khoảng 20 % nucleon lúc nào cũng dính sát từng đôi, chạy rất nhanh; đa số là cặp proton – neutron.</li>
-<li><b>Hiệu ứng EMC</b> (1983): quark trong nucleon ở hạt nhân chuyển động khác lúc nucleon tự do. Hiện tượng thì chắc chắn, nguyên nhân thì còn bàn.</li></ul>`,
+<li><b>Hiệu ứng EMC</b> (1983): quark trong nucleon ở hạt nhân chuyển động khác lúc nucleon tự do. Hiện tượng thì chắc chắn, nguyên nhân thì còn bàn.</li></ul>
+${f("srcemc")}`,
         key: ["Siêu hạt nhân chứa hyperon như Λ; đã có vài chục loại.", "Phản hạt nhân nặng nhất loại thường: phản heli-4 (2011).", "Plasma quark – gluon là chất lỏng gần hoàn hảo, nóng khoảng 2 nghìn tỉ độ.", "Sao neutron nặng 1–2 lần Mặt Trời, bán kính khoảng 12 km."],
         quiz: [
           { q: "Siêu hạt nhân khác hạt nhân thường ở chỗ:", o: ["to gấp trăm lần", "có hạt chứa quark lạ", "không có proton", "không có khối lượng"], a: 1, e: "Ví dụ hạt Λ (uds) thay cho một nucleon." },
@@ -332,7 +392,8 @@ ${moi(["<b>Siêu hạt nhân</b> (hypernucleus): hạt nhân có thêm một hyp
       {
         title: "Tổng kết 2A: danh mục mọi khái niệm đã chứng minh", level: "NM", min: 10, tags: "tong ket lop 2 danh muc hat nhan on tap",
         lead: "Toàn bộ lớp 2A trên một trang, để ôn và để tra. Mỗi mục ghi bài tương ứng.",
-        body: `
+        body: `${f("map2a")}
+
 <h2>1. Hạt nhân là gì (bài 1–3)</h2>
 <ul>
 <li>Nucleon, proton, neutron; khối lượng từ năng lượng của gluon; bán kính proton 0,84 fm; mô men từ.</li>
