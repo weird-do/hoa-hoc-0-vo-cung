@@ -20,6 +20,19 @@ CFG = {
     "noether": (320, (.12, .02, .88, .66), "không rõ tác giả"), "wu": (340, None, "Viện Smithsonian"), "garg": (460, (0, .02, 1, .985), None), "sun": (480, None, None), "sn87": (480, None, "NASA / Hubble, J. Pun, R. Kirshner"),
     "feyn": (330, None, "Tamiko Thiel"), "bgp": (560, None, "Argonne National Laboratory"), "hess": (280, None, "không rõ tác giả"), "bub1": (460, (.02, .01, .99, .955), "Lawrence Berkeley Lab"), "bub3": (480, None, "Lawrence Berkeley Lab"),
     "cyc4": (400, None, "không rõ tác giả"), "cyc60": (480, (.36, .2, .98, .97), "Bộ Năng lượng Mỹ"), "atlas": (480, None, None), "pmt": (340, (0, 0, 1, .69), None), "icl": (560, None, None), "katrin": (560, None, "Dkw"), "mini": (560, None, None),
+    # lớp 1B
+    "bullet": (520, None, "NASA / CXC / M. Weiss"), "lens": (480, None, "NASA, ESA, N. Benitez và cộng sự (nhóm ACS)"), "horseshoe": (440, (.24, .1, .74, .86), "ESA/Hubble & NASA, Bulwersator"), "cmb": (640, None, "NASA / nhóm WMAP"),
+    "m87": (400, (.12, .12, .88, .88), "Event Horizon Telescope"), "bohrein": (380, (0, .1, 1, .82), "Paul Ehrenfest"), "solvay": (760, None, "Benjamin Couprie"), "g2ring": (640, None, None), "ligo": (640, None, None), "lux": (520, None, "Gigaparsec"),
+    "wilczek": (320, (.36, 0, .92, 1), "École polytechnique"), "witten": (320, None, None), "calabi": (340, (.08, .1, .92, .94), None), "weinberg": (320, None, None), "wheeler": (320, None, None), "thooft": (320, None, None), "penrose": (320, (.2, .05, .8, .53), None),
+    "hawking": (320, (0, 0, 1, .6), None), "sakharov": (320, None, "RIA Novosti, Vladimir Fedorenko"), "kelvin": (300, None, "Messrs. Dickinson, London"), "smoke": (360, None, None), "mm87": (520, None, "A. A. Michelson & E. W. Morley"),
+    "cdf": (560, None, "Bodhitha"), "ams": (560, None, None), "dom": (360, None, None), "einstein": (320, (.12, .03, 1, .84), "Ferdinand Schmutzer, phục chế: Adam Cuerden"), "casimir": (300, None, "Anefo"),
+    # lớp 2
+    "hofst": (280, None, "Quỹ Nobel"), "massspec": (560, None, None), "yukawa": (280, None, "Quỹ Nobel"), "goepp": (280, None, "Quỹ Nobel"), "mri": (480, (.08, 0, 1, 1), "KasugaHuang"), "mossb": (280, None, "Quỹ Nobel"), "hoylep": (320, None, "NRAO/AUI/NSF, Woodruff T. Sullivan III"),
+    "becq": (320, (.02, .06, .98, .75), "Paul Nadar, phục chế: Adam Cuerden"), "becqplate": (420, None, "Henri Becquerel"), "curies": (420, None, "không rõ tác giả"), "irene": (320, (0, 0, 1, .82), None), "uranin": (360, None, "Robert M. Lavinsky"), "paulip": (280, None, "Quỹ Nobel"),
+    "cockwalt": (340, None, "Geni"), "fermip": (320, None, "Bộ Năng lượng Mỹ"), "hahnmeit": (560, (.28, 0, 1, 1), "không rõ tác giả"), "fisapp": (560, None, "J Brew"), "pellet": (440, None, "NRC (Mỹ)"), "cheren": (400, (0, .36, 1, .98), "NRC (Mỹ)"), "cattenom": (560, None, None),
+    "nif": (520, None, "Lawrence Livermore National Laboratory"), "jet": (560, None, None), "w7x": (520, None, None), "iter": (560, None, None), "kepler": (440, None, "NASA / ESA / JHU, R. Sankrit & W. Blair"), "casa": (440, None, "O. Krause và cộng sự, NASA/JPL-Caltech"),
+    "seaborg": (320, None, "Uỷ ban Năng lượng Nguyên tử Mỹ"), "oganes": (320, None, None), "geigerc": (480, None, "L. Chang"), "cloudch": (520, (.12, .2, .88, .78), "Bionerd"), "tcgen": (340, None, "Brookhaven National Laboratory"), "pupel": (420, None, "Bộ Năng lượng Mỹ"),
+    "voyager": (480, (.08, .08, 1, .95), None), "smokedet": (480, None, None), "crab": (480, None, "NASA, ESA, J. Hester & A. Loll"),
 }
 OK = re.compile(r"^(public domain|no restrictions|cc0|cc by(-sa)? \d)", re.I)
 

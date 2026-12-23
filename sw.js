@@ -2,7 +2,7 @@
  * Khi sửa nội dung, tăng VERSION để thiết bị tải bản mới.
  * Kho hợp chất (js/data/compounds/) nằm ở bộ đệm riêng DATA – không bị xoá khi cập nhật app;
  * chỉ tăng DATA khi sinh lại kho bằng tools/gen_compounds.py. */
-var VERSION = "hoahoc-v3.4.0";
+var VERSION = "hoahoc-v3.5.0";
 var DATA = "hoahoc-data-v1";
 var ASSETS = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
@@ -17,7 +17,7 @@ var ASSETS = [
 var DATA_PRE = ["js/data/compounds/index.json"];
 /* Ảnh thật trong bài (img/p/<mã>.webp) – bộ đệm riêng: cập nhật app không phải tải lại. Đổi nội dung một ảnh thì đổi mã của nó. */
 var PHOTO = "hoahoc-photo-v1";
-var PHOTOS = ["salt", "blood", "virus", "earth", "galaxy", "graphite", "cat", "crt", "thomson", "cosmic", "firstnu", "ruth", "slac", "top", "na49", "iron", "lhc2", "higgsev", "higgs", "positron", "pet", "petct", "hudf", "slit", "htube", "hspec", "laser", "fermilab", "corral", "schr", "dirac", "noether", "wu", "garg", "sun", "sn87", "feyn", "bgp", "hess", "bub1", "bub3", "cyc4", "cyc60", "atlas", "pmt", "icl", "katrin", "mini"];
+var PHOTOS = ["salt", "blood", "virus", "earth", "galaxy", "graphite", "cat", "crt", "thomson", "cosmic", "firstnu", "ruth", "slac", "top", "na49", "iron", "lhc2", "higgsev", "higgs", "positron", "pet", "petct", "hudf", "slit", "htube", "hspec", "laser", "fermilab", "corral", "schr", "dirac", "noether", "wu", "garg", "sun", "sn87", "feyn", "bgp", "hess", "bub1", "bub3", "cyc4", "cyc60", "atlas", "pmt", "icl", "katrin", "mini", "bullet", "lens", "horseshoe", "cmb", "m87", "bohrein", "solvay", "g2ring", "ligo", "lux", "wilczek", "witten", "calabi", "weinberg", "wheeler", "thooft", "penrose", "hawking", "sakharov", "kelvin", "smoke", "mm87", "cdf", "ams", "dom", "einstein", "casimir", "hofst", "massspec", "yukawa", "goepp", "mri", "mossb", "hoylep", "becq", "becqplate", "curies", "irene", "uranin", "paulip", "cockwalt", "fermip", "hahnmeit", "fisapp", "pellet", "cheren", "cattenom", "nif", "jet", "w7x", "iter", "kepler", "casa", "seaborg", "oganes", "geigerc", "cloudch", "tcgen", "pupel", "voyager", "smokedet", "crab"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(ASSETS); }).then(function () {

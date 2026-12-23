@@ -33,6 +33,7 @@ ${w("hadron", {})}
 <h2>3. Proton to bao nhiêu?</h2>
 <p>Bắn electron vào proton rồi xem chúng lệch thế nào (Hofstadter, thập niên 1950), hoặc đo chính xác ánh sáng của hydrogen, ta biết bán kính điện tích của proton là khoảng <b>0,84 fm</b>. Suốt hơn mười năm, hai cách đo cho hai con số 0,84 và 0,88. Phép đo hydrogen công bố đầu năm 2026 cho 0,8406 fm, ủng hộ con số nhỏ.</p>
 ${f("prad")}
+${ph("hofst", "Robert Hofstadter, người đo được kích thước proton. Nobel 1961.", [], "small")}
 <p>Neutron trung hoà nhưng không “trống”: bên trong có vùng dương và vùng âm bù nhau. Bằng chứng là neutron vẫn hành xử như một nam châm nhỏ.</p>
 ${f("nchg")}
 <h2>4. Hai nam châm nhỏ</h2>
@@ -79,6 +80,7 @@ ${f("valley")}
 <h2>4. Vì sao khối lượng nguyên tử là số lẻ?</h2>
 <p>Chlorine trong tự nhiên gồm khoảng ¾ ³⁵Cl và ¼ ³⁷Cl, nên bảng tuần hoàn ghi 35,45. Đó là trung bình có trọng số của các đồng vị.</p>
 ${f("clavg")}
+${ph("massspec", "Khối phổ kế của Francis Aston (bản dựng lại). Loại máy này tách và cân được từng đồng vị.", [])}
 <div class="callout fun"><b>Chữ “isotope” từ một bữa tối</b>Năm 1913, bác sĩ Margaret Todd gợi ý cho Frederick Soddy từ tiếng Hi Lạp <i>isos topos</i>, “cùng một chỗ”: các đồng vị nằm chung một ô trong bảng tuần hoàn.</div>`,
         key: ["A = Z + N; Z quyết định nguyên tố.", "Đồng vị cùng Z, đồng khối cùng A, đồng neutron cùng N, đồng phân cùng cả hai nhưng khác năng lượng.", "Đã quan sát hơn 3 300 nuclide, khoảng 251 loại chưa từng thấy phân rã.", "Các hạt nhân bền nằm trong một dải hẹp gọi là thung lũng bền."],
         quiz: [
@@ -149,6 +151,7 @@ ${f("nforce")}
 <p>Nucleon không mang “màu”, nên về nguyên tắc không cảm thấy lực mạnh của nhau. Nhưng khi đủ gần, các quark bên trong vẫn kéo nhau một chút, giống như hai phân tử trung hoà vẫn hút nhau bằng lực van der Waals.</p>
 <p>Năm 1935, <b>Yukawa</b> đoán rằng lực này do một hạt nặng truyền đi, và tầm ngắn của lực cho biết khối lượng hạt đó. Năm 1947, <b>pion</b> được tìm thấy trong tia vũ trụ, nặng khoảng 140 MeV, đúng cỡ ông đoán.</p>
 ${f("yuk")}
+${ph("yukawa", "Hideki Yukawa. Nobel 1949.", [], "small")}
 <p>Ngày nay lực hạt nhân được mô tả bằng <b>lí thuyết trường hiệu dụng chiral</b> (chiral effective field theory), xây trên các đối xứng của QCD, và đã tính được gần đúng từ chính QCD trên siêu máy tính.</p>
 <h2>4. Deuteron: phòng thí nghiệm nhỏ nhất</h2>
 <p>Deuteron liên kết chỉ <b>2,22 MeV</b>, rất lỏng. Nó không có trạng thái kích thích nào. Nếu lực hạt nhân yếu hơn vài phần trăm, deuteron sẽ không tồn tại, và chuỗi phản ứng của Mặt Trời sẽ tắc ngay bước đầu.</p>
@@ -249,6 +252,7 @@ ${w("shellfill", { n: 28 })}
 <h2>2. Chìa khoá: spin – quỹ đạo</h2>
 <p>Tính theo giếng thế đơn giản chỉ ra 2, 8, 20, rồi sai từ 28. Năm 1949, <b>Maria Goeppert Mayer</b> và nhóm <b>Hans Jensen</b> độc lập nhận ra phải thêm lực spin – quỹ đạo rất mạnh. Mức 1f tách đôi, và 28, 50, 82, 126 hiện ra đúng chỗ. Hai người nhận Nobel 1963, cùng năm với Eugene Wigner.</p>
 ${f("spinorb")}
+${ph("goepp", "Maria Goeppert Mayer. Nobel 1963.", [], "small")}
 <h2>3. Bằng chứng</h2>
 <ul>
 <li>Thiếc (Z = 50) có 10 đồng vị bền, nhiều nhất bảng tuần hoàn.</li>
@@ -299,9 +303,11 @@ ${f("isom")}
 <h2>3. Nam châm hạt nhân và ảnh MRI</h2>
 <p>Hạt nhân có spin khác 0 là một nam châm nhỏ. Đặt vào từ trường rồi chiếu sóng radio đúng tần số, nó “lật”. Đó là <b>cộng hưởng từ hạt nhân</b> (NMR; Bloch và Purcell, 1946). Hoá học dùng nó để đọc cấu trúc phân tử; bệnh viện dùng nó để chụp <b>MRI</b>, nhìn proton của nước trong cơ thể. MRI không dùng phóng xạ.</p>
 ${f("nmr")}
+${ph("mri", "Máy chụp MRI trong bệnh viện. Bên trong vòng là nam châm siêu dẫn.", [], "mid")}
 <h2>4. Gamma không giật lùi</h2>
 <p>Hạt nhân tự do bị giật lùi khi phát gamma, giống súng khi bắn. Năm 1958, Rudolf <b>Mössbauer</b> thấy rằng trong tinh thể, cả khối tinh thể nhận cú giật nên gamma giữ năng lượng cực chính xác. Nhờ ⁵⁷Fe, người ta đo được cả sự thay đổi năng lượng ánh sáng khi rơi 22,5 mét trong trọng trường Trái Đất.</p>
 ${f("moss")}
+${ph("mossb", "Rudolf Mössbauer. Nobel 1961, khi mới 32 tuổi.", [], "small")}
 <h2>5. Đồng hồ hạt nhân</h2>
 <p>Năm 2024, ba nhóm dùng laser làm hạt nhân ²²⁹Th nhảy bậc. Tháng 10 năm 2026, hai nhóm ở Vienna và Bắc Kinh công bố các <b>đồng hồ hạt nhân</b> (nuclear clock) đầu tiên hoạt động được, dùng thorium trong tinh thể calcium fluoride. Hạt nhân ít bị môi trường quấy rầy, nên về lâu dài có thể chính xác hơn đồng hồ nguyên tử.</p>
 ${f("nclk")}`,
@@ -348,7 +354,8 @@ ${f("borro")}
 ${f("nskin")}
 <h2>5. Hạt nhân ghép từ hạt α</h2>
 <p>⁸Be gần như là hai hạt α dính hờ và tách ra sau khoảng 8×10⁻¹⁷ giây. ¹²C có một trạng thái đặc biệt ở 7,65 MeV gồm ba cụm α: <b>trạng thái Hoyle</b>. Fred Hoyle đoán nó phải tồn tại vào năm 1953, vì nếu không thì các ngôi sao không tạo đủ carbon cho sự sống. Thí nghiệm tìm thấy nó đúng chỗ.</p>
-${f("hoyle")}`,
+${f("hoyle")}
+${ph("hoylep", "Fred Hoyle, 1988.", [], "small")}`,
         key: ["Hạt nhân có thể tròn, thuôn, dẹt, quả lê hoặc siêu biến dạng.", "Cả hạt nhân có thể quay, dao động và cộng hưởng khổng lồ.", "Hạt nhân quầng như ¹¹Li có neutron ở rất xa lõi; hai neutron và lõi tạo liên kết Borromean.", "Trạng thái Hoyle của ¹²C (7,65 MeV) giúp các ngôi sao tạo ra carbon."],
         quiz: [
           { q: "¹¹Li nổi tiếng vì:", o: ["rất nặng", "có quầng hai neutron làm nó to bất thường", "không phóng xạ", "là kim loại lỏng"], a: 1, e: "Chỉ 11 nucleon mà to gần bằng ²⁰⁸Pb." },
@@ -366,6 +373,8 @@ ${f("hoyle")}`,
 ${moi(["<b>Phóng xạ</b> (radioactivity): hạt nhân tự biến đổi và nhả hạt hoặc ánh sáng.", "<b>Hạt nhân mẹ, hạt nhân con</b> (parent, daughter): trước và sau phân rã."])}
 <h2>1. Khởi đầu</h2>
 <p>1896: Henri <b>Becquerel</b> để muối uranium cạnh phim ảnh trong ngăn kéo, phim bị đen. 1898: Marie và Pierre <b>Curie</b> tìm ra polonium và radium. Rutherford đặt tên tia α và β, còn γ do Villard tìm ra năm 1900. 1934: Irène và Frédéric <b>Joliot-Curie</b> lần đầu tạo ra chất phóng xạ nhân tạo.</p>
+${ph(["becq", "becqplate"], "Phát hiện ra phóng xạ, 1896.", ["Henri Becquerel", "Tấm phim của ông: muối uranium tự in vết lên phim trong bóng tối"], "small")}
+${ph(["curies", "irene"], "Hai thế hệ nhà Curie.", ["Pierre và Marie Curie trong phòng thí nghiệm", "Irène, con gái họ, người cùng chồng tạo ra chất phóng xạ nhân tạo đầu tiên"], "small")}
 <h2>2. Bảng đầy đủ</h2>
 <table><tr><th>Kiểu</th><th>Thay đổi</th><th>Ví dụ</th></tr>
 <tr><td><b>Alpha</b> (α)</td><td>Z − 2, A − 4</td><td>²³⁸U → ²³⁴Th</td></tr>
@@ -433,6 +442,7 @@ ${f("tscale")}
 <tr><td>4n</td><td>²³²Th</td><td>²⁰⁸Pb</td></tr><tr><td>4n + 1</td><td>²³⁷Np (đã tắt trong tự nhiên)</td><td>²⁰⁵Tl</td></tr><tr><td>4n + 2</td><td>²³⁸U</td><td>²⁰⁶Pb</td></tr><tr><td>4n + 3</td><td>²³⁵U</td><td>²⁰⁷Pb</td></tr></table>
 ${f("fam4")}
 ${w("chain", { i: 0 }, "Chọn hạt nhân bắt đầu. Khí radon trong nhà bạn là một mắt xích của chuỗi ²³⁸U. (Ở bước ²³⁴Pa, phần lớn thật ra đi qua một đồng phân sống chỉ 1,2 phút.)")}
+${ph("uranin", "Uraninite, một loại quặng uranium. Bên trong nó, cả chuỗi từ uranium tới chì vẫn đang chạy.", [], "small")}
 <h2>4. Cân bằng trong chuỗi</h2>
 <p>Khi mẹ sống lâu hơn con rất nhiều, sau một thời gian mỗi mắt xích phân rã đúng bằng tốc độ được sinh ra. Đây là <b>cân bằng thế kỉ</b> (secular equilibrium): mọi thành viên có cùng hoạt độ.</p>
 ${f("secul")}

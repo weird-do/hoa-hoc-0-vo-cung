@@ -20,6 +20,7 @@ ${w("geiger", { Z: 92 })}
 ${f("betaq")}
 <p>Electron bay ra với <b>mọi</b> năng lượng từ 0 tới một giá trị lớn nhất. Năng lượng thiếu đi đâu? Năm 1930, <b>Pauli</b> đoán có một hạt vô hình mang nó đi: <b>neutrino</b>. Năm 1934, <b>Fermi</b> viết lí thuyết hoàn chỉnh; năm 1956, Cowan và Reines bắt được neutrino cạnh lò phản ứng.</p>
 ${f("bspec")}
+${ph("paulip", "Wolfgang Pauli, người đoán ra neutrino.", [], "small")}
 <h2>3. Tự nhiên phân biệt trái và phải</h2>
 <p>Năm 1957, <b>Ngô Kiện Hùng</b> (Chien-Shiung Wu) xếp các hạt nhân ⁶⁰Co quay cùng chiều và thấy electron bay ra nhiều hơn về một phía. Lực yếu <b>không đối xứng gương</b>.</p>
 ${f("wu2")}
@@ -48,6 +49,7 @@ ${moi(["<b>Phản ứng hạt nhân</b> (nuclear reaction): hai hạt nhân (ho�
 <div class="eq">¹⁴N + ⁴He → ¹⁷O + p &nbsp;&nbsp; viết gọn: ¹⁴N(α, p)¹⁷O</div>
 <p>Đây là phản ứng nhân tạo đầu tiên, do Rutherford thực hiện (1917–1919). Năm 1932, Cockcroft và Walton dùng máy gia tốc bắn proton tách đôi lithium.</p>
 ${f("react1")}
+${ph("cockwalt", "Máy tạo điện áp cao kiểu Cockcroft – Walton, trưng bày ở London.", [], "small")}
 <h2>2. Toả hay thu năng lượng</h2>
 <p><b>Q &gt; 0</b>: toả năng lượng. <b>Q &lt; 0</b>: phải cấp năng lượng thì mới xảy ra. Chỉ cần biết khối lượng trước và sau là tính được Q.</p>
 ${f("qpm")}
@@ -66,6 +68,7 @@ ${f("rtyp")}
 <p>Neutron không mang điện nên không bị đẩy. Neutron <b>chậm</b> (neutron nhiệt, khoảng 0,025 eV) thường dễ bị bắt hơn neutron nhanh, vì nó ở lại gần hạt nhân lâu hơn. Fermi phát hiện điều này năm 1934. Vài hạt nhân có tiết diện khổng lồ: ¹³⁵Xe khoảng 2,6 triệu barn, nên nó “ăn” neutron trong lò phản ứng.</p>
 ${f("slown")}
 ${f("barn")}
+${ph("fermip", "Enrico Fermi, thập niên 1940.", [], "small")}
 <h2>5. Chì thành vàng, thật sự</h2>
 <p>Ở LHC, khi hai hạt nhân chì lướt sát nhau, điện trường cực mạnh có thể đánh bật 3 proton khỏi chì (82 → 79). Thí nghiệm ALICE công bố năm 2025: khoảng 86 tỉ hạt nhân vàng được tạo ra trong đợt chạy 2015–2018, tổng cộng chừng 29 phần nghìn tỉ gam, và chúng tan ngay sau đó.</p>
 ${f("pbau")}`,
@@ -87,6 +90,7 @@ ${moi(["<b>Phân hạch</b> (fission): hạt nhân nặng vỡ thành hai mảnh
 <h2>1. Khám phá</h2>
 <p>Cuối năm 1938, Otto <b>Hahn</b> và Fritz <b>Strassmann</b> bắn neutron vào uranium và tìm thấy bari, nhẹ hơn gần một nửa. Lise <b>Meitner</b> và Otto <b>Frisch</b> giải thích: hạt nhân đã vỡ đôi như giọt chất lỏng. Chỉ Hahn được Nobel; việc bỏ sót Meitner nay được xem là bất công.</p>
 ${f("fiss4")}
+${ph(["hahnmeit", "fisapp"], "Nơi bắt đầu của phân hạch.", ["Otto Hahn và Lise Meitner trong phòng thí nghiệm ở Berlin", "Dụng cụ của thí nghiệm năm 1938, bày ở Munich"])}
 <h2>2. Chuyện gì xảy ra</h2>
 <div class="eq">²³⁵U + n → ²³⁶U* → ¹⁴¹Ba + ⁹²Kr + 3n &nbsp;&nbsp; (một trong hàng trăm cách vỡ)</div>
 <table><tr><th>Năng lượng một lần vỡ</th><th>≈ 200 MeV</th></tr>
@@ -105,6 +109,7 @@ ${f("delay")}
 <li>Hiện nay có khoảng 440 lò, cho chừng 9 % điện thế giới.</li></ul>
 ${f("reactor")}
 ${f("fertile")}
+${ph(["pellet", "cheren", "cattenom"], "Từ viên nhiên liệu tới nhà máy.", ["Một viên nhiên liệu uranium", "Lõi một lò nghiên cứu dưới nước: ánh xanh là bức xạ Cherenkov", "Nhà máy Cattenom (Pháp). “Khói” trắng ở tháp làm mát là hơi nước ngưng tụ"])}
 <h2>4. Lò phản ứng của tự nhiên</h2>
 <p>Ở <b>Oklo</b> (Gabon), khoảng 2 tỉ năm trước, quặng uranium ngập nước đã tự chạy phản ứng dây chuyền suốt hàng trăm nghìn năm. Khi đó ²³⁵U còn chiếm khoảng 3 %. Người ta nhận ra năm 1972 vì quặng ở đây thiếu ²³⁵U.</p>
 ${f("oklo")}
@@ -150,6 +155,7 @@ ${f("dt")}
 <tr><td>Wendelstein 7-X (Đức, stellarator)</td><td>2025: giữ plasma nóng, đặc suốt 43 giây ở mức kỉ lục</td></tr>
 <tr><td>ITER (Pháp)</td><td>đang xây</td></tr></table>
 ${f("fusdev")}
+${ph(["nif", "jet", "w7x", "iter"], "Bốn cỗ máy nhiệt hạch.", ["Lắp buồng phản ứng của NIF (Mỹ)", "Bên trong JET (Anh)", "Wendelstein 7-X (Đức)", "Công trường ITER (Pháp), 2018"])}
 <div class="callout key"><b>Chưa phải nhà máy điện</b>“Có lãi” ở NIF chỉ tính so với năng lượng laser chiếu vào viên nhiên liệu. Cả hệ thống laser tiêu thụ điện nhiều hơn khoảng 100 lần. Chưa nơi nào phát điện từ nhiệt hạch.</div>
 ${f("nifg")}
 <h2>5. Hai cách khác đã thấy</h2>
@@ -184,6 +190,7 @@ ${f("gap58")}
 <tr><td>Đốt silicon</td><td>≈ 3 tỉ K</td><td>tới vùng Fe, Ni</td></tr></table>
 <p>Với sao rất nặng, giai đoạn silicon chỉ kéo dài khoảng một ngày. Đến sắt – nickel thì ghép thêm không toả năng lượng nữa: lõi sụp, và sao nổ thành <b>siêu tân tinh</b>.</p>
 ${f("starlay")}
+${ph(["kepler", "casa"], "Tàn dư của những ngôi sao đã nổ. Màu trong ảnh được thêm để phân biệt các loại ánh sáng.", ["Siêu tân tinh Kepler, thấy từ Trái Đất năm 1604", "Cassiopeia A"])}
 <h2>3. Nặng hơn sắt: nuốt neutron</h2>
 <table><tr><th>Quá trình</th><th>Ở đâu</th><th>Tạo ra</th></tr>
 <tr><td><b>s</b> – chậm</td><td>sao khổng lồ già</td><td>Sr, Ba, Pb… khoảng một nửa số hạt nhân nặng</td></tr>
@@ -221,6 +228,7 @@ ${moi(["<b>Nguyên tố siêu urani</b> (transuranium element): Z lớn hơn 92.
 <li><b>104–113</b>: bắn ion nặng vào chì, bismuth (“nhiệt hạch nguội”, cold fusion theo nghĩa hạt nhân nguội) hoặc vào actinide.</li>
 <li><b>112–118</b>: bắn ⁴⁸Ca vào các actinide như Pu, Cm, Bk, Cf.</li></ul>
 ${f("ladd")}
+${ph("seaborg", "Glenn Seaborg, người góp phần tạo ra mười nguyên tố nặng hơn uranium.", [], "small")}
 <table><tr><th>Z</th><th>Tên</th><th>Đồng vị sống lâu (đã biết)</th></tr>
 <tr><td>112</td><td>copernicium</td><td>²⁸⁵Cn, cỡ nửa phút</td></tr>
 <tr><td>113</td><td>nihonium</td><td>²⁸⁶Nh, cỡ 10 giây</td></tr>
@@ -235,6 +243,7 @@ ${w("chain", { i: 10 }, "Các nguyên tố siêu nặng được nhận ra nhờ
 <h2>2. Chuỗi 113–118 có tên từ 2012–2016</h2>
 <p>Flerovium và livermorium được đặt tên năm 2012; nihonium, moscovium, tennessine, oganesson năm 2016. Hàng thứ bảy của bảng tuần hoàn đầy kín. Năm 2024, Berkeley tạo nguyên tố 116 bằng chùm <b>titanium-50</b> thay cho ⁴⁸Ca: chỉ hai nguyên tử sau 22 ngày, nhưng mở đường cho nguyên tố 120.</p>
 ${f("row7")}
+${ph("oganes", "Yuri Oganessian. Nguyên tố 118 được đặt theo tên ông khi ông còn sống.", [], "small")}
 <h2>3. Mép neutron và mép proton</h2>
 <p>Thêm quá nhiều proton hay neutron thì chúng “nhỏ giọt” ra ngoài. Mép phía proton đã được đo tới tận các nguyên tố nặng. Mép phía neutron mới biết chắc tới <b>neon</b> (Z = 10). Vẽ tiếp mép này là một mục tiêu lớn của vật lí hạt nhân.</p>
 ${f("drip2")}
@@ -290,7 +299,8 @@ ${f("alara")}
 <li><b>Đầu dò germani</b>: đo năng lượng gamma rất chính xác, nhận ra từng đồng vị.</li>
 <li><b>Buồng mây</b> (cloud chamber): thấy vệt bay của hạt, có thể tự làm bằng đá khô và cồn.</li>
 <li><b>Ánh sáng Cherenkov</b>: quầng xanh trong bể nước lò phản ứng, phát khi hạt bay nhanh hơn ánh sáng <i>trong nước</i>.</li></ul>
-${f("detec")}`,
+${f("detec")}
+${ph(["geigerc", "cloudch"], "Nhìn thấy phóng xạ bằng dụng cụ.", ["Dùng máy đếm Geiger đo một mẫu natri-22", "Vết trong buồng mây: vệt ngắn, đậm là α; vệt dài, mảnh là β"])}`,
         key: ["α chặn bằng giấy, β bằng nhôm, γ bằng chì hoặc bê tông, neutron bằng nước.", "Gray đo năng lượng nhận vào; sievert có tính tác hại (α nhân 20).", "Nền tự nhiên ≈ 2,4 mSv mỗi năm.", "Bảo vệ: thời gian ngắn, khoảng cách xa, che chắn dày."],
         quiz: [
           { q: "Cùng 1 gray, tia nào gây hại sinh học nhiều nhất?", o: ["γ", "β", "α", "tia X"], a: 2, e: "Hệ số của α là 20, còn γ, X và β là 1." },
@@ -316,6 +326,7 @@ ${moi(["<b>Chất đánh dấu</b> (tracer): chất có gắn đồng vị phón
 <tr><td>Khử trùng dụng cụ</td><td>⁶⁰Co</td></tr></table>
 ${f("petf")}
 ${f("medi")}
+${ph("tcgen", "Bộ tạo technetium-99m đầu tiên, Brookhaven, khoảng 1958.", [], "small")}
 <h2>2. Đồng hồ của thời gian</h2>
 <table><tr><th>Đồng hồ</th><th>T½</th><th>Định tuổi</th></tr>
 <tr><td>¹⁴C → ¹⁴N</td><td>≈ 5 700 năm</td><td>gỗ, xương, vải: tới ≈ 50 000 năm</td></tr>
@@ -330,6 +341,7 @@ ${f("clocks")}
 <li>Lò phân hạch: điện, tàu ngầm, tàu phá băng.</li>
 <li><b>Pin đồng vị</b> (radioisotope thermoelectric generator, RTG): nhiệt từ ²³⁸Pu (T½ 88 năm) nuôi Voyager từ 1977, và các xe tự hành Curiosity, Perseverance trên Sao Hoả.</li></ul>
 ${f("rtg")}
+${ph(["pupel", "voyager"], "Nhiệt của plutonium được đổi thành điện nuôi tàu Voyager từ năm 1977 tới nay.", ["Viên plutonium-238 đỏ rực vì chính nhiệt phân rã của nó", "Tàu Voyager (tranh của NASA)"])}
 <h2>4. Công nghiệp, khoa học, đời sống</h2>
 <ul>
 <li>Báo khói dùng một chút ²⁴¹Am.</li>
@@ -339,6 +351,7 @@ ${f("rtg")}
 <li>Theo dõi nước ngầm, dòng hải lưu, phân bón trong đất.</li>
 <li>Diệt khuẩn thực phẩm, tạo giống cây mới.</li></ul>
 ${f("indus")}
+${ph("smokedet", "Bên trong một máy báo khói dùng americium-241.", [], "mid")}
 <div class="callout key"><b>Chọn đồng vị thế nào?</b>Cho chụp hình: T½ vài giờ, nhả gamma, ít gây hại. Cho điều trị: nhả α hoặc β để dồn năng lượng tại chỗ. Cho định tuổi: T½ cùng cỡ với tuổi cần đo.</div>`,
         key: ["Y học: ⁹⁹ᵐTc và ¹⁸F để chụp; ¹³¹I, ¹⁷⁷Lu, ²²⁵Ac để trị.", "Định tuổi: ¹⁴C cho vài chục nghìn năm, U – Pb cho hàng tỉ năm; Trái Đất ≈ 4,54 tỉ năm.", "RTG dùng ²³⁸Pu cấp điện cho tàu vũ trụ.", "Chọn đồng vị theo T½ và loại tia phù hợp với việc cần làm."],
         quiz: [
@@ -371,6 +384,7 @@ ${f("boiln")}
 <h2>5. Sao neutron</h2>
 <p>Phát hiện năm 1967 nhờ pulsar (Jocelyn Bell Burnell). Nặng 1–2 lần Mặt Trời, bán kính khoảng 12 km. Lớp vỏ là hạt nhân rất giàu neutron, phía dưới gần như toàn neutron. Ngôi sao nặng nhất được cân chắc chắn là khoảng <b>2,1 lần Mặt Trời</b> (PSR J0740+6620). Lõi trong cùng là gì thì chưa biết: xem lớp 2B.</p>
 ${f("nstar")}
+${ph("crab", "Tinh vân Con Cua, tàn dư của vụ nổ sao người ta thấy năm 1054. Ở giữa có một sao neutron quay khoảng 30 vòng mỗi giây.", [], "mid")}
 <h2>6. Nguyên tử với hạt khác thay electron</h2>
 <p>Muon, pion, kaon hay phản proton đều có thể quay quanh hạt nhân. Vì nặng hơn electron, chúng ở rất gần và “sờ” được hình dạng hạt nhân. Nguyên tử muon chính là thứ đã cho bán kính proton 0,84 fm.</p>
 ${f("exoat")}

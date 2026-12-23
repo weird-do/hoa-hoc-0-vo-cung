@@ -473,18 +473,22 @@ ${f("vacmet")}
 <h2>10. Vật chất tối là gì?</h2>
 <p><b>Đã biết</b> ${MID}: thiên hà quay quá nhanh, ánh sáng bị bẻ cong quá mức, bức xạ nền vũ trụ – tất cả cần thêm khối lượng gấp ~5 lần vật chất thường.<br><b>Chưa biết</b> ${OPEN}: nó được làm từ hạt gì. Chưa máy dò nào bắt được (ứng viên ở bài B2).</p>
 ${f("rotc")}
+${ph(["bullet", "lens"], "Hai lí do để tin có vật chất tối.", ["Cụm thiên hà Viên Đạn sau một cú va chạm: vùng hồng là khí nóng, vùng xanh là nơi tập trung khối lượng. Hai vùng lệch nhau", "Cụm Abell 1689: các vệt cong là ảnh thiên hà phía sau, bị khối lượng ở giữa bẻ cong"])}
 <h2>11. Năng lượng của chân không</h2>
 <p><b>Đã biết</b> ${OK}: dao động chân không có thật (Casimir, Lamb); vũ trụ giãn nở ngày càng nhanh (năng lượng tối, lớp 8).<br><b>Chưa biết</b> ${OPEN}: ước lượng năng lượng chân không từ lí thuyết trường lớn hơn giá trị đo được tới khoảng 10¹²⁰ lần – có lẽ là dự đoán lệch nhất của vật lí.</p>
 ${f("vac120")}
+${ph("casimir", "Hendrik Casimir, 1958.", [], "small")}
 <h2>12. Hấp dẫn lượng tử</h2>
 <p><b>Đã biết</b> ${OK}: thuyết tương đối rộng và cơ học lượng tử đều đúng trong phạm vi của mình.<br><b>Chưa biết</b> ${OPEN}: lí thuyết kết hợp cả hai – cần cho tâm lỗ đen và khoảnh khắc đầu của Vụ Nổ Lớn; nghịch lí thông tin lỗ đen.</p>
 ${f("qgr")}
 <h2>13. Bài toán đo lường trong lượng tử</h2>
 <p><b>Đã biết</b> ${OK}: quy tắc xác suất Born dự đoán đúng mọi thí nghiệm.<br><b>Chưa biết</b> ${OPEN}: điều gì thật sự xảy ra khi “đo” – hàm sóng sụp đổ, hay vũ trụ tách nhánh, hay cách hiểu khác? Các cách diễn giải ở bài B3.</p>
 ${f("measq")}
+${ph("bohrein", "Niels Bohr và Albert Einstein, hai người tranh luận nhiều năm về ý nghĩa của lượng tử.", [], "mid")}
 <h2>14. Mômen từ dị thường của muon (g − 2): đã gần khép lại</h2>
 <p>Từ 2001 đến 2021, số đo mômen từ của muon lệch khỏi dự đoán khoảng 4σ, gây nhiều hi vọng về vật lí mới. Năm 2025, kết quả cuối cùng của Fermilab cùng các tính toán QCD mạng mới cho thấy lí thuyết và thực nghiệm <b>khớp nhau</b>. Bài học: một “dị thường” cần thời gian và kiểm tra độc lập.</p>
-${f("g2p")}`,
+${f("g2p")}
+${ph("g2ring", "Vòng nam châm của thí nghiệm g − 2 ở Fermilab, đường kính khoảng 14 mét. Muon chạy vòng bên trong nó.", [])}`,
         key: ["Mỗi câu hỏi mở bắt đầu từ một hiện tượng đã đo chắc chắn.", "Chưa biết: nguồn gốc dư vật chất, khối lượng neutrino, vì sao hấp dẫn yếu, CP mạnh, vì sao 3 thế hệ, vì sao điện tích tròn số, spin proton.", "Chưa chứng minh toán học: giam hãm (khoảng trống khối lượng Yang – Mills).", "Chưa biết: vật chất tối là gì, năng lượng chân không, hấp dẫn lượng tử, bài toán đo lường.", "Dị thường muon g − 2 nay khớp lí thuyết: dị thường cần kiểm chứng độc lập."],
         quiz: [
           { q: "Điều nào là <b>hiện tượng đã đo</b> (không phải giả thuyết)?", o: ["Vũ trụ gần như chỉ có vật chất, không có phản vật chất", "Có hạt siêu đối xứng", "Có graviton", "Proton phân rã"], a: 0, e: "Sự dư vật chất là quan sát chắc chắn; điều chưa biết là nguyên nhân." },
@@ -510,6 +514,7 @@ ${moi(["<b>Hạt giả định</b> (hypothetical particle): hạt được lí t
 <tr><td><b>Neutrino Majorana</b></td><td>neutrino là phản hạt của chính nó</td><td>tìm phân rã beta kép không neutrino: chưa thấy, chu kì bán rã &gt; 10²⁶ năm (xenon-136)</td><td>${HYP}</td></tr>
 </table>
 ${f("hyp1")}
+${ph("ligo", "Đài LIGO ở Hanford (Mỹ), mỗi cánh tay dài 4 km. LIGO đã bắt được sóng hấp dẫn; còn hạt graviton thì chưa ai thấy.", [])}
 <table><tr><th>Hạt</th><th>Vì sao được đề xuất</th><th>Đã tìm thế nào</th><th>Trạng thái</th></tr>
 <tr><td><b>Đơn cực từ</b></td><td>Dirac (1931): nếu tồn tại sẽ giải thích vì sao điện tích “tròn số”; thuyết thống nhất lớn dự đoán</td><td>một tín hiệu duy nhất năm 1982 không lặp lại; MoEDAL ở LHC, IceCube</td><td>${HYP}</td></tr>
 <tr><td><b>Leptoquark</b></td><td>hạt biến quark thành lepton</td><td>LHC</td><td>${HYP}</td></tr>
@@ -519,6 +524,8 @@ ${f("hyp1")}
 <tr><td><b>Preon</b></td><td>quark và lepton được ghép từ hạt nhỏ hơn</td><td>LHC: quark, electron vẫn như điểm ở mọi năng lượng đã thử</td><td>${HYP} (không có dấu hiệu)</td></tr>
 </table>
 ${f("hyp2")}
+${ph("dom", "Một “mắt” của IceCube trước khi thả sâu vào băng Nam Cực. Ngoài neutrino, IceCube còn tìm cả đơn cực từ.", [], "small")}
+${ph("wilczek", "Frank Wilczek, một trong hai người đoán ra axion năm 1978. Ông đặt tên nó theo một nhãn bột giặt.", [], "small")}
 <table><tr><th>Hạt</th><th>Vì sao được đề xuất</th><th>Đã tìm thế nào</th><th>Trạng thái</th></tr>
 <tr><td><b>Tachyon</b></td><td>hạt luôn nhanh hơn ánh sáng</td><td>không có bằng chứng; đa số coi là không tồn tại</td><td>${NO}</td></tr>
 <tr><td><b>Thế hệ thứ tư</b> giống ba thế hệ đã biết</td><td>“vì sao chỉ có 3?”</td><td>LEP: chỉ 3 neutrino nhẹ; dữ liệu Higgs loại phương án đơn giản</td><td>${NO}</td></tr>
@@ -556,10 +563,12 @@ ${f("pdec")}
 <h2>3. Thuyết vạn vật ${HYP}</h2>
 <p>Mục tiêu cuối cùng: một lí thuyết duy nhất gồm cả bốn lực và mọi hạt. Chưa có ứng viên nào được thực nghiệm xác nhận.</p>
 ${f("toe")}
+${ph("einstein", "Albert Einstein, 1921. Ông tìm một lí thuyết thống nhất cho tới cuối đời mà không thành.", [], "small")}
 <h2>4. Lý thuyết dây và thuyết M ${HYP}</h2>
 <p>Hạt là những sợi dây cực nhỏ (cỡ độ dài Planck) đang rung; mỗi kiểu rung là một loại hạt, và một kiểu rung tự nhiên có tính chất của graviton. Lí thuyết dây siêu đối xứng cần <b>10 chiều</b> không – thời gian (6 chiều cuộn lại); năm 1995 Edward Witten đề xuất thuyết M với <b>11 chiều</b>, nối năm phiên bản lí thuyết dây. Khó khăn: có thể có tới khoảng 10⁵⁰⁰ cách cuộn các chiều phụ (“phong cảnh dây”), và chưa có dự đoán nào kiểm tra được bằng thí nghiệm hiện nay.</p>
 ${f("strg")}
 ${f("mweb")}
+${ph("witten", "Edward Witten, người đề xuất thuyết M.", [], "small")}
 <h2>5. Các hướng hấp dẫn lượng tử khác ${HYP}</h2>
 <ul>
 <li><b>Hấp dẫn lượng tử vòng</b>: diện tích và thể tích có giá trị nhỏ nhất; không gian có “hạt” rời rạc.</li>
@@ -569,9 +578,11 @@ ${f("mweb")}
 <li><b>Bọt không – thời gian</b> (Wheeler, 1955) và <b>độ dài nhỏ nhất</b>: dưới độ dài Planck ≈ 1,6×10⁻³⁵ m, khái niệm khoảng cách có thể mất nghĩa.</li>
 </ul>
 ${f("qgs")}
+${ph(["weinberg", "wheeler"], "Hai người đi tìm hấp dẫn lượng tử bằng con đường khác.", ["Steven Weinberg: an toàn tiệm cận", "John Wheeler: bọt không – thời gian"], "small")}
 <h2>6. Chiều không gian phụ ${HYP}</h2>
 <p>Kaluza (1921) và Klein (1926) thử thêm chiều thứ năm cuộn nhỏ để hợp nhất hấp dẫn với điện từ. Năm 1998–1999, các mô hình chiều phụ “lớn” (ADD) và “cong” (Randall – Sundrum) có thể giải thích vì sao hấp dẫn yếu. Kiểm tra: định luật hấp dẫn của Newton vẫn đúng tới khoảng cách cỡ 50 micromet; LHC chưa thấy dấu hiệu nào.</p>
 ${f("xdim")}
+${ph("calabi", "Một không gian Calabi – Yau, kiểu cuộn các chiều phụ trong lí thuyết dây. Đây là hình máy tính dựng, không phải ảnh chụp.", [], "small")}
 ${f("leak")}
 <h2>7. Higgs ghép và technicolor ${HYP}</h2>
 <p>Có thể boson Higgs không cơ bản mà được ghép từ những hạt nhỏ hơn bị một lực mạnh mới giữ lại – giống pion được ghép từ quark. Technicolor phiên bản đơn giản đã bị loại sau khi đo được Higgs; các mô hình “Higgs ghép” vẫn được nghiên cứu.</p>
@@ -589,6 +600,7 @@ ${f("seesw")}
 <li><b>QBism</b> và các cách hiểu dựa trên thông tin.</li>
 </ul>
 ${f("itp")}
+${ph("solvay", "Hội nghị Solvay 1927, nơi lượng tử được đem ra tranh cãi. Trong 29 người có 17 người đã hoặc sẽ nhận giải Nobel.", [])}
 <p>Một điều <b>đã</b> được loại ${OK}: các “biến ẩn cục bộ” – thông tin giấu sẵn trong hạt từ đầu – bị các thí nghiệm Bell bác bỏ.</p>
 <p class="hint">Mỗi ý lớn ở trên có nhiều phiên bản. Tên từng phiên bản ở bài 5 (siêu đối xứng), bài 6 (thống nhất lớn, Higgs, neutrino), bài 7 (dây, hấp dẫn lượng tử, chiều phụ) và bài 9 (diễn giải lượng tử).</p>
 ${w("zoom", { at: -30 }, "Từ thứ nhỏ nhất đã đo (≈ 10⁻¹⁸ m) đến độ dài Planck (≈ 10⁻³⁵ m) còn 17 nấc số mũ chưa ai khám phá – vùng đất của các giả thuyết trên.")}`,
@@ -620,12 +632,14 @@ ${H("dmax")}
 <p>Ý chung: hạt nặng cỡ nguyên tử, chỉ chạm nhẹ vào hạt thường. Đây là nhóm được tìm kĩ nhất. Cuối năm 2025, máy dò LZ công bố kết quả từ 417 ngày đo: vẫn chưa thấy.</p>
 ${f("wfreeze")}
 ${f("xetank")}
+${ph("lux", "Máy dò LUX (Mỹ) trong bể nước che chắn, đời trước của LZ.", [], "mid")}
 ${f("dmwi1")}
 ${H("dmwi")}
 <h2>3. Khác nhau ở cách sinh ra</h2>
 <p>Ý chung: vũ trụ sơ khai để lại vật chất tối bằng một con đường khác WIMP.</p>
 ${f("dmot1")}
 ${f("dmtemp")}
+${ph("cmb", "Ánh sáng cổ nhất của vũ trụ, do vệ tinh WMAP đo trong 9 năm. Kích thước các đốm cho biết vật chất tối chiếm khoảng một phần tư vũ trụ.", [])}
 ${H("dmot")}
 <h2>4. Cả một thế giới tối</h2>
 <p>Ý chung: tại sao chỉ có một hạt? Vật chất thường có nhiều hạt và nhiều lực, thế giới tối cũng có thể vậy.</p>
@@ -638,6 +652,7 @@ ${H("dmma")}
 <h2>6. Hay là không có vật chất tối?</h2>
 <p>Ý chung: có thể định luật hấp dẫn cần sửa. Khó khăn lớn nhất là phải giải thích cùng lúc thiên hà quay, cụm thiên hà và bức xạ nền vũ trụ.</p>
 ${f("mond")}
+${ph("horseshoe", "“Móng ngựa vũ trụ”: thiên hà ở giữa uốn ánh sáng của thiên hà phía sau thành một vòng gần kín. Ai muốn sửa định luật hấp dẫn phải giải thích được cả những cảnh như thế này.", [], "mid")}
 ${f("dmgr1")}
 ${H("dmgr")}`,
         key: ["Ứng viên vật chất tối trải từ ~10⁻²² eV (vật chất tối mờ) đến khối lượng tiểu hành tinh (lỗ đen nguyên thuỷ).", "Ba họ lớn: axion (rất nhẹ, như sóng), WIMP (nặng vừa), khu vực tối (nhiều hạt và lực riêng).", "Đã bị loại phần lớn: axion bản đầu tiên, sneutrino xoay trái, neutrino nặng thế hệ 4, neutrino thường (vật chất tối nóng), MACHO, TeVeS bản gốc.", "Hướng khác: sửa định luật hấp dẫn (MOND và các bản tương đối tính)."],
@@ -704,6 +719,7 @@ ${f("flav1")}
 ${H("flav")}
 <h2>5. Vì sao vật chất thắng phản vật chất?</h2>
 <p>Năm 1967, Andrei Sakharov chỉ ra ba điều kiện cần: số baryon phải có thể thay đổi; C và CP phải bị vi phạm; và vũ trụ phải có lúc lệch khỏi cân bằng nhiệt. Mỗi giả thuyết dưới đây là một cách thoả cả ba (hoặc né chúng).</p>
+${ph("sakharov", "Andrei Sakharov.", [], "small")}
 ${f("bary1")}
 ${H("bary")}`,
         key: ["Thống nhất lớn: SU(5) (bản đơn giản bị loại), SU(5) lật, SO(10), Pati – Salam, trái – phải, E₆…", "Higgs mới: hai lưỡng tuyến, đơn tuyến, tam tuyến, ghép, nhỏ, song sinh; technicolor và mô hình không Higgs phần lớn đã bị loại.", "Khối lượng neutrino: Dirac, bập bênh loại I – II – III, vòng lặp; neutrino trơ cỡ eV bản đơn giản bị loại ở mức 95% (2025).", "Ba điều kiện Sakharov: đổi số baryon, vi phạm C và CP, lệch khỏi cân bằng."],
@@ -729,6 +745,7 @@ ${w("zoom", { at: -34 }, "Độ dài Planck – sân chơi của mọi giả thu
 <p>Có năm phiên bản dây 10 chiều; thuyết M cho thấy chúng có thể là năm góc nhìn của cùng một thứ.</p>
 ${f("str1")}
 ${f("ads")}
+${ph("thooft", "Gerard ’t Hooft, người đưa ra nguyên lí toàn ảnh năm 1993.", [], "small")}
 ${H("str")}
 <h2>2. Hấp dẫn lượng tử không dùng dây</h2>
 ${f("qg1")}
@@ -736,6 +753,8 @@ ${f("qg2")}
 ${H("qg")}
 <h2>3. Thông tin rơi vào lỗ đen đi đâu?</h2>
 <p>Lượng tử nói thông tin không bao giờ mất. Nhưng theo tính toán của Hawking, lỗ đen bốc hơi và dường như xoá sạch thông tin. Các lời giải được đề xuất:</p>
+${ph("m87", "Lỗ đen ở tâm thiên hà M87, ảnh công bố năm 2019. Quầng sáng là khí nóng quanh nó.", [], "mid")}
+${ph("hawking", "Stephen Hawking, 2006.", [], "small")}
 ${f("bhinfo")}
 ${f("bh1")}
 ${H("bh")}
@@ -811,6 +830,7 @@ ${H("inte")}
 <h2>2. Sửa chính cơ học lượng tử</h2>
 <p>Khác nhóm trên, những ý này <b>đổi phương trình</b> hoặc đổi giả định gốc, nên một số có thể kiểm tra được.</p>
 ${f("coll1")}
+${ph("penrose", "Roger Penrose cho rằng chính trọng lực làm hàm sóng sụp đổ.", [], "small")}
 ${H("coll")}
 <h2>3. Đi tìm vết nứt của các định luật</h2>
 <p>Đây là các phép thử: chưa luật nào bị phá vỡ, nhưng mỗi giới hạn mới loại bớt nhiều lí thuyết.</p>
@@ -819,6 +839,8 @@ ${H("viol")}
 <h2>4. Bảo tàng: những giả thuyết đã bị thay thế</h2>
 <p>Từng được các nhà khoa học giỏi nhất nghiêm túc cân nhắc. Chúng nhắc ta rằng nhiều ý tưởng ở trên rồi cũng sẽ vào bảo tàng này.</p>
 ${f("hist1")}
+${ph(["kelvin", "smoke"], "Lord Kelvin từng đoán nguyên tử là những vòng xoáy trong ether, giống vòng khói.", ["Lord Kelvin", "Một vòng khói"], "small")}
+${ph("mm87", "Hình trong bài báo năm 1887 của Michelson và Morley. Máy đặt trên phiến đá nổi trong thuỷ ngân để xoay được. Họ không tìm thấy ether.", [], "mid")}
 ${H("hist")}`,
         key: ["Diễn giải lượng tử: cùng dự đoán, khác câu chuyện – chưa thí nghiệm nào phân biệt được.", "Các mô hình sụp đổ (GRW, CSL, Diósi – Penrose) đổi phương trình nên kiểm tra được.", "Chưa thấy vi phạm: Lorentz, CPT, Pauli, bảo toàn điện tích; μ → eγ < 1,5×10⁻¹³ (2025); mômen lưỡng cực điện electron < 4,1×10⁻³⁰ e·cm.", "Phản hydro rơi xuống như vật chất thường (ALPHA-g, 2023).", "Đã bị thay thế: ether, nguyên tử xoáy, biển Dirac, mô hình Sakata."],
         quiz: [
@@ -842,6 +864,7 @@ ${moi(["<b>Dị thường</b> (anomaly): kết quả đo lệch khỏi dự đo�
 ${f("nlife")}
 ${f("sigbar")}
 ${f("anop1")}
+${ph(["cdf", "ams"], "Hai máy đo có mặt trong danh sách trên.", ["CDF (Fermilab): số đo khối lượng W năm 2022 cao hơn mọi nhóm khác", "AMS-02, máy đếm positron trên Trạm Vũ trụ Quốc tế (hình dựng của NASA)"])}
 ${H("anop")}
 <h2>2. Đã khép lại</h2>
 <p>Mỗi mục từng lên báo như “sắp có vật lí mới”.</p>
