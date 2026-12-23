@@ -29,6 +29,8 @@
   Chem.LAYOUT = {
     hatcoban: ["p0", 0, "Layer 1A · Elementary Particles: What Has Been Proven"],
     hatcobangt: ["p0", 1, "Layer 1B · Elementary Particles: Open Questions & Hypotheses"],
+    nhan: ["p0", 2, "Layer 2A · Protons, Neutrons & Nuclei: What Has Been Proven"],
+    nhangt: ["p0", 3, "Layer 2B · Nuclei: Open Questions & Hypotheses"],
 
     dolong: ["p1", 1, "Measurement & the Scientific Method"],
     chat: ["p1", 2, "Matter and Its Changes"],

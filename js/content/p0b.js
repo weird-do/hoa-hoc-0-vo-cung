@@ -727,7 +727,7 @@ ${w("hypo", {}, "Chạm vào tên nhóm để mở bài học tương ứng.")}
 <h2>4. Bước lên lớp 2</h2>
 ${w("roadmap", { at: 1 })}
 <p>Câu hỏi mở màn lớp 2: hạt nhân chứa nhiều proton đều mang điện dương và <b>đẩy nhau rất mạnh</b>. Vậy cái gì giữ hạt nhân không nổ tung? Câu trả lời nằm ở phần “rò rỉ” của lực mạnh – cùng với đồng vị, năng lượng liên kết và phóng xạ.</p>
-<p class="hint">Lớp 2 đang được soạn. Trong lúc chờ, bạn có thể xem chương “Nguyên tử” và “Hoá học hạt nhân” ở các phần sau.</p>`,
+<p><a href="#/chapter/nhan">Mở lớp 2 ›</a></p>`,
         key: ["Bộ tra cứu gồm các giả thuyết có tên riêng của lớp 1; không danh mục nào có thể hết hẳn.", "1B xếp theo mức độ: câu hỏi mở → dự đoán chưa xác nhận → hạt giả định → khung lí thuyết → đã bị loại.", "3σ là dấu hiệu, 5σ là phát hiện; cần xác nhận độc lập.", "Lớp 2: vì sao hạt nhân không nổ tung?"],
         quiz: [
           { q: "Điều nào <b>vẫn là giả thuyết</b>?", o: ["Positron", "Boson Higgs", "Graviton", "Quark top"], a: 2, e: "Positron, Higgs và quark top đều đã được tìm thấy; graviton thì chưa." },

@@ -14,7 +14,7 @@
   /* ---------- 8 lớp của lộ trình ---------- */
   Chem.LAYERS = [
     { n: 1, ch: "hatcoban", c: "#e64980", t: LT("Hạt cơ bản", "Elementary particles"), d: LT("1A đã chứng minh: quark, lepton, các lực, lượng tử · 1B: câu hỏi mở & giả thuyết", "1A proven: quarks, leptons, forces, quantum rules · 1B: open questions & hypotheses"), s: "< 10⁻¹⁸ m" },
-    { n: 2, c: "#fd7e14", t: LT("Proton, neutron & hạt nhân", "Protons, neutrons & nuclei"), d: LT("quark kết thành nucleon, nucleon kết thành hạt nhân", "quarks bind into nucleons, nucleons into nuclei"), s: "10⁻¹⁵ – 10⁻¹⁴ m" },
+    { n: 2, ch: "nhan", c: "#fd7e14", t: LT("Proton, neutron & hạt nhân", "Protons, neutrons & nuclei"), d: LT("2A đã chứng minh: lực hạt nhân, phóng xạ, phân hạch, nhiệt hạch · 2B: câu hỏi mở & giả thuyết", "2A proven: nuclear force, radioactivity, fission, fusion · 2B: open questions & hypotheses"), s: "10⁻¹⁵ – 10⁻¹⁴ m" },
     { n: 3, c: "#fab005", t: LT("Nguyên tử & nguyên tố", "Atoms & elements"), d: LT("hạt nhân giữ electron, 118 nguyên tố, bảng tuần hoàn", "nuclei hold electrons; 118 elements; the periodic table"), s: "10⁻¹⁰ m" },
     { n: 4, c: "#40c057", t: LT("Phân tử & tinh thể", "Molecules & crystals"), d: LT("nguyên tử liên kết với nhau", "atoms bond together"), s: "10⁻¹⁰ – 10⁻⁷ m" },
     { n: 5, c: "#15aabf", t: LT("Chất & phản ứng", "Substances & reactions"), d: LT("rắn – lỏng – khí, hỗn hợp, phản ứng hoá học", "solid – liquid – gas, mixtures, chemical reactions"), s: "10⁻⁶ m →" },
