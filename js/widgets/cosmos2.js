@@ -170,4 +170,36 @@
       if (html !== last) { ro.innerHTML = html; last = html; }
     });
   };
+
+  /* ---------- Bộ tra cứu giả thuyết (dữ liệu: js/content/hypo.js) ---------- */
+  W.hypo = function (el, props) {
+    var HY = Chem.HYPO, en = Chem.isEN(), q = "", grp = props.g || "", st = "";
+    function fold(s) { return String(s).toLowerCase().replace(/đ/g, "d").normalize("NFKD").replace(/[\u0300-\u036f]/g, ""); }
+    var IDX = HY.items.map(function (x) { return fold(x[1] + " " + x[2] + " " + x[3]); });
+    el.appendChild(h("div.wt", { html: LT("🗂️ Tra cứu giả thuyết <small>(lớp 1)</small>", "🗂️ Hypothesis finder <small>(layer 1)</small>") }));
+    el.appendChild(h("input.inp", { type: "search", placeholder: LT("Tìm: axion, siêu đối xứng, seesaw…", "Search: axion, supersymmetry, seesaw…"), "aria-label": LT("Tìm giả thuyết", "Search hypotheses"), on: { input: function (e) { q = e.target.value; draw(); } } }));
+    var s1 = ui.select([["", LT("Tất cả các nhóm", "All groups")]].concat(HY.groups.map(function (g) { return [g[0], g[en ? 2 : 1]]; })), grp, function (v) { grp = v; draw(); });
+    var s2 = ui.select([["", LT("Mọi mức độ", "Any status")]].concat(Object.keys(HY.ST).map(function (k) { return [k, HY.ST[k][en ? 2 : 1] + " (" + HY.count(k) + ")"]; })), st, function (v) { st = v; draw(); });
+    [s1, s2].forEach(function (s) { s.style.marginTop = "8px"; el.appendChild(s); });
+    var n = h("p.hint", { style: { margin: "8px 0 0" } }), box = h("div.hybox"); el.appendChild(n); el.appendChild(box);
+    function draw() {
+      var toks = fold(q).split(/\s+/).filter(Boolean), tot = 0, html = "";
+      HY.groups.forEach(function (g) {
+        if (grp && g[0] !== grp) return;
+        var li = "";
+        HY.items.forEach(function (x, i) {
+          if (x[0] !== g[0] || (st && x[4] !== st)) return;
+          if (!toks.every(function (t) { return IDX[i].indexOf(t) >= 0; })) return;
+          tot++;
+          var a = en && x[2] ? x[2] : x[1], b = en ? (x[2] ? x[1] : "") : x[2];
+          li += "<li><b>" + a + "</b>" + (b ? " <small>(" + b + ")</small>" : "") + " " + HY.badge(x[4], en) + "<br>" + x[3] + "</li>";
+        });
+        if (li) html += '<a class="hygrp" href="#/lesson/' + HY.lessonId[g[3]] + '">' + g[en ? 2 : 1] + ' ›</a><ul class="hylist">' + li + "</ul>";
+      });
+      n.textContent = LT("Đang hiện " + tot + " / " + HY.items.length + " mục", "Showing " + tot + " / " + HY.items.length + " entries");
+      box.innerHTML = html || "<p>" + LT("Không có mục nào khớp.", "No matching entry.") + "</p>";
+      box.scrollTop = 0;
+    }
+    draw();
+  };
 })();

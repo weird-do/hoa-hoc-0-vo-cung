@@ -57,7 +57,7 @@ ${w("roadmap", { at: 1 })}
 <li>${MID} thấy rõ tác động của nó, nhưng chưa bắt được trực tiếp hoặc chưa biết nó là gì.</li>
 <li>${HYP} một ý tưởng hợp lí, có thể đúng, nhưng <b>chưa có bằng chứng thực nghiệm</b>.</li>
 </ul>
-<div class="callout key"><b>Đã chứng minh ở trên, chưa chứng minh ở dưới</b>Mỗi lớp chia làm hai phần: <b>phần A</b> (ở trên) gom mọi điều <b>đã được chứng minh</b>; <b>phần B</b> (ngay bên dưới) gom <b>câu hỏi chưa có lời giải</b> và <b>giả thuyết</b>. Lớp 1 gồm 1A (18 bài) và 1B (4 bài).</div>
+<div class="callout key"><b>Đã chứng minh ở trên, chưa chứng minh ở dưới</b>Mỗi lớp chia làm hai phần: <b>phần A</b> (ở trên) gom mọi điều <b>đã được chứng minh</b>; <b>phần B</b> (ngay bên dưới) gom <b>câu hỏi chưa có lời giải</b> và <b>giả thuyết</b>. Lớp 1 gồm 1A (18 bài) và 1B (11 bài).</div>
 <p>Ngay ý “nguyên tử không thể chia cắt” cũng từng được tin suốt nhiều thế kỉ rồi bị lật đổ. Vì vậy hãy luôn hỏi: <i>“Điều này đã được kiểm chứng chưa?”</i></p>`,
         key: ["Vật chất được ghép thành từng lớp: quark, electron → proton, neutron → hạt nhân → nguyên tử → phân tử → chất → sự sống → Trái Đất → vũ trụ.", "Luỹ thừa của 10: mỗi nấc số mũ là gấp 10 lần; 10⁻³ = 0,001; 10³ = 1 000.", "Từ thứ nhỏ nhất đo được đến cả vũ trụ quan sát được chênh nhau khoảng 45 nấc (10⁻¹⁸ → 10²⁷ m).", "Mỗi ý tưởng được gắn nhãn: đã xác nhận – có bằng chứng gián tiếp – giả thuyết.", "Mỗi lớp: phần A – đã chứng minh (ở trên); phần B – câu hỏi mở và giả thuyết (ở dưới)."],
         quiz: [

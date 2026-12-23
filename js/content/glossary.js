@@ -240,7 +240,7 @@
     ab.forEach(function (t) { MAPA[t[0]] = t[1]; });
     RA = new RegExp(ab.map(function (t) { return esc(t[0]); }).join("|"), "gu");
   }
-  var SKIP = "figure, .wfig, [data-w], .eq, h1, h2, h3, .en, script, style, .meta, summary, button, sub, sup, code";
+  var SKIP = "figure, .wfig, [data-w], .eq, h1, h2, h3, .en, script, style, .meta, summary, button, sub, sup, code, .hylist b, .hylist small";
   function norm(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
 
   /** Lần đầu mỗi thuật ngữ / chữ viết tắt xuất hiện trong bài: thêm tiếng Anh trong ngoặc.
