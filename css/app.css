@@ -313,6 +313,13 @@ mark { background: rgba(250,176,5,.28); color: inherit; border-radius: 3px; padd
 .st-hyp { background: rgba(190,75,219,.18); color: #ae3ec9; }
 .st-q { background: rgba(77,171,247,.2); color: #1971c2; }
 .st-no { background: rgba(134,142,150,.22); color: #868e96; }
+/* Danh mục giả thuyết (lớp 1B) */
+.lesson ul.hylist, .hylist { list-style: none; margin: 8px 0 14px; padding: 0; }
+.hylist li { margin: 0; padding: 8px 2px; border-bottom: 1px solid var(--line); line-height: 1.45; }
+.hylist li:last-child { border-bottom: 0; }
+.hylist small { color: var(--muted); }
+.hygrp { display: block; margin: 12px 0 0; font-size: 13px; font-weight: 700; color: var(--accent); text-decoration: none; }
+.hybox { max-height: 440px; overflow-y: auto; border: 1px solid var(--line); border-radius: 12px; padding: 0 10px 8px; margin-top: 8px; -webkit-overflow-scrolling: touch; }
 .callout.new { border-left: 4px solid #e64980; }
 .callout.new ul { margin: 4px 0 0; padding-left: 18px; }
 .callout.new li { margin: 2px 0; }

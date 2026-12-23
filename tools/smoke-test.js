@@ -6,6 +6,8 @@ const { chromium, devices } = require("playwright");
 const BASE = process.argv[2] || "http://localhost:8765";
 const SHOTS = process.argv[3] || null;
 const LANG = process.env.LANG_TEST === "en" ? "en" : "vi"; // LANG_TEST=en để kiểm thử bản tiếng Anh
+// SHARD=i/n: chỉ làm các bài thứ i, i+n, i+2n…; phần chung (chương, Lab, offline) chỉ chạy ở SHARD 0. Chạy n tiến trình song song để phủ hết.
+const [SH_I, SH_N] = (process.env.SHARD || "0/1").split("/").map(Number);
 const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/i;
 
 (async () => {
@@ -67,8 +69,10 @@ const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽ�
   }
 
   // Mọi chương & bài học
-  for (const ch of info.chapters) await visit("#/chapter/" + ch, 80);
-  for (const id of info.lessons) {
+  if (SH_I === 0) for (const ch of info.chapters) await visit("#/chapter/" + ch, 80);
+  let done = 0;
+  for (const id of info.lessons.filter((_, i) => i % SH_N === SH_I)) {
+    done++;
     await visit("#/lesson/" + id, 350);
     const n = await page.$$eval("[data-w]", (els) => els.length);
     const h1 = await page.$eval(".lesson h1", (e) => e.textContent).catch(() => "");
@@ -99,6 +103,8 @@ const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽ�
     const res = await page.$(".res-title");
     check(!!res, "không hiện kết quả quiz");
   }
+  console.log("Phần " + SH_I + "/" + SH_N + " · đã làm " + done + " bài kèm quiz");
+  if (SH_I === 0) {
   // Tab chính & công cụ
   await visit("#/table", 400);
   await page.click(".pt .el >> nth=25");
@@ -141,6 +147,7 @@ const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽ�
     }
   }
 
+  }
   await browser.close();
   if (LANG === "en") {
     console.log("Bài còn chữ tiếng Việt trong bản EN:", viLeaks.length);
