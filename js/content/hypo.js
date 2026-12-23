@@ -470,17 +470,21 @@
     ["ancl", "“Oops-Leon”", "", "1976; đỉnh 6 GeV là ngẫu nhiên – một năm sau, nhóm này tìm ra quark bottom thật", "x"]
   ];
   var LESSON_ID = { 2: "hatcobangt-2", 4: "hatcobangt-5", 5: "hatcobangt-6", 6: "hatcobangt-7", 7: "hatcobangt-8", 8: "hatcobangt-9", 9: "hatcobangt-10", 10: "hatcobangt-11" };
-  function badge(c, en) { return '<span class="st ' + ST[c][0] + '">' + ST[c][en ? 2 : 1] + "</span>"; }
-  Chem.HYPO = {
-    ST: ST, groups: GROUPS, items: I, lessonId: LESSON_ID, badge: badge,
-    count: function (st) { return I.filter(function (x) { return !st || st.indexOf(x[4]) >= 0; }).length; },
-    /** Danh sách HTML của một nhóm, dùng trong thân bài học */
-    list: function (g) {
-      var it = I.filter(function (x) { return x[0] === g; });
-      if (!it.length) throw new Error("HYPO: nhóm rỗng " + g);
-      return '<ul class="hylist">' + it.map(function (x) {
-        return "<li><b>" + x[1] + "</b>" + (x[2] ? " <small>(" + x[2] + ")</small>" : "") + " " + badge(x[4]) + "<br>" + x[3] + "</li>";
-      }).join("") + "</ul>";
-    }
+  /** Tạo một danh mục giả thuyết dùng chung mức độ chắc chắn ST (lớp 1: Chem.HYPO, lớp 2: Chem.HYPO2) */
+  Chem.makeHypo = function (GROUPS, I, LESSON_ID, layer) {
+    function badge(c, en) { return '<span class="st ' + ST[c][0] + '">' + ST[c][en ? 2 : 1] + "</span>"; }
+    return {
+      ST: ST, groups: GROUPS, items: I, lessonId: LESSON_ID, badge: badge, layer: layer,
+      count: function (st) { return I.filter(function (x) { return !st || st.indexOf(x[4]) >= 0; }).length; },
+      /** Danh sách HTML của một nhóm, dùng trong thân bài học */
+      list: function (g) {
+        var it = I.filter(function (x) { return x[0] === g; });
+        if (!it.length) throw new Error("HYPO: nhóm rỗng " + g);
+        return '<ul class="hylist">' + it.map(function (x) {
+          return "<li><b>" + x[1] + "</b>" + (x[2] ? " <small>(" + x[2] + ")</small>" : "") + " " + badge(x[4]) + "<br>" + x[3] + "</li>";
+        }).join("") + "</ul>";
+      }
+    };
   };
+  Chem.HYPO = Chem.makeHypo(GROUPS, I, LESSON_ID, 1);
 })();

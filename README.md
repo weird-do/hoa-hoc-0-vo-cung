@@ -9,7 +9,7 @@ Khung chương trình theo cách tổ chức của giáo trình phương Tây (O
 
 | Phần | Chương |
 |---|---|
-| Lộ trình nhập môn *(Beginner Path)* | Lớp 1A · Hạt cơ bản: những điều đã chứng minh (quark, lepton, bốn lực, Higgs, phản vật chất, lượng tử, đối xứng & bảo toàn, QED – QCD – điện yếu, hadron, máy gia tốc) · Lớp 1B · Câu hỏi mở & giả thuyết: 11 bài, kèm bộ tra cứu 382 giả thuyết, biến thể và dị thường |
+| Lộ trình nhập môn *(Beginner Path)* | Lớp 1A · Hạt cơ bản: những điều đã chứng minh (quark, lepton, bốn lực, Higgs, phản vật chất, lượng tử, đối xứng & bảo toàn, QED – QCD – điện yếu, hadron, máy gia tốc) · Lớp 1B · Câu hỏi mở & giả thuyết: 11 bài, kèm bộ tra cứu 382 giả thuyết, biến thể và dị thường · Lớp 2A · Proton, neutron & hạt nhân: 21 bài (lực hạt nhân, năng lượng liên kết, mẫu giọt, mẫu vỏ, phóng xạ, phản ứng, phân hạch, nhiệt hạch, nguồn gốc nguyên tố, siêu nặng, bức xạ, ứng dụng) · Lớp 2B · Câu hỏi mở & giả thuyết: 7 bài, kèm bộ tra cứu 121 mục |
 | I · Nền tảng *(Foundations)* | Đo lường & phương pháp khoa học · Chất · Nguyên tử · Electron · Bảng tuần hoàn · Liên kết & danh pháp · Phản ứng · Mol · Acid – base – muối · Oxi hoá – khử |
 | II · Hoá đại cương *(General Chemistry)* | Lượng tử & MO · Nhiệt hoá học · Chất khí · Lỏng, rắn & giản đồ pha · Dung dịch & tính chất tập hợp · Tốc độ · Động học · Cân bằng (Kp, Q, ICE) · Cân bằng trong dung dịch (đệm, Ksp, Lewis & phức) · Nhiệt động học · Điện hoá & pin · Nernst · Hạt nhân |
 | III · Hoá vô cơ *(Inorganic)* | Phi kim & á kim (halogen, N, S, H, O, C – Si – B, P, khí hiếm) · Kim loại (khối s, d, f; gang thép) · Phối trí & cơ kim |
@@ -17,7 +17,7 @@ Khung chương trình theo cách tổ chức của giáo trình phương Tây (O
 | V · Hoá sinh & hoá ứng dụng *(Biochemistry & Applied)* | Hoá sinh (DNA/RNA, enzyme, trao đổi chất) · Hoá dược & thực phẩm · Môi trường & an toàn hoá chất |
 | VI · Chuyên ngành & biên giới *(Advanced Topics)* | Hoá phân tích · Hoá lí (quang hoá, bề mặt & xúc tác) · Khoa học vật liệu · Biên giới hoá học hiện đại |
 
-Tổng cộng **44 chương, 156 bài, 732 câu hỏi**. Lộ trình nhập môn đi từng lớp từ nhỏ nhất đến lớn nhất; mỗi lớp chia **A – đã chứng minh** (ở trên) và **B – câu hỏi mở & giả thuyết** (ở dưới), mỗi ý gắn nhãn mức độ chắc chắn. Số liệu hạt theo bảng Particle Data Group 2026. Mỗi bài có cấp độ: **Nhập môn** (introductory) · **Phổ thông** (high school – IB/AP/A-level) · **Đại cương** (general chemistry, năm 1 đại học) · **Chuyên ngành** (upper-level). Mỗi bài có ý chính và quiz (trắc nghiệm, đúng/sai, điền số) kèm lời giải; ứng dụng lưu điểm cao nhất của từng bài.
+Tổng cộng **46 chương, 184 bài, 870 câu hỏi**. Lộ trình nhập môn đi từng lớp từ nhỏ nhất đến lớn nhất; mỗi lớp chia **A – đã chứng minh** (ở trên) và **B – câu hỏi mở & giả thuyết** (ở dưới), mỗi ý gắn nhãn mức độ chắc chắn. Số liệu hạt theo bảng Particle Data Group 2026; số liệu hạt nhân theo NUBASE2020. Mỗi bài có cấp độ: **Nhập môn** (introductory) · **Phổ thông** (high school – IB/AP/A-level) · **Đại cương** (general chemistry, năm 1 đại học) · **Chuyên ngành** (upper-level). Mỗi bài có ý chính và quiz (trắc nghiệm, đúng/sai, điền số) kèm lời giải; ứng dụng lưu điểm cao nhất của từng bài.
 
 **Trực quan hoá & công cụ (tab Lab, 24 công cụ):**
 - Bảng tuần hoàn tương tác 118 nguyên tố, tô màu theo loại, khối, độ âm điện, bán kính, khối lượng, trạng thái, phóng xạ.
@@ -33,7 +33,7 @@ Tổng cộng **44 chương, 156 bài, 732 câu hỏi**. Lộ trình nhập môn
 ## Hai ngôn ngữ
 
 Nút **EN / VI** ở góc trên bên phải chuyển toàn bộ app giữa tiếng Việt và tiếng Anh (lựa chọn được lưu lại):
-- **English**: giao diện, 24 công cụ Lab, 127 bài học và 587 câu quiz đã được dịch đầy đủ, dùng dấu chấm thập phân. 29 bài của lớp 1 (lộ trình nhập môn) đang chờ dịch: ở chế độ EN, các bài này hiện bản tiếng Việt kèm ghi chú *Translation pending*.
+- **English**: giao diện, 24 công cụ Lab, 127 bài học và 587 câu quiz đã được dịch đầy đủ, dùng dấu chấm thập phân. 57 bài của lớp 1 và lớp 2 (lộ trình nhập môn) đang chờ dịch: ở chế độ EN, các bài này hiện bản tiếng Việt kèm ghi chú *Translation pending*.
 - **Tiếng Việt**: thuật ngữ, khái niệm và chữ viết tắt được ghi kèm tiếng Anh trong ngoặc ở **lần xuất hiện đầu tiên trong mỗi bài**, ví dụ *độ âm điện (electronegativity)*, *SATP (standard ambient temperature and pressure)*. Bật/tắt chú thích trong **Cài đặt → Thuật ngữ tiếng Anh song song**.
 
 Câu hỏi quiz ở hai bản giống hệt nhau (cùng đáp án, cùng thứ tự), chỉ khác ngôn ngữ, nên điểm cao nhất dùng chung.
@@ -96,6 +96,7 @@ js/core/i18n.js          Chuyển ngôn ngữ VI/EN: Chem.L(vi, en), Chem.loc(b�
 js/core/view3d.js        Bộ dựng hình 3D bằng Canvas 2D (không cần WebGL)
 js/data/elements.js      118 nguyên tố + cấu hình electron
 js/data/molecules.js     75 phân tử 3D (sinh bởi tools/gen_molecules.py)
+js/data/nuclides.js      3.339 nuclide (sinh bởi tools/gen_nuclides.py)
 js/data/compounds/       Kho ~9.000 hợp chất: index.json + d/000–089.json (sinh bởi tools/gen_compounds.py)
 js/widgets/*.js          Các widget trực quan hoá
 js/widgets/fig.js        Bộ vẽ hình minh hoạ SVG (chạy offline, tự đổi sáng/tối)
@@ -186,6 +187,7 @@ Tên tiếng Việt của các chất phổ biến nằm trong `tools/compounds_
 ## Nguồn dữ liệu & giấy phép
 
 - **Hợp chất**: gói Python [`chemicals`](https://github.com/CalebBell/chemicals) 1.5.2 (giấy phép MIT), tổng hợp từ PubChem (định danh, tên, công thức), CRC Handbook of Chemistry and Physics (hằng số vật lí, nhiệt động chuẩn), Wikidata và CAS Common Chemistry. Cấu trúc 2D (CoordGen) và 3D (ETKDG v3 + MMFF94) được tính bằng RDKit. Một số bảng gốc (CRC, CAS) có điều khoản riêng: dữ liệu ở đây phục vụ học tập cá nhân, phi thương mại.
+- **Hạt nhân**: 3 339 nuclide (khối lượng, chu kì bán rã, kiểu phân rã, năm tìm ra) từ gói Python [`mendeleev`](https://github.com/lmmentel/mendeleev) (giấy phép MIT), gốc là NUBASE2020 và bảng khối lượng IUPAC. Tạo lại bằng `tools/gen_nuclides.py`; đã đối chiếu với bộ ICRP‑107/AME2020.
 - **Nguyên tố**: giá trị IUPAC/NIST thông dụng.
 - **Nội dung bài học**: biên soạn theo cách tổ chức của OpenStax *Chemistry 2e* (CC BY 4.0), IB/AP/A-level và giáo trình đại học phương Tây; danh pháp theo khuyến nghị IUPAC.
 

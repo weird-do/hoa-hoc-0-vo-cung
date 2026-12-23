@@ -5,6 +5,8 @@
   EN.chapters = {
     hatcoban: "The real starting point: everything that has been proven about the smallest level of matter – quarks, leptons, the four forces and their carriers, the Higgs field, antimatter, the quantum rules, symmetries and conservation laws, QED, QCD and electroweak theory, hadrons, and how scientists found them all. The unproven part sits just below, in layer 1B.",
     hatcobangt: "What is NOT yet proven at the smallest level of matter: phenomena that are measured but not understood, hypothetical particles nobody has found, and theories bigger than the Standard Model – each clearly labelled with how much is known.",
+    nhan: "From quarks up to nuclei: protons and neutrons, the nuclear force, binding energy, the liquid-drop and shell models, shapes, every kind of radioactivity, reactions, fission, fusion, the origin of the elements, superheavy elements, radiation and applications. The unproven part sits just below, in layer 2B.",
+    nhangt: "What is NOT yet proven about protons, neutrons and nuclei: open questions, the island of stability, nuclei made only of neutrons, quark matter, technologies not yet achieved, and claims that were refuted – each labelled with how certain it is.",
     dolong: "The scientific method, laboratory safety, SI units, significant figures, uncertainty and dimensional analysis – the first tools of every chemist.",
     chat: "The starting point: what chemistry studies, the states of matter, mixtures and how to separate them, and how physical changes differ from chemical ones.",
     nguyentu: "Inside every substance are atoms: protons, neutrons and electrons. Atomic number, mass number, isotopes and the story of how atomic structure was discovered.",

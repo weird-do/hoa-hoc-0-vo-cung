@@ -173,11 +173,11 @@
 
   /* ---------- Bộ tra cứu giả thuyết (dữ liệu: js/content/hypo.js) ---------- */
   W.hypo = function (el, props) {
-    var HY = Chem.HYPO, en = Chem.isEN(), q = "", grp = props.g || "", st = "";
+    var HY = props.set === 2 ? Chem.HYPO2 : Chem.HYPO, en = Chem.isEN(), q = "", grp = props.g || "", st = "";
     function fold(s) { return String(s).toLowerCase().replace(/đ/g, "d").normalize("NFKD").replace(/[\u0300-\u036f]/g, ""); }
     var IDX = HY.items.map(function (x) { return fold(x[1] + " " + x[2] + " " + x[3]); });
-    el.appendChild(h("div.wt", { html: LT("🗂️ Tra cứu giả thuyết <small>(lớp 1)</small>", "🗂️ Hypothesis finder <small>(layer 1)</small>") }));
-    el.appendChild(h("input.inp", { type: "search", placeholder: LT("Tìm: axion, siêu đối xứng, seesaw…", "Search: axion, supersymmetry, seesaw…"), "aria-label": LT("Tìm giả thuyết", "Search hypotheses"), on: { input: function (e) { q = e.target.value; draw(); } } }));
+    el.appendChild(h("div.wt", { html: LT("🗂️ Tra cứu giả thuyết <small>(lớp " + HY.layer + ")</small>", "🗂️ Hypothesis finder <small>(layer " + HY.layer + ")</small>") }));
+    el.appendChild(h("input.inp", { type: "search", placeholder: props.set === 2 ? LT("Tìm: đảo bền, neutron, quark…", "Search: island, neutron, quark…") : LT("Tìm: axion, siêu đối xứng, seesaw…", "Search: axion, supersymmetry, seesaw…"), "aria-label": LT("Tìm giả thuyết", "Search hypotheses"), on: { input: function (e) { q = e.target.value; draw(); } } }));
     var s1 = ui.select([["", LT("Tất cả các nhóm", "All groups")]].concat(HY.groups.map(function (g) { return [g[0], g[en ? 2 : 1]]; })), grp, function (v) { grp = v; draw(); });
     var s2 = ui.select([["", LT("Mọi mức độ", "Any status")]].concat(Object.keys(HY.ST).map(function (k) { return [k, HY.ST[k][en ? 2 : 1] + " (" + HY.count(k) + ")"]; })), st, function (v) { st = v; draw(); });
     [s1, s2].forEach(function (s) { s.style.marginTop = "8px"; el.appendChild(s); });
