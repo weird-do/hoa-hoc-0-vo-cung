@@ -2,7 +2,7 @@
  * Dành cho người chưa biết gì: mỗi bài chỉ vài khái niệm mới (hộp “Từ mới”), đi từ nhỏ nhất ra lớn dần.
  * Nhãn trạng thái: Đã xác nhận · Có bằng chứng gián tiếp · Giả thuyết. */
 (function () {
-  var Chem = window.Chem, w = Chem.w, f = Chem.f;
+  var Chem = window.Chem, w = Chem.w, f = Chem.f, ph = Chem.ph;
   var OK = '<span class="st st-ok">Đã xác nhận</span>',
     MID = '<span class="st st-mid">Có bằng chứng gián tiếp</span>',
     HYP = '<span class="st st-hyp">Giả thuyết</span>';
@@ -23,6 +23,7 @@
 ${moi(["<b>Vật chất</b> (matter): mọi thứ có khối lượng – không khí, nước, cơ thể bạn, các vì sao.", "<b>Hạt</b> (particle): một mẩu cực nhỏ của vật chất hay năng lượng.", "<b>Luỹ thừa của 10</b> (power of ten): cách viết gọn số rất lớn hoặc rất nhỏ, ví dụ 10³ = 1 000."])}
 <h2>1. Cắt mãi một hạt muối thì sao?</h2>
 <p>Hãy tưởng tượng bạn cầm một hạt muối và cắt đôi, rồi cắt đôi nữa, cứ thế mãi. Có lúc nào phải dừng lại không? Khoảng năm 400 trước Công nguyên, nhà triết học Hy Lạp Democritus cho rằng có: sẽ đến một mẩu nhỏ nhất không cắt được nữa, ông gọi là <i>atomos</i> – “không thể chia cắt”.</p>
+${ph("salt", "Muối ăn chụp thật gần: mỗi hạt là một tinh thể có cạnh gần như vuông vức.")}
 ${f("cut")}
 <p>Hơn 2 000 năm sau, khoa học cho thấy ông đúng một nửa. Vật chất đúng là được ghép từ những mẩu cực nhỏ, nhưng thứ ta gọi là “nguyên tử” vẫn còn chia được: bên trong có <b>hạt nhân</b> và <b>electron</b>; hạt nhân lại gồm proton và neutron; proton và neutron lại gồm các <b>quark</b>. Đến quark và electron thì – theo mọi thí nghiệm đến nay – không chia nhỏ hơn được nữa.</p>
 ${f("nested")}
@@ -49,6 +50,7 @@ ${w("zoom", { at: 0 }, "Bắt đầu từ cỡ một con người. Kéo sang tr�
 <tr><td>Trái Đất</td><td>≈ 10⁷ m</td></tr>
 <tr><td>Dải Ngân Hà</td><td>≈ 10²¹ m</td></tr>
 <tr><td>Vũ trụ quan sát được</td><td>≈ 9×10²⁶ m</td></tr></table>
+${ph(["graphite", "virus", "blood", "earth", "galaxy", "hudf"], "Ảnh thật ở nhiều tầng của thang kích thước. Ba ảnh đầu do kính hiển vi đặc biệt ghi lại, màu được thêm vào cho dễ nhìn.", ["Mặt than chì: mỗi đốm sáng là một nguyên tử carbon, cỡ 10⁻¹⁰ m", "Virus SARS-CoV-2 (hạt tròn viền vàng), cỡ 10⁻⁷ m", "Tế bào máu, cỡ 10⁻⁵ m", "Trái Đất, cỡ 10⁷ m", "Thiên hà Andromeda, cỡ 10²¹ m", "Vũ trụ xa: gần như mỗi đốm là một thiên hà"])}
 <div class="callout fun"><b>Nguyên tử phần lớn là khoảng trống</b>Nếu phóng một nguyên tử to bằng sân vận động, hạt nhân của nó chỉ như một hạt đậu giữa sân, còn electron là những hạt bụi mờ ở tận khán đài. Vậy mà gần như toàn bộ khối lượng nằm trong “hạt đậu” đó.</div>
 ${f("stadium")}
 <h2>4. Tám lớp của lộ trình</h2>
@@ -97,6 +99,7 @@ ${f("scale")}
 <h2>3. Điện tích: hút hay đẩy?</h2>
 <p>Có hai loại điện tích. Quy luật đơn giản nhất mà cũng quan trọng nhất của hoá học:</p>
 <div class="callout key"><b>Trái dấu thì hút, cùng dấu thì đẩy</b>Electron (−) bị hạt nhân (+) hút – đó là lí do nguyên tử tồn tại. Hai electron (−, −) đẩy nhau – đó là lí do các electron trong nguyên tử “giãn” ra thành nhiều lớp.</div>
+${ph("cat", "Hút nhau vì điện tích: lông mèo tích điện do cọ xát nên hút những mẩu xốp nhẹ.")}
 ${f("charge")}
 <p>Điện tích đến theo từng “phần” bằng nhau, gọi là <b>điện tích nguyên tố</b> e = 1,602×10⁻¹⁹ coulomb. Ta đếm theo phần đó: electron <b>−1</b>, proton <b>+1</b>, neutron <b>0</b>. Riêng quark mang điện tích lẻ: +⅔ hoặc −⅓ – nhưng chúng luôn kết hợp sao cho tổng là số nguyên (bài 4).</p>
 <p><b>Bảo toàn điện tích</b> ${OK}: trong mọi quá trình từng được quan sát, tổng điện tích trước và sau luôn bằng nhau.</p>
@@ -139,7 +142,9 @@ ${f("escale")}
 ${moi(["<b>Electron</b>: hạt cơ bản mang điện −1, rất nhẹ, bao quanh hạt nhân.", "<b>Lepton</b>: họ gồm 6 hạt cơ bản “nhẹ”, không chịu lực mạnh; electron là thành viên nổi tiếng nhất.", "<b>Neutrino</b>: lepton không mang điện, nhẹ gần như bằng 0, xuyên qua hầu hết mọi thứ."])}
 <h2>1. Hạt cơ bản đầu tiên</h2>
 <p>Năm 1897, nhà vật lí Anh J. J. Thomson cho dòng điện chạy trong một ống thuỷ tinh gần như không có không khí. Ông thấy một chùm tia bị nam châm và điện trường bẻ cong – nghĩa là nó gồm những hạt mang điện âm, nhẹ hơn nguyên tử hydrogen cả nghìn lần. Đó là <b>electron</b> ${OK}, hạt cơ bản đầu tiên được phát hiện.</p>
+${ph("crt", "Tia âm cực (chùm electron) bay từ phải sang trái và in bóng chữ thập lên đáy ống. Nam châm đặt phía trên bẻ cong chùm tia nên cái bóng bị lệch đi. Đây là ống thí nghiệm ngày nay, cùng nguyên lí với ống của Thomson.")}
 ${f("thomson")}
+${ph("thomson", "J. J. Thomson, người tìm ra electron năm 1897.", [], "small")}
 <h2>2. Thẻ căn cước của electron</h2>
 <table><tr><th>Thuộc tính</th><th>Giá trị</th></tr>
 <tr><td>Khối lượng</td><td>9,11×10⁻³¹ kg = 0,511 MeV (≈ 1/1 836 proton)</td></tr>
@@ -168,6 +173,7 @@ ${f("missing")}
 <li>Neutrino có thể “đổi loại” khi bay (dao động neutrino). Điều này chỉ xảy ra được nếu chúng có khối lượng – phát hiện được giải Nobel năm 2015 ${OK}.</li>
 <li>Khối lượng chính xác là bao nhiêu, và neutrino có phải phản hạt của chính nó không – <b>chưa ai biết</b> (lớp 1B).</li>
 </ul>
+${ph("firstnu", "Ngày 13/11/1970, lần đầu tiên một neutrino được thấy va chạm trong buồng bọt hydrogen. Neutrino vô hình (invisible neutrino) không để lại vết; nó đâm vào một proton ở điểm bên phải, nơi ba vết toả ra: proton (proton path), muon (μ-meson) và pion (π-meson).")}
 ${f("ghost")}
 ${f("osc")}`,
         key: ["Electron (Thomson, 1897): điện tích −1, 0,511 MeV, như một điểm, bền vững; mọi electron giống hệt nhau.", "Hoá học là chuyện của electron lớp ngoài: dùng chung hay chuyển electron tạo liên kết.", "Họ lepton có 6 hạt: electron, muon, tau (−1) và 3 neutrino (0).", "Neutrino gần như không tương tác; có khối lượng rất nhỏ (dao động neutrino, Nobel 2015)."],
@@ -188,9 +194,11 @@ ${f("osc")}`,
 ${moi(["<b>Proton</b>: hạt mang điện +1 trong hạt nhân nguyên tử.", "<b>Neutron</b>: hạt không mang điện trong hạt nhân, nặng gần bằng proton.", "<b>Quark</b>: hạt cơ bản ghép nên proton và neutron; mang điện tích lẻ (+⅔ hoặc −⅓).", "<b>Hadron</b>: tên chung cho mọi hạt được ghép từ quark."])}
 <h2>1. Proton và neutron</h2>
 <p>Các cộng sự của Ernest Rutherford bắn những hạt nhỏ (hạt alpha) vào lá vàng mỏng và thấy hiếm hoi có hạt bật ngược trở lại – như bắn đạn vào tờ giấy mà đạn dội lại. Năm 1911, Rutherford kết luận: nguyên tử có một <b>hạt nhân</b> rất nhỏ, rất nặng ở giữa ${OK}. Sau đó người ta tìm ra hai loại hạt trong hạt nhân: <b>proton</b> (+1) và <b>neutron</b> (0, phát hiện năm 1932).</p>
+${ph("ruth", "Phòng thí nghiệm của Rutherford ở Đại học Cambridge, đầu những năm 1920.")}
 ${f("gold")}
 <h2>2. Nhìn sâu hơn nữa</h2>
 <p>Năm 1964, Murray Gell-Mann và George Zweig (độc lập với nhau) đề xuất: proton và neutron được ghép từ ba hạt nhỏ hơn. Gell-Mann đặt tên là <b>quark</b>, mượn từ một câu thơ vui trong tiểu thuyết của James Joyce. Năm 1968, ở trung tâm gia tốc SLAC (Mỹ), người ta bắn electron năng lượng cao vào proton và thấy chúng dội lại từ những “điểm” cứng bên trong – y như thí nghiệm của Rutherford, nhưng sâu hơn một tầng ${OK}.</p>
+${ph("slac", "Máy gia tốc thẳng SLAC nhìn từ trên cao: vệt thẳng tắp dài 3,2 km. Electron được bắn dọc theo đó vào proton.")}
 ${f("slac")}
 <h2>3. Công thức của proton và neutron</h2>
 <p>Vật chất thường chỉ cần hai loại quark: <b>up</b> (u, điện tích +⅔) và <b>down</b> (d, điện tích −⅓).</p>
@@ -210,6 +218,7 @@ ${w("hadron", { mode: "b", q: ["u", "u", "d"] }, "Đổi từng quark để tự
 <tr><td>top (t)</td><td>+⅔</td><td>172,6 GeV – nặng gần bằng cả một nguyên tử vàng!</td><td>1995</td></tr></table>
 <p class="hint">* Các hạt “lạ” chứa quark s được thấy từ năm 1947, trước khi có ý tưởng quark.</p>
 ${f("sixq")}
+${ph("top", "Dấu vết của quark top trong máy dò CDF ở Fermilab, dựng bằng máy tính từ dữ liệu thật. Quark top phân rã ngay tại tâm; ta chỉ thấy đường bay của các hạt con.")}
 <h2>5. Hadron: gia đình hạt ghép từ quark</h2>
 <ul>
 <li><b>Baryon</b>: 3 quark – ví dụ proton, neutron.</li>
@@ -244,6 +253,7 @@ ${w("forces", { sel: "e" }, "Bấm vào từng lực để xem nó do hạt nào
 <tr><td>Điện từ</td><td>photon</td><td>giữ electron quanh hạt nhân, tạo mọi liên kết hoá học, ánh sáng, điện</td></tr>
 <tr><td>Yếu</td><td>W⁺, W⁻, Z</td><td>đổi loại quark: phân rã beta, giúp Mặt Trời cháy sáng</td></tr>
 <tr><td>Hấp dẫn</td><td>chưa phát hiện (lớp 1B)</td><td>giữ bạn trên mặt đất, giữ hành tinh quanh Mặt Trời</td></tr></table>
+${ph(["galaxy", "laser", "sun", "na49"], "Bốn lực qua bốn bức ảnh.", ["Hấp dẫn: giữ các ngôi sao trong một thiên hà", "Điện từ: ánh sáng, nam châm, liên kết hoá học", "Yếu: mở đầu phản ứng trong lòng Mặt Trời", "Mạnh: giữ quark và hạt nhân (ảnh: hai hạt nhân chì va chạm ở CERN)"])}
 ${f("four")}
 <h2>2. Lực được “truyền” bằng hạt</h2>
 <p>Vật lí hiện đại mô tả lực như sự <b>trao đổi hạt</b>: hai electron đẩy nhau vì chúng trao đổi photon. Hình dung hai người đứng trên ván trượt ném qua lại một quả bóng nặng – mỗi lần ném và bắt, cả hai bị đẩy lùi ra xa. (Hình ảnh này chỉ giúp hình dung lực đẩy; lực hút thì khó vẽ hơn, nhưng toán học mô tả cả hai rất chính xác.)</p>
@@ -304,6 +314,7 @@ ${f("inside99")}
 <div class="callout fun"><b>Bạn nặng vì… năng lượng</b>Khoảng 99% khối lượng cơ thể bạn nằm ở proton và neutron, và gần như toàn bộ khối lượng đó là năng lượng của lực mạnh bị “đóng băng” bên trong chúng – không phải khối lượng của các quark.</div>
 <h2>5. Khi proton tan chảy</h2>
 <p>Ở nhiệt độ trên khoảng <b>hai nghìn tỉ độ</b>, proton và neutron “tan” thành một món súp quark và gluon tự do, gọi là plasma quark – gluon. Các máy gia tốc ở Mỹ và CERN đã tạo ra nó bằng cách đập các hạt nhân nặng vào nhau ${OK}. Vũ trụ ở trạng thái này trong vài phần triệu giây đầu tiên sau Vụ Nổ Lớn (lớp 8).</p>
+${ph("na49", "Hai hạt nhân chì va chạm ở CERN (thí nghiệm NA49): mỗi vệt là đường bay của một hạt. Màu được thêm vào.")}
 ${f("melt")}`,
         key: ["Lực mạnh tác dụng lên tích màu (đỏ, lục, lam – chỉ là tên gọi); hạt tự do luôn trung hoà màu.", "Gluon truyền lực mạnh và tự mang màu; có 8 loại gluon.", "Sự giam hãm: không bao giờ thấy quark lẻ; kéo mạnh chỉ sinh thêm cặp quark – phản quark. Chứng minh toán học vẫn chưa có.", "≈ 99% khối lượng proton là năng lượng của quark và gluon bên trong (E = mc²).", "Trên ~2×10¹² K, hadron tan thành plasma quark – gluon."],
         quiz: [
@@ -323,7 +334,7 @@ ${f("melt")}`,
 ${moi(["<b>Trường</b> (field): một thứ có giá trị ở mọi điểm trong không gian, như nhiệt độ trên bản đồ thời tiết.", "<b>Trường Higgs</b> (Higgs field): trường lấp đầy toàn vũ trụ, cho các hạt cơ bản khối lượng.", "<b>Boson Higgs</b> (Higgs boson): “gợn sóng” của trường Higgs – bằng chứng trường đó có thật."])}
 <h2>1. Trường là gì?</h2>
 <p>Rắc mạt sắt quanh một thanh nam châm, bạn sẽ thấy chúng xếp thành những đường cong – đó là dấu vết của <b>từ trường</b>, thứ có mặt ở mọi điểm quanh nam châm dù mắt không thấy. Vật lí hiện đại cho rằng <b>mỗi loại hạt là một “gợn sóng” của một trường</b> trải khắp vũ trụ: electron là gợn sóng của trường electron, photon là gợn sóng của trường điện từ ${OK} (lí thuyết này cho những dự đoán chính xác nhất trong khoa học).</p>
-${f("magnet")}
+${ph("iron", "Mạt sắt rắc trên tờ giấy đặt trên một thanh nam châm: chúng xếp dọc theo từ trường, làm hiện ra thứ mắt không thấy. N và S là hai cực. (Ảnh in trong sách vật lí năm 1913.)")}
 ${f("ripple")}
 <h2>2. Trường Higgs</h2>
 <p>Năm 1964, Peter Higgs và một số nhà vật lí khác đề xuất: có một trường đặc biệt lấp đầy toàn bộ không gian. Hạt nào “tương tác” với trường này thì có khối lượng; tương tác càng mạnh thì càng nặng.</p>
@@ -332,11 +343,14 @@ ${f("ripple")}
 <li>Electron tương tác yếu → nhẹ.</li>
 <li>Photon và gluon không tương tác → không có khối lượng, bay với tốc độ ánh sáng.</li>
 </ul>
+${ph("higgs", "Peter Higgs trước bảng viết.", [], "small")}
 ${f("higgs3")}
 <p class="hint">Hình ảnh hay dùng: đi qua một bữa tiệc đông người – người nổi tiếng bị vây quanh nên khó di chuyển (nặng), người lạ đi lại dễ dàng (nhẹ). Đây chỉ là hình ảnh; trường Higgs không phải lực ma sát và không làm hạt chậm dần.</p>
 <h2>3. Ngày 4/7/2012</h2>
 <p>Nếu trường Higgs có thật, thì “gõ” đủ mạnh vào nó sẽ tạo ra một gợn sóng – một hạt. Để làm điều đó, CERN xây máy gia tốc LHC: một vòng ống dài 27 km dưới lòng đất gần Genève, cho proton đâm nhau ở tốc độ gần bằng ánh sáng. Ngày 4/7/2012, hai nhóm thí nghiệm ATLAS và CMS cùng công bố: tìm thấy một hạt mới nặng khoảng <b>125 GeV</b> – boson Higgs ${OK}. Năm 2013, Peter Higgs và François Englert nhận giải Nobel.</p>
+${ph("lhc2", "Đường hầm LHC. Dãy ống xanh bên phải chứa nam châm siêu dẫn, giữ chùm proton chạy theo vòng tròn 27 km.")}
 ${f("lhc")}
+${ph("higgsev", "Hai va chạm “ứng viên Higgs” do CMS (trên) và ATLAS (dưới) ghi lại năm 2012, dựng bằng máy tính từ dữ liệu thật. Từng va chạm riêng lẻ không đủ kết luận; phải cộng rất nhiều va chạm.")}
 ${w("particles", { sel: "H" }, "Boson Higgs (màu vàng) – mảnh ghép cuối cùng của Mô hình Chuẩn được tìm thấy.")}
 <p class="hint">Báo chí hay gọi đây là “hạt của Chúa” – thật ra là tên một cuốn sách phổ biến khoa học; hầu hết các nhà vật lí không thích cách gọi này.</p>
 <h2>4. Hai nguồn gốc của khối lượng</h2>
@@ -371,6 +385,7 @@ ${moi(["<b>Phản hạt</b> (antiparticle): hạt cùng khối lượng nhưng n
 <tr><td>proton p</td><td>phản proton p̄ (1955)</td><td>−1</td></tr>
 <tr><td>neutron n</td><td>phản neutron n̄ (1956)</td><td>0 (gồm các phản quark)</td></tr>
 <tr><td>quark u</td><td>phản quark ū</td><td>−⅔</td></tr></table>
+${ph("positron", "Tấm ảnh phát hiện phản vật chất (Carl Anderson, 1932): vệt cong mảnh là đường đi của một positron, từ dưới lên, xuyên qua tấm chì nằm ngang. Qua tấm chì nó chậm lại nên cong nhiều hơn.", [], "mid")}
 ${f("mirror")}
 <p>Một số hạt là phản hạt của chính mình: photon, boson Z, boson Higgs. Neutrino có như vậy không? Chưa biết (lớp 1B).</p>
 <p>Năm 1995, CERN tạo được những nguyên tử <b>phản hydrogen</b> đầu tiên (một phản proton + một positron); năm 2023, thí nghiệm ALPHA-g cho thấy phản hydrogen <b>rơi xuống</b> giống vật chất thường ${OK}.</p>
@@ -387,6 +402,7 @@ ${f("paircr")}
 <li><b>Giông bão</b>: kính thiên văn không gian đã ghi nhận positron sinh ra trong các cơn giông ${OK}.</li>
 </ul>
 ${f("pet")}
+${ph(["petct", "pet"], "Máy PET/CT và một lát cắt não chụp bằng PET với đường gắn fluorine-18.", ["Máy PET/CT", "Não: vùng đỏ tích nhiều chất đánh dấu hơn"])}
 <h2>4. Mạnh đến đâu?</h2>
 <p>Huỷ 1 g phản vật chất với 1 g vật chất: E = mc² = 0,002 kg × (3×10⁸ m/s)² = <b>1,8×10¹⁴ J</b> – khoảng 3 lần năng lượng quả bom nguyên tử ở Hiroshima. Nhưng đừng lo: mọi phản vật chất CERN tạo ra từ trước tới nay cộng lại chỉ đủ thắp sáng một bóng đèn trong vài phút. Tạo ra nó tốn năng lượng hơn rất nhiều so với năng lượng thu lại.</p>
 ${f("amgram")}
@@ -412,9 +428,12 @@ ${moi(["<b>Lượng tử</b> (quantum): “gói” nhỏ nhất không chia đư
 <h2>1. Năng lượng đến từng gói</h2>
 <p>Năm 1900, Max Planck phát hiện năng lượng ánh sáng không chảy liên tục mà đến theo từng <b>gói</b>, gọi là <b>lượng tử</b>; năm 1905 Einstein cho rằng mỗi gói là một hạt – photon. Giống như đi cầu thang chứ không phải đi dốc: bạn đứng ở bậc 1 hoặc bậc 2, không đứng “bậc 1,5” được. Electron trong nguyên tử cũng chỉ có những mức năng lượng nhất định ${OK} – vì vậy mỗi nguyên tố phát ra ánh sáng với những màu riêng, như “vân tay”.</p>
 ${f("stairs")}
+${ph("htube", "Ống chứa khí hydrogen loãng phát sáng màu hồng khi có điện áp cao.", [], "small")}
+${ph("hspec", "Quang phổ ánh sáng nhìn thấy của hydrogen: chỉ có vài vạch màu riêng biệt, đúng như các “bậc thang” năng lượng.")}
 ${f("spectrum")}
 <h2>2. Hạt mà như sóng</h2>
 <p>Bắn từng electron một qua hai khe hẹp: mỗi electron để lại một chấm trên màn như một hạt, nhưng sau hàng nghìn electron, các chấm xếp thành những vạch sáng – tối xen kẽ, đúng hình ảnh của sóng giao thoa ${OK} (thí nghiệm năm 1989). Electron, photon, thậm chí cả phân tử lớn đều có <b>lưỡng tính sóng – hạt</b>. Kính hiển vi electron tận dụng chính tính chất sóng này để nhìn thấy từng nguyên tử.</p>
+${ph("slit", "Thí nghiệm thật của Akira Tonomura (1989): electron bay qua từng hạt một. Lúc đầu chỉ là các chấm rải rác, càng nhiều electron (từ b đến e) thì vân giao thoa càng rõ.")}
 ${f("slit")}
 <h2>3. Đám mây xác suất</h2>
 <p>Vì là sóng, electron trong nguyên tử không chạy trên quỹ đạo như hành tinh. Ta chỉ biết <b>xác suất</b> tìm thấy nó ở đâu – một “đám mây” gọi là orbital. Heisenberg còn chỉ ra: không thể biết cùng lúc thật chính xác cả vị trí lẫn vận tốc của một hạt (nguyên lí bất định) – đây là bản chất của tự nhiên, không phải do máy đo kém ${OK}.</p>
@@ -430,6 +449,7 @@ ${f("sg")}
 <tr><td>Ví dụ</td><td>quark, electron, neutrino (hạt vật chất)</td><td>photon, gluon, W, Z, Higgs (hạt truyền lực)</td></tr>
 <tr><td>Tính cách</td><td><b>“Khó gần”</b>: hai fermion giống nhau không được ở cùng một trạng thái</td><td><b>“Thích tụ tập”</b>: vô số boson có thể cùng một trạng thái</td></tr>
 <tr><td>Hệ quả</td><td>electron xếp thành từng lớp → bảng tuần hoàn; vật chất không bị “sụp” vào nhau</td><td>tia laser (vô số photon giống hệt nhau), siêu dẫn</td></tr></table>
+${ph("laser", "Tia laser thật: trong mỗi chùm, vô số photon (boson) cùng một trạng thái.")}
 ${f("fbseat")}
 <div class="callout key"><b>Nguyên lí Pauli – nền móng của hoá học</b>Năm 1925 Wolfgang Pauli phát biểu: hai electron trong một nguyên tử không thể giống nhau hoàn toàn. Mỗi “chỗ” (orbital) chỉ chứa tối đa 2 electron với spin ngược nhau. Không có nguyên lí này, mọi electron sẽ dồn xuống mức thấp nhất, mọi nguyên tố sẽ gần giống nhau – sẽ không có hoá học.</div>
 ${f("pauli")}

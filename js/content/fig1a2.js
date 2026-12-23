@@ -3,10 +3,6 @@
   var F = window.Chem.fig;
   function rnd(seed) { var s = seed; return function () { s = (s * 16807) % 2147483647; return s / 2147483647; }; }
   /* ---------- Bài 7 ---------- */
-  F("magnet", 158, "Mạt sắt xếp theo từ trường: thứ có mặt ở mọi điểm quanh nam châm dù mắt không thấy.", function (g) {
-    var K = g.K, o = []; [18, 34, 52, 70].forEach(function (h, i) { var w = 46 + i * 22; [-1, 1].forEach(function (s) { o.push(g.pa("M118 " + (79 + s * 8) + "C" + (118 - w) + " " + (79 + s * h * 1.25) + " " + (222 + w) + " " + (79 + s * h * 1.25) + " 222 " + (79 + s * 8), 0, K.M, 2.4, "7 5")); }); });
-    return [o, g.bx(112, 66, 58, 26, "N", { f: "#e03131", s: "#e03131", c: "#fff", b: 1, r: 4, z: 15 }), g.bx(170, 66, 58, 26, "S", { f: "#1971c2", s: "#1971c2", c: "#fff", b: 1, r: 4, z: 15 }), g.pa("M112 79H20M228 79H320", 0, K.M, 2.4, "7 5"), g.t(300, 24, "từ trường", { b: 1 })];
-  });
   F("ripple", 122, "Trường electron có ở khắp nơi. Chỗ nào trường gợn lên thành một “gói sóng”, ta thấy một electron ở đó.", function (g) {
     var K = g.K, o = []; [28, 48, 68, 88].forEach(function (y, i) { var a = [4, 12, 12, 4][i]; o.push(g.cv(function (x) { return y - a * Math.exp(-Math.pow((x - 190) / 26, 2)) * Math.cos((x - 190) / 5.2); }, 8, 332, K.e, 1.8)); });
     return [o, g.t(60, 112, "trường yên lặng", { c: K.M }), g.t(196, 112, "gợn sóng = electron", { b: 1 })];
