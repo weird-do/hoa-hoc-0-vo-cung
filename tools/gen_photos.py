@@ -51,7 +51,7 @@ CFG = {
     "prism": (360, None, "Jim Peaco, National Park Service"), "smoker": (360, None, "P. Rona / NOAA"), "tardi": (360, None, "E. Schokraie và cộng sự (2012)"), "franklin": (360, None, None), "watson": (360, None, "Steve Jurvetson"), "crick": (360, None, "Marc Lieberman"),
     "dnaem": (440, None, "không rõ tác giả"), "karyo": (440, None, "NHGRI (Mỹ)"), "ecoli": (360, None, None), "cellfl": (360, None, "không rõ tác giả"), "hela": (360, None, "TenOfAllTrades"), "mito": (440, None, None),
     "chlorop": (440, None, "Kristian Peters"), "mendelg": (320, None, "không rõ tác giả"), "darwin": (440, None, None), "archae": (440, None, "H. Raab"), "stroma": (360, None, None), "dickin": (360, None, "Verisimilus"),
-    "trilo": (440, None, "Moussa Direct Ltd."), "lucy": (360, None, "120 (Wikimedia Commons)"), "phage": (480, None, "Graham Beards"), "penic": (440, None, "Science Museum London"), "purk": (480, None, "không rõ tác giả"), "stoma": (320, None, None),
+    "trilo": (440, None, "Moussa Direct Ltd."), "lucy": (360, None, "120 (Wikimedia Commons)"), "phage": (480, None, "Graham Beards"), "penic": (440, None, "Science Museum London"), "purk": (480, None, "Santiago Ramón y Cajal (1899)"), "stoma": (320, None, None),
     "reef": (480, None, "Richard Ling"),
     # lớp 7
     "moonf": (480, None, None), "peridot": (320, None, "Vsmith"), "saf": (440, None, None), "everest": (440, None, "Luca Galuzzi"), "wegener": (320, None, "không rõ tác giả"), "lava": (360, None, "USGS, Đài quan sát Núi lửa Hawaii"),
