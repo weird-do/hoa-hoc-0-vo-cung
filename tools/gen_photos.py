@@ -46,7 +46,7 @@ CFG = {
     # lớp 5
     "dryice": (480, None, "Richard Wheeler (Zephyris)"), "plasma": (480, None, None), "milk": (320, None, None), "lavois": (480, (0, 0.22, 1, 1), None), "cuso4": (440, None, None), "kmno4": (440, None, None),
     "bunsen": (440, None, None), "therm": (440, None, "Nikthestunned"), "gibbsp": (320, None, "không rõ tác giả"), "arrhen": (320, None, "Meisenbach Riffarth & Co"), "haber": (320, None, "Quỹ Nobel"), "phpaper": (480, (0, 0.02, 1, 0.66), None),
-    "volta": (320, None, None), "rust": (480, None, None), "glow": (440, None, "Deglr6328"), "fworks": (440, None, None), "hydrate": (440, None, "Hải quân Mỹ (ONR)"), "hinden": (440, None, None),
+    "volta": (320, None, None), "rust": (480, None, None), "glow": (440, None, "everyone's idle (Flickr)"), "fworks": (440, None, None), "hydrate": (440, None, "Hải quân Mỹ (ONR)"), "hinden": (440, None, None),
     # lớp 6
     "prism": (360, None, "Jim Peaco, National Park Service"), "smoker": (360, None, "P. Rona / NOAA"), "tardi": (360, None, "E. Schokraie và cộng sự (2012)"), "franklin": (360, None, None), "watson": (360, None, "Steve Jurvetson"), "crick": (360, None, "Marc Lieberman"),
     "dnaem": (440, None, "không rõ tác giả"), "karyo": (440, None, "NHGRI (Mỹ)"), "ecoli": (360, None, None), "cellfl": (360, None, "không rõ tác giả"), "hela": (360, None, "TenOfAllTrades"), "mito": (440, None, None),

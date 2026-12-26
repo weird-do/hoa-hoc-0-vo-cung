@@ -191,7 +191,7 @@ ${G("a_tm", "Chín kim loại chuyển tiếp bạn gặp hằng ngày.", [["Tit
 ${P(["copper", "silver", "platin"], "Ba kim loại chuyển tiếp nguyên chất.", ["Đồng tự nhiên", "Tinh thể bạc", "Tinh thể platinum"])}
 <h2>2. Kim loại sau chuyển tiếp & á kim</h2>
 <p>Nhôm, gali, indium, thiếc, chì, bismuth là kim loại mềm. Boron, silicon, germanium, arsenic, antimony, tellurium là á kim: dẫn điện vừa vừa, và chính cái “vừa vừa” ấy làm ra <b>chip máy tính</b>.</p>
-${P(["gallium", "sulfur"], "Hai nguyên tố dễ nhận ra.", ["Gali: chảy ngay trên lòng bàn tay (29,8 °C)", "Lưu huỳnh: phi kim vàng tươi"])}
+${P(["gallium", "sulfur"], "Hai nguyên tố dễ nhận ra.", ["Tinh thể gali: cầm trên tay là chảy (29,8 °C)", "Lưu huỳnh: phi kim vàng tươi"])}
 <h2>3. Phi kim của sự sống</h2>
 <p>Carbon, nitrogen, oxygen, phosphorus, sulfur, selenium. Cùng với hydrogen, chúng làm nên gần hết cơ thể bạn.</p>
 <h2>4. Lanthanide và actinide</h2>
