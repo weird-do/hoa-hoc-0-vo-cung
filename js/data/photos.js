@@ -117,6 +117,8 @@ window.Chem.PHOTOS = {
   "flna": {"w": 330, "h": 608, "t": "FlammenfärbungNa.png", "a": "không rõ tác giả", "l": "Public domain", "u": ""},
   "flli": {"w": 330, "h": 579, "t": "FlammenfärbungLi.png", "a": "không rõ tác giả", "l": "Public domain", "u": ""},
   "flk": {"w": 143, "h": 264, "t": "FlammenfärbungK.png", "a": "không rõ tác giả", "l": "Public domain", "u": ""},
+  "hetube": {"w": 360, "h": 360, "t": "HeTube.jpg", "a": "Pslawinski", "l": "CC BY-SA 2.5", "u": "https://creativecommons.org/licenses/by-sa/2.5"},
+  "netube": {"w": 360, "h": 360, "t": "NeTube.jpg", "a": "Pslawinski", "l": "CC BY-SA 2.5", "u": "https://creativecommons.org/licenses/by-sa/2.5"},
   "mendel": {"w": 440, "h": 513, "t": "DIMendeleevCab.jpg", "a": "không rõ tác giả", "l": "Public domain", "u": ""},
   "cesium": {"w": 360, "h": 270, "t": "Cesium.jpg", "a": "Dnn87", "l": "CC BY-SA 3.0", "u": "https://creativecommons.org/licenses/by-sa/3.0"},
   "gecko": {"w": 480, "h": 502, "t": "Gecko foot on glass.JPG", "a": "Bjørn Christian Tørrissen", "l": "CC BY-SA 3.0", "u": "https://creativecommons.org/licenses/by-sa/3.0"},
@@ -146,5 +148,16 @@ window.Chem.PHOTOS = {
   "saf": {"w": 440, "h": 293, "t": "Kluft-photo-Carrizo-Plain-Nov-2007-Img 0327.jpg", "a": "Ikluft", "l": "CC BY-SA 4.0", "u": "https://creativecommons.org/licenses/by-sa/4.0"},
   "wegener": {"w": 320, "h": 387, "t": "Alfred Wegener ca.1924-30.jpg", "a": "không rõ tác giả", "l": "Public domain", "u": ""},
   "lava": {"w": 360, "h": 225, "t": "Pahoehoe toe.jpg", "a": "USGS, Đài quan sát Núi lửa Hawaii", "l": "Public domain", "u": ""},
-  "aurora": {"w": 480, "h": 313, "t": "Aurora borealis over Eielson Air Force Base, Alaska.jpg", "a": "Joshua Strang, Không quân Mỹ", "l": "Public domain", "u": ""}
+  "crater": {"w": 360, "h": 241, "t": "Barringer Crater aerial photo by USGS.jpg", "a": "D. Roddy, USGS", "l": "Public domain", "u": ""},
+  "bif": {"w": 480, "h": 319, "t": "Banded iron formation Dales Gorge.jpg", "a": "Graeme Churchard", "l": "CC BY 2.0", "u": "https://creativecommons.org/licenses/by/2.0"},
+  "aurora": {"w": 480, "h": 313, "t": "Aurora borealis over Eielson Air Force Base, Alaska.jpg", "a": "Joshua Strang, Không quân Mỹ", "l": "Public domain", "u": ""},
+  "isabel": {"w": 440, "h": 291, "t": "Hurricane Isabel from ISS.jpg", "a": "NASA, Mike Trenchard", "l": "Public domain", "u": ""},
+  "icecore": {"w": 440, "h": 199, "t": "GISP2 1855m ice core layers.png", "a": "không rõ tác giả", "l": "Public domain", "u": ""},
+  "mars": {"w": 360, "h": 360, "t": "OSIRIS Mars true color.jpg", "a": "ESA & MPS, nhóm OSIRIS", "l": "CC BY-SA 3.0 igo", "u": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en"},
+  "jupiter": {"w": 440, "h": 440, "t": "Jupiter and its shrunken Great Red Spot.jpg", "a": "NASA, ESA, A. Simon", "l": "Public domain", "u": ""},
+  "saturn": {"w": 440, "h": 213, "t": "Saturn during Equinox.jpg", "a": "NASA / JPL / Space Science Institute", "l": "Public domain", "u": ""},
+  "pillars": {"w": 440, "h": 459, "t": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg", "a": "NASA, ESA, nhóm Hubble Heritage", "l": "Public domain", "u": ""},
+  "hltau": {"w": 480, "h": 480, "t": "HL Tau protoplanetary disk.jpg", "a": "ALMA (ESO/NAOJ/NRAO)", "l": "CC BY 4.0", "u": "https://creativecommons.org/licenses/by/4.0"},
+  "androm": {"w": 360, "h": 237, "t": "Andromeda Galaxy (with h-alpha).jpg", "a": "Adam Evans", "l": "CC BY 2.0", "u": "https://creativecommons.org/licenses/by/2.0"},
+  "webb": {"w": 480, "h": 490, "t": "Webb's First Deep Field.jpg", "a": "NASA, ESA, CSA, STScI", "l": "Public domain", "u": ""}
 };

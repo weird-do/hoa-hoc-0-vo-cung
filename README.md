@@ -102,7 +102,7 @@ js/widgets/*.js          Các widget trực quan hoá
 js/widgets/fig.js        Bộ vẽ hình minh hoạ SVG (chạy offline, tự đổi sáng/tối)
 js/widgets/photo.js      Ảnh thật trong bài: chèn bằng ${ph("mã", "chú thích")}, tự ghi tác giả và giấy phép dưới ảnh
 js/data/photos.js        Danh sách ảnh, tác giả, giấy phép (sinh bởi tools/gen_photos.py)
-img/p/*.webp             145 ảnh thật đã thu nhỏ (≈3 MB), nằm trong bộ đệm offline riêng
+img/p/*.webp             158 ảnh thật đã thu nhỏ (≈3,2 MB), nằm trong bộ đệm offline riêng
 js/content/fig1a*.js     121 hình minh hoạ của lớp 1A, chèn vào bài bằng ${f("mã hình")}
 js/content/fig1b*.js     82 hình của lớp 1B; fig1b.js có Chem.figGrid (bảng hình nhỏ cho các danh mục) và Chem.figBits (mảnh ghép dùng chung)
 js/content/fig2*.js      141 hình của lớp 2 (2a, 2b: phần đã chứng minh; 2c: câu hỏi mở và giả thuyết). Phải nạp sau fig1b.js
