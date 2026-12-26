@@ -33,6 +33,38 @@ CFG = {
     "nif": (520, None, "Lawrence Livermore National Laboratory"), "jet": (560, None, None), "w7x": (520, None, None), "iter": (560, None, None), "kepler": (440, None, "NASA / ESA / JHU, R. Sankrit & W. Blair"), "casa": (440, None, "O. Krause và cộng sự, NASA/JPL-Caltech"),
     "seaborg": (320, None, "Uỷ ban Năng lượng Nguyên tử Mỹ"), "oganes": (320, None, None), "geigerc": (480, None, "L. Chang"), "cloudch": (520, (.12, .2, .88, .78), "Bionerd"), "tcgen": (340, None, "Brookhaven National Laboratory"), "pupel": (420, None, "Bộ Năng lượng Mỹ"),
     "voyager": (480, (.08, .08, 1, .95), None), "smokedet": (480, None, None), "crab": (480, None, "NASA, ESA, J. Hester & A. Loll"),
+    # lớp 3
+    "au100": (440, None, None), "bohrp": (440, None, "AB Lagrelius & Westphal"), "flna": (360, (0, 0, 1, 0.62), "không rõ tác giả"), "flcu": (360, (0, 0, 1, 0.62), "Herge"), "flli": (360, (0, 0, 1, 0.62), "không rõ tác giả"), "flk": (360, (0, 0, 1, 0.62), "không rõ tác giả"),
+    "hetube": (360, None, "Pslawinski"), "netube": (360, None, "Pslawinski"), "artube": (360, None, "Pslawinski"), "xetube": (360, None, "Pslawinski"), "fraun": (680, None, "MaureenV, Phrood, Saperaud, Cepheiden"), "mendel": (440, (0.0, 0.12, 1, 0.95), "không rõ tác giả"),
+    "mendeltab": (440, None, "Den fjättrade ankan"), "moseley": (320, None, "không rõ tác giả"), "gold": (440, None, "Alchemist-hp"), "mercury": (440, None, None), "lith": (360, None, "Tomihahndorf"), "sodium": (360, None, "Dnn87"),
+    "potas": (360, None, "Dnn87"), "cesium": (360, None, "Dnn87"), "chlor": (360, None, None), "brom": (360, None, "Alchemist-hp"), "iodine": (360, None, None), "copper": (360, None, "Jonathan Zander, Materialscientist"),
+    "silver": (360, None, "Alchemist-hp"), "platin": (360, None, None), "gallium": (440, None, "foobar"), "sulfur": (440, None, None), "bec": (480, None, None),
+    # lớp 4
+    "strider": (440, None, None), "wdrop": (440, None, "José Manuel Suárez"), "gecko": (480, None, None), "pasteur": (440, None, None), "snow": (360, None, None), "halite": (360, None, None),
+    "quartz": (360, None, "JJ Harrison"), "pyrite": (360, None, "JJ Harrison"), "naica": (480, None, None), "diamond": (440, None, "USGS (Mỹ)"), "wafer": (480, None, None), "meissner": (480, None, None),
+    "nemat": (480, None, None), "quasi": (440, None, "Ames Lab, Bộ Năng lượng Mỹ"), "shecht": (440, None, "Technion"), "aerogel": (480, None, "JovanCormac (bản sửa)"), "xrd": (480, None, None), "pauling": (320, None, "Quỹ Nobel"),
+    # lớp 5
+    "dryice": (480, None, "Richard Wheeler (Zephyris)"), "plasma": (480, None, None), "milk": (320, None, None), "lavois": (480, (0, 0.22, 1, 1), None), "cuso4": (440, None, None), "kmno4": (440, None, None),
+    "bunsen": (440, None, None), "therm": (440, None, "Nikthestunned"), "gibbsp": (320, None, "không rõ tác giả"), "arrhen": (320, None, "Meisenbach Riffarth & Co"), "haber": (320, None, "Quỹ Nobel"), "phpaper": (480, (0, 0.02, 1, 0.66), None),
+    "volta": (320, None, None), "rust": (480, None, None), "glow": (440, None, "Deglr6328"), "fworks": (440, None, None), "hydrate": (440, None, "Hải quân Mỹ (ONR)"), "hinden": (440, None, None),
+    # lớp 6
+    "prism": (360, None, "Jim Peaco, National Park Service"), "smoker": (360, None, "P. Rona / NOAA"), "tardi": (360, None, "E. Schokraie và cộng sự (2012)"), "franklin": (360, None, None), "watson": (360, None, "Steve Jurvetson"), "crick": (360, None, "Marc Lieberman"),
+    "dnaem": (440, None, "không rõ tác giả"), "karyo": (440, None, "NHGRI (Mỹ)"), "ecoli": (360, None, None), "cellfl": (360, None, "không rõ tác giả"), "hela": (360, None, "TenOfAllTrades"), "mito": (440, None, None),
+    "chlorop": (440, None, "Kristian Peters"), "mendelg": (320, None, "không rõ tác giả"), "darwin": (440, None, None), "archae": (440, None, "H. Raab"), "stroma": (360, None, None), "dickin": (360, None, "Verisimilus"),
+    "trilo": (440, None, "Moussa Direct Ltd."), "lucy": (360, None, "120 (Wikimedia Commons)"), "phage": (480, None, "Graham Beards"), "penic": (440, None, "Science Museum London"), "purk": (480, None, "không rõ tác giả"), "stoma": (320, None, None),
+    "reef": (480, None, "Richard Ling"),
+    # lớp 7
+    "moonf": (480, None, None), "peridot": (320, None, "Vsmith"), "saf": (440, None, None), "everest": (440, None, "Luca Galuzzi"), "wegener": (320, None, "không rõ tác giả"), "lava": (360, None, "USGS, Đài quan sát Núi lửa Hawaii"),
+    "volcano": (360, None, "G. E. Ulrich, USGS"), "crater": (360, None, "D. Roddy, USGS"), "causeway": (440, None, "code poet (Flickr)"), "stalac": (440, None, None), "bif": (480, None, "Graeme Churchard"), "aurora": (480, None, "Joshua Strang, Không quân Mỹ"),
+    "airlimb": (480, None, None), "ozone": (320, None, "NASA"), "isabel": (440, None, "NASA, Mike Trenchard"), "thunder": (440, None, "NASA, phi hành đoàn Expedition 40"), "lightng": (480, None, "Mircea Madau"), "icecore": (440, None, "không rõ tác giả"),
+    "mauna": (440, None, None), "iceberg": (440, None, None), "deadsea": (440, None, None), "antarc": (440, None, None),
+    # lớp 8
+    "bluedot": (480, None, "NASA / JPL, Voyager 1"), "leavitt": (320, None, "không rõ tác giả"), "mercur": (360, None, "NASA / JHUAPL / Carnegie"), "venus": (360, None, "NASA hoặc Ricardo Nunes"), "mars": (360, None, "ESA & MPS, nhóm OSIRIS"), "jupiter": (440, None, "NASA, ESA, A. Simon"),
+    "saturn": (440, None, "NASA / JPL / Space Science Institute"), "uranus": (440, None, None), "neptun": (440, None, None), "europa": (360, None, None), "encel": (360, None, None), "titanm": (360, None, None),
+    "pluto": (360, None, "NASA / JHUAPL / SwRI"), "comet": (360, None, "ESA / Rosetta / NAVCAM"), "bennu": (360, None, None), "murch": (320, None, "Basilicofresco"), "eclipse": (480, None, None), "payne": (440, None, "Viện Smithsonian"),
+    "sirius": (440, None, "NASA, ESA, H. Bond, M. Barstow"), "pillars": (440, None, "NASA, ESA, nhóm Hubble Heritage"), "orion": (440, None, "NASA, ESA, M. Robberto"), "hltau": (480, None, None), "ringneb": (440, None, "NASA, nhóm Hubble Heritage"), "sn94d": (440, None, "NASA / ESA, High-Z Supernova Search Team"),
+    "sgra": (480, None, "EHT Collaboration"), "milky": (680, None, None), "m51": (360, None, "NASA, ESA"), "androm": (360, None, None), "antenn": (360, None, "NASA, ESA, nhóm Hubble Heritage"), "lss": (680, None, "IPAC / Caltech, Thomas Jarrett"),
+    "hubblep": (440, None, None), "lemaitre": (440, None, "không rõ tác giả"), "horn": (480, None, None), "webb": (480, None, "NASA, ESA, CSA, STScI"), "alh": (320, None, None), "boot": (320, None, None),
 }
 OK = re.compile(r"^(public domain|no restrictions|cc0|cc by(-sa)? \d)", re.I)
 
