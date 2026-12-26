@@ -33,7 +33,7 @@
   };
 
   /* ---------- Dòng thời gian ---------- */
-  var TL = Chem.TL = {}; // nạp từ các tệp bài: Chem.TL.earth = {t: tiêu đề, day: tổng triệu năm (nếu đổi ra 24 giờ), e: [[thời điểm, nhãn thời gian, emoji, tên, mô tả]…]}
+  var TL = Chem.TL = Chem.TL || {}; // nạp từ các tệp bài: Chem.TL.earth = {t: tiêu đề, day: tổng triệu năm (nếu đổi ra 24 giờ), e: [[thời điểm, nhãn thời gian, emoji, tên, mô tả]…]}
   W.tl = function (el, p) {
     var D = TL[p.k], i = p.at || 0, box = h("div"), card = h("div.callout.key");
     el.appendChild(h("div.wt", { html: D.t })); el.appendChild(box);

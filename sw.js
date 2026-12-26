@@ -2,14 +2,14 @@
  * Khi sửa nội dung, tăng VERSION để thiết bị tải bản mới.
  * Kho hợp chất (js/data/compounds/) nằm ở bộ đệm riêng DATA – không bị xoá khi cập nhật app;
  * chỉ tăng DATA khi sinh lại kho bằng tools/gen_compounds.py. */
-var VERSION = "hoahoc-v3.8.0";
+var VERSION = "hoahoc-v3.9.0";
 var DATA = "hoahoc-data-v1";
 var ASSETS = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
   "js/data/elements.js", "js/data/molecules.js", "js/data/nuclides.js", "js/data/photos.js",
   "js/core/ui.js", "js/core/store.js", "js/core/i18n.js", "js/core/view3d.js",
   "js/widgets/atomic.js", "js/widgets/periodic.js", "js/widgets/bonding.js", "js/widgets/reactions.js", "js/widgets/solutions.js", "js/widgets/advanced.js", "js/widgets/cosmos.js", "js/widgets/cosmos2.js", "js/widgets/path.js", "js/widgets/nuclear.js", "js/widgets/fig.js", "js/widgets/photo.js",
-  "js/content/curriculum.js", "js/content/glossary.js", "js/content/fig1a.js", "js/content/fig1a2.js", "js/content/fig1a3.js", "js/content/p0.js", "js/content/fig1b.js", "js/content/fig1b2.js", "js/content/fig1b3.js", "js/content/hypo.js", "js/content/p0b.js", "js/content/hypo2.js", "js/content/fig2a.js", "js/content/fig2b.js", "js/content/fig2c.js", "js/content/p0c.js", "js/content/p0d.js", "js/content/p0e.js", "js/content/path.js", "js/content/l3a.js", "js/content/l3b.js", "js/content/l4a.js", "js/content/l4b.js", "js/content/l5a.js", "js/content/l5b.js", "js/content/p1a.js", "js/content/p1b.js", "js/content/p2.js", "js/content/p3.js", "js/content/p4.js", "js/content/x1.js", "js/content/x2.js", "js/content/x3.js", "js/content/x4.js",
+  "js/content/curriculum.js", "js/content/glossary.js", "js/content/fig1a.js", "js/content/fig1a2.js", "js/content/fig1a3.js", "js/content/p0.js", "js/content/fig1b.js", "js/content/fig1b2.js", "js/content/fig1b3.js", "js/content/hypo.js", "js/content/p0b.js", "js/content/hypo2.js", "js/content/fig2a.js", "js/content/fig2b.js", "js/content/fig2c.js", "js/content/p0c.js", "js/content/p0d.js", "js/content/p0e.js", "js/content/path.js", "js/content/l3a.js", "js/content/l3b.js", "js/content/l4a.js", "js/content/l4b.js", "js/content/l5a.js", "js/content/l5b.js", "js/content/l6a.js", "js/content/l6b.js", "js/content/p1a.js", "js/content/p1b.js", "js/content/p2.js", "js/content/p3.js", "js/content/p4.js", "js/content/x1.js", "js/content/x2.js", "js/content/x3.js", "js/content/x4.js",
   "js/content/en/meta.js", "js/content/en/p1a.js", "js/content/en/p1b.js", "js/content/en/p2.js", "js/content/en/p3.js", "js/content/en/p4.js", "js/content/en/x1.js", "js/content/en/x2.js", "js/content/en/x3.js", "js/content/en/x4.js",
   "js/quiz.js", "js/search.js", "js/app.js",
   "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"
