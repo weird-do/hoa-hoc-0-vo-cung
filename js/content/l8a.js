@@ -31,7 +31,7 @@ ${moi(["<b>Năm ánh sáng</b> (light-year): quãng đường ánh sáng đi tro
 <h2>1. Ánh sáng đi mất bao lâu?</h2>
 ${tb(["Từ Trái Đất tới", "Ánh sáng đi mất"], [["Mặt Trăng", "1,3 giây"], ["Mặt Trời", "8 phút 20 giây"], ["Sao Hải Vương", "khoảng 4 giờ"], ["Sao gần nhất, Proxima Centauri", "4,2 năm"], ["Tâm Ngân Hà", "khoảng 27 000 năm"], ["Thiên hà Tiên Nữ", "2,5 triệu năm"], ["Rìa vũ trụ nhìn thấy", "ánh sáng đi 13,8 tỉ năm; nay cách 46 tỉ năm ánh sáng"]])}
 <p>Nhìn xa là nhìn về quá khứ. Bạn thấy Mặt Trời của 8 phút trước.</p>
-${P("bluedot", "“Chấm xanh mờ”: Trái Đất chụp từ Voyager 1 năm 1990, cách 6 tỉ km. Mọi người bạn từng biết đều ở trên chấm đó.", [], "mid")}
+${P("bluedot", "“Chấm xanh mờ”: Trái Đất chụp từ Voyager 1 năm 1990, cách 6 tỉ km. Hãy tìm chấm sáng li ti trên dải nắng, ngay giữa ảnh. Mọi người bạn từng biết đều ở trên chấm đó.", [], "mid")}
 <h2>2. Chiếc thang để đo</h2>
 ${F("s_ladder", 166, "Mỗi bậc hiệu chuẩn cho bậc sau.", g => { const K = g.K; return [["📡", "radar\n ", "hệ Mặt Trời"], ["👀", "thị sai\n ", "30 000"], ["💛", "sao\nCepheid", "100 triệu"], ["💥", "siêu tân\ntinh Ia", "hàng tỉ"], ["🔴", "dịch\nchuyển đỏ", "xa nhất"]].map((a, i) => { const x = 36 + i * 67, y = 92 - i * 17; return [g.bx(x - 31, y, 62, 100 - y, "", { f: K.A, o: .12 + i * .1, s: K.A, r: 3 }), g.em(x, y - 6, a[0], 20), g.t(x, 114, a[1], { b: 1, z: 11 }), g.t(x, 143, a[2], { z: 10.5, c: K.M })]; }).concat(g.t(170, 160, "đo xa được tới (năm ánh sáng)", { z: 11, c: K.M })); })}
 ${F("s_par", 118, "Thị sai: đo vị trí ngôi sao vào tháng 1 và tháng 7. Góc lệch càng nhỏ thì sao càng xa.", g => { const K = g.K; return [g.el(52, 56, 20, 42, "none", K.L, 1.6), g.ci(52, 56, 8, K.Y), g.ci(52, 14, 5, K.A), g.ci(52, 98, 5, K.A), g.ln(52, 14, 316, 88, K.M, 1.4, 1), g.ln(52, 98, 316, 24, K.M, 1.4, 1), g.em(184, 64, "⭐", 20), g.t(92, 14, "tháng 1", { b: 1, z: 11.5 }), g.t(92, 106, "tháng 7", { b: 1, z: 11.5 }), g.t(300, 58, "nền sao\nrất xa", { b: 1, z: 11.5 })]; })}
@@ -46,7 +46,7 @@ ${moi(["<b>Hành tinh đá</b> (terrestrial): Thuỷ, Kim, Trái Đất, Hoả."
 ${w("planets", { i: 2 }, "Chọn hành tinh để so kích thước với Trái Đất.")}
 ${P(["mercur", "venus", "mars"], "Hành tinh đá.", ["Sao Thuỷ (màu tăng cường)", "Sao Kim, mây sulfuric acid", "Sao Hoả, đỏ vì iron oxide"])}
 ${P(["jupiter", "saturn"], "Hành tinh khí.", ["Sao Mộc và Vết Đỏ Lớn, một cơn bão rộng hơn Trái Đất", "Sao Thổ, vành đai chủ yếu là băng nước"])}
-${P(["uranus", "neptun"], "Hành tinh băng.", ["Sao Thiên Vương, trục nằm nghiêng 98°", "Sao Hải Vương, gió hơn 2 000 km/h"])}
+${P(["uranus", "neptun"], "Hành tinh băng.", ["Sao Thiên Vương, trục nằm nghiêng 98°", "Sao Hải Vương (màu tăng cường), gió hơn 2 000 km/h"])}
 <h2>2. Vì sao trong là đá, ngoài là khí?</h2>
 ${F("s_frost", 128, "Gần Mặt Trời quá nóng, chỉ đá và kim loại rắn được. Ra xa, băng cũng rắn, nên hành tinh lớn nhanh và giữ được khí.", g => { const K = g.K; return [sky(g, 6, 8, 328, 76, 24, 3), g.ci(18, 46, 22, "#ffd43b"), [[58, 3, "#adb5bd"], [78, 5, "#e8b04a"], [100, 5.4, "#4dabf7"], [120, 4, "#e8590c"]].map(p => g.ci(p[0], 46, p[1], p[2])), g.ln(148, 12, 148, 80, "#74c0fc", 2, 1), g.ci(188, 46, 21, "#d9a066"), g.ci(238, 46, 17, "#ead6a6"), g.el(238, 46, 29, 6, "none", "#ead6a6", 3), g.ci(282, 46, 10, "#99e9f2"), g.ci(314, 46, 10, "#4263eb"), g.t(90, 102, "đá và kim loại", { b: 1, z: 11.5 }), g.t(236, 102, "khí và băng", { b: 1, z: 11.5 }), g.t(148, 120, "đường tuyết", { b: 1, z: 11.5, c: K.A })]; })}
 <h2>3. Hoá học của các hành tinh</h2>
@@ -156,7 +156,7 @@ L("Thiên hà: những thành phố sao", "NM", 11, "Ngân Hà có khoảng mộ
 ${moi(["<b>Thiên hà</b> (galaxy): hàng triệu tới hàng nghìn tỉ sao giữ nhau bằng hấp dẫn.", "<b>Ngân Hà</b> (Milky Way): thiên hà của chúng ta.", "<b>Cụm thiên hà</b> (galaxy cluster) và <b>mạng lưới vũ trụ</b> (cosmic web)."])}
 <h2>1. Nhà của chúng ta</h2>
 ${F("s_mw", 148, "Ngân Hà là đĩa rộng khoảng 100 000 năm ánh sáng. Ta ở lưng chừng, cách tâm khoảng 27 000.", g => { const K = g.K; return [sky(g, 6, 6, 328, 122, 40, 8), B.spiral(g, 128, 66, 104, "#a5d8ff", .5), g.ci(186, 80, 4, "#ffe066", "#fff", 1.4), g.ln(190, 82, 246, 98, "#ced4da", 1.2), g.t(250, 103, "bạn ở đây", { a: "s", b: 1, z: 11.5, c: "#ffe066" }), g.ln(136, 62, 246, 38, "#ced4da", 1.2), g.t(250, 42, "Sgr A*", { a: "s", b: 1, z: 11.5, c: "#fff" }), g.t(170, 144, "100 000 năm ánh sáng", { b: 1, z: 11.5 })]; })}
-${P("milky", "Dải Ngân Hà trên bầu trời Chile: ta đang nhìn đĩa thiên hà từ bên trong.", [], "")}
+${P("milky", "Cả bầu trời trong một bức ảnh, ghép từ nhiều đêm chụp, phần lớn ở Chile. Dải sáng là đĩa Ngân Hà nhìn từ bên trong.", [], "")}
 <h2>2. Ba kiểu chính</h2>
 ${G("s_gal", "Thiên hà theo hình dạng.", [["Xoắn ốc: đang\nsinh sao", (x, y, g) => B.spiral(g, x, y, 30, "#4dabf7", .7)], ["Elip: già, đỏ,\nít khí", (x, y, g) => [g.el(x, y, 30, 19, "#ffa94d", 0, 0, 0, .45), g.el(x, y, 15, 10, "#ffe066", 0, 0, 0, .8)]], ["Bất quy tắc:\nnhỏ, bị xáo trộn", (x, y, g) => { const r = B.rnd(5); return Array.from({ length: 30 }, () => g.ci(x - 24 + r() * 48, y - 15 + r() * 30, 1.6 + r() * 1.6, r() < .5 ? "#4dabf7" : "#f783ac")); }]])}
 ${P(["m51", "androm", "antenn"], "Ba thiên hà thật.", ["M51 Xoáy Nước, đang kéo nhau với hàng xóm", "Tiên Nữ, cách 2,5 triệu năm ánh sáng", "Hai thiên hà Râu Ăng-ten đang va nhau"])}

@@ -332,7 +332,7 @@
     window.scrollTo(0, y && (parts[0] === "" || parts[0] === "chapter" || parts[0] === "lab" || parts[0] === "table" || parts[0] === "search") ? y : 0);
   }
 
-  Chem.VERSION = "4.0.3";
+  Chem.VERSION = "4.0.4";
   Chem.app = { setHeader: function (t, o) { setHeader(t, o); }, setTab: function (t) { setTab(t); }, lessonRow: function (l) { return lessonRow(l); }, levelTag: levelTag, route: function () { route(); } };
   Chem.start = function () {
     Chem.finalizeCurriculum();

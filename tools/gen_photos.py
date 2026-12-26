@@ -59,13 +59,14 @@ CFG = {
     "airlimb": (480, None, None), "ozone": (320, None, "NASA"), "isabel": (440, None, "NASA, Mike Trenchard"), "thunder": (440, None, "NASA, phi hành đoàn Expedition 40"), "lightng": (480, None, "Mircea Madau"), "icecore": (440, None, "không rõ tác giả"),
     "mauna": (440, None, None), "iceberg": (440, None, None), "deadsea": (440, None, None), "antarc": (440, None, None),
     # lớp 8
-    "bluedot": (480, None, "NASA / JPL, Voyager 1"), "leavitt": (320, None, "không rõ tác giả"), "mercur": (360, None, "NASA / JHUAPL / Carnegie"), "venus": (360, None, "NASA hoặc Ricardo Nunes"), "mars": (360, None, "ESA & MPS, nhóm OSIRIS"), "jupiter": (440, None, "NASA, ESA, A. Simon"),
+    "bluedot": (480, (.44, .37, 1, .75), "NASA / JPL, Voyager 1"), "leavitt": (320, None, "không rõ tác giả"), "mercur": (360, None, "NASA / JHUAPL / Carnegie"), "venus": (360, None, "NASA hoặc Ricardo Nunes"), "mars": (360, None, "ESA & MPS, nhóm OSIRIS"), "jupiter": (440, None, "NASA, ESA, A. Simon"),
     "saturn": (440, None, "NASA / JPL / Space Science Institute"), "uranus": (440, None, None), "neptun": (440, None, None), "europa": (360, None, None), "encel": (360, None, None), "titanm": (360, None, None),
     "pluto": (360, None, "NASA / JHUAPL / SwRI"), "comet": (360, None, "ESA / Rosetta / NAVCAM"), "bennu": (360, None, None), "murch": (320, None, "Basilicofresco"), "eclipse": (480, None, None), "payne": (440, None, "Viện Smithsonian"),
     "sirius": (440, None, "NASA, ESA, H. Bond, M. Barstow"), "pillars": (440, None, "NASA, ESA, nhóm Hubble Heritage"), "orion": (440, None, "NASA, ESA, M. Robberto"), "hltau": (480, None, None), "ringneb": (440, None, "NASA, nhóm Hubble Heritage"), "sn94d": (440, None, "NASA / ESA, High-Z Supernova Search Team"),
     "sgra": (480, None, "EHT Collaboration"), "milky": (680, None, None), "m51": (360, None, "NASA, ESA"), "androm": (360, None, None), "antenn": (360, None, "NASA, ESA, nhóm Hubble Heritage"), "lss": (680, None, "IPAC / Caltech, Thomas Jarrett"),
-    "hubblep": (440, None, None), "lemaitre": (440, None, "không rõ tác giả"), "horn": (480, None, None), "webb": (480, None, "NASA, ESA, CSA, STScI"), "alh": (320, None, None), "boot": (320, None, None),
+    "hubblep": (440, (0, 0, 1, .7), None), "lemaitre": (440, None, "không rõ tác giả"), "horn": (480, None, None), "webb": (480, None, "NASA, ESA, CSA, STScI"), "alh": (320, None, None), "boot": (320, None, None),
 }
+PAD = {"lucy": (0, 0, 0), "karyo": (255, 255, 255)}  # đệm nền thành hình vuông để ô vuông trong bài không cắt mất phần nào
 OK = re.compile(r"^(public domain|no restrictions|cc0|cc by(-sa)? \d)", re.I)
 
 
@@ -80,8 +81,9 @@ def main():
         if not OK.match(m["lic"]): sys.exit("Giấy phép không dùng được: %s – %s" % (k, m["lic"]))
         im = Image.open(src[0]).convert("RGB")
         if crop: im = im.crop(tuple(int(round(c * s)) for c, s in zip(crop, (im.width, im.height, im.width, im.height))))
+        if k in PAD: q = max(im.size); b = Image.new("RGB", (q, q), PAD[k]); b.paste(im, ((q - im.width) // 2, (q - im.height) // 2)); im = b
         if im.width > w: im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
-        p = os.path.join(out, k + ".webp"); im.save(p, "WEBP", quality=72, method=6); total += os.path.getsize(p)
+        p = os.path.join(out, k + ".webp"); im.save(p, "WEBP", quality=95 if k == "bluedot" else 72, method=6); total += os.path.getsize(p)
         rows.append((k, {"w": im.width, "h": im.height, "t": m["title"][5:], "a": who or m["artist"], "l": m["lic"], "u": m["licurl"].replace("http://", "https://")}))
     with open(os.path.join(ROOT, "js", "data", "photos.js"), "w", encoding="utf-8") as f:
         f.write("/* Ảnh thật trong bài học: tệp img/p/<mã>.webp. Sinh bằng tools/gen_photos.py – đừng sửa tay.\n * t: tên tệp trên Wikimedia Commons, a: tác giả, l: giấy phép, u: địa chỉ giấy phép. Ảnh đã được cắt/thu nhỏ. */\nwindow.Chem = window.Chem || {};\nwindow.Chem.PHOTOS = {\n")
