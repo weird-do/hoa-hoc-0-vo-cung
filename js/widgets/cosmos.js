@@ -15,12 +15,12 @@
   Chem.LAYERS = [
     { n: 1, ch: "hatcoban", c: "#e64980", t: LT("Hạt cơ bản", "Elementary particles"), d: LT("1A đã chứng minh: quark, lepton, các lực, lượng tử · 1B: câu hỏi mở & giả thuyết", "1A proven: quarks, leptons, forces, quantum rules · 1B: open questions & hypotheses"), s: "< 10⁻¹⁸ m" },
     { n: 2, ch: "nhan", c: "#fd7e14", t: LT("Proton, neutron & hạt nhân", "Protons, neutrons & nuclei"), d: LT("2A đã chứng minh: lực hạt nhân, phóng xạ, phân hạch, nhiệt hạch · 2B: câu hỏi mở & giả thuyết", "2A proven: nuclear force, radioactivity, fission, fusion · 2B: open questions & hypotheses"), s: "10⁻¹⁵ – 10⁻¹⁴ m" },
-    { n: 3, c: "#fab005", t: LT("Nguyên tử & nguyên tố", "Atoms & elements"), d: LT("hạt nhân giữ electron, 118 nguyên tố, bảng tuần hoàn", "nuclei hold electrons; 118 elements; the periodic table"), s: "10⁻¹⁰ m" },
-    { n: 4, c: "#40c057", t: LT("Phân tử & tinh thể", "Molecules & crystals"), d: LT("nguyên tử liên kết với nhau", "atoms bond together"), s: "10⁻¹⁰ – 10⁻⁷ m" },
-    { n: 5, c: "#15aabf", t: LT("Chất & phản ứng", "Substances & reactions"), d: LT("rắn – lỏng – khí, hỗn hợp, phản ứng hoá học", "solid – liquid – gas, mixtures, chemical reactions"), s: "10⁻⁶ m →" },
-    { n: 6, c: "#4c6ef5", t: LT("Sự sống", "Life"), d: LT("phân tử sinh học, tế bào, cơ thể", "biomolecules, cells, organisms"), s: "10⁻⁹ – 10² m" },
-    { n: 7, c: "#7950f2", t: LT("Trái Đất", "Earth"), d: LT("đất đá, đại dương, khí quyển, chu trình các nguyên tố", "rocks, oceans, atmosphere, element cycles"), s: "10⁷ m" },
-    { n: 8, c: "#be4bdb", t: LT("Vũ trụ", "The universe"), d: LT("sao, thiên hà, nguồn gốc các nguyên tố, Vụ Nổ Lớn", "stars, galaxies, where elements come from, the Big Bang"), s: "→ 10²⁷ m" }
+    { n: 3, ch: "l3a", c: "#fab005", t: LT("Nguyên tử & nguyên tố", "Atoms & elements"), d: LT("3A đã chứng minh: mây electron, 118 nguyên tố, bảng tuần hoàn · 3B: câu hỏi mở & giả thuyết", "3A proven: electron clouds, 118 elements, the periodic table · 3B: open questions & hypotheses"), s: "10⁻¹⁰ m" },
+    { n: 4, ch: "l4a", c: "#40c057", t: LT("Phân tử & tinh thể", "Molecules & crystals"), d: LT("4A đã chứng minh: liên kết, hình dạng phân tử, tinh thể, bán dẫn, siêu dẫn · 4B: câu hỏi mở & giả thuyết", "4A proven: bonds, molecular shapes, crystals, semiconductors, superconductors · 4B: open questions & hypotheses"), s: "10⁻¹⁰ – 10⁻⁷ m" },
+    { n: 5, ch: "l5a", c: "#15aabf", t: LT("Chất & phản ứng", "Substances & reactions"), d: LT("5A đã chứng minh: hỗn hợp, thể, phản ứng, năng lượng, cân bằng, pin · 5B: câu hỏi mở & giả thuyết", "5A proven: mixtures, states, reactions, energy, equilibrium, batteries · 5B: open questions & hypotheses"), s: "10⁻⁶ m →" },
+    { n: 6, ch: "l6a", c: "#4c6ef5", t: LT("Sự sống", "Life"), d: LT("6A đã chứng minh: tế bào, DNA, tiến hoá, cơ thể, não · 6B: câu hỏi mở & giả thuyết", "6A proven: cells, DNA, evolution, the body, the brain · 6B: open questions & hypotheses"), s: "10⁻⁹ – 10² m" },
+    { n: 7, ch: "l7a", c: "#7950f2", t: LT("Trái Đất", "Earth"), d: LT("7A đã chứng minh: lòng đất, mảng kiến tạo, khí quyển, đại dương, lịch sử Trái Đất · 7B: câu hỏi mở & giả thuyết", "7A proven: Earth's interior, plate tectonics, atmosphere, oceans, Earth history · 7B: open questions & hypotheses"), s: "10⁷ m" },
+    { n: 8, ch: "l8a", c: "#be4bdb", t: LT("Vũ trụ", "The universe"), d: LT("8A đã chứng minh: hành tinh, sao, thiên hà, Vụ Nổ Lớn · 8B: câu hỏi mở & giả thuyết", "8A proven: planets, stars, galaxies, the Big Bang · 8B: open questions & hypotheses"), s: "→ 10²⁷ m" }
   ];
 
   W.roadmap = function (el, props) {

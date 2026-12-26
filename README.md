@@ -9,7 +9,7 @@ Khung chương trình theo cách tổ chức của giáo trình phương Tây (O
 
 | Phần | Chương |
 |---|---|
-| Lộ trình nhập môn *(Beginner Path)* | Lớp 1A · Hạt cơ bản: những điều đã chứng minh (quark, lepton, bốn lực, Higgs, phản vật chất, lượng tử, đối xứng & bảo toàn, QED – QCD – điện yếu, hadron, máy gia tốc) · Lớp 1B · Câu hỏi mở & giả thuyết: 11 bài, kèm bộ tra cứu 382 giả thuyết, biến thể và dị thường · Lớp 2A · Proton, neutron & hạt nhân: 21 bài (lực hạt nhân, năng lượng liên kết, mẫu giọt, mẫu vỏ, phóng xạ, phản ứng, phân hạch, nhiệt hạch, nguồn gốc nguyên tố, siêu nặng, bức xạ, ứng dụng) · Lớp 2B · Câu hỏi mở & giả thuyết: 7 bài, kèm bộ tra cứu 121 mục |
+| Lộ trình nhập môn *(Beginner Path)* | Lớp 1A · Hạt cơ bản: những điều đã chứng minh (quark, lepton, bốn lực, Higgs, phản vật chất, lượng tử, đối xứng & bảo toàn, QED – QCD – điện yếu, hadron, máy gia tốc) · Lớp 1B · Câu hỏi mở & giả thuyết: 11 bài, kèm bộ tra cứu 382 giả thuyết, biến thể và dị thường · Lớp 2A · Proton, neutron & hạt nhân: 21 bài (lực hạt nhân, năng lượng liên kết, mẫu giọt, mẫu vỏ, phóng xạ, phản ứng, phân hạch, nhiệt hạch, nguồn gốc nguyên tố, siêu nặng, bức xạ, ứng dụng) · Lớp 2B · Câu hỏi mở & giả thuyết: 7 bài, kèm bộ tra cứu 121 mục · Lớp 3A · Nguyên tử & nguyên tố: 14 bài (mây electron, vạch phổ, cấu hình, bảng tuần hoàn, họ nguyên tố, nguyên tử lạ, STM) · Lớp 3B · Câu hỏi mở & giả thuyết: 3 bài, kèm bộ tra cứu 42 mục |
 | I · Nền tảng *(Foundations)* | Đo lường & phương pháp khoa học · Chất · Nguyên tử · Electron · Bảng tuần hoàn · Liên kết & danh pháp · Phản ứng · Mol · Acid – base – muối · Oxi hoá – khử |
 | II · Hoá đại cương *(General Chemistry)* | Lượng tử & MO · Nhiệt hoá học · Chất khí · Lỏng, rắn & giản đồ pha · Dung dịch & tính chất tập hợp · Tốc độ · Động học · Cân bằng (Kp, Q, ICE) · Cân bằng trong dung dịch (đệm, Ksp, Lewis & phức) · Nhiệt động học · Điện hoá & pin · Nernst · Hạt nhân |
 | III · Hoá vô cơ *(Inorganic)* | Phi kim & á kim (halogen, N, S, H, O, C – Si – B, P, khí hiếm) · Kim loại (khối s, d, f; gang thép) · Phối trí & cơ kim |
@@ -17,7 +17,7 @@ Khung chương trình theo cách tổ chức của giáo trình phương Tây (O
 | V · Hoá sinh & hoá ứng dụng *(Biochemistry & Applied)* | Hoá sinh (DNA/RNA, enzyme, trao đổi chất) · Hoá dược & thực phẩm · Môi trường & an toàn hoá chất |
 | VI · Chuyên ngành & biên giới *(Advanced Topics)* | Hoá phân tích · Hoá lí (quang hoá, bề mặt & xúc tác) · Khoa học vật liệu · Biên giới hoá học hiện đại |
 
-Tổng cộng **46 chương, 184 bài, 870 câu hỏi**. Lộ trình nhập môn đi từng lớp từ nhỏ nhất đến lớn nhất; mỗi lớp chia **A – đã chứng minh** (ở trên) và **B – câu hỏi mở & giả thuyết** (ở dưới), mỗi ý gắn nhãn mức độ chắc chắn. Số liệu hạt theo bảng Particle Data Group 2026; số liệu hạt nhân theo NUBASE2020. Mỗi bài có cấp độ: **Nhập môn** (introductory) · **Phổ thông** (high school – IB/AP/A-level) · **Đại cương** (general chemistry, năm 1 đại học) · **Chuyên ngành** (upper-level). Mỗi bài có ý chính và quiz (trắc nghiệm, đúng/sai, điền số) kèm lời giải; ứng dụng lưu điểm cao nhất của từng bài.
+Tổng cộng **48 chương, 201 bài, 941 câu hỏi**. Lộ trình nhập môn đi từng lớp từ nhỏ nhất đến lớn nhất; mỗi lớp chia **A – đã chứng minh** (ở trên) và **B – câu hỏi mở & giả thuyết** (ở dưới), mỗi ý gắn nhãn mức độ chắc chắn. Số liệu hạt theo bảng Particle Data Group 2026; số liệu hạt nhân theo NUBASE2020. Mỗi bài có cấp độ: **Nhập môn** (introductory) · **Phổ thông** (high school – IB/AP/A-level) · **Đại cương** (general chemistry, năm 1 đại học) · **Chuyên ngành** (upper-level). Mỗi bài có ý chính và quiz (trắc nghiệm, đúng/sai, điền số) kèm lời giải; ứng dụng lưu điểm cao nhất của từng bài.
 
 **Trực quan hoá & công cụ (tab Lab, 24 công cụ):**
 - Bảng tuần hoàn tương tác 118 nguyên tố, tô màu theo loại, khối, độ âm điện, bán kính, khối lượng, trạng thái, phóng xạ.
@@ -33,7 +33,7 @@ Tổng cộng **46 chương, 184 bài, 870 câu hỏi**. Lộ trình nhập môn
 ## Hai ngôn ngữ
 
 Nút **EN / VI** ở góc trên bên phải chuyển toàn bộ app giữa tiếng Việt và tiếng Anh (lựa chọn được lưu lại):
-- **English**: giao diện, 24 công cụ Lab, 127 bài học và 587 câu quiz đã được dịch đầy đủ, dùng dấu chấm thập phân. 57 bài của lớp 1 và lớp 2 (lộ trình nhập môn) đang chờ dịch: ở chế độ EN, các bài này hiện bản tiếng Việt kèm ghi chú *Translation pending*.
+- **English**: giao diện, 24 công cụ Lab, 127 bài học và 587 câu quiz đã được dịch đầy đủ, dùng dấu chấm thập phân. 74 bài của lộ trình nhập môn đang chờ dịch: ở chế độ EN, các bài này hiện bản tiếng Việt kèm ghi chú *Translation pending*.
 - **Tiếng Việt**: thuật ngữ, khái niệm và chữ viết tắt được ghi kèm tiếng Anh trong ngoặc ở **lần xuất hiện đầu tiên trong mỗi bài**, ví dụ *độ âm điện (electronegativity)*, *SATP (standard ambient temperature and pressure)*. Bật/tắt chú thích trong **Cài đặt → Thuật ngữ tiếng Anh song song**.
 
 Câu hỏi quiz ở hai bản giống hệt nhau (cùng đáp án, cùng thứ tự), chỉ khác ngôn ngữ, nên điểm cao nhất dùng chung.

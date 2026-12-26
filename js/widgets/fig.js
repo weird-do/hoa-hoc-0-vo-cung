@@ -78,6 +78,7 @@
     },
     fz: function (x, y) { return g.ar(x, y, x + 22, y, K.M, 2.2); } // mũi tên "rồi thì"
   };
+  Chem.figG = g; // bộ vẽ dùng chung cho widget
   Chem.fig = function (id, h, cap, draw) { if (FIG[id]) throw new Error("Trùng hình: " + id); FIG[id] = { h: h, c: cap, d: draw }; };
   Chem.figSVG = function (id) {
     var F = FIG[id]; if (!F) throw new Error("Thiếu hình: " + id);

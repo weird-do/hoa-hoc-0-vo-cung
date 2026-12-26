@@ -180,7 +180,7 @@ ${w("hypo", { set: 2 }, "Gõ tiếng Việt (có dấu hoặc không) hay tiến
 <p>Phân rã proton, hai beta không neutrino, axion và hạt X17 nằm ở ranh giới giữa hai lớp. Xem thêm <a href="#/lesson/hatcobangt-4">bộ tra cứu của lớp 1</a>.</p>
 <h2>4. Bước lên lớp 3</h2>
 <p>Hạt nhân đã xong. Giờ hãy đặt electron quanh nó: ta được <b>nguyên tử</b>, và từ đó là toàn bộ hoá học. Câu hỏi mở màn lớp 3: electron mang điện âm bị hạt nhân dương hút rất mạnh, vậy vì sao nó không rơi vào hạt nhân?</p>
-<p class="hint">Lớp 3 chưa được soạn. Trong lúc chờ, bạn có thể xem chương “Nguyên tử” và “Lớp vỏ electron” ở phần sau.</p>`,
+<p><a href="#/lesson/l3a-1">Mở lớp 3 ›</a></p>`,
         key: ["Mỗi mục có nhãn mức độ chắc chắn, từ “đang mở” tới “đã khép lại”.", "Danh mục gồm các ý có tên riêng, tính tới cuối năm 2026; không danh mục nào hết hẳn.", "“Bị bác bỏ” cũng là kiến thức: nó cho biết điều gì không đúng."],
         quiz: [
           { q: "Nhãn “Dự đoán chắc, chưa thấy” hợp với mục nào?", o: ["nguyên tố 119", "tia N", "bánh pudding mận", "nhiệt hạch lạnh"], a: 0, e: "Không có gì cấm nguyên tố 119; chỉ là chưa tạo được." },
