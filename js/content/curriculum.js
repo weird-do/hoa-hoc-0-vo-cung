@@ -39,8 +39,8 @@
     l5b: ["p0", 9, "Layer 5B · Substances & Reactions: Open Questions & Hypotheses"],
     l6a: ["p0", 10, "Layer 6A · Life: What Has Been Proven"],
     l6b: ["p0", 11, "Layer 6B · Life: Open Questions & Hypotheses"],
-    //7 l7a: ["p0", 12, "Layer 7A · Earth: What Has Been Proven"],
-    //7 l7b: ["p0", 13, "Layer 7B · Earth: Open Questions & Hypotheses"],
+    l7a: ["p0", 12, "Layer 7A · Earth: What Has Been Proven"],
+    l7b: ["p0", 13, "Layer 7B · Earth: Open Questions & Hypotheses"],
     //8 l8a: ["p0", 14, "Layer 8A · The Universe: What Has Been Proven"],
     //8 l8b: ["p0", 15, "Layer 8B · The Universe: Open Questions & Hypotheses"],
 
