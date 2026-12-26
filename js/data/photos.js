@@ -258,5 +258,6 @@ window.Chem.PHOTOS = {
   "lemaitre": {"w": 330, "h": 359, "t": "Lemaitre.jpg", "a": "không rõ tác giả", "l": "Public domain", "u": ""},
   "horn": {"w": 480, "h": 378, "t": "Horn Antenna-in Holmdel, New Jersey.jpeg", "a": "NASA", "l": "Public domain", "u": ""},
   "webb": {"w": 480, "h": 490, "t": "Webb's First Deep Field.jpg", "a": "NASA, ESA, CSA, STScI", "l": "Public domain", "u": ""},
+  "alh": {"w": 320, "h": 218, "t": "ALH84001 structures.jpg", "a": "NASA", "l": "Public domain", "u": ""},
   "boot": {"w": 320, "h": 323, "t": "Apollo 11 bootprint.jpg", "a": "NASA / Buzz Aldrin", "l": "Public domain", "u": ""}
 };
