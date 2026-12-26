@@ -45,7 +45,7 @@ ${F("c_hammer", 128, "Vì sao muối vỡ còn đồng thì dẹt ra: trượt m
 <h2>3. Không có ranh giới cứng</h2>
 <p>Trên thực tế, liên kết trải liên tục từ chia đều hoàn toàn tới cho hẳn. Hiệu độ âm điện càng lớn thì càng nghiêng về ion.</p>
 ${w("ionic", { M: "Na", X: "Cl" }, "Ghép kim loại với phi kim để ra công thức muối.")}
-${deep([["lienket-2", "Liên kết ion & cộng hoá trị"], ["kimloai-1", "Kim loại"], ["lienket-5", "Gọi tên hợp chất"]])}`,
+${deep([["lienket-2", "Liên kết cộng hoá trị"], ["kimloai-1", "Kim loại"], ["lienket-6", "Gọi tên hợp chất vô cơ"]])}`,
 ["Ion: cho nhận. Cộng hoá trị: dùng chung. Kim loại: biển electron.", "Kiểu liên kết quyết định độ nóng chảy, dẫn điện, giòn hay dẻo.", "Ranh giới giữa các kiểu là liên tục."],
 [["Muối ăn NaCl được giữ bằng liên kết nào?", ["ion", "cộng hoá trị", "kim loại", "hydrogen"], 0, "Na⁺ và Cl⁻ hút nhau."], ["Vì sao kim loại dẫn điện?", ["vì nó cứng", "vì electron trong “biển” chạy tự do", "vì nó nặng", "vì nó sáng"], 1, "Đẩy một đầu là cả biển dịch chuyển."], ["Trong phân tử Cl₂, hai nguyên tử:", ["cho nhận electron", "dùng chung một cặp electron", "góp vào biển electron", "không có liên kết"], 1, "Hai nguyên tử giống nhau nên chia đều."], ["Muối rắn dẫn điện tốt.", false, "Ion bị khoá tại chỗ; phải tan hoặc nóng chảy mới dẫn."]]),
 
@@ -88,7 +88,7 @@ ${F("c_benz", 116, "Benzene: hai cách vẽ, một phân tử thật với elect
 <p>Chuỗi liên kết đôi – đơn xen kẽ (liên hợp) càng dài thì bậc năng lượng càng sát nhau, nên phân tử nuốt ánh sáng nhìn thấy và có màu. β-carotene trong cà rốt có 11 liên kết đôi liên hợp.</p>
 ${G("c_col", "Phân tử màu nhờ electron π trải dài.", [["β-carotene:\ncà rốt", E("🥕")], ["Diệp lục:\nlá cây", E("🍃")], ["Indigo:\nquần jean", E("👖")], ["Anthocyanin:\nnho, dâu", E("🍇")], ["Lycopene:\ncà chua", E("🍅")], ["Retinal: mắt\nnhận ánh sáng", E("👁️")]])}
 ${w("mol3d", { ids: ["c2h4", "c2h2", "benzene", "naphthalene", "butadiene"] }, "Xoay các phân tử có liên kết π.")}
-${deep([["lienket-6", "Lai hoá, σ và π"], ["luongtu-2", "Thuyết MO"], ["hydrocarbon-3", "Benzene & hydrocarbon thơm"]])}`,
+${deep([["lienket-4", "Hình học phân tử & lai hoá"], ["luongtu-2", "Thuyết MO"], ["hydrocarbon-3", "Benzene & hydrocarbon thơm"]])}`,
 ["Liên kết đơn là σ; đôi là σ + π; ba là σ + 2π.", "Benzene có electron π chạy khắp vòng nên sáu liên kết bằng nhau.", "Chuỗi liên hợp dài làm phân tử có màu."],
 [["Liên kết ba gồm:", ["ba σ", "một σ và hai π", "hai σ và một π", "ba π"], 1, "Luôn chỉ có một σ giữa hai nguyên tử."], ["Vì sao liên kết đôi không xoay tự do?", ["vì xoay sẽ phá liên kết π", "vì nó nặng", "vì nó mang điện", "vì nó quá dài"], 0, "Hai sườn phải nằm song song mới chồng được."], ["Benzene có mấy electron π trong vòng?", { num: 6 }, "4n + 2 với n = 1."], ["Sáu liên kết C–C trong benzene dài ngắn xen kẽ.", false, "Chúng dài bằng nhau, 139 pm."]]),
 
@@ -107,7 +107,7 @@ ${P("gecko", "Chân thạch sùng trên kính.", [], "mid")}
 <h2>4. Giống tan trong giống</h2>
 <p>Nước (phân cực) hoà tan muối, đường. Dầu (không phân cực) hoà tan mỡ. Xà phòng có một đầu ưa nước, một đuôi ưa dầu, nên kéo được dầu ra khỏi tay bạn.</p>
 ${F("c_soap", 126, "Xà phòng gói giọt dầu lại thành mixen, để nước cuốn đi.", g => { const K = g.K, o = []; for (let i = 0; i < 14; i++) { const a = i * Math.PI / 7; o.push(g.ln(250 + 20 * Math.cos(a), 58 + 20 * Math.sin(a), 250 + 40 * Math.cos(a), 58 + 40 * Math.sin(a), "#c99700", 2.4), g.ci(250 + 45 * Math.cos(a), 58 + 45 * Math.sin(a), 5.4, K.e)); } return [g.ln(40, 58, 112, 58, "#c99700", 4), g.ci(34, 58, 10, K.e), g.t(34, 88, "đầu\nưa nước", { b: 1, z: 11.5, c: K.e }), g.t(94, 84, "đuôi\nưa dầu", { b: 1, z: 11.5, c: "#c99700" }), g.fz(156, 58), o, g.ci(250, 58, 19, "#ffd43b", "#c99700", 1.5), g.t(250, 62, "dầu", { b: 1, z: 11.5, c: "#5c3d00" }), g.t(250, 122, "mixen (micelle)", { b: 1 })]; })}
-${deep([["longran-1", "Lực liên phân tử"], ["dungdich-1", "Dung dịch"]])}`,
+${deep([["lienket-5", "Liên kết hydrogen & van der Waals"], ["dungdich-1", "Dung dịch"]])}`,
 ["Lực giữa phân tử yếu hơn liên kết nhiều lần nhưng quyết định thể của chất.", "Liên kết hydrogen làm nước sôi ở 100 °C và đá nổi.", "Giống tan trong giống; xà phòng nối hai bên."],
 [["Lực nào có giữa mọi phân tử?", ["liên kết hydrogen", "lực London", "liên kết ion", "lực hạt nhân"], 1, "Do đám mây electron dập dềnh."], ["Vì sao đá nổi?", ["vì đá có không khí", "vì trong đá các phân tử xếp thưa hơn", "vì đá lạnh", "vì đá không có khối lượng"], 1, "Liên kết hydrogen giữ chúng thành khung rỗng, nhẹ hơn khoảng 8 %."], ["Thạch sùng bám kính nhờ:", ["keo dính", "giác hút", "lực van der Waals của hàng tỉ sợi lông", "từ trường"], 2, "Từng lực rất nhỏ, cộng lại rất lớn."], ["Khi nước sôi, liên kết O–H trong phân tử bị bẻ gãy.", false, "Chỉ lực giữa các phân tử bị vượt qua; phân tử vẫn là H₂O."]]),
 
@@ -152,7 +152,7 @@ ${w("unitcell", { type: "fcc" }, "Xoay từng kiểu ô mạng.")}
 <h2>3. Bao nhiêu kiểu cả thảy?</h2>
 <p>Toán học chứng minh chỉ có <b>7</b> hệ tinh thể, <b>14</b> kiểu mạng Bravais và <b>230</b> nhóm đối xứng không gian. Mọi tinh thể tuần hoàn trong vũ trụ đều thuộc một trong 230 kiểu ấy.</p>
 ${P("naica", "Hang tinh thể Naica, Mexico: tinh thể thạch cao dài hơn 10 mét, lớn dần trong nước nóng suốt hàng trăm nghìn năm. Để ý người ở góc dưới.", [], "mid")}
-${deep([["longran-2", "Chất rắn & giản đồ pha"], ["vatlieu-1", "Vật liệu"]])}`,
+${deep([["longran-2", "Chất rắn tinh thể & ô mạng"], ["vatlieu-1", "Vật liệu"]])}`,
 ["Tinh thể là trật tự lặp lại của nguyên tử; thuỷ tinh thì không có.", "Hình ngoài của tinh thể phản chiếu cách xếp bên trong.", "Chỉ có 230 kiểu đối xứng không gian."],
 [["Vì sao hạt muối hình vuông?", ["vì được cắt", "vì ion xếp theo khối lập phương", "vì nước ép lại", "ngẫu nhiên"], 1, "Hình ngoài theo trật tự bên trong."], ["Thuỷ tinh là:", ["tinh thể", "chất vô định hình", "kim loại", "khí"], 1, "Rắn nhưng không có trật tự xa."], ["Có bao nhiêu nhóm đối xứng không gian?", { num: 230 }, "Đã được chứng minh từ năm 1891."], ["Bông tuyết có sáu cánh vì phân tử nước xếp theo lục giác.", true, "Liên kết hydrogen tạo khung sáu cạnh."]]),
 
@@ -166,7 +166,7 @@ ${P(["graphite", "diamond"], "Cùng là carbon.", ["Graphite: mềm, đen, dẫn
 <h2>3. Không chỉ carbon</h2>
 ${tb(["Chất", "Các dạng"], [["Oxygen", "O₂ (thở được) và O₃ ozone (chắn tia cực tím)"], ["Phosphorus", "trắng (tự cháy), đỏ (que diêm), đen (bán dẫn)"], ["Lưu huỳnh", "vòng S₈ xếp hai kiểu, dạng dẻo"], ["Thiếc", "trắng (kim loại) và xám (vụn) khi lạnh dưới 13 °C"], ["Sắt", "bcc → fcc ở 912 °C: nhờ đó tôi được thép"], ["Nước đá", "hơn 20 dạng tinh thể khác nhau"], ["Chocolate", "6 dạng; chỉ dạng V bóng và tan trong miệng"]])}
 ${w("mol3d", { ids: ["c60", "o3", "p4", "o2"] }, "Vài phân tử thù hình.")}
-${deep([["phikim-6", "Carbon, silicon & boron"], ["longran-2", "Chất rắn & giản đồ pha"]])}`,
+${deep([["phikim-6", "Carbon, silicon & boron"], ["longran-2", "Chất rắn tinh thể & ô mạng"]])}`,
 ["Bốn loại chất rắn: ion, kim loại, phân tử, mạng cộng hoá trị.", "Kim cương và graphite đều là carbon, khác cách xếp.", "Nhiều chất có vài dạng tinh thể với tính chất khác nhau."],
 [["Vì sao graphite viết được lên giấy?", ["vì nó nóng", "vì các lớp trượt khỏi nhau dễ dàng", "vì nó lỏng", "vì có mực"], 1, "Giữa các lớp chỉ có lực nhẹ."], ["Kim cương thuộc loại chất rắn nào?", ["ion", "kim loại", "phân tử", "mạng cộng hoá trị"], 3, "Cả viên là một mạng liên kết liên tục."], ["Oxygen và ozone là:", ["đồng vị", "thù hình", "hợp chất", "ion"], 1, "Cùng nguyên tố, khác cấu trúc phân tử."], ["Ở điều kiện thường, kim cương đang rất chậm hướng tới graphite.", true, "Graphite bền hơn chút xíu, nhưng tốc độ gần như bằng 0."]]),
 
@@ -214,7 +214,7 @@ ${P(["quasi", "shecht"], "Trật tự không lặp lại.", ["Giả tinh thể H
 ${G("c_odd", "Sáu vật liệu lưng chừng.", [["Thuỷ tinh: lỏng bị\nđông cứng đột ngột", E("🪟")], ["Gel: lưới giữ nước\nthạch, kính áp tròng", E("🍮")], ["Aerogel: hơn 99 %\nlà không khí", E("☁️")], ["Kim loại thuỷ tinh:\nnguội cực nhanh", E("⛳")], ["Chấm lượng tử:\nto nhỏ đổi màu", (x, y, g, K) => [[-32, 5, "#4c6ef5"], [-14, 7, "#15aabf"], [6, 9, "#40c057"], [30, 11, "#fa5252"]].map(a => g.ball(x + a[0], y, a[1], a[2]))], ["Vật liệu 2D: dày\nmột nguyên tử", (x, y, g, K) => [-30, -15, 0, 15, 30].map(a => g.ball(x + a, y + (a % 2 ? 2 : -2), 7, CC.C))]], { h: 46 })}
 ${P("aerogel", "Aerogel đỡ bông hoa phía trên ngọn lửa đèn khí mà hoa không cháy.", [], "mid")}
 <p>Graphene (2004, Nobel 2010) dày một nguyên tử, bền hơn thép cùng độ dày hàng trăm lần. Xoay hai lớp graphene lệch nhau <b>1,1°</b> thì chúng trở thành siêu dẫn (2018). Chấm lượng tử nhận Nobel Hoá học 2023 và có trong màn hình QLED.</p>
-${deep([["vatlieu-2", "Vật liệu nano"], ["hoali-2", "Bề mặt & keo"]])}`,
+${deep([["vatlieu-2", "Vật liệu nano"], ["hoali-2", "Bề mặt & hấp phụ"]])}`,
 ["Tinh thể lỏng chảy được nhưng phân tử cùng hướng: nền của LCD.", "Giả tinh thể có trật tự mà không lặp lại.", "Graphene dày một nguyên tử; xoắn 1,1° thì siêu dẫn."],
 [["Màn hình LCD dùng gì để đóng mở ánh sáng?", ["nước", "tinh thể lỏng", "thuỷ ngân", "kim cương"], 1, "Điện làm các phân tử đổi hướng."], ["Dan Shechtman tìm ra:", ["graphene", "giả tinh thể", "siêu dẫn", "nylon"], 1, "Năm 1982, Nobel 2011."], ["Aerogel gồm phần lớn là:", ["thép", "không khí", "nước", "dầu"], 1, "Vì vậy cách nhiệt cực tốt."], ["Thuỷ tinh cửa sổ là tinh thể.", false, "Nó là chất rắn vô định hình."]]),
 

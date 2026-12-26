@@ -32,7 +32,7 @@
     // Liên kết
     ["quy tắc octet", "octet rule"], ["liên kết ion", "ionic bond"], ["liên kết cộng hoá trị", "covalent bond"], ["liên kết kim loại", "metallic bond"],
     ["liên kết hydrogen", "hydrogen bond"], ["tương tác van der Waals", "van der Waals forces"], ["lực liên phân tử", "intermolecular forces"],
-    ["liên kết cho – nhận", "coordinate (dative) bond"], ["liên kết đơn", "single bond"], ["liên kết đôi", "double bond"], ["liên kết ba", "triple bond"], ["liên kết ba tâm", "three-centre bond"], ["cộng hoá trị", "covalent"],
+    ["liên kết cho – nhận", "coordinate (dative) bond"], ["liên kết đơn", "single bond"], ["liên kết đôi", "double bond"], ["liên kết ba", "triple bond"], ["liên kết ba tâm", "three-centre bond"], ["cộng hoá trị", "covalent"], ["hoá trị liệu", "chemotherapy"],
     ["cặp electron tự do", "lone pair"], ["công thức Lewis", "Lewis structure"], ["lai hoá", "hybridization"], ["momen lưỡng cực", "dipole moment"],
     ["hình học phân tử", "molecular geometry"], ["góc liên kết", "bond angle"], ["độ dài liên kết", "bond length"], ["năng lượng liên kết", "bond energy"],
     ["điện tích hình thức", "formal charge"], ["cấu trúc cộng hưởng", "resonance structures"], ["năng lượng mạng tinh thể", "lattice energy"],
