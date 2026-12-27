@@ -73,6 +73,7 @@
       fill.style.width = (i + 1) / list.length * 100 + "%";
       prev.disabled = i === 0; next.disabled = i === list.length - 1;
       center(first || jump); run();
+      if (el.onpick) el.onpick(m);
     }
 
     function frame(t) {

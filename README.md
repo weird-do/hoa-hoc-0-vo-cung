@@ -39,6 +39,17 @@ The home page opens with 20 milestones in 5 eras, from the forming of Earth to g
 - To add a milestone: draw a scene in `js/timeline/scenes-*.js` and add an entry to `js/timeline/data.js`.
 - Test: `PORT=8000 node tools/timeline-test.js` with a local server running.
 
+### Discoveries by year
+
+Below the scenes, a ruler shows only the years with a recorded discovery. Picking a year (or a milestone) shows how many discoveries it holds and lists what was found, by whom, where, and the source. The box jumps to a year or searches by element, person or country. A world map lights up the places; tapping a dot or a country filters by it.
+
+What it holds now: 230 entries covering all 118 elements (14 known since antiquity, 104 discovered), plus first isolations, early signs, independent or repeated finds, disputed claims, and 17 milestones from the scenes. Other substances, reactions and inventions are not in yet.
+
+- **Year**: the majority of the Royal Society of Chemistry (RSC) periodic table, Wikipedia, Wikidata and the `mendeleev` package; the RSC decides a tie. When the RSC gives another year, the entry says so; differences in the other three are not listed. For elements 102 to 105 the IUPAC working-group decision is used.
+- **Country**: today's name, plus the name at that time when it was different. A country in brackets after a person is where they came from. Anything without a reliable source is shown as unknown.
+- **Add entries**: put lines in `tools/history/*.txt` (columns are described at the top of each file) and run `python3 tools/gen_history.py`. It checks every line, splits the data into small files by year and updates the offline list in `sw.js`. The app loads one file per chosen year and all files only when searching; tried with 5,000 extra entries.
+- Test: `PORT=8000 node tools/history-test.js`.
+
 ## Hai ngôn ngữ
 
 Nút **EN / VI** ở góc trên bên phải chuyển toàn bộ app giữa tiếng Việt và tiếng Anh (lựa chọn được lưu lại):
@@ -119,7 +130,8 @@ js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)
 js/content/en/*.js       Bản dịch tiếng Anh của từng bài (cùng tên tệp)
-js/timeline/             Home page timeline: kit.js (SVG drawing helpers), scenes-*.js, data.js, view.js
+js/timeline/             Home page timeline: kit.js (SVG drawing helpers), scenes-*.js, data.js, view.js; years.js (discoveries by year), land.js (world map)
+js/data/history/         Discoveries by year: index.json + h-*.json (built by tools/gen_history.py)
 css/timeline.css         Timeline layout and scene animation
 js/quiz.js               Bộ chạy quiz
 js/search.js             Tra cứu toàn văn + trang hợp chất
@@ -202,6 +214,7 @@ Tên tiếng Việt của các chất phổ biến nằm trong `tools/compounds_
 - **Hợp chất**: gói Python [`chemicals`](https://github.com/CalebBell/chemicals) 1.5.2 (giấy phép MIT), tổng hợp từ PubChem (định danh, tên, công thức), CRC Handbook of Chemistry and Physics (hằng số vật lí, nhiệt động chuẩn), Wikidata và CAS Common Chemistry. Cấu trúc 2D (CoordGen) và 3D (ETKDG v3 + MMFF94) được tính bằng RDKit. Một số bảng gốc (CRC, CAS) có điều khoản riêng: dữ liệu ở đây phục vụ học tập cá nhân, phi thương mại.
 - **Hạt nhân**: 3 339 nuclide (khối lượng, chu kì bán rã, kiểu phân rã, năm tìm ra) từ gói Python [`mendeleev`](https://github.com/lmmentel/mendeleev) (giấy phép MIT), gốc là NUBASE2020 và bảng khối lượng IUPAC. Tạo lại bằng `tools/gen_nuclides.py`; đã đối chiếu với bộ ICRP‑107/AME2020.
 - **Nguyên tố**: giá trị IUPAC/NIST thông dụng.
+- **Discoveries by year**: facts from the [RSC periodic table](https://periodic-table.rsc.org/), Wikipedia ([Discovery of chemical elements](https://en.wikipedia.org/wiki/Discovery_of_chemical_elements) and the element articles, CC BY-SA 4.0), Wikidata (CC0) and `mendeleev` (MIT), written in our own words with a link on every entry. World map: Natural Earth (public domain) through `world-atlas`. Coordinates: GeoNames (CC BY 4.0) through `cities.json`.
 - **Nội dung bài học**: biên soạn theo cách tổ chức của OpenStax *Chemistry 2e* (CC BY 4.0), IB/AP/A-level và giáo trình đại học phương Tây; danh pháp theo khuyến nghị IUPAC.
 
 - **Ảnh thật** (`img/p/`): lấy từ Wikimedia Commons, chỉ nhận ảnh phạm vi công cộng hoặc CC0 / CC BY / CC BY-SA; đã cắt, thu nhỏ và nén lại. Tác giả, giấy phép và liên kết tới ảnh gốc ghi ngay dưới từng ảnh và trong `js/data/photos.js`. Ảnh CC BY-SA (kể cả bản đã cắt/thu nhỏ ở đây) giữ nguyên giấy phép CC BY-SA.

@@ -19,6 +19,7 @@
       .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#?\w+;/g, " ")
       .replace(/\s+/g, " ").trim()).normalize("NFC");
   }
+  Chem.norm = norm;
   function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   function tokenize(qn) { return qn.split(/[\s,;]+/).filter(Boolean); }
   function wordRe(t) { return new RegExp("(^|[^a-z0-9])" + escRe(t)); }

@@ -1,0 +1,120 @@
+# country | code | vi | en | lat | lon
+# city | code:key | vi | en | lat | lon
+# then | code or code:key | from | to | vi | en    (name of the country at that time)
+country|AT|Áo|Austria|47.6|14.2
+country|AU|Úc|Australia|-25.3|133.8
+country|BG|Bulgaria|Bulgaria|42.7|25.4
+country|CA|Canada|Canada|56.1|-106.3
+country|CH|Thuỵ Sĩ|Switzerland|46.8|8.2
+country|CN|Trung Quốc|China|35.9|104.2
+country|CO|Colombia|Colombia|4.6|-74.3
+country|DE|Đức|Germany|51.2|10.4
+country|DK|Đan Mạch|Denmark|56.2|9.5
+country|EC|Ecuador|Ecuador|-1.8|-78.2
+country|EE|Estonia|Estonia|58.6|25
+country|EG|Ai Cập|Egypt|27|30
+country|ES|Tây Ban Nha|Spain|40.4|-3.7
+country|FI|Phần Lan|Finland|62|25.7
+country|FR|Pháp|France|46.6|2.4
+country|GB|Vương quốc Anh|United Kingdom|53|-1.7
+country|GR|Hy Lạp|Greece|39.1|21.8
+country|HU|Hungary|Hungary|47.2|19.5
+country|IE|Ireland|Ireland|53.4|-8
+country|IN|Ấn Độ|India|21|78.9
+country|IQ|Iraq|Iraq|33.2|43.7
+country|IT|Ý|Italy|42.8|12.6
+country|JP|Nhật Bản|Japan|36.2|138.3
+country|LT|Lithuania|Lithuania|55.2|23.9
+country|MX|Mexico|Mexico|23.6|-102.5
+country|NL|Hà Lan|Netherlands|52.1|5.3
+country|NO|Na Uy|Norway|61|9
+country|NZ|New Zealand|New Zealand|-41|174
+country|PE|Peru|Peru|-9.2|-75
+country|PL|Ba Lan|Poland|51.9|19.1
+country|RO|Romania|Romania|45.9|25
+country|RS|Serbia|Serbia|44|21
+country|RU|Nga|Russia|61.5|95
+country|SE|Thuỵ Điển|Sweden|60.5|15.5
+country|TR|Thổ Nhĩ Kỳ|Turkey|39|35.2
+country|US|Mỹ|United States|39.8|-98.6
+country|ZA|Nam Phi|South Africa|-30.6|22.9
+city|AT:Vienna|Vienna|Vienna|48.21|16.37
+city|AU:Gabarnmung|Gabarnmung|Gabarnmung|-13.2|133.4
+city|BG:Varna|Varna|Varna|43.22|27.91
+city|CA:Montreal|Montréal|Montréal|45.51|-73.59
+city|CH:Geneva|Geneva|Geneva|46.2|6.15
+city|CN:Jiahu|Jiahu|Jiahu|33.44|113.61
+city|CN:Xianrendong|hang Xianrendong|Xianrendong Cave|28.45|117.94
+city|DE:Berlin|Berlin|Berlin|52.52|13.41
+city|DE:Bonn|Bonn|Bonn|50.73|7.1
+city|DE:Darmstadt|Darmstadt|Darmstadt|49.87|8.65
+city|DE:Freiberg|Freiberg|Freiberg|50.91|13.34
+city|DE:Freiburg|Freiburg|Freiburg|48|7.85
+city|DE:Göttingen|Göttingen|Göttingen|51.53|9.93
+city|DE:Halle|Halle|Halle|51.48|11.98
+city|DE:Hamburg|Hamburg|Hamburg|53.55|9.99
+city|DE:Heidelberg|Heidelberg|Heidelberg|49.41|8.69
+city|DK:Copenhagen|Copenhagen|Copenhagen|55.68|12.57
+city|EC:Esmeraldas|Esmeraldas|Esmeraldas|0.96|-79.65
+city|EE:Tartu|Tartu|Tartu|58.38|26.73
+city|ES:Bergara|Bergara|Bergara|43.12|-2.42
+city|FI:Turku|Turku|Turku|60.45|22.27
+city|FR:Lille|Lille|Lille|50.63|3.06
+city|FR:Montpellier|Montpellier|Montpellier|43.61|3.88
+city|FR:Paris|Paris|Paris|48.85|2.35
+city|GB:Cambridge|Cambridge|Cambridge|52.2|0.12
+city|GB:Cornwall|Cornwall|Cornwall|50.27|-5.05
+city|GB:Edinburgh|Edinburgh, Scotland|Edinburgh, Scotland|55.95|-3.2
+city|GB:London|London|London|51.51|-0.13
+city|GB:Manchester|Manchester|Manchester|53.48|-2.24
+city|GB:Wiltshire|Wiltshire|Wiltshire|51.44|-2.01
+city|IN:Guntur|Guntur|Guntur|16.3|80.46
+city|IN:Zawar|Zawar|Zawar|24.35|73.72
+city|IQ:Baghdad|Baghdad|Baghdad|33.34|44.4
+city|IQ:Telloh|Telloh|Telloh|31.41|46.17
+city|IT:Palermo|Palermo|Palermo|38.12|13.36
+city|JP:Wakō|Wakō|Wakō|35.79|139.62
+city|MX:Mexico City|Mexico City|Mexico City|19.43|-99.13
+city|PE:Machu Picchu|Machu Picchu|Machu Picchu|-13.16|-72.55
+city|PL:Gdańsk|Gdańsk|Gdańsk|54.35|18.65
+city|RO:Sibiu|Sibiu|Sibiu|45.8|24.15
+city|RS:Belovode|Belovode|Belovode|44.3|21.4
+city|RU:Dubna|Dubna|Dubna|56.74|37.19
+city|RU:Kazan|Kazan|Kazan|55.79|49.12
+city|RU:Saint Petersburg|Saint Petersburg|Saint Petersburg|59.94|30.31
+city|SE:Stockholm|Stockholm|Stockholm|59.33|18.07
+city|SE:Uppsala|Uppsala|Uppsala|59.86|17.64
+city|US:Berkeley|Berkeley, California|Berkeley, California|37.87|-122.27
+city|US:Chicago|Chicago|Chicago|41.85|-87.65
+city|US:Columbus|Columbus, Ohio|Columbus, Ohio|39.96|-83
+city|US:Durham|Durham, New Hampshire|Durham, New Hampshire|43.13|-70.93
+city|US:Miamisburg|Miamisburg, Ohio|Miamisburg, Ohio|39.64|-84.29
+city|US:Oak Ridge|Oak Ridge, Tennessee|Oak Ridge, Tennessee|36.01|-84.27
+city|US:Troy|Troy, New York|Troy, New York|42.73|-73.69
+city|US:Wilmington|Wilmington, Delaware|Wilmington, Delaware|39.75|-75.55
+city|ZA:Wonderwerk|hang Wonderwerk|Wonderwerk Cave|-27.85|23.55
+then|AT|1500|1866|Quân chủ Habsburg|the Habsburg monarchy
+then|AT|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
+then|AT|1938|1945|bị sáp nhập vào Đức|annexed by Germany
+then|CO|1500|1810|thuộc địa Tây Ban Nha|a Spanish colony
+then|DE|1871|1918|Đế quốc Đức|the German Empire
+then|DE|1949|1990|Tây Đức|West Germany
+then|DE:Berlin|1701|1870|Vương quốc Phổ|the Kingdom of Prussia
+then|DE:Freiberg|1806|1870|Vương quốc Sachsen|the Kingdom of Saxony
+then|DE:Göttingen|1814|1866|Vương quốc Hannover|the Kingdom of Hanover
+then|DE:Hamburg|1189|1806|thành phố tự do trong Đế quốc La Mã Thần thánh|a free city of the Holy Roman Empire
+then|DE:Heidelberg|1806|1870|Đại công quốc Baden|the Grand Duchy of Baden
+then|EE|1721|1917|Đế quốc Nga|the Russian Empire
+then|EG|-30|640|thuộc Đế quốc La Mã|part of the Roman Empire
+then|FI|1300|1808|thuộc Thuỵ Điển|part of Sweden
+then|GB|1707|1800|Vương quốc Đại Anh|the Kingdom of Great Britain
+then|IN|1858|1946|Ấn Độ thuộc Anh|British India
+then|IQ:Telloh|-3100|-2000|Sumer|Sumer
+then|LT|1795|1917|Đế quốc Nga|the Russian Empire
+then|MX|1521|1820|Tân Tây Ban Nha|New Spain
+then|PE|1438|1532|Đế chế Inca|the Inca Empire
+then|PE|1533|1820|thuộc địa Tây Ban Nha|a Spanish colony
+then|PL:Gdańsk|1920|1939|Thành phố Tự do Danzig|the Free City of Danzig
+then|RO:Sibiu|1711|1866|Transylvania, thuộc Quân chủ Habsburg|Transylvania, under the Habsburg monarchy
+then|RU|1721|1917|Đế quốc Nga|the Russian Empire
+then|RU|1922|1991|Liên Xô|the Soviet Union

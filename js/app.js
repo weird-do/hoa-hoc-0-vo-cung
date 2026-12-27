@@ -71,7 +71,9 @@
     var total = Chem.ORDER.length, done = 0, sum = 0, n = 0;
     Chem.ORDER.forEach(function (id) { var r = store.lesson(id); if (r && r.done) done++; if (r && r.tries) { sum += r.best; n++; } });
     main.classList.add("home");
-    main.appendChild(Chem.Timeline.view());
+    var line = Chem.Timeline.view();
+    main.appendChild(line);
+    main.appendChild(Chem.Timeline.years(line));
     var col = h("div.home-col"); main.appendChild(col);
     col.appendChild(h("p.home-stat", { html: L("Đã hoàn thành", "Completed") + " <b>" + done + "/" + total + "</b> " + L("bài", "lessons") + " · " + L("Điểm trung bình", "Average score") + " <b>" + (n ? Math.round(sum / n * 100) + "%" : "—") + "</b>" }));
     var st = store.get();
@@ -326,7 +328,7 @@
     window.scrollTo(0, y && (parts[0] === "" || parts[0] === "chapter" || parts[0] === "lab" || parts[0] === "table" || parts[0] === "search") ? y : 0);
   }
 
-  Chem.VERSION = "4.1.0";
+  Chem.VERSION = "4.2.0";
   Chem.app = { setHeader: function (t, o) { setHeader(t, o); }, setTab: function (t) { setTab(t); }, lessonRow: function (l) { return lessonRow(l); }, levelTag: levelTag, route: function () { route(); } };
   Chem.start = function () {
     Chem.finalizeCurriculum();

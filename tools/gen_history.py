@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+"""Build js/data/history/ from tools/history/*.txt.
+
+To add entries: put a new .txt file (or lines) in tools/history/ using the
+columns documented in elements.txt / milestones.txt, then run this script.
+Data files are named by content hash and listed in sw.js for offline use.
+"""
+import glob, hashlib, json, os, re, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "tools", "history")
+OUT = os.path.join(ROOT, "js", "data", "history")
+WIKI = "https://en.wikipedia.org/wiki/"
+KINDS = "adinrexm"
+CHUNK = 120
+
+errors = []
+
+
+def rows(path):
+    with open(path, encoding="utf-8") as f:
+        for n, line in enumerate(f, 1):
+            line = line.rstrip("\n")
+            if line and not line.startswith("#"):
+                yield "%s:%d" % (os.path.basename(path), n), [c.strip() for c in line.split("|")]
+
+
+def elements():
+    text = open(os.path.join(ROOT, "js", "data", "elements.js"), encoding="utf-8").read()
+    return {int(z): name for z, name in re.findall(r'"(\d+)\|[A-Z][a-z]?\|([a-z]+)\|', text)}
+
+
+def places():
+    countries, cities, then = {}, {}, []
+    for at, c in rows(os.path.join(SRC, "places.txt")):
+        if c[0] == "then":
+            then.append((c[1], int(c[2]), int(c[3]), [c[4], c[5]]))
+        else:
+            (countries if c[0] == "country" else cities)[c[1]] = [c[2], c[3], float(c[4]), float(c[5])]
+    for key in list(cities) + [t[0] for t in then]:
+        if key.split(":")[0] not in countries:
+            errors.append("places.txt: unknown country in " + key)
+    return countries, cities, then
+
+
+def old_name(then, key, year):
+    for want in (key, key.split(":")[0]):
+        for k, a, b, name in then:
+            if k == want and a <= year <= b:
+                return name
+    return 0
+
+
+def people(at, text, countries):
+    out = []
+    for raw in filter(None, (p.strip() for p in text.split(";"))):
+        name, _, cc = raw.partition("@")
+        if cc and cc not in countries:
+            errors.append("%s: unknown country %s" % (at, cc))
+        if name.startswith("{"):
+            name = name.strip("{}").split("/")
+            if len(name) != 2:
+                errors.append(at + ": group name needs vi/en")
+        out.append([name, cc] if cc else [name])
+    return out
+
+
+def sources(at, text, zs, names):
+    out = []
+    for s in re.findall(r"R\b(?!\S)|W\b(?!\S)|E:.+?(?= [RWE]\b|$| \S+>)|\S[^>]*?>\S+", text):
+        if s == "R":
+            out += [["RSC", "https://periodic-table.rsc.org/element/%d/%s" % (z, names[z])] for z in zs[:1]]
+        elif s == "W":
+            out.append(["Wikipedia", WIKI + "Discovery_of_chemical_elements"])
+        elif s.startswith("E:"):
+            out.append(["Wikipedia: " + s[2:], WIKI + s[2:].replace(" ", "_")])
+        else:
+            label, url = s.split(">", 1)
+            out.append([label.strip(), url])
+    if not out:
+        errors.append(at + ": no source")
+    for _, url in out:
+        if not url.startswith("https://"):
+            errors.append(at + ": bad source " + url)
+    return out
+
+
+def main():
+    names = elements()
+    countries, cities, then = places()
+    items = []
+    for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
+        if os.path.basename(path) == "places.txt":
+            continue
+        for at, c in rows(path):
+            if len(c) < 8 or c[0] not in KINDS:
+                errors.append("%s: bad row (%d columns)" % (at, len(c)))
+                continue
+            c = [re.sub(r'"([^"]*)"', "“\\1”", x) for x in c]
+            kind, year, what, who, where, vi, en, src = c[:8]
+            it = {"k": kind, "y": int(year.lstrip("~"))}
+            if year.startswith("~"):
+                it["a"] = 1
+            zs = [int(z) for z in what.split(",")] if re.match(r"^[\d,]+$", what) else []
+            if any(z not in names for z in zs):
+                errors.append("%s: unknown element %s" % (at, what))
+                continue
+            if zs:
+                it["z"] = zs
+                scene = c[8][2:] if len(c) > 8 and c[8].startswith("s=") else ""
+            else:
+                scene = what
+                it["n"] = [c[8], c[9]]
+            if scene:
+                it["m"] = scene
+            it["w"] = people(at, who, countries)
+            it["p"] = []
+            for key in filter(None, (p.strip() for p in where.split(","))):
+                if key not in cities and key not in countries:
+                    errors.append("%s: unknown place %s" % (at, key))
+                    continue
+                old = old_name(then, key, it["y"])
+                it["p"].append([key, old] if old else [key])
+            it["t"] = [vi, en]
+            it["s"] = sources(at, src, zs, names)
+            if not vi or not en:
+                errors.append(at + ": missing text")
+            items.append(it)
+
+    found = [z for it in items if it["k"] in "ad" for z in it["z"]]
+    for z in names:
+        if found.count(z) != 1:
+            errors.append("element %d appears %d times as a/d" % (z, found.count(z)))
+    if errors:
+        sys.exit("\n".join(errors))
+
+    order = {k: i for i, k in enumerate(KINDS)}
+    items.sort(key=lambda it: (it["y"], order[it["k"]], it.get("z", [999])[0]))
+    years, chunks, cur = [], [], []
+    for it in items:
+        if not years or years[-1][0] != it["y"]:
+            if len(cur) >= CHUNK:
+                chunks.append(cur)
+                cur = []
+            years.append([it["y"], 0, 0, len(chunks), it.get("a", 0)])
+        n = len(it["z"]) if it["k"] in "ad" else 0
+        years[-1][1] += n
+        years[-1][2] += 0 if n else 1
+        cur.append(it)
+    chunks.append(cur)
+
+    used, count = set(), {}
+    for it in items:
+        here = {p[0].split(":")[0] for p in it["p"]} | {w[1] for w in it["w"] if len(w) > 1}
+        used |= here | {p[0] for p in it["p"]}
+        for cc in here:
+            row = count.setdefault(cc, [0, 0])
+            row[0] += len(it["z"]) if it["k"] in "ad" else 0
+            row[1] += 1
+
+    os.makedirs(OUT, exist_ok=True)
+    files = {}
+    for part in chunks:
+        text = json.dumps(part, ensure_ascii=False, separators=(",", ":"))
+        files["h-" + hashlib.sha256(text.encode()).hexdigest()[:10] + ".json"] = text
+    index = {
+        "items": len(items), "years": years, "files": list(files),
+        "countries": {k: v + count.get(k, [0, 0]) for k, v in countries.items() if k in used},
+        "cities": {k: v for k, v in cities.items() if k in used},
+        "scenes": {it["m"]: it["y"] for it in items if "m" in it},
+    }
+    files["index.json"] = json.dumps(index, ensure_ascii=False, separators=(",", ":"))
+    for old in os.listdir(OUT):
+        if old not in files and re.match(r"h-[0-9a-f]{10}\.json$", old):
+            os.remove(os.path.join(OUT, old))
+    for name, text in files.items():
+        with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
+            f.write(text)
+
+    sw = os.path.join(ROOT, "sw.js")
+    code = open(sw, encoding="utf-8").read()
+    new = re.sub(r"var HISTORY = \[.*?\];", lambda _: "var HISTORY = " + json.dumps(index["files"]) + ";", code, flags=re.S)
+    if "var HISTORY" not in code:
+        print("warning: sw.js has no HISTORY list")
+    elif new != code:
+        open(sw, "w", encoding="utf-8").write(new)
+    print("%d entries, %d years, %d countries, %d files, %d KB" % (
+        len(items), len(years), len(index["countries"]), len(chunks), sum(len(t.encode()) for t in files.values()) // 1024))
+
+
+main()
