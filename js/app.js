@@ -70,25 +70,19 @@
     setHeader(L("Hoá Học 0 → ∞", "Chemistry 0 → ∞"), { right: ["⚙️", openSettings] });
     var total = Chem.ORDER.length, done = 0, sum = 0, n = 0;
     Chem.ORDER.forEach(function (id) { var r = store.lesson(id); if (r && r.done) done++; if (r && r.tries) { sum += r.best; n++; } });
-    var hero = h("div.hero", { html: "<h1>" + L("Hoá học từ số 0 đến vô cùng", "Chemistry from zero to infinity") + "</h1><p>" + L(Chem.CHAPTERS.length + " chương · " + total + " bài học · quiz cuối mỗi bài · hỗ trợ học offline", Chem.CHAPTERS.length + " chapters · " + total + " lessons · a quiz after every lesson · supports offline learning") + "</p>" +
-      '<div class="stat"><div>' + L("Đã hoàn thành", "Completed") + " <b>" + done + "/" + total + "</b></div><div>" + L("Điểm TB", "Avg. score") + " <b>" + (n ? Math.round(sum / n * 100) + "%" : "—") + "</b></div></div>" });
-    var hc = h("canvas.hero-atom"); hero.appendChild(hc);
-    main.appendChild(hero);
-    (function () {
-      var dpr = window.devicePixelRatio || 1; hc.width = 130 * dpr; hc.height = 130 * dpr;
-      var c = hc.getContext("2d"); c.scale(dpr, dpr);
-      var th = { line: "rgba(255,255,255,.55)" };
-      ui.loop(hc, function (dt, t) { c.clearRect(0, 0, 130, 130); Chem.drawBohr(c, 65, 65, 60, 6, 6, [2, 4], t, th); });
-    })();
+    main.classList.add("home");
+    main.appendChild(Chem.Timeline.view());
+    var col = h("div.home-col"); main.appendChild(col);
+    col.appendChild(h("p.home-stat", { html: L("Đã hoàn thành", "Completed") + " <b>" + done + "/" + total + "</b> " + L("bài", "lessons") + " · " + L("Điểm trung bình", "Average score") + " <b>" + (n ? Math.round(sum / n * 100) + "%" : "—") + "</b>" }));
     var st = store.get();
     var last = st.last && Chem.LESSONS[st.last];
     if (!last) last = Chem.LESSONS[Chem.ORDER[0]];
-    main.appendChild(h("a.chap", { href: "#/lesson/" + last.id, html: '<div class="em" style="background:linear-gradient(135deg,var(--accent),var(--accent2))">▶</div><div class="tx"><small>' + (st.last ? L("Tiếp tục học", "Continue") : L("Bắt đầu từ đây", "Start here")) + "</small><b>" + T(last) + "</b><small>" + Chem.chTitle(last.chapter) + '</small></div><span class="chev">›</span>' }));
+    col.appendChild(h("a.chap", { href: "#/lesson/" + last.id, html: '<div class="em" style="background:linear-gradient(135deg,var(--accent),var(--accent2))">▶</div><div class="tx"><small>' + (st.last ? L("Tiếp tục học", "Continue") : L("Bắt đầu từ đây", "Start here")) + "</small><b>" + T(last) + "</b><small>" + Chem.chTitle(last.chapter) + '</small></div><span class="chev">›</span>' }));
     var timer = 0;
     var srch = h("div.search", {}, [h("input.inp", { type: "search", placeholder: L("Tìm mọi chủ đề, chất, công thức…", "Search any topic, substance, formula…"), on: { input: function (e) { var v = e.target.value; clearTimeout(timer); timer = setTimeout(function () { filter(v); }, 160); } } })]);
-    main.appendChild(srch);
-    var results = h("div"); main.appendChild(results);
-    var tree = h("div"); main.appendChild(tree);
+    col.appendChild(srch);
+    var results = h("div"); col.appendChild(results);
+    var tree = h("div"); col.appendChild(tree);
     Chem.PARTS.forEach(function (p) {
       tree.appendChild(h("div.part-title", { text: Chem.partTitle(p) }));
       tree.appendChild(h("div.part-sub", { html: Chem.isEN() ? Chem.partSub(p) : "<i>" + p.en + "</i> — " + p.sub }));
@@ -311,7 +305,7 @@
     var hash = location.hash || "#/";
     if (currentHash) scrollPos[currentHash] = window.scrollY;
     var parts = hash.replace(/^#\/?/, "").split("/");
-    main.innerHTML = "";
+    main.innerHTML = ""; main.classList.remove("home");
     var sheet = document.querySelector(".sheet-back"); if (sheet) sheet.remove();
     switch (parts[0]) {
       case "": viewHome(); break;
@@ -332,7 +326,7 @@
     window.scrollTo(0, y && (parts[0] === "" || parts[0] === "chapter" || parts[0] === "lab" || parts[0] === "table" || parts[0] === "search") ? y : 0);
   }
 
-  Chem.VERSION = "4.0.6";
+  Chem.VERSION = "4.1.0";
   Chem.app = { setHeader: function (t, o) { setHeader(t, o); }, setTab: function (t) { setTab(t); }, lessonRow: function (l) { return lessonRow(l); }, levelTag: levelTag, route: function () { route(); } };
   Chem.start = function () {
     Chem.finalizeCurriculum();

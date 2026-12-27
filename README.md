@@ -30,6 +30,15 @@ Tổng cộng **58 chương, 296 bài, 1321 câu hỏi**. Lộ trình nhập mô
 - Giản đồ năng lượng, phân bố Maxwell – Boltzmann, mô phỏng va chạm, cân bằng & Le Chatelier, ΔG = ΔH − TΔS.
 - Thang pH, tính pH, đường chuẩn độ, khí lí tưởng PV = nRT, pin Galvani, phân rã phóng xạ.
 
+## Home page: a timeline of chemistry
+
+The home page opens with 20 milestones in 5 eras, from the forming of Earth to graphene (2004). Each one has its own animated SVG scene, a short text, the main reaction, a link to the closest lesson and a link to the source. Pick a milestone by tapping a dot, with the arrow buttons, the arrow keys or a swipe. Nothing plays by itself, and the scenes stay still when the device asks for reduced motion.
+
+- Dates before the Common Era are estimates taken from the linked source; several of them are still debated.
+- All scenes are drawn in code (`js/timeline/`), with no image files, so they work offline.
+- To add a milestone: draw a scene in `js/timeline/scenes-*.js` and add an entry to `js/timeline/data.js`.
+- Test: `PORT=8000 node tools/timeline-test.js` with a local server running.
+
 ## Hai ngôn ngữ
 
 Nút **EN / VI** ở góc trên bên phải chuyển toàn bộ app giữa tiếng Việt và tiếng Anh (lựa chọn được lưu lại):
@@ -110,6 +119,8 @@ js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)
 js/content/en/*.js       Bản dịch tiếng Anh của từng bài (cùng tên tệp)
+js/timeline/             Home page timeline: kit.js (SVG drawing helpers), scenes-*.js, data.js, view.js
+css/timeline.css         Timeline layout and scene animation
 js/quiz.js               Bộ chạy quiz
 js/search.js             Tra cứu toàn văn + trang hợp chất
 js/app.js                Router (hash), các màn hình

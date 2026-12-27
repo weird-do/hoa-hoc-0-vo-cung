@@ -30,7 +30,7 @@ const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽ�
   function check(cond, msg) { if (!cond) fail.push(where + ": " + msg); }
 
   await page.goto(BASE + "/index.html#/");
-  await page.waitForSelector(".hero");
+  await page.waitForSelector(".tl-card.on");
   const info = await page.evaluate(() => ({
     lessons: Chem.ORDER.slice(), chapters: Chem.CHAPTERS.map((c) => c.id),
     tools: [...document.querySelectorAll("#tabs a")].length
@@ -136,7 +136,7 @@ const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽ�
   await page.waitForTimeout(800);
   await ctx.setOffline(true);
   await page.reload();
-  await page.waitForSelector(".hero", { timeout: 5000 }).catch(() => fail.push("offline: không tải được khi mất mạng"));
+  await page.waitForSelector(".tl-card.on", { timeout: 5000 }).catch(() => fail.push("offline: không tải được khi mất mạng"));
   await visit("#/lesson/" + info.lessons[0], 300);
   await ctx.setOffline(false);
 
