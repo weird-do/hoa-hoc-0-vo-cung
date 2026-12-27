@@ -16,6 +16,7 @@
     var sides = s.split(" → ");
     if (sides.length !== 2) throw new Error(LT("Cần đúng một mũi tên (→ hoặc ->) giữa hai vế", "Exactly one arrow (→ or ->) is needed between the two sides"));
     function species(side) {
+      if (!side.trim()) return [];
       var protectedS = side.replace(/\^(\d*)([+-])/g, function (_, d, sg) { return "^" + d + (sg === "+" ? "§" : "¤"); });
       return protectedS.split("+").map(function (x) {
         x = x.trim().replace(/§/g, "+").replace(/¤/g, "-");
