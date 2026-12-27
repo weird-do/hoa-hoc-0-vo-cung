@@ -41,9 +41,11 @@
     items.forEach(function (it) {
       it.p.forEach(function (p) { if (p.length > 2 && !index.cities[p[0]]) { var name = p[0].slice(p[0].indexOf(":") + 1); index.cities[p[0]] = [name, name, p[2], p[3], 1]; } });
       if (it.k === "o") mineral(it);
+      else if (!it.s) it.s = [article(it.u)];
     });
     return items;
   }
+  function article(title) { return ["Wikipedia: " + title, "https://en.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_"))]; }
   function mineral(it) {
     var wiki = "https://en.wikipedia.org/wiki/", page = "List_of_minerals_recognized_by_the_International_Mineralogical_Association_(" + it.g + ")";
     var f = it.f ? [" có công thức " + it.f, " with formula " + it.f] : ["", ""];
@@ -51,7 +53,7 @@
       : it.b ? ["Khoáng vật" + f[0] + ". Con người dùng từ lâu trước đó; năm ghi là năm có mô tả hoặc tên như ngày nay.", "Mineral" + f[1] + ". In use long before; the year is that of its modern description or name."]
         : ["Khoáng vật" + f[0] + ". Năm ghi là năm được mô tả hoặc đặt tên.", "Mineral" + f[1] + ". The year is that of its description or naming."];
     it.s = [];
-    if (it.u) it.s.push(["Wikipedia: " + it.u, wiki + encodeURIComponent(it.u.replace(/ /g, "_"))]);
+    if (it.u) it.s.push(article(it.u));
     it.s.push([["Danh mục IMA", "IMA list"], wiki + page]);
     if (it.q) it.s.push(["Wikidata", "https://www.wikidata.org/wiki/Q" + it.q]);
     if (it.d) it.s.push(["Mindat", "https://www.mindat.org/min-" + it.d + ".html"]);
@@ -83,21 +85,31 @@
   }
   function names(it) { return it.z ? it.z.map(function (z) { return Chem.elName(Chem.ELEMENTS[z - 1]); }) : [L(it.n)]; }
 
+  function spots(items) {
+    return [].concat.apply([], items.map(function (it) {
+      return it.p.length ? it.p.map(function (p) { return p[0]; }) : it.w.map(function (w) { return w[1]; }).filter(Boolean);
+    }));
+  }
+
   function card(it, dated) {
     var tiles = it.z ? it.z.map(function (z) {
       var e = Chem.ELEMENTS[z - 1];
       return '<a class="hy-el" href="#/element/' + z + '" style="--k:' + Chem.CATS[e.cat].color + '" aria-label="' + esc(Chem.elName(e)) + '"><small>' + z + "</small><b>" + e.sym + "</b></a>";
     }).join("") : "";
-    var none = "<i>" + (it.k === "o" ? T("chưa ghi", "not recorded yet") : T("không rõ", "unknown")) + "</i>";
+    var none = "<i>" + (it.u || it.k === "o" ? T("chưa ghi", "not recorded yet") : T("không rõ", "unknown")) + "</i>";
     var who = it.w.length ? it.w.map(person).join(", ") : none;
     var where = it.p.length ? it.p.map(place).join("; ") : none;
+    var row = function (a, b) { return "<dt>" + a + "</dt><dd>" + b + "</dd>"; };
+    var facts = !it.w.length && !it.p.length ? row(T("Ai, ở đâu", "Who, where"), none)
+      : row(T("Ai", "Who"), who) + (it.p.length || !it.w.some(function (w) { return w[1]; }) ? row(T("Ở đâu", "Where"), where) : "");
     return h("article.hy-card" + (isNew(it) ? ".new" : it.k === "o" ? ".ore" : ""), { html:
       (tiles ? '<div class="hy-els' + (it.z.length > 1 ? " many" : "") + '">' + tiles + "</div>" : "") +
       '<div class="hy-tx">' + (dated ? '<button type="button" class="hy-jump" data-y="' + it.y + '">' + yearText(it.y, it.a) + "</button>" : "") +
       '<span class="hy-kind">' + L(KINDS[it.k]) + "</span><h3>" + esc(it.z ? upper(names(it).join(", ")) : L(it.n)) + "</h3>" +
-      "<p>" + esc(L(it.t)) + '</p><dl><dt>' + T("Ai", "Who") + "</dt><dd>" + who + "</dd>" + (it.p.length || !it.w.some(function (w) { return w[1]; }) ? "<dt>" + T("Ở đâu", "Where") + "</dt><dd>" + where + "</dd>" : "") + "</dl>" +
+      "<p>" + esc(L(it.t)) + '</p><dl>' + facts + "</dl>" +
       '<div class="hy-links">' + (it.m ? '<button type="button" class="hy-scene" data-m="' + it.m + '">' + T("Xem cảnh", "See the scene") + "</button>" : "") +
-      "<span>" + T("Nguồn:", "Source:") + "</span>" + it.s.map(function (s) { return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(L(s[0])) + "</a>"; }).join("") + "</div></div>" });
+      (it.c ? '<a class="hy-page" href="#/compound/' + it.c + '">' + T("Xem chất này", "See this compound") + "</a>" : "") +
+      it.s.map(function (s, i) { return "<span>" + (i ? "" : T("Nguồn:", "Source:") + " ") + '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(L(s[0])) + "</a></span>"; }).join("") + "</div></div>" });
   }
 
   function blob(it) {
@@ -251,8 +263,8 @@
         side.appendChild(h("button.hy-all", { type: "button", text: T("Xem cả " + places.length + " nước và vùng lãnh thổ", "Show all " + places.length + " countries and territories"), on: { click: function (e) { chips.classList.remove("short"); e.target.remove(); } } }));
       }
       side.appendChild(h("details.hy-how", {}, [h("summary", { text: T("Số liệu này từ đâu?", "Where does this come from?") }), h("div", { html: "<p>" + T(
-        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Năm của mỗi mục đã được đối chiếu với bài nguồn. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Khoáng vật lấy từ danh mục của Hiệp hội Khoáng vật học Quốc tế (IMA) trên Wikipedia. Từ năm 1959, năm ghi theo số hồ sơ IMA; trước đó là năm được mô tả hoặc đặt tên. Công thức và nơi tìm thấy phần lớn lấy từ Wikidata. “Chưa ghi” nghĩa là nguồn có thể có nhưng kho này chưa có. Độ cao cột tăng theo căn bậc hai của số mục, nên hãy nhìn con số trên cột.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc sau tên người là quê của người ấy. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
-        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. The year of each entry was checked against its source. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>Minerals come from the International Mineralogical Association (IMA) lists on Wikipedia. From 1959 the year is the one in the IMA number; before that, the year of description or naming. Formulas and localities come mostly from Wikidata. “Not recorded yet” means a source may exist but is not in this list. Bar height grows with the square root of the count, so read the number above the bar.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets after a name is where that person came from. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
+        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Phần lớn các chất do máy rút từ câu có ghi năm trong bài Wikipedia; những câu dễ nhầm và một phần các câu còn lại đã được đọc lại, nên vẫn có thể còn mục sai. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Khoáng vật lấy từ danh mục của Hiệp hội Khoáng vật học Quốc tế (IMA) trên Wikipedia. Từ năm 1959, năm ghi theo số hồ sơ IMA; trước đó là năm được mô tả hoặc đặt tên. Công thức và nơi tìm thấy phần lớn lấy từ Wikidata. “Chưa ghi” nghĩa là nguồn có thể có nhưng kho này chưa có. Độ cao cột tăng theo căn bậc hai của số mục, nên hãy nhìn con số trên cột.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc là quê hoặc quốc tịch của người ấy, hay nước của hãng; mục chưa ghi nơi tìm ra thì bản đồ sáng ở nước này. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
+        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. Most substances were read by script from the sentence in the Wikipedia article that gives the year; the doubtful sentences and a sample of the rest were read again by hand, so a few entries may still be wrong. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>Minerals come from the International Mineralogical Association (IMA) lists on Wikipedia. From 1959 the year is the one in the IMA number; before that, the year of description or naming. Formulas and localities come mostly from Wikidata. “Not recorded yet” means a source may exist but is not in this list. Bar height grows with the square root of the count, so read the number above the bar.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets is the person’s home country or nationality, or the company’s country; the map uses it when no place is recorded. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
     }
 
     function center(smooth) {
@@ -269,10 +281,8 @@
       el.classList.toggle("finding", !!dated);
       if (dated) head.appendChild(h("button.hy-clear", { type: "button", text: T("Về ", "Back to ") + low(yearText(cur, index.years[at(cur)][4])), on: { click: function () { input.value = ""; pick(cur); } } }));
       grow(wide() ? 12 : dated ? 6 : 4);
-      var keys = [];
-      items.forEach(function (it) { it.p.forEach(function (p) { keys.push(p[0]); }); });
-      world.show(keys);
-      [].forEach.call(chips.children, function (c) { c.classList.toggle("on", keys.some(function (k) { return code(k) === c.dataset.c; })); c.setAttribute("aria-pressed", String(!!(mode && mode.c === c.dataset.c))); });
+      world.show(spots(items));
+      [].forEach.call(chips.children, function (c) { c.classList.toggle("on", items.some(function (it) { return inCountry(it, c.dataset.c); })); c.setAttribute("aria-pressed", String(!!(mode && mode.c === c.dataset.c))); });
     }
     function grow(n) {
       list.slice(shown, shown + n).forEach(function (it) { cards.appendChild(card(it, cards.classList.contains("dated"))); });
@@ -358,7 +368,7 @@
     function go(y) { if (type && !count(index.years[at(y)])) choose(type); pick(y); }
 
     var width = 0;
-    function fit() { var w = track.clientWidth; if (w === width || !index) return; width = w; center(); if (world) world.show([].concat.apply([], list.map(function (it) { return it.p.map(function (p) { return p[0]; }); }))); }
+    function fit() { var w = track.clientWidth; if (w === width || !index) return; width = w; center(); if (world) world.show(spots(list)); }
     if (window.ResizeObserver) new ResizeObserver(fit).observe(track); else window.addEventListener("resize", fit);
 
     function start() {

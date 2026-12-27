@@ -178,6 +178,9 @@
 .hy-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; margin-top: 3px; font-size: 12.5px; color: #9aa7cb; }
 .hy-links a { display: inline-flex; align-items: center; min-height: 40px; color: #aeb9d8; text-decoration: underline; text-underline-offset: 3px; }
 .hy-scene { min-height: 40px; padding: 0; border: 0; background: none; color: #fff; font: inherit; font-size: 13.5px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.hy-links span { min-width: 0; padding: 10px 0; line-height: 1.5; overflow-wrap: anywhere; }
+.hy-links span a { display: inline; padding: 12px 0; }
+.hy-links .hy-page { color: #fff; font-size: 13.5px; font-weight: 700; }
 
 .hy-side { min-width: 0; margin-top: 16px; }
 .hy-map { position: relative; overflow: hidden; aspect-ratio: 720 / 282; border-radius: 14px; cursor: pointer; }

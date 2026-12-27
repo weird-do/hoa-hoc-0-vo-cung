@@ -143,18 +143,24 @@ def minerals(countries, cities, then, native):
 def main():
     names = elements()
     countries, cities, then = places()
+    with open(os.path.join(ROOT, "js", "data", "compounds", "index.json"), encoding="utf-8") as f:
+        compounds = {c[3]: c[0].lower() for c in json.load(f)["items"]}
+    by_name = {}
+    for cas, name in compounds.items():
+        by_name.setdefault(name, []).append(cas)
     items = []
     for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
         if os.path.basename(path) in ("places.txt", "minerals.txt"):
             continue
         chem = os.path.basename(path).startswith("chem-")
         for at, c in rows(path):
-            if c[0] not in KINDS or (len(c) != 9 if chem else len(c) < 8):
+            if c[0] not in KINDS or (len(c) not in (9, 10) if chem else len(c) < 8):
                 errors.append("%s: bad row (%d columns)" % (at, len(c)))
                 continue
             c = [re.sub(r'"([^"]*)"', "“\\1”", x) for x in c]
             if chem:
-                kind, year, who, where, name, name_vi, en, vi, src = c
+                kind, year, who, where, name, name_vi, en, vi, src = c[:9]
+                src = name if src == "=" else src
                 what = ""
             else:
                 kind, year, what, who, where, vi, en, src = c[:8]
@@ -185,7 +191,16 @@ def main():
                 old = old_name(then, key, it["y"])
                 it["p"].append([key, old] if old else [key])
             it["t"] = [vi, en]
-            it["s"] = chem_sources(at, src, it["y"]) if chem else sources(at, src, zs, names)
+            if chem and len(c) == 10:
+                it["u"] = src
+                if c[9]:
+                    it["c"] = c[9]
+                    if c[9] not in compounds:
+                        errors.append("%s: no compound page for %s" % (at, c[9]))
+            else:
+                it["s"] = chem_sources(at, src, it["y"]) if chem else sources(at, src, zs, names)
+                if chem and kind == "s" and len(by_name.get(name.lower(), [])) == 1:
+                    it["c"] = by_name[name.lower()][0]
             if not vi or not en:
                 errors.append(at + ": missing text")
             items.append(it)
@@ -205,7 +220,7 @@ def main():
         sys.exit("\n".join(errors))
 
     order = {k: i for i, k in enumerate(KINDS)}
-    items.sort(key=lambda it: (it["y"], order[it["k"]], it.get("z", [999])[0]))
+    items.sort(key=lambda it: (it["y"], 0 if it["k"] in ELEMENT else 1 if "m" in it else 4 if it["k"] == "o" else 3 if "u" in it else 2, 0 if "u" not in it else 2 - bool(it["w"]) - bool(it["p"] or any(len(w) > 1 and w[1] for w in it["w"])), order[it["k"]], it.get("z", [999])[0]))
     size = lambda it: len(json.dumps(it, ensure_ascii=False).encode())
     years, chunks, cur, weight = [], [], [], 0
     for it in items:

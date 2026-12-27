@@ -51,14 +51,18 @@ async function data(br) {
         text.push(el.querySelector(".hy-main").innerText);
       }
       text.push(el.querySelector(".hy-top").innerText, el.querySelector(".hy-side").textContent, el.querySelector(".hy-rail").innerText);
+      const chem = items.filter((it) => it.u && it.k !== "o"), linked = chem.filter((it) => it.c);
+      const known = new Set((await (await fetch("js/data/compounds/index.json")).json()).items.map((c) => c[3]));
+      if (chem.length < 2000 || linked.length < 500) bad.push("only " + chem.length + " entries from articles, " + linked.length + " with a compound page");
+      linked.forEach((it) => { if (!known.has(it.c)) bad.push(it.n[1] + ": no compound " + it.c); });
       const ore = items.filter((it) => it.k === "o");
       if (ore.length < 5000) bad.push("only " + ore.length + " minerals");
       ore.forEach((it) => { if (it.i && Math.abs(+it.i.slice(0, 4) - it.y) > 0) bad.push(it.y + " " + it.n + ": year differs from " + it.i); if (it.y > new Date().getFullYear() || it.y < 1500) bad.push(it.n + ": year " + it.y); });
-      return { bad, text: text.join("\n"), proper: Object.values(index.cities).map((c) => c[1]).concat(ore.map((it) => [].concat(it.n).pop())) };
+      return { bad, text: text.join("\n"), proper: Object.values(index.cities).map((c) => c[1]).concat(ore.map((it) => [].concat(it.n).pop()), items.flatMap((it) => it.w.map((w) => [].concat(w[0]).pop()))) };
     });
     r.bad.forEach((b) => fail.push(lang + " " + b));
     ok(!/undefined|\bNaN\b|\[object/.test(r.text), lang + ": broken text");
-    const left = r.proper.filter((p) => VI.test(p)).reduce((s, p) => s.split(p).join(""), r.text.replace(/Lazăr/g, "")).match(new RegExp(".{0,30}" + VI.source + ".{0,20}", "i"));
+    const left = r.proper.filter((p) => VI.test(p)).reduce((s, p) => s.split(p).join(""), r.text).match(new RegExp(".{0,30}" + VI.source + ".{0,20}", "i"));
     ok(lang === "vi" || !left, "en: Vietnamese text left: " + (left || [""])[0]);
     await ctx.close();
   }
@@ -81,7 +85,7 @@ async function controls(br) {
   await box.fill("1999"); await settle(page, "1999"); await box.fill(String(gap[0])); ok(await settle(page, String(gap[0])), "empty year is explained");
   ok(await page.locator(".hy-card").count() === 0 && await page.locator(".hy-clear").count() === 2, "empty year offers the two nearest years");
   await page.locator(".hy-clear").first().click(); ok(await settle(page, String(gap[1])), "nearest year button");
-  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"]]) {
+  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"], ["Lidocaine", "Nils Löfgren"], ["Albert Hofmann", "Psilocin"], ["thuốc trầm cảm", "Moclobemide"]]) {
     await box.fill(q); await settle(page, q); await page.waitForTimeout(100);
     while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
     ok((await page.locator(".hy-cards").innerText()).includes(want), "search " + q + " finds " + want);
@@ -101,11 +105,16 @@ async function controls(br) {
   await filter(page, box);
   const m = await page.locator(".hy-map").boundingBox(); await page.mouse.click(m.x + m.width / 2, m.y + m.height / 2); await page.waitForTimeout(500);
   ok(await page.locator('.hy-chip[aria-pressed="true"]').count() === 1, "tapping a dot on the map filters by country");
+  await box.fill("1967"); await settle(page, "1967");
+  ok(await page.locator('.hy-chip.on[data-c="DE"]').count() === 1, "a country known only from the person or company is lit");
   await box.fill("");
   await page.waitForTimeout(400); await page.locator(".tl-dot").nth(14).click(); ok(await settle(page, "1869"), "choosing a milestone selects its year");
   await box.fill("2004"); await settle(page, "2004"); await page.locator(".hy-scene").first().click(); await page.waitForTimeout(300);
   ok(await page.evaluate(() => [...document.querySelectorAll(".tl-dot")].findIndex((d) => d.classList.contains("on"))) === 19, "scene button opens the scene");
   await page.locator(".tl-card.on .tl-year").click(); ok(await settle(page, "2004"), "year button on a milestone");
+  await box.fill("Caffeine"); await settle(page, "Caffeine"); await page.locator(".hy-page").first().click();
+  ok(await page.waitForFunction(() => /#\/compound\/58-08-2$/.test(location.href) && document.body.innerText.includes("58-08-2"), null, { timeout: 5000 }).then(() => true, () => false), "substance link opens its page: " + page.url());
+  await page.evaluate(() => { location.hash = "#/"; }); await page.waitForSelector(".hy-card"); await box.fill("2004"); await settle(page, "2004");
   await page.evaluate(() => { location.hash = "#/periodic"; }); await page.waitForTimeout(300); await page.evaluate(() => { location.hash = "#/"; });
   await page.waitForSelector(".hy-card"); ok(await settle(page, "2004"), "remembers the year");
   await ctx.close();
