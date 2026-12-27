@@ -17,8 +17,13 @@
     if (sides.length !== 2) throw new Error(LT("Cần đúng một mũi tên (→ hoặc ->) giữa hai vế", "Exactly one arrow (→ or ->) is needed between the two sides"));
     function species(side) {
       var protectedS = side.replace(/\^(\d*)([+-])/g, function (_, d, sg) { return "^" + d + (sg === "+" ? "§" : "¤"); });
-      return protectedS.split("+").map(function (x) { return x.trim().replace(/§/g, "+").replace(/¤/g, "-"); }).filter(Boolean)
-        .map(function (x) { return x.replace(/^\d+\s*/, "").replace(/\((s|l|g|aq|r|k|dd)\)$/i, "").trim(); });
+      return protectedS.split("+").map(function (x) {
+        x = x.trim().replace(/§/g, "+").replace(/¤/g, "-");
+        if (!x) throw new Error(LT("Thiếu chất trước hoặc sau dấu cộng", "Missing substance before or after a plus sign"));
+        var coeff = x.match(/^\d+/);
+        if (coeff && (!Number.isSafeInteger(+coeff[0]) || +coeff[0] < 1)) throw new Error(LT("Hệ số phải là số nguyên dương", "Coefficient must be a positive integer"));
+        return x.replace(/^\d+\s*/, "").replace(/\((s|l|g|aq|r|k|dd)\)$/i, "").trim();
+      });
     }
     return { left: species(sides[0]), right: species(sides[1]) };
   };
@@ -128,17 +133,35 @@
       fields[f[0]] = i;
       conv.appendChild(h("label", { style: { display: "block", margin: "8px 0" } }, [h("small", { text: f[1], style: { color: "var(--muted)" } }), i]));
     });
-    el.appendChild(conv);
-    function parseV(s) { s = String(s).replace(",", ".").replace(/×10\^?/, "e").replace(/x10\^?/i, "e"); return parseFloat(s); }
+    var convError = h("p.hint", { role: "status", "aria-live": "polite" });
+    conv.appendChild(convError); el.appendChild(conv);
+    function clearFields(except) { for (var q in fields) if (q !== except) { fields[q].value = ""; fields[q].removeAttribute("aria-invalid"); } }
+    function parseV(s) {
+      s = String(s).trim().replace(",", ".").replace(/×10\^?/, "e").replace(/x10\^?/i, "e").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻]/g, function (c) { return "0123456789+-"["⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻".indexOf(c)]; });
+      return /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(s) ? Number(s) : NaN;
+    }
     function fromField(k) {
-      var v = parseV(fields[k].value); if (isNaN(v) || !M) return;
+      var raw = fields[k].value, v = parseV(raw);
+      convError.textContent = "";
+      fields[k].removeAttribute("aria-invalid");
+      if (!raw.trim()) { clearFields(k); return; }
+      if (!Number.isFinite(v) || v < 0 || !M) {
+        clearFields(k); fields[k].setAttribute("aria-invalid", "true");
+        convError.textContent = LT("Nhập một số hữu hạn không âm và công thức hợp lệ.", "Enter a finite, non-negative number and a valid formula."); return;
+      }
       var n = k === "m" ? v / M : k === "n" ? v : k === "N" ? v / NA : v / VM;
       var vals = { m: n * M, n: n, N: n * NA, V: n * VM };
-      for (var q in fields) if (q !== k) fields[q].value = q === "N" ? vals[q].toExponential(3).replace(".", Chem.isEN() ? "." : ",") : ui.num(vals[q], 4);
+      if (!Object.values(vals).every(Number.isFinite)) {
+        clearFields(k); fields[k].setAttribute("aria-invalid", "true");
+        convError.textContent = LT("Giá trị quá lớn.", "Value is too large."); return;
+      }
+      for (var q in fields) if (q !== k) { fields[q].removeAttribute("aria-invalid"); fields[q].value = q === "N" ? vals[q].toExponential(3).replace(".", Chem.isEN() ? "." : ",") : ui.num(vals[q], 4); }
     }
     function calc() {
       try {
         var p = ui.parseFormula(inp.value); M = ui.molarMass(p.counts);
+        if (!Number.isFinite(M) || M <= 0) throw new Error(LT("Công thức phải có khối lượng mol dương", "Formula must have positive molar mass"));
+        for (var k in fields) { fields[k].disabled = false; fields[k].removeAttribute("aria-invalid"); }
         var rowsH = Object.keys(p.counts).map(function (e) {
           var mm = Chem.EL[e].mass * p.counts[e];
           return "<tr><td><b>" + e + "</b></td><td>" + p.counts[e] + "</td><td>" + ui.num(Chem.EL[e].mass, 3) + "</td><td>" + ui.num(mm, 3) + "</td><td>" + ui.num(mm / M * 100, 2) + "%</td></tr>";
@@ -148,7 +171,11 @@
           '<div style="display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:8px">' + bars + "</div>" +
           LT('<table class="tbl"><tr><th>Ng.tố</th><th>Số ng.tử</th><th>NTK</th><th>Khối lượng</th><th>% khối lượng</th></tr>', "<table class=\"tbl\"><tr><th>Element</th><th>Atoms</th><th>A<sub>r</sub></th><th>Mass</th><th>Mass %</th></tr>") + rowsH + "</table>";
         fields.n.value = "1"; fromField("n");
-      } catch (err) { M = 0; out.innerHTML = '<div class="result no">⚠ ' + ui.esc(err.message) + "</div>"; }
+      } catch (err) {
+        M = 0; clearFields(); convError.textContent = "";
+        for (var k in fields) { fields[k].disabled = true; fields[k].removeAttribute("aria-invalid"); }
+        out.innerHTML = '<div class="result no">⚠ ' + ui.esc(err.message) + "</div>";
+      }
     }
     inp.addEventListener("input", calc);
     calc();

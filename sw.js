@@ -2,7 +2,7 @@
  * Khi sửa nội dung, tăng VERSION để thiết bị tải bản mới.
  * Kho hợp chất (js/data/compounds/) nằm ở bộ đệm riêng DATA – không bị xoá khi cập nhật app;
  * chỉ tăng DATA khi sinh lại kho bằng tools/gen_compounds.py. */
-var VERSION = "hoahoc-v4.0.5";
+var VERSION = "hoahoc-v4.0.6";
 var DATA = "hoahoc-data-v1";
 var ASSETS = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
@@ -33,7 +33,7 @@ self.addEventListener("install", function (e) {
 
 self.addEventListener("activate", function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== VERSION && k !== DATA && k !== PHOTO; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return /^hoahoc-(?:data-|photo-)?v\d+(?:\.\d+)*$/.test(k) && k !== VERSION && k !== DATA && k !== PHOTO; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
 

@@ -70,7 +70,7 @@
     setHeader(L("Hoá Học 0 → ∞", "Chemistry 0 → ∞"), { right: ["⚙️", openSettings] });
     var total = Chem.ORDER.length, done = 0, sum = 0, n = 0;
     Chem.ORDER.forEach(function (id) { var r = store.lesson(id); if (r && r.done) done++; if (r && r.tries) { sum += r.best; n++; } });
-    var hero = h("div.hero", { html: "<h1>" + L("Hoá học từ số 0 đến vô cùng", "Chemistry from zero to infinity") + "</h1><p>" + L(Chem.CHAPTERS.length + " chương · " + total + " bài học · quiz cuối mỗi bài · chạy hoàn toàn offline", Chem.CHAPTERS.length + " chapters · " + total + " lessons · a quiz after every lesson · works fully offline") + "</p>" +
+    var hero = h("div.hero", { html: "<h1>" + L("Hoá học từ số 0 đến vô cùng", "Chemistry from zero to infinity") + "</h1><p>" + L(Chem.CHAPTERS.length + " chương · " + total + " bài học · quiz cuối mỗi bài · hỗ trợ học offline", Chem.CHAPTERS.length + " chapters · " + total + " lessons · a quiz after every lesson · supports offline learning") + "</p>" +
       '<div class="stat"><div>' + L("Đã hoàn thành", "Completed") + " <b>" + done + "/" + total + "</b></div><div>" + L("Điểm TB", "Avg. score") + " <b>" + (n ? Math.round(sum / n * 100) + "%" : "—") + "</b></div></div>" });
     var hc = h("canvas.hero-atom"); hero.appendChild(hc);
     main.appendChild(hero);
@@ -297,7 +297,7 @@
     });
     box.appendChild(dbBtn);
     box.appendChild(h("div.callout.key", { html: "<b>" + L("Cấp độ", "Levels") + "</b>" + Object.keys(Chem.LEVELS).map(function (k) { return levelTag(k) + " " + Chem.levelInfo(k); }).join("<br>") }));
-    box.appendChild(h("div.callout.tip", { html: L("<b>Cài lên iPhone như một app</b>Mở trang này bằng <b>Safari</b> → nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) → <b>Thêm vào MH chính</b>. Sau lần mở đầu tiên, app chạy hoàn toàn offline.", "<b>Install on iPhone as an app</b>Open this page in <b>Safari</b> → <b>Share</b> button (square with an up arrow) → <b>Add to Home Screen</b>. After the first visit the app works fully offline.") }));
+    box.appendChild(h("div.callout.tip", { html: L("<b>Cài lên iPhone như một app</b>Mở trang này bằng <b>Safari</b> → nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) → <b>Thêm vào MH chính</b>. Sau khi tải xong dữ liệu học lần đầu khi có mạng, có thể học offline. Muốn tra cứu tất cả hợp chất khi mất mạng, tải kho hợp chất ở mục trên.", "<b>Install on iPhone as an app</b>Open this page in <b>Safari</b> → <b>Share</b> button (square with an up arrow) → <b>Add to Home Screen</b>. After the initial learning data finishes downloading online, you can study offline. To browse all compounds offline, download the compound database above.") }));
     box.appendChild(h("div.callout.key", { html: L("<b>Dữ liệu của bạn</b>Tiến độ và điểm quiz chỉ lưu trên thiết bị này (localStorage). Không có tài khoản, không gửi dữ liệu đi đâu.", "<b>Your data</b>Progress and quiz scores are stored only on this device (localStorage). No account, nothing is sent anywhere.") }));
     box.appendChild(ui.btn("🗑 " + L("Xoá toàn bộ tiến độ", "Reset all progress"), function () {
       if (confirm(L("Xoá toàn bộ điểm quiz và tiến độ học? Không thể hoàn tác.", "Delete all quiz scores and progress? This cannot be undone."))) { store.reset(); ui._sheetClose && ui._sheetClose(); route(); ui.toast(L("Đã xoá tiến độ", "Progress reset")); }
@@ -332,7 +332,7 @@
     window.scrollTo(0, y && (parts[0] === "" || parts[0] === "chapter" || parts[0] === "lab" || parts[0] === "table" || parts[0] === "search") ? y : 0);
   }
 
-  Chem.VERSION = "4.0.5";
+  Chem.VERSION = "4.0.6";
   Chem.app = { setHeader: function (t, o) { setHeader(t, o); }, setTab: function (t) { setTab(t); }, lessonRow: function (l) { return lessonRow(l); }, levelTag: levelTag, route: function () { route(); } };
   Chem.start = function () {
     Chem.finalizeCurriculum();

@@ -69,7 +69,7 @@ python3 -m http.server 8000
 1. Đưa ứng dụng lên một địa chỉ HTTPS **một lần**, ví dụ GitHub Pages (xem bên dưới).
 2. Trên iPhone, mở địa chỉ đó bằng **Safari**.
 3. Bấm nút **Chia sẻ** (ô vuông có mũi tên lên), chọn **Thêm vào MH chính** (Add to Home Screen).
-4. Mở app từ biểu tượng trên màn hình chính **một lần khi còn mạng** để app tải toàn bộ dữ liệu. Từ đó app chạy được cả khi tắt mạng.
+4. Mở app từ biểu tượng trên màn hình chính **khi còn mạng** và chờ dữ liệu học tải xong. Sau đó có thể học offline. Để xem chi tiết mọi hợp chất khi mất mạng, vào **Cài đặt → Tải kho hợp chất để dùng offline** và chờ hoàn tất.
 
 Android (Chrome) làm tương tự: menu ⋮, chọn **Cài đặt ứng dụng** / **Thêm vào màn hình chính**.
 

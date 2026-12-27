@@ -13,7 +13,9 @@
     if (list.length > 1) {
       chips = h("div.mol-list");
       list.forEach(function (m) {
-        var c = h("button.chip", { type: "button", html: m.formula, on: { click: function () { cur = m; show(); } } });
+        var name = Chem.molText(m).name;
+        var duplicate = list.some(function (other) { return other !== m && other.formula === m.formula; });
+        var c = h("button.chip", { type: "button", text: m.formula + (duplicate ? " · " + name : ""), title: name, "aria-label": m.formula + " · " + name, on: { click: function () { cur = m; show(); } } });
         c.dataset.id = m.id; chips.appendChild(c);
       });
       el.appendChild(chips);

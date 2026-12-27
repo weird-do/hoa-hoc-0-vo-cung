@@ -167,8 +167,14 @@
     s.split(/[·*]|\.(?=\d|[A-Z(\[])/).forEach(function (part) {
       var mult = 1, mm = part.match(/^(\d+)(.*)$/);
       if (mm) { mult = +mm[1]; part = mm[2]; }
+      if (!Number.isSafeInteger(mult) || mult < 1 || !part) throw new Error(Chem.L("Hệ số công thức phải là số nguyên dương", "Formula multiplier must be a positive integer"));
       var c = parseGroup(part);
-      for (var k in c) total[k] = (total[k] || 0) + c[k] * mult;
+      if (!Object.keys(c).length) throw new Error(Chem.L("Công thức thiếu nguyên tố", "Formula is missing an element"));
+      for (var k in c) {
+        var count = (total[k] || 0) + c[k] * mult;
+        if (!Number.isSafeInteger(count) || count < 1) throw new Error(Chem.L("Số nguyên tử không hợp lệ", "Invalid atom count"));
+        total[k] = count;
+      }
     });
     return { counts: total, charge: charge };
   };
@@ -176,7 +182,12 @@
   function parseGroup(s) {
     var i = 0, stack = [{}];
     function add(obj, el, n) { obj[el] = (obj[el] || 0) + n; }
-    function readNum() { var st = i; while (i < s.length && /\d/.test(s[i])) i++; return st === i ? 1 : +s.slice(st, i); }
+    function readNum() {
+      var st = i; while (i < s.length && /\d/.test(s[i])) i++;
+      var n = st === i ? 1 : +s.slice(st, i);
+      if (!Number.isSafeInteger(n) || n < 1) throw new Error(Chem.L("Chỉ số nguyên tử hoặc nhóm phải là số nguyên dương", "Atom or group subscript must be a positive integer"));
+      return n;
+    }
     while (i < s.length) {
       var ch = s[i];
       if (ch === "(" || ch === "[") { stack.push({}); i++; }
