@@ -22,9 +22,12 @@ async function data(br) {
     const { ctx, page } = await open(br, { viewport: { width: 1366, height: 800 } }, lang);
     const r = await page.evaluate(async () => {
       const TL = Chem.Timeline, el = document.querySelector(".hy"), bad = [], text = [], items = await TL.history.all(), index = await TL.history.index();
-      const seen = {}, count = {};
+      const seen = {}, count = {}, types = {}, twice = {};
       items.forEach((it) => {
-        const id = it.y + " " + it.k + " " + (it.z || it.n);
+        const id = it.y + " " + it.k + " " + (it.z || it.n), kind = "adinrex".includes(it.k) ? "e" : it.k, t = types[it.y] = types[it.y] || {};
+        t[kind] = (t[kind] || 0) + 1;
+        if (twice[id]) bad.push(id + ": twice"); twice[id] = 1;
+        if (!it.z && (!it.n[0] || !it.n[1])) bad.push(id + ": name");
         if (!TL.history.kinds[it.k]) bad.push(id + ": kind");
         if (it.k === "d" || it.k === "a") it.z.forEach((z) => { seen[z] = (seen[z] || 0) + 1; });
         if (!it.s.length || it.s.some((s) => !s[0] || !/^https:\/\//.test(s[1]))) bad.push(id + ": source");
@@ -39,9 +42,12 @@ async function data(br) {
       TL.list.forEach((m) => { if (m.id !== "earth" && index.scenes[m.id] == null) bad.push("milestone without a year: " + m.id); if (m.year && index.scenes[m.id] !== m.year) bad.push("milestone year differs: " + m.id); });
       for (const y of index.years) {
         if (y[1] !== count[y[0]][0] || y[2] !== count[y[0]][1]) bad.push(y[0] + ": wrong count");
+        if (JSON.stringify(Object.entries(y[5]).sort()) !== JSON.stringify(Object.entries(types[y[0]]).sort())) bad.push(y[0] + ": wrong count by type");
         el.pick(y[0]); await new Promise((f) => setTimeout(f, 0)); await new Promise((f) => setTimeout(f, 0));
         const more = el.querySelector(".hy-more"); if (!more.hidden) more.click();
         const n = el.querySelectorAll(".hy-card").length; if (n !== items.filter((it) => it.y === y[0]).length) bad.push(y[0] + ": shows " + n + " cards");
+        const head = el.querySelector(".hy-head p").textContent, nums = head.match(/\d+/g).map(Number);
+        if (nums[0] !== n || nums.slice(1).reduce((a, b) => a + b, 0) !== n) bad.push(y[0] + ": heading says " + head);
         text.push(el.querySelector(".hy-main").innerText);
       }
       text.push(el.querySelector(".hy-top").innerText, el.querySelector(".hy-side").textContent, el.querySelector(".hy-rail").innerText);
@@ -49,7 +55,7 @@ async function data(br) {
     });
     r.bad.forEach((b) => fail.push(lang + " " + b));
     ok(!/undefined|NaN|\[object/.test(r.text), lang + ": broken text");
-    const left = r.text.match(new RegExp(".{0,30}" + VI.source + ".{0,20}", "i"));
+    const left = r.text.replace(/Lazăr/g, "").match(new RegExp(".{0,30}" + VI.source + ".{0,20}", "i"));
     ok(lang === "vi" || !left, "en: Vietnamese text left: " + (left || [""])[0]);
     await ctx.close();
   }
@@ -59,7 +65,8 @@ async function controls(br) {
   const { ctx, page } = await open(br, { viewport: { width: 1440, height: 860 } }, "vi");
   const box = page.locator("#hy-q");
   ok(await title(page) === "Năm 1898", "starts at 1898");
-  ok(await page.locator(".hy-card").count() === 5, "1898 has five elements");
+  ok(await page.locator(".hy-card.new").count() === 5 && await page.locator(".hy-card").count() > 5, "1898 has five elements and more");
+  const gap = await page.evaluate(async () => { const have = (await Chem.Timeline.history.index()).years.map((y) => y[0]); let y = 1790; while (have.includes(y)) y++; return [y, Math.max(...have.filter((h) => h < y))]; });
   await page.locator(".hy-strip .tl-arrow").nth(1).click(); ok(await settle(page, "1899"), "next year button");
   await page.locator(".hy-strip .tl-arrow").nth(0).click(); ok(await settle(page, "1898"), "previous year button");
   await page.locator(".hy-y.on").focus(); await page.keyboard.press("ArrowRight"); ok(await settle(page, "1899"), "arrow key on the ruler");
@@ -68,21 +75,24 @@ async function controls(br) {
   ok(/Priestley/.test(await page.locator(".hy-cards").innerText()), "1774 lists Priestley");
   await box.fill("1200 TCN"); ok(await settle(page, "1200 TCN"), "typing a BC year");
   await box.fill("1950"); ok(await settle(page, "1950"), "1950");
-  await box.fill("1999"); await settle(page, "1999"); await box.fill("1888"); ok(await settle(page, "1888"), "empty year is explained");
+  await box.fill("1999"); await settle(page, "1999"); await box.fill(String(gap[0])); ok(await settle(page, String(gap[0])), "empty year is explained");
   ok(await page.locator(".hy-card").count() === 0 && await page.locator(".hy-clear").count() === 2, "empty year offers the two nearest years");
-  await page.locator(".hy-clear").first().click(); ok(await settle(page, "1886"), "nearest year button");
-  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"]]) {
+  await page.locator(".hy-clear").first().click(); ok(await settle(page, String(gap[1])), "nearest year button");
+  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"]]) {
     await box.fill(q); await page.waitForTimeout(450);
+    while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
     ok((await page.locator(".hy-cards").innerText()).includes(want), "search " + q + " finds " + want);
   }
   await box.fill("zzzz"); await page.waitForTimeout(450); ok(await page.locator(".hy-card").count() === 0 && (await page.locator(".hy-head").innerText()).includes("Chưa thấy"), "empty search says so");
-  await box.fill(""); ok(await settle(page, "1886"), "clearing the box returns to the year");
+  await box.fill(""); ok(await settle(page, String(gap[1])), "clearing the box returns to the year");
   const chip = page.locator('.hy-chip[data-c="FR"]'), n = +(await chip.locator("b").innerText());
   await chip.click(); ok(await settle(page, "Pháp"), "country button");
   while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
   ok(await page.locator(".hy-card").count() === n, "country button count matches its list");
   ok(await chip.getAttribute("aria-pressed") === "true" && await page.locator('.hy-chip[aria-pressed="true"]').count() === 1, "only the chosen country is pressed");
-  await page.locator(".hy-jump").first().click(); ok(await settle(page, "1753"), "year link on a result");
+  const first = await page.locator(".hy-jump").first().innerText();
+  await page.locator(".hy-jump").first().click(); ok(await settle(page, first), "year link on a result");
+  await filter(page, box);
   const m = await page.locator(".hy-map").boundingBox(); await page.mouse.click(m.x + m.width / 2, m.y + m.height / 2); await page.waitForTimeout(500);
   ok(await page.locator('.hy-chip[aria-pressed="true"]').count() === 1, "tapping a dot on the map filters by country");
   await box.fill("");
@@ -95,17 +105,40 @@ async function controls(br) {
   await ctx.close();
 }
 
+async function filter(page, box) {
+  await box.fill("1913"); await settle(page, "1913");
+  const all = await page.locator(".hy-y:visible").count();
+  for (const t of await page.locator(".hy-type").evaluateAll((n) => n.map((b) => b.dataset.t).filter(Boolean))) {
+    const b = page.locator('.hy-type[data-t="' + t + '"]'), n = +(await b.locator("b").innerText());
+    await b.click(); await page.waitForTimeout(120);
+    const got = await page.evaluate(async (t) => {
+      const index = await Chem.Timeline.history.index(), kinds = Object.keys(Chem.Timeline.history.kinds).filter((k) => (t === "e" ? "adinrex".includes(k) : k === t)).map((k) => Chem.Timeline.history.kinds[k][0]);
+      return { years: [...document.querySelectorAll(".hy-y")].filter((y) => !y.hidden).length, want: index.years.filter((y) => y[5][t]).length, sum: index.years.reduce((s, y) => s + (y[5][t] || 0), 0), cards: [...document.querySelectorAll(".hy-card .hy-kind")].map((k) => k.textContent), kinds };
+    }, t);
+    ok(got.years === got.want && got.sum === n, "type " + t + " shows " + got.years + " of " + got.want + " years, " + got.sum + " of " + n);
+    ok(got.cards.length && got.cards.every((c) => got.kinds.includes(c)), "type " + t + " lists only its own kind");
+    ok(await page.locator('.hy-type[aria-pressed="true"]').count() === 1, "one type pressed");
+  }
+  await page.locator('.hy-type[data-t="c"]').click(); await box.fill("Đức"); await settle(page, "Đức"); await page.waitForTimeout(200);
+  ok((await page.locator(".hy-card .hy-kind").allInnerTexts()).every((k) => k === "Phản ứng"), "type also filters a country");
+  await box.fill("1928"); await settle(page, "1928"); await page.locator(".hy-strip .tl-arrow").nth(1).click(); await page.waitForTimeout(200);
+  ok((await page.locator(".hy-card .hy-kind").allInnerTexts()).every((k) => k === "Phản ứng"), "arrows stay within the type");
+  await box.fill("1669"); ok(await settle(page, "1669") && await page.locator(".hy-card").count() > 0 && await page.locator('.hy-type[data-t=""]').getAttribute("aria-pressed") === "true", "a year without that type clears the filter");
+  ok(await page.locator(".hy-y:visible").count() === all, "all years are back");
+  await box.fill("Pháp"); await settle(page, "Pháp");
+}
+
 async function layout(br) {
   await Promise.all([[1920, 1080], [1280, 720], [820, 1180], [390, 844], [320, 568]].map(async ([width, height]) => {
     for (const lang of ["vi", "en"]) {
       const { ctx, page } = await open(br, width < 500 ? { ...devices["iPhone 13"], viewport: { width, height } } : { viewport: { width, height } }, lang);
-      for (const q of ["1898", "1787", "1937", "26000 TCN", "Pháp"]) {
+      for (const q of ["1898", "1787", "1937", "1913", "26000 TCN", "Pháp"]) {
         await page.evaluate((v) => document.querySelector(".hy").ask(v, true), q); await page.waitForTimeout(250);
         const r = await page.evaluate(() => {
           const el = document.querySelector(".hy"), b = el.getBoundingClientRect(), out = [];
           if (document.documentElement.scrollWidth > innerWidth) out.push("page scrolls sideways");
           if (Math.abs(b.left - (innerWidth - b.right)) > 1.5 || b.left < 8) out.push("margins " + b.left + "/" + (innerWidth - b.right));
-          el.querySelectorAll(".hy-card, .hy-card *, .hy-head *, .hy-find").forEach((n) => { const c = n.getBoundingClientRect(); if (c.width && (c.left < b.left || c.right > b.right + .5)) out.push("sticks out: " + n.className + " " + n.textContent.slice(0, 20)); });
+          el.querySelectorAll(".hy-card, .hy-card *, .hy-head *, .hy-find, .hy-types").forEach((n) => { const c = n.getBoundingClientRect(); if (c.width && (c.left < b.left || c.right > b.right + .5)) out.push("sticks out: " + n.className + " " + n.textContent.slice(0, 20)); });
           document.querySelectorAll(".tl-card").forEach((n) => { if (n.querySelector(".tl-src").clientWidth < 60 || !n.querySelector(".tl-year")) out.push("milestone links: " + n.innerText.slice(0, 30)); });
           el.querySelectorAll(".hy-y").forEach((n) => { if (n.scrollWidth > n.clientWidth + 1) out.push("ruler label cut: " + n.innerText); });
           return out.slice(0, 3);

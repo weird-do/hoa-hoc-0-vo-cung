@@ -41,13 +41,14 @@ The home page opens with 20 milestones in 5 eras, from the forming of Earth to g
 
 ### Discoveries by year
 
-Below the scenes, a ruler shows only the years with a recorded discovery. Picking a year (or a milestone) shows how many discoveries it holds and lists what was found, by whom, where, and the source. The box jumps to a year or searches by element, person or country. A world map lights up the places; tapping a dot or a country filters by it.
+Below the scenes, a ruler shows only the years with a recorded discovery. Picking a year (or a milestone) shows how many entries are recorded for it, how many of each type, and lists what was found, by whom, where, and the source. The box jumps to a year or searches by substance, person or country. Type buttons narrow the ruler, the year and any search to one type. A world map lights up the places; tapping a dot or a country filters by it.
 
-What it holds now: 230 entries covering all 118 elements (14 known since antiquity, 104 discovered), plus first isolations, early signs, independent or repeated finds, disputed claims, and 17 milestones from the scenes. Other substances, reactions and inventions are not in yet.
+What it holds now: 863 entries from 316 years and 52 countries. 213 are about elements (all 118: 14 known since antiquity, 104 discovered, plus first isolations, early signs, repeated finds and disputed claims). The other 650 are new substances, reactions, laws and theories, phenomena, methods, structures, instruments, materials and uses, and other milestones. It is not a complete record of chemistry and keeps growing.
 
-- **Year**: the majority of the Royal Society of Chemistry (RSC) periodic table, Wikipedia, Wikidata and the `mendeleev` package; the RSC decides a tie. When the RSC gives another year, the entry says so; differences in the other three are not listed. For elements 102 to 105 the IUPAC working-group decision is used.
+- **Year of an element**: the majority of the Royal Society of Chemistry (RSC) periodic table, Wikipedia, Wikidata and the `mendeleev` package; the RSC decides a tie. When the RSC gives another year, the entry says so; differences in the other three are not listed. For elements 102 to 105 the IUPAC working-group decision is used.
+- **Other entries** (`tools/history/chem-*.txt`): each links to the Wikipedia article, year page or timeline that gives its year. A script compared all 633 rows with those pages: year and person stand close together for 623 of them; the other 10 were read by hand. The short descriptions are our own words. People were compared with Wikidata for country and life dates.
 - **Country**: today's name, plus the name at that time when it was different. A country in brackets after a person is where they came from. Anything without a reliable source is shown as unknown.
-- **Add entries**: put lines in `tools/history/*.txt` (columns are described at the top of each file) and run `python3 tools/gen_history.py`. It checks every line, splits the data into small files by year and updates the offline list in `sw.js`. The app loads one file per chosen year and all files only when searching; tried with 5,000 extra entries.
+- **Add entries**: put lines in `tools/history/*.txt` (columns are described at the top of the first file of each kind) and run `python3 tools/gen_history.py`. It checks every line, splits the data into small files by year and updates the offline list in `sw.js`. The app loads one file per chosen year and all files only when searching; tried with 5,000 extra entries.
 - Test: `PORT=8000 node tools/history-test.js`.
 
 ## Hai ngôn ngữ

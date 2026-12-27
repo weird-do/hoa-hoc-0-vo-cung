@@ -118,6 +118,12 @@
 .hy-find input { width: 100%; height: 46px; padding: 0 14px; border: 1px solid rgba(255, 255, 255, .24); border-radius: 13px; background: rgba(255, 255, 255, .08); color: #fff; font: inherit; font-size: 16px; color-scheme: dark; }
 .hy-find input::placeholder { color: #9aa7cb; opacity: 1; }
 
+.hy-types { display: flex; gap: 6px; margin-top: 12px; padding: 2px 16px 0; overflow-x: auto; scrollbar-width: none; }
+.hy-types::-webkit-scrollbar { display: none; }
+.hy-type { flex: none; min-height: 42px; padding: 0 13px; border: 1px solid rgba(255, 255, 255, .2); border-radius: 12px; background: none; color: #cfd8f3; font: inherit; font-size: 13.5px; cursor: pointer; white-space: nowrap; }
+.hy-type b { color: #fff; font-variant-numeric: tabular-nums; }
+.hy-type[aria-pressed="true"] { background: #e3e9fa; border-color: #e3e9fa; color: #10162c; }
+.hy-type[aria-pressed="true"] b { color: #10162c; }
 .hy-strip { display: flex; align-items: center; gap: 4px; padding: 12px 6px 4px; }
 .hy-track { position: relative; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
 .hy-track::-webkit-scrollbar { display: none; }
@@ -160,7 +166,6 @@
 .hy-kind { display: inline-block; padding: 1px 8px; border: 1px solid var(--old); border-radius: 7px; font-size: 12px; font-weight: 600; line-height: 1.55; color: #cfd8f3; }
 .hy-card.new .hy-kind { border-color: var(--new); background: var(--new); color: #10162c; }
 .hy-card h3 { margin: 4px 0 2px; font-size: 18px; line-height: 1.25; }
-.hy-card h3::first-letter { text-transform: uppercase; }
 .hy-card p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.48; color: #dfe5f6; }
 .hy-card dl { display: grid; grid-template-columns: max-content 1fr; gap: 2px 10px; margin: 0; font-size: 14px; line-height: 1.42; color: #dfe5f6; }
 .hy-card dt { color: #9aa7cb; }
@@ -195,7 +200,7 @@
 .hy-how summary { min-height: 40px; line-height: 40px; cursor: pointer; }
 .hy-how p { margin: 0 0 6px; }
 .hy a:focus-visible, .hy button:focus-visible, .hy input:focus-visible, .hy summary:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }
-@media (hover: hover) { .hy-y:hover, .hy-chip:not([aria-pressed="true"]):hover, .hy-clear:hover, .hy-more:hover { background: rgba(255, 255, 255, .11); } .hy-y:hover { color: #fff; } }
+@media (hover: hover) { .hy-y:hover, .hy-chip:not([aria-pressed="true"]):hover, .hy-type:not([aria-pressed="true"]):hover, .hy-clear:hover, .hy-more:hover { background: rgba(255, 255, 255, .11); } .hy-y:hover { color: #fff; } }
 
 @media (min-width: 820px) {
   .hy { margin-left: max(clamp(18px, 1.9vw, 44px), env(safe-area-inset-left, 0px)); margin-right: max(clamp(18px, 1.9vw, 44px), env(safe-area-inset-right, 0px)); padding: 20px 0 18px; }
@@ -203,6 +208,8 @@
   .hy-top h2 { font-size: 23px; }
   .hy-sub { font-size: 14px; }
   .hy-find { flex: 0 1 400px; }
+  .hy-types { flex-wrap: wrap; margin-top: 14px; padding: 0 28px; }
+  .hy-type { min-height: 36px; }
   .hy-strip { gap: 10px; padding: 14px 16px 6px; }
   .hy-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 40%); gap: 30px; padding: 10px 28px 4px; }
   .hy-head h3 { font-size: 32px; }

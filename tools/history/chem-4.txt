@@ -1,0 +1,103 @@
+s|1900|Moses Gomberg|US:Ann Arbor|Triphenylmethyl radical|Gốc triphenylmethyl|The first known free radical: carbon with only three bonds.|Gốc tự do đầu tiên được biết: carbon chỉ có ba liên kết.|Triphenylmethyl radical
+c|1900|Victor Grignard|FR:Lyon|Grignard reaction|Phản ứng Grignard|Magnesium turns a halide into a tool for joining carbon to carbon.|Magnesium biến halide thành công cụ nối carbon với carbon.|Grignard reagent
+l|1900|Max Planck|DE:Berlin|Energy comes in packets|Năng lượng đi theo gói|The start of quantum theory, which explains the atom.|Khởi đầu thuyết lượng tử, nền để hiểu nguyên tử.|Max Planck
+s|1901|Jōkichi Takamine|US|Pure adrenaline|Adrenaline tinh khiết|The first hormone obtained as pure crystals.|Hormone đầu tiên thu được dạng tinh thể tinh khiết.|Adrenaline
+s|1901|Emil Fischer;Ernest Fourneau@FR|DE:Berlin|Glycylglycine|=|The first dipeptide made: two amino acids joined.|Dipeptide đầu tiên được làm ra: hai amino acid nối nhau.|Glycylglycine
+h|1902|Wilhelm Ostwald|DE:Leipzig|Ostwald process|Quy trình Ostwald|Ammonia burned over platinum gives nitric acid.|Đốt ammonia trên platinum cho nitric acid.|Ostwald process
+h|1902|Auguste Verneuil|FR:Paris|Synthetic ruby|Hồng ngọc nhân tạo|Powder melted in a flame grew into a ruby.|Bột nóng chảy trong ngọn lửa kết thành hồng ngọc.|Verneuil method
+s|1902|Emil Fischer;Josef von Mering|DE|Barbital|=|The first barbiturate sold as a sleeping drug.|Thuốc ngủ nhóm barbiturate đầu tiên được bán.|Barbital
+s|1902|William Bayliss;Ernest Starling|GB:London|Secretin|=|The first hormone ever found.|Hormone đầu tiên được tìm ra.|Secretin
+l|1901|Ernest Rutherford@NZ;Frederick Soddy@GB|CA:Montreal|One element turns into another|Nguyên tố này biến thành nguyên tố khác|Radioactive atoms change as they decay.|Nguyên tử phóng xạ biến đổi khi phân rã.|Nuclear transmutation
+h|1903|Mikhail Tsvet@RU|PL:Warsaw|Chromatography|Sắc kí|Leaf colours separated into bands in a column of powder.|Màu lá tách thành từng vệt trong cột bột.|Y;Chromatography
+s|1903|Ernest Fourneau|FR:Paris|Amylocaine|=|The first synthetic local anaesthetic free of cocaine.|Thuốc tê tổng hợp đầu tiên không cần cocaine.|Amylocaine
+s|1904|Friedrich Stolz|DE|Synthetic adrenaline|Adrenaline tổng hợp|The first hormone made in a laboratory.|Hormone đầu tiên được làm trong phòng thí nghiệm.|Friedrich Stolz
+s|1905|Alfred Einhorn|DE:Munich|Procaine (Novocaine)|=|A numbing drug for dentists, safer than cocaine.|Thuốc tê cho nha khoa, an toàn hơn cocaine.|Procaine
+l|1905|Albert Einstein|CH:Bern|Molecules proved by jiggling grains|Hạt rung lắc chứng tỏ có phân tử|His theory of Brownian motion let others count molecules.|Thuyết chuyển động Brown của ông giúp người khác đếm được phân tử.|Brownian motion
+h|1906|Mikhail Tsvet@RU|PL:Warsaw|Chromatography named|Đặt tên cho sắc kí|He showed that leaf green is more than one substance.|Ông cho thấy màu xanh lá không chỉ là một chất.|Y;Chromatography
+l|1906|Walther Nernst|DE:Berlin|Third law of thermodynamics|Định luật ba nhiệt động học|Near absolute zero, entropy changes fade away.|Gần độ không tuyệt đối, biến thiên entropy mất dần.|Third law of thermodynamics
+u|1907|Leo Baekeland@BE|US:Yonkers|Bakelite|=|The first fully synthetic plastic, hard and heatproof.|Chất dẻo tổng hợp hoàn toàn đầu tiên, cứng và chịu nhiệt.|Bakelite
+s|1907|Hermann Staudinger|DE|First β-lactam|β-lactam đầu tiên|The ring later found at the heart of penicillin.|Loại vòng về sau thấy ở lõi penicillin.|Beta-lactam
+s|1907|Paul Ehrlich;Alfred Bertheim|DE:Frankfurt|Arsphenamine (Salvarsan)|=|The first modern drug against syphilis; its effect was found in 1909.|Thuốc hiện đại đầu tiên trị giang mai; tác dụng được thấy năm 1909.|Arsphenamine
+s|1908|Kikunae Ikeda|JP:Tokyo|Umami and MSG|Vị umami và bột ngọt|He took the savoury taste out of kelp broth.|Ông tách được vị ngọt thịt từ nước rong biển.|Monosodium glutamate
+p|1908|Heike Kamerlingh Onnes|NL:Leiden|Liquid helium|Helium lỏng|The last gas gave in, at 4 degrees above absolute zero.|Khí cuối cùng chịu hoá lỏng, ở 4 độ trên độ không tuyệt đối.|Heike Kamerlingh Onnes
+u|1908|Jacques E. Brandenberger|CH|Cellophane|=|A clear film made from cellulose.|Màng trong suốt làm từ cellulose.|Cellophane
+l|1908|Lawrence Joseph Henderson|US:Boston|Buffer equation|Phương trình dung dịch đệm|It explains how blood keeps its acidity steady.|Phương trình giải thích cách máu giữ độ acid ổn định.|Henderson–Hasselbalch equation
+p|1909|Jean Perrin|FR:Paris|Molecules counted|Đếm phân tử|His measurements convinced the last doubters of atoms.|Phép đo của ông thuyết phục cả những người còn nghi ngờ nguyên tử.|Jean Baptiste Perrin
+h|1909|Fritz Haber|DE:Karlsruhe|Ammonia from air|Ammonia từ không khí|Nitrogen and hydrogen joined over a catalyst: fertiliser for billions.|Nitrogen và hydrogen kết hợp nhờ xúc tác: phân bón cho hàng tỉ người.|Haber process
+l|1909|Søren Peder Lauritz Sørensen|DK:Copenhagen|pH scale|Thang pH|One small number for how acidic something is.|Một con số nhỏ cho biết độ acid.|PH
+u|1909|Fritz Hofmann|DE|Synthetic rubber|Cao su tổng hợp|Bayer's chemist joined isoprene into rubber.|Nhà hoá học của Bayer nối isoprene thành cao su.|Synthetic rubber
+s|1910|Umetaro Suzuki|JP:Tokyo|Vitamin B1 from rice bran|Vitamin B1 từ cám gạo|His “aberic acid” cured beriberi in pigeons.|“Aberic acid” của ông chữa được bệnh phù (beriberi) ở chim bồ câu.|Umetaro Suzuki
+s|1910|George Barger;James Ewens|GB:London|Dopamine|=|Its role in the brain was found in the 1950s.|Vai trò trong não tới thập niên 1950 mới rõ.|Dopamine
+p|1911|Heike Kamerlingh Onnes|NL:Leiden|Superconductivity|Siêu dẫn|Mercury lost all electrical resistance in the cold.|Thuỷ ngân mất hết điện trở khi rất lạnh.|Superconductivity
+c|1911|Ludwig Wolff|DE|Wolff–Kishner reduction|Phản ứng khử Wolff–Kishner|It strips oxygen from a ketone; Kishner found it separately.|Phản ứng lấy oxygen khỏi ketone; Kishner cũng tìm ra riêng.|Wolff–Kishner reduction
+c|1911|Amé Pictet;Theodor Spengler|CH:Geneva|Pictet–Spengler reaction|Phản ứng Pictet–Spengler|Plants use the same kind of ring closing to make alkaloids.|Cây dùng kiểu khép vòng tương tự để làm alkaloid.|Pictet–Spengler reaction
+h|1912|Max von Laue|DE:Munich|X-ray diffraction by crystals|Tia X nhiễu xạ qua tinh thể|Spots on film showed that atoms sit in regular rows.|Đốm trên phim cho thấy nguyên tử nằm thành hàng đều đặn.|Max von Laue
+l|1912|Casimir Funk@PL|GB:London|Vitamins|Vitamin|He named the traces in food we cannot live without.|Ông đặt tên cho những chất vi lượng trong thức ăn không thể thiếu.|Casimir Funk
+s|1912|Anton Köllisch|DE:Darmstadt|MDMA|=|Merck made it as a step towards another drug.|Merck làm ra nó như một bước tới loại thuốc khác.|MDMA
+u|1912|Fritz Klatte|DE|Polyvinyl acetate|=|Now found in white glue.|Nay có trong keo sữa trắng.|Polyvinyl acetate
+c|1912|Carl Mannich|DE|Mannich reaction|Phản ứng Mannich|Three parts join in one pot.|Ba phần nối nhau trong một nồi.|Mannich reaction
+l|1912|Peter Debye@NL|CH:Zürich|Dipole moments and cold solids|Lưỡng cực và chất rắn lạnh|He explained why solids need so little heat near absolute zero.|Ông giải thích vì sao chất rắn cần rất ít nhiệt khi gần độ không tuyệt đối.|Debye model
+l|1913|Niels Bohr|DK:Copenhagen|Bohr model of the atom|Mô hình nguyên tử Bohr|Electrons sit in fixed energy levels.|Electron nằm ở những mức năng lượng nhất định.|Bohr model
+b|1913|William Henry Bragg;William Lawrence Bragg|GB:Leeds|Crystal structures by X-ray|Cấu trúc tinh thể bằng tia X|Salt and diamond were the first solids mapped atom by atom.|Muối ăn và kim cương là những chất rắn đầu tiên được vẽ tới từng nguyên tử.|X-ray crystallography
+l|1913|Henry Moseley|GB:Manchester|Atomic number|Số hiệu nguyên tử|X-rays showed that nuclear charge sets an element's place.|Tia X cho thấy điện tích hạt nhân quyết định vị trí nguyên tố.|Henry Moseley
+l|1913|Frederick Soddy|GB:Glasgow|Isotopes|Đồng vị|Atoms of one element can differ in weight.|Nguyên tử cùng nguyên tố có thể khác nhau về khối lượng.|Isotope
+p|1913|J. J. Thomson|GB:Cambridge|Two kinds of neon|Hai loại neon|The first proof that a stable element has isotopes.|Bằng chứng đầu tiên rằng nguyên tố bền cũng có đồng vị.|Isotope
+u|1913|Harry Brearley|GB:Sheffield|Stainless steel|Thép không gỉ|Chromium kept a gun-barrel steel from rusting.|Chromium giữ cho thép làm nòng súng không gỉ.|Harry Brearley
+h|1913|Friedrich Bergius|DE|Bergius process|Quy trình Bergius|Coal plus hydrogen gave liquid fuel.|Than cộng hydrogen cho nhiên liệu lỏng.|Bergius process
+l|1913|Leonor Michaelis;Maud Menten@CA|DE:Berlin|Michaelis–Menten equation|Phương trình Michaelis–Menten|It describes how fast enzymes work.|Phương trình mô tả enzyme làm việc nhanh chậm ra sao.|Michaelis–Menten kinetics
+s|1913|Elmer McCollum;Marguerite Davis|US:Madison|Vitamin A|=|A fat-soluble factor needed for growth and sight.|Chất tan trong mỡ cần cho lớn lên và thị lực.|Elmer McCollum
+s|1914|Edward Calvin Kendall|US:Rochester|Thyroxine|=|He crystallised the thyroid hormone.|Ông kết tinh được hormone tuyến giáp.|Y
+l|1914|Theodore William Richards|US:Boston|Lead with different weights|Chì có khối lượng khác nhau|Lead from radioactive ores is lighter: proof of isotopes.|Chì từ quặng phóng xạ nhẹ hơn: bằng chứng về đồng vị.|Y;Theodore William Richards
+s|1915|Alice Ball|US:Honolulu|Injectable chaulmoogra oil|Dầu đại phong tử dạng tiêm|Her method was the best leprosy treatment until the 1940s.|Phương pháp của bà là cách chữa phong tốt nhất tới thập niên 1940.|Alice Ball
+l|1916|Gilbert N. Lewis|US:Berkeley|Shared electron pair|Cặp electron dùng chung|A chemical bond is two electrons held by two atoms.|Liên kết hoá học là hai electron do hai nguyên tử cùng giữ.|Gilbert N. Lewis
+h|1916|Jan Czochralski@PL|DE:Berlin|Single crystals pulled from a melt|Kéo đơn tinh thể từ khối nóng chảy|The method now grows silicon for chips.|Cách này nay dùng kéo silicon làm chip.|Czochralski method
+h|1916|Peter Debye@NL;Paul Scherrer@CH|DE:Göttingen|Powder X-ray diffraction|Nhiễu xạ tia X mẫu bột|A pinch of powder is enough to identify a solid.|Chỉ một nhúm bột cũng nhận ra được chất rắn.|Paul Scherrer
+s|1916|Jay McLean|US:Baltimore|Heparin|=|A medical student found the blood thinner in liver.|Một sinh viên y tìm ra chất chống đông máu trong gan.|Heparin
+c|1917|Robert Robinson|GB|Tropinone synthesis|Tổng hợp tropinone|Three simple parts snapped into an alkaloid in one step.|Ba phần đơn giản ghép thành alkaloid chỉ trong một bước.|Tropinone
+l|1917|Irving Langmuir|US:Schenectady|Films one molecule thick|Màng dày một phân tử|He measured molecules spread on water.|Ông đo phân tử trải trên mặt nước.|Irving Langmuir
+c|1918|Karl Wilhelm Rosenmund|DE|Rosenmund reduction|Phản ứng khử Rosenmund|It stops an acid chloride at the aldehyde.|Phản ứng dừng acid chloride ở mức aldehyde.|Rosenmund reduction
+g|1918|Arthur Jeffrey Dempster@CA|US:Chicago|Modern mass spectrometer|Khối phổ kế hiện đại|It weighed atoms with great accuracy.|Máy cân nguyên tử rất chính xác.|Arthur Jeffrey Dempster
+g|1919|Francis William Aston|GB:Cambridge|Mass spectrograph|Máy ghi khối phổ|He found over 200 natural isotopes with it.|Ông dùng nó tìm ra hơn 200 đồng vị tự nhiên.|Francis William Aston
+p|1919|Ernest Rutherford@NZ|GB:Manchester|Nucleus changed on purpose|Chủ động biến đổi hạt nhân|Alpha particles turned nitrogen into oxygen and set protons free.|Hạt alpha biến nitrogen thành oxygen và giải phóng proton.|Ernest Rutherford
+l|1919|Irving Langmuir|US:Schenectady|The word “covalence”|Từ “cộng hoá trị”|He spread Lewis's idea of shared electrons.|Ông phổ biến ý tưởng dùng chung electron của Lewis.|Covalent bond
+l|1920|Hermann Staudinger@DE|CH:Zürich|Giant molecules|Phân tử khổng lồ|He argued that rubber and plastics are long chains.|Ông cho rằng cao su và chất dẻo là những mạch dài.|Hermann Staudinger
+s|1920|Carl Mannich;Helene Löwenheim|DE|Hydrocodone|=|An opioid painkiller made from codeine.|Thuốc giảm đau opioid làm từ codeine.|Hydrocodone
+l|1920|Wendell Mitchell Latimer;Worth Rodebush|US:Berkeley|Hydrogen bond|Liên kết hydrogen|It explains why water boils so high for its size.|Nó giải thích vì sao nước nhỏ mà sôi ở nhiệt độ cao.|Hydrogen bond
+s|1921|Frederick Banting;Charles Best|CA:Toronto|Insulin|=|A pancreas extract kept diabetic patients alive.|Chất chiết từ tuỵ giữ được mạng người tiểu đường.|Insulin
+u|1921|Thomas Midgley Jr.|US:Dayton|Leaded petrol|Xăng pha chì|It stopped engine knock and poisoned the air for decades.|Nó chống nổ máy lục khục và làm độc không khí nhiều chục năm.|Tetraethyllead
+s|1921|Otto Loewi@DE|AT:Graz|Acetylcholine as a messenger|Acetylcholine là chất truyền tin|Nerves speak to the heart through a chemical.|Dây thần kinh nói với tim bằng một chất hoá học.|Acetylcholine
+s|1922|Herbert McLean Evans;Katharine Scott Bishop|US:Berkeley|Vitamin E|=|Rats needed it to have young.|Chuột cần nó để sinh con.|Vitamin E
+s|1922|Elmer McCollum|US:Baltimore|Vitamin D|=|The factor in cod liver oil that cures rickets.|Chất trong dầu gan cá tuyết chữa bệnh còi xương.|Vitamin D
+h|1922|Jaroslav Heyrovský|CZ:Prague|Polarography|Cực phổ|A dripping mercury drop measured what is dissolved.|Giọt thuỷ ngân nhỏ xuống đo được chất tan.|Jaroslav Heyrovský
+s|1922|Walter Heerdt|DE|Zyklon B|=|A cyanide pesticide later used for mass murder in Nazi camps.|Thuốc trừ sâu chứa cyanide, về sau phát xít Đức dùng để giết người hàng loạt.|Zyklon B
+l|1923|Johannes Nicolaus Brønsted@DK;Martin Lowry@GB|DK:Copenhagen;GB:Cambridge|Acids give protons|Acid cho proton|An acid hands over H⁺ and a base takes it.|Acid nhường H⁺ còn base nhận lấy.|Brønsted–Lowry acid–base theory
+l|1923|Gilbert N. Lewis|US:Berkeley|Lewis acids and bases|Acid và base Lewis|An acid accepts an electron pair; a base gives one.|Acid nhận cặp electron, base cho cặp electron.|Lewis acids and bases
+l|1923|Peter Debye@NL;Erich Hückel@DE|CH:Zürich|Debye–Hückel theory|Thuyết Debye–Hückel|Ions in water gather a cloud of opposite charge.|Ion trong nước kéo quanh mình đám mây trái dấu.|Debye–Hückel theory
+h|1924|Theodor Svedberg|SE:Uppsala|Ultracentrifuge|Máy siêu li tâm|Spinning very fast, it weighed proteins.|Quay cực nhanh, máy cân được protein.|Ultracentrifuge
+u|1923|BASF|DE|Methanol by the tonne|Methanol sản xuất hàng loạt|Carbon monoxide and hydrogen replaced wood as the source.|Carbon monoxide và hydrogen thay gỗ làm nguồn.|Methanol
+l|1924|Louis de Broglie|FR:Paris|Matter waves|Sóng vật chất|Electrons also behave as waves.|Electron cũng cư xử như sóng.|Matter wave
+c|1925|Franz Fischer;Hans Tropsch|DE:Mülheim|Fischer–Tropsch process|Quy trình Fischer–Tropsch|Gas made from coal became petrol and diesel.|Khí làm từ than thành xăng và dầu diesel.|Fischer–Tropsch process
+c|1925|Hans Meerwein;Albert Verley|DE;FR|Meerwein–Ponndorf–Verley reduction|Phản ứng khử Meerwein–Ponndorf–Verley|A gentle way to turn ketones into alcohols.|Cách nhẹ nhàng biến ketone thành alcohol.|Meerwein–Ponndorf–Verley reduction
+l|1925|Wolfgang Pauli@AT|DE:Hamburg|Exclusion principle|Nguyên lí loại trừ|No two electrons share the same state, so shells fill up.|Không có hai electron cùng trạng thái, nên các lớp đầy dần.|Pauli exclusion principle
+s|1925|Robert Robinson;John Masson Gulland|GB|Structure of morphine|Cấu trúc morphine|The shape of the painkiller was worked out 120 years after its isolation.|Cấu tạo của thuốc giảm đau được tìm ra sau khi tách 120 năm.|Morphine
+s|1926|James B. Sumner|US:Ithaca|Urease crystals|Tinh thể urease|He proved that an enzyme is a protein.|Ông chứng minh enzyme là protein.|Urease
+l|1926|Erwin Schrödinger@AT|CH:Zürich|Schrödinger equation|Phương trình Schrödinger|It gives the shape of electron clouds.|Phương trình cho biết hình dạng đám mây electron.|Schrödinger equation
+u|1926|Waldo Semon|US:Akron|Soft PVC|PVC mềm|Additives turned a stiff plastic into flexible vinyl.|Chất phụ gia biến nhựa cứng thành vinyl mềm.|Y
+l|1926|Graham Edgar|US|Octane rating|Chỉ số octane|A number for how well petrol resists knocking.|Con số cho biết xăng chống kích nổ tốt tới đâu.|Y
+s|1926|Barend Coenraad Petrus Jansen@NL;Willem Frederik Donath@NL|ID:Jakarta|Pure vitamin B1|Vitamin B1 tinh khiết|They crystallised thiamine from rice bran.|Họ kết tinh được thiamine từ cám gạo.|Thiamine
+l|1927|Walter Heitler@DE;Fritz London@DE|CH:Zürich|Quantum theory of the bond|Thuyết lượng tử về liên kết|They explained why two hydrogen atoms stay together.|Họ giải thích vì sao hai nguyên tử hydrogen dính nhau.|Y
+c|1928|Otto Diels;Kurt Alder|DE:Kiel|Diels–Alder reaction|Phản ứng Diels–Alder|Two pieces snap into a six-membered ring.|Hai mảnh ghép lại thành vòng sáu cạnh.|Diels–Alder reaction
+s|1928|Alexander Fleming|GB:London|Penicillin|=|A stray mould killed the bacteria on a dish.|Nấm mốc lạc vào đĩa đã giết vi khuẩn.|Penicillin
+p|1928|C. V. Raman|IN:Kolkata|Raman effect|Hiệu ứng Raman|Scattered light changes colour and reveals the molecule.|Ánh sáng tán xạ đổi màu và cho biết phân tử nào.|Raman scattering
+s|1928|Albert Szent-Györgyi@HU|GB:Cambridge|Vitamin C (hexuronic acid)|Vitamin C (hexuronic acid)|He isolated it before knowing it was the vitamin.|Ông tách được nó trước khi biết đó là vitamin.|Vitamin C
+u|1928|Otto Röhm|DE|Acrylic glass (PMMA)|Thuỷ tinh hữu cơ (PMMA)|A clear, shatter-resistant plastic, sold as Plexiglas from 1933.|Nhựa trong, khó vỡ, bán với tên Plexiglas từ 1933.|Poly(methyl methacrylate)
+u|1928|Thomas Midgley Jr.|US|Freon|=|A safe-seeming fridge gas that later damaged the ozone layer.|Khí làm lạnh tưởng an toàn, về sau phá tầng ozone.|Chlorofluorocarbon
+s|1929|Karl Lohmann|DE:Heidelberg|ATP|=|The molecule that carries energy in every cell.|Phân tử mang năng lượng trong mọi tế bào.|Y;Adenosine triphosphate
+s|1929|Adolf Butenandt|DE:Göttingen|Estrone|=|The first estrogen isolated; Edward Doisy did it too.|Estrogen đầu tiên tách được; Edward Doisy cũng làm được.|Estrone
+l|1929|John Lennard-Jones|GB:Bristol|Molecular orbitals from atomic ones|Orbital phân tử ghép từ orbital nguyên tử|A simple sum of electron clouds describes a bond.|Cộng các đám mây electron lại để mô tả liên kết.|Molecular orbital theory
+l|1929|Linus Pauling|US:Pasadena|Pauling's rules|Quy tắc Pauling|Five rules that predict crystal structures.|Năm quy tắc đoán cấu trúc tinh thể.|Pauling's rules
+u|1929|Walter Bock|DE|Styrene–butadiene rubber|Cao su styrene–butadiene|Now in most car tyres.|Nay có trong phần lớn lốp xe.|Styrene-butadiene
+u|1930|Arnold Collins;Julius Nieuwland|US|Neoprene|=|A rubber that resists oil and weather.|Loại cao su chịu dầu và thời tiết.|Neoprene
+h|1930|Arne Tiselius|SE:Uppsala|Electrophoresis|Điện di|Electric fields separate proteins by charge.|Điện trường tách protein theo điện tích.|Arne Tiselius
+l|1930|Sydney Chapman|GB|How the ozone layer renews itself|Tầng ozone tự tái tạo thế nào|Sunlight splits and rebuilds oxygen high in the air.|Ánh nắng tách rồi ghép lại oxygen trên cao.|Ozone–oxygen cycle
+s|1929|John Howard Northrop|US:Princeton|Pepsin crystals|Tinh thể pepsin|Another enzyme proved to be a protein.|Thêm một enzyme được chứng minh là protein.|John Howard Northrop

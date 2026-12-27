@@ -1,0 +1,118 @@
+l|1861|Aleksandr Butlerov|RU:Kazan|Theory of chemical structure|Thuyết cấu tạo hoá học|How atoms are joined decides what a substance does.|Cách nguyên tử nối nhau quyết định tính chất của chất.|Aleksandr Butlerov
+h|1861|Ernest Solvay|BE|Solvay process|Quy trình Solvay|A cheaper, cleaner way to make washing soda from salt.|Cách rẻ và sạch hơn để làm soda từ muối.|Solvay process
+p|1861|Thomas Graham|GB:London|Colloids|Hệ keo|He told slow-spreading “glue-like” matter apart from crystals.|Ông phân biệt chất lan chậm “như keo” với chất kết tinh.|Colloid
+c|1861|Alexander Borodin|RU|Hunsdiecker reaction (first seen)|Phản ứng Hunsdiecker (lần đầu thấy)|The composer-chemist turned a silver salt into a bromide.|Nhà soạn nhạc kiêm hoá học biến muối bạc thành bromide.|Hunsdiecker reaction
+s|1862|Friedrich Wöhler|DE:Göttingen|Calcium carbide|=|With water it gives acetylene gas.|Gặp nước nó sinh ra khí acetylene.|Calcium carbide
+l|1862|Alexandre-Émile Béguyer de Chancourtois|FR:Paris|Telluric screw|Vít tellur|He wound the elements round a cylinder by weight and saw repeats.|Ông xếp nguyên tố quanh ống trụ theo khối lượng và thấy lặp lại.|Alexandre-Émile Béguyer de Chancourtois
+s|1863|Julius Wilbrand|DE|TNT|=|It was used as a yellow dye before anyone noticed it explodes.|Ban đầu dùng làm màu vàng, về sau mới biết nó nổ.|TNT
+s|1864|Adolf von Baeyer|DE|Barbituric acid|=|The parent compound of many sleeping pills.|Chất gốc của nhiều loại thuốc ngủ.|Barbituric acid
+l|1864|Cato Guldberg;Peter Waage|NO:Oslo|Law of mass action|Định luật tác dụng khối lượng|Reaction speed depends on how much of each substance is there.|Tốc độ phản ứng phụ thuộc lượng mỗi chất có mặt.|Law of mass action
+l|1864|Lothar Meyer|DE|Early table by valence|Bảng nguyên tố theo hoá trị|He arranged 28 elements by how many bonds they form.|Ông xếp 28 nguyên tố theo số liên kết chúng tạo ra.|Lothar Meyer
+c|1864|Rudolph Fittig|DE|Wurtz–Fittig reaction|Phản ứng Wurtz–Fittig|Sodium joins a benzene ring to a carbon chain.|Sodium nối vòng benzene với mạch carbon.|Wurtz–Fittig reaction
+l|1865|August Kekulé@DE|BE:Ghent|Benzene ring|Vòng benzene|Six carbon atoms close into a ring.|Sáu nguyên tử carbon khép thành vòng.|Benzene
+l|1865|John Newlands|GB:London|Law of octaves|Định luật quãng tám|Every eighth element seemed alike.|Cứ cách tám nguyên tố lại thấy giống nhau.|John Newlands (chemist)
+l|1865|Josef Loschmidt|AT:Vienna|Size and number of molecules|Kích thước và số phân tử|First good estimate of how many molecules fill a volume of gas.|Ước tính tốt đầu tiên về số phân tử trong một thể tích khí.|Johann Josef Loschmidt
+l|1865|Rudolf Clausius@DE|CH:Zürich|Entropy|=|He named the quantity that always grows in nature.|Ông đặt tên cho đại lượng luôn tăng trong tự nhiên.|Entropy
+u|1865|Joseph Lister|GB:Glasgow|Phenol against infection|Phenol chống nhiễm trùng|Washing wounds with phenol saved lives.|Rửa vết thương bằng phenol cứu được nhiều người.|Joseph Lister
+h|1866|August Wilhelm von Hofmann@DE|GB:London|Hofmann voltameter|Bình điện phân Hofmann|The glass set still used in class to split water.|Bộ thuỷ tinh nay vẫn dùng trong lớp để điện phân nước.|Hofmann voltameter
+c|1866|Marcellin Berthelot|FR:Paris|Benzene from acetylene|Benzene từ acetylene|Hot acetylene molecules joined into rings.|Phân tử acetylene nóng nối lại thành vòng.|Benzene;Marcellin Berthelot
+u|1867|Alfred Nobel|SE|Dynamite|=|Nitroglycerin soaked into powdery rock became safer to carry.|Nitroglycerin tẩm vào đất xốp, chuyên chở an toàn hơn.|Dynamite
+g|1868|Georges Leclanché|FR|Leclanché cell|Pin Leclanché|The ancestor of the common dry battery.|Tổ tiên của pin khô thông dụng.|Leclanché cell
+c|1868|William Henry Perkin|GB:London|Perkin reaction|Phản ứng Perkin|He made coumarin, the smell of new-mown hay.|Ông làm ra coumarin, mùi cỏ mới cắt.|Perkin reaction;Coumarin
+s|1868|Carl Graebe;Carl Liebermann|DE:Berlin|Synthetic alizarin|Alizarin tổng hợp|The first plant dye copied in the laboratory.|Màu nhuộm thực vật đầu tiên được làm lại trong phòng thí nghiệm.|Alizarin
+u|1869|John Wesley Hyatt|US:Albany|Celluloid|=|Used for film, combs and billiard balls.|Dùng làm phim, lược và bóng bi-a.|Celluloid
+u|1869|Hippolyte Mège-Mouriès|FR|Margarine|Bơ thực vật (margarine)|A cheap butter substitute, first made from beef fat.|Chất thay bơ giá rẻ, ban đầu làm từ mỡ bò.|Margarine
+s|1869|Friedrich Miescher@CH|DE:Tübingen|DNA (“nuclein”)|DNA (“nuclein”)|He isolated an unknown phosphorus-rich matter from cell nuclei.|Ông tách được chất lạ giàu phosphorus từ nhân tế bào.|Friedrich Miescher
+s|1869|Oscar Liebreich|DE:Berlin|Chloral hydrate as a sleeping drug|Chloral hydrate làm thuốc ngủ|The first synthetic sleeping medicine.|Thuốc ngủ tổng hợp đầu tiên.|Chloral hydrate
+l|1870|Vladimir Markovnikov|RU:Kazan|Markovnikov's rule|Quy tắc Markovnikov|It tells which carbon the hydrogen joins.|Quy tắc cho biết hydrogen gắn vào carbon nào.|Markovnikov's rule
+s|1871|Adolf von Baeyer|DE|Fluorescein|=|A dye that glows green, used to trace water and in eye tests.|Màu phát sáng xanh lục, dùng theo dõi dòng nước và khám mắt.|Fluorescein
+s|1871|Adolf von Baeyer|DE|Phenolphthalein|=|Colourless in acid, pink in base.|Không màu trong acid, hồng trong base.|Phenolphthalein
+s|1872|Eugen Baumann|DE|PVC|=|A white solid appeared in a flask left in sunlight.|Chất rắn trắng hiện ra trong bình để ngoài nắng.|Polyvinyl chloride
+c|1872|Charles Adolphe Wurtz;Alexander Borodin|FR;RU|Aldol reaction|Phản ứng aldol|Two aldehydes join into a longer chain.|Hai aldehyde nối thành mạch dài hơn.|Aldol reaction
+c|1872|Adolf von Baeyer|DE|Phenol plus formaldehyde resin|Nhựa phenol–formaldehyde (lần đầu)|He threw away a sticky tar that Baekeland later made useful.|Ông bỏ đi chất nhựa dính mà về sau Baekeland làm thành có ích.|Bakelite
+l|1873|Johannes Diderik van der Waals|NL:Leiden|Real gas equation|Phương trình khí thực|Molecules take up room and pull on each other.|Phân tử chiếm chỗ và hút nhau.|Van der Waals equation
+s|1874|Othmar Zeidler|AT|DDT|=|Nobody knew it killed insects until 1939.|Mãi tới 1939 người ta mới biết nó diệt côn trùng.|DDT
+s|1874|C. R. Alder Wright|GB:London|Heroin (diamorphine)|=|He boiled morphine with acetic anhydride.|Ông đun morphine với acetic anhydride.|Heroin
+l|1874|Jacobus Henricus van 't Hoff;Joseph Achille Le Bel|NL;FR|Carbon's bonds point to a tetrahedron|Liên kết carbon hướng ra tứ diện|Molecules got a third dimension.|Phân tử có thêm chiều thứ ba.|Jacobus Henricus van 't Hoff
+s|1874|Wilhelm Haarmann;Ferdinand Tiemann|DE|Vanillin synthesis|Tổng hợp vanillin|Vanilla flavour from pine sap.|Hương vani làm từ nhựa thông.|Vanillin
+s|1875|Emil Fischer|DE|Phenylhydrazine|=|The reagent that unlocked sugar chemistry.|Thuốc thử mở khoá hoá học về đường.|Phenylhydrazine
+u|1875|Alfred Nobel|SE|Gelignite|=|A mouldable explosive that does not sweat.|Thuốc nổ nặn được, không rỉ dầu.|Gelignite
+l|1876|Josiah Willard Gibbs|US:New Haven|Free energy and phases|Năng lượng tự do và pha|He showed which way a reaction can go.|Ông chỉ ra phản ứng có thể đi theo chiều nào.|On the Equilibrium of Heterogeneous Substances
+c|1876|Karl Reimer;Ferdinand Tiemann|DE|Reimer–Tiemann reaction|Phản ứng Reimer–Tiemann|It adds an aldehyde group to phenol.|Phản ứng gắn nhóm aldehyde vào phenol.|Reimer–Tiemann reaction
+s|1876|Heinrich Caro|DE|Methylene blue|Xanh methylene|A dye that became a stain for cells and a medicine.|Màu nhuộm trở thành thuốc nhuộm tế bào và thuốc chữa bệnh.|Methylene blue
+c|1877|Charles Friedel;James Crafts@US|FR:Paris|Friedel–Crafts reactions|Phản ứng Friedel–Crafts|Aluminium chloride hangs new groups on benzene.|Aluminium chloride gắn nhóm mới vào benzene.|Friedel–Crafts reaction
+p|1877|Louis Paul Cailletet;Raoul Pictet|FR;CH|Droplets of liquid oxygen|Những giọt oxygen lỏng|“Permanent” gases could be liquefied after all.|Khí “vĩnh cửu” rốt cuộc cũng hoá lỏng được.|Louis Paul Cailletet
+s|1877|Harmon Northrop Morse|US:Baltimore|Paracetamol|=|The painkiller waited until the 1950s to be sold widely.|Thuốc giảm đau này đợi tới thập niên 1950 mới bán rộng rãi.|Paracetamol
+h|1878|Sidney Gilchrist Thomas;Percy Gilchrist|GB|Basic steel process|Luyện thép lò kiềm|A lime lining removed phosphorus from steel.|Lớp lót vôi loại phosphorus khỏi thép.|Sidney Gilchrist Thomas
+s|1878|Adolf von Baeyer|DE:Munich|Indigo made in the laboratory|Tổng hợp màu chàm|He built the plant dye from simpler molecules.|Ông ghép màu của cây từ các phân tử đơn giản hơn.|Indigo dye
+s|1879|Constantin Fahlberg@RU;Ira Remsen@US|US:Baltimore|Saccharin|=|The first artificial sweetener, noticed on unwashed hands.|Chất tạo ngọt nhân tạo đầu tiên, nhận ra nhờ quên rửa tay.|Saccharin
+c|1881|Arthur Rudolf Hantzsch|DE|Hantzsch pyridine synthesis|Tổng hợp pyridine Hantzsch|Three simple parts close into a ring.|Ba phần đơn giản khép thành vòng.|Hantzsch pyridine synthesis
+c|1880|Zdenko Hans Skraup|AT|Skraup synthesis|Tổng hợp Skraup|It makes quinoline, the core of malaria drugs.|Phản ứng cho quinoline, khung của thuốc sốt rét.|Skraup reaction
+m|1881|Friedrich Konrad Beilstein|RU:Saint Petersburg|Beilstein's handbook|Sổ tay Beilstein|A list of every known organic compound.|Danh mục mọi hợp chất hữu cơ đã biết.|Beilstein database
+s|1882|Viktor Meyer@DE|CH:Zürich|Thiophene|=|A sulfur ring that had hidden in coal-tar benzene.|Vòng chứa sulfur lẩn trong benzene từ nhựa than.|Thiophene
+h|1882|Bernhard Tollens|DE:Göttingen|Tollens' reagent|Thuốc thử Tollens|Aldehydes leave a silver mirror on glass.|Aldehyde để lại lớp gương bạc trên thuỷ tinh.|Tollens' reagent
+l|1882|François-Marie Raoult|FR:Grenoble|Raoult's law|Định luật Raoult|Dissolved matter lowers vapour pressure and freezing point.|Chất tan làm giảm áp suất hơi và điểm đông đặc.|François-Marie Raoult
+c|1883|Emil Fischer|DE|Fischer indole synthesis|Tổng hợp indole Fischer|Still used to make migraine drugs.|Nay vẫn dùng làm thuốc đau nửa đầu.|Fischer indole synthesis
+c|1884|Traugott Sandmeyer|CH:Zürich|Sandmeyer reaction|Phản ứng Sandmeyer|Copper salts swap a nitrogen group for a halogen (published 1884).|Muối copper đổi nhóm nitrogen lấy halogen (công bố 1884).|Traugott Sandmeyer
+c|1883|Arthur Michael|US|Michael addition|Phản ứng cộng Michael|A widely used way to join carbon chains (published 1887).|Cách nối mạch carbon rất hay dùng (công bố 1887).|Michael addition reaction
+h|1883|Karol Olszewski;Zygmunt Wróblewski|PL:Kraków|Oxygen as a lasting liquid|Oxygen lỏng giữ được lâu|They kept liquid oxygen boiling quietly in a tube.|Họ giữ được oxygen lỏng sôi nhẹ trong ống.|Liquid oxygen
+h|1883|Carl Friedrich Claus@DE|GB:London|Claus process|Quy trình Claus|It recovers sulfur from foul gas, still used in refineries.|Quy trình lấy lại sulfur từ khí hôi, nay vẫn dùng ở nhà máy lọc dầu.|Claus process
+c|1883|Carl Schotten;Eugen Baumann|DE|Schotten–Baumann reaction|Phản ứng Schotten–Baumann|It makes amides with a base to mop up acid.|Phản ứng tạo amide, dùng base để hút acid.|Schotten–Baumann reaction
+g|1883|Charles Fritts|US|Selenium solar cell|Pin mặt trời selenium|Under 1% efficient, but it worked.|Hiệu suất dưới 1%, nhưng chạy được.|Y
+h|1883|Johan Kjeldahl|DK:Copenhagen|Kjeldahl method|Phương pháp Kjeldahl|It measures nitrogen, and so protein, in food.|Đo nitrogen, từ đó biết lượng đạm trong thức ăn.|Kjeldahl method
+l|1884|Henry Louis Le Chatelier|FR:Paris|Le Chatelier's principle|Nguyên lí Le Chatelier|Push a balanced reaction and it pushes back.|Tác động vào cân bằng thì nó dịch chuyển chống lại.|Le Chatelier's principle
+l|1884|Svante Arrhenius|SE:Uppsala|Ions in solution|Ion trong dung dịch|Salts fall apart into charged pieces in water.|Muối tách thành hạt mang điện trong nước.|Svante Arrhenius
+c|1884|Ludwig Knorr|DE|Knorr pyrrole synthesis|Tổng hợp pyrrole Knorr|A route to the ring found in blood and leaves.|Đường tới loại vòng có trong máu và lá cây.|Knorr pyrrole synthesis
+c|1884|Carl Paal;Ludwig Knorr|DE|Paal–Knorr synthesis|Tổng hợp Paal–Knorr|It makes furans, pyrroles and thiophenes.|Phản ứng cho furan, pyrrole và thiophene.|Paal–Knorr synthesis
+u|1884|Paul Vieille|FR:Paris|Smokeless powder|Thuốc súng không khói|Poudre B left battlefields clear of smoke.|Poudre B làm chiến trường không còn mù khói.|Poudre B
+s|1885|Nagai Nagayoshi|JP|Ephedrine|=|He isolated it from the ma huang plant.|Ông tách nó từ cây ma hoàng.|Ephedrine
+u|1885|Hilaire de Chardonnet|FR|Artificial silk|Tơ nhân tạo|Threads of nitrocellulose shone like silk but burned easily.|Sợi nitrocellulose bóng như lụa nhưng dễ cháy.|Y
+u|1885|Carl Auer von Welsbach|AT:Vienna|Gas mantle|Măng-sông đèn khí|Metal oxides glowed white in a gas flame.|Oxide kim loại phát sáng trắng trong lửa khí.|Y;Gas mantle
+l|1885|Johann Balmer|CH:Basel|Balmer formula|Công thức Balmer|One formula gives all visible lines of hydrogen.|Một công thức cho mọi vạch nhìn thấy của hydrogen.|Balmer series
+h|1886|Charles Martin Hall@US;Paul Héroult@FR|US:Oberlin;FR|Hall–Héroult process|Quy trình Hall–Héroult|Electricity made aluminium cheap.|Điện làm cho nhôm trở nên rẻ.|Hall–Héroult process
+c|1886|Hans Heinrich Landolt@CH|DE|Iodine clock reaction|Phản ứng đồng hồ iodine|A clear liquid turns dark blue all at once.|Chất lỏng trong đột ngột hoá xanh đen.|Iodine clock reaction
+s|1886|Albert Ladenburg|DE:Kiel|Coniine synthesis|Tổng hợp coniine|The first alkaloid made in full: hemlock's poison.|Alkaloid đầu tiên được tổng hợp trọn vẹn: chất độc cây độc cần.|Coniine
+s|1886|Otto Fischer;Edward Hepp|DE|Fischer–Hepp rearrangement|Chuyển vị Fischer–Hepp|Acid moves a nitroso group around the ring.|Acid dời nhóm nitroso quanh vòng.|Fischer–Hepp rearrangement
+s|1887|Lazăr Edeleanu@RO|DE:Berlin|Amphetamine|=|Its stimulant effect was noticed only decades later.|Tác dụng kích thích mãi nhiều chục năm sau mới được để ý.|Amphetamine
+c|1887|Siegmund Gabriel|DE:Berlin|Gabriel synthesis|Tổng hợp Gabriel|A clean way to make simple amines.|Cách sạch để làm amine đơn giản.|Gabriel synthesis
+c|1887|Ludwig Claisen|DE|Claisen condensation|Ngưng tụ Claisen|Two esters join; cells build fat in a similar way.|Hai ester nối nhau; tế bào dựng chất béo theo cách tương tự.|Claisen condensation
+c|1887|Theodor Curtius|DE|Hydrazine|=|He made the compound later used as rocket fuel.|Ông làm ra hợp chất về sau dùng làm nhiên liệu tên lửa.|Hydrazine
+h|1887|Carl Josef Bayer@AT|RU|Bayer process|Quy trình Bayer|It takes pure alumina out of bauxite.|Quy trình lấy alumina tinh khiết từ quặng bauxite.|Bayer process
+l|1887|Jacobus Henricus van 't Hoff|NL:Amsterdam|Osmotic pressure law|Định luật áp suất thẩm thấu|Dissolved particles behave much like a gas.|Hạt tan cư xử gần giống khí.|Van 't Hoff factor;Jacobus Henricus van 't Hoff
+p|1888|Friedrich Reinitzer|CZ:Prague|Liquid crystals|Tinh thể lỏng|A cholesterol compound seemed to melt twice.|Một hợp chất cholesterol như nóng chảy hai lần.|Liquid crystal
+l|1888|Wilhelm Ostwald|DE:Leipzig|Dilution law|Định luật pha loãng|It links how far an acid splits to how dilute it is.|Cho biết acid tách ion bao nhiêu khi pha loãng.|Law of dilution
+u|1889|Frederick Abel;James Dewar|GB|Cordite|=|A smokeless powder pressed into cords.|Thuốc súng không khói ép thành sợi.|Cordite
+l|1889|Svante Arrhenius|SE|Arrhenius equation|Phương trình Arrhenius|Reactions need a push of energy, so heat speeds them up.|Phản ứng cần năng lượng khởi đầu, nên nóng thì nhanh hơn.|Arrhenius equation
+l|1889|Walther Nernst|DE|Nernst equation|Phương trình Nernst|Battery voltage depends on concentration.|Điện áp pin phụ thuộc nồng độ.|Nernst equation
+c|1890|Emil Fischer|DE|Glucose synthesis|Tổng hợp glucose|He built grape sugar from glycerol and mapped the sugars.|Ông dựng đường nho từ glycerol và lập bản đồ các loại đường.|Emil Fischer
+c|1890|Nikolai Menshutkin|RU|Menshutkin reaction|Phản ứng Menshutkin|It makes salts now used in detergents and disinfectants.|Phản ứng cho loại muối nay dùng trong chất tẩy và sát khuẩn.|Menshutkin reaction
+c|1890|Theodor Curtius|DE:Kiel|Hydrazoic acid|=|An explosive acid of three nitrogen atoms.|Acid dễ nổ có ba nguyên tử nitrogen.|Hydrazoic acid
+l|1890|Hermann Sachse|DE:Berlin|Chair-shaped cyclohexane|Cyclohexane hình ghế|He saw that the ring need not be flat; few believed him.|Ông thấy vòng không cần phẳng; ít ai tin.|Cyclohexane conformation
+h|1891|Agnes Pockels|DE|Surface films in a kitchen sink|Màng bề mặt trong chậu rửa bếp|Working at home, she measured layers one molecule thick.|Làm tại nhà, bà đo được lớp dày một phân tử.|Agnes Pockels
+s|1891|Edward Goodrich Acheson|US|Silicon carbide|=|A grinding material nearly as hard as diamond.|Vật liệu mài cứng gần bằng kim cương.|Silicon carbide
+l|1891|Emil Fischer|DE:Würzburg|Fischer projection|Công thức chiếu Fischer|A flat way to draw three-dimensional sugars.|Cách vẽ phẳng các phân tử đường ba chiều.|Fischer projection
+g|1892|James Dewar|GB:London|Dewar flask|Bình Dewar|A vacuum jacket keeps cold things cold.|Lớp chân không giữ lạnh cho đồ lạnh.|Vacuum flask
+h|1892|Charles Frederick Cross;Edward John Bevan;Clayton Beadle|GB|Viscose|=|Wood pulp became a fibre: rayon.|Bột gỗ thành sợi vải: rayon.|Viscose
+h|1892|Henri Moissan;Thomas Willson@CA|FR;US|Calcium carbide in the electric furnace|Calcium carbide bằng lò điện|Cheap carbide lit streets with acetylene.|Carbide rẻ giúp thắp đèn đường bằng acetylene.|Calcium carbide
+c|1893|Hans Goldschmidt|DE|Thermite reaction|Phản ứng nhiệt nhôm|Aluminium and iron oxide burn hot enough to weld rails.|Nhôm và oxide sắt cháy nóng đủ để hàn đường ray.|Thermite
+s|1893|Nagai Nagayoshi|JP|Methamphetamine|=|He made it from ephedrine.|Ông làm ra nó từ ephedrine.|Methamphetamine
+l|1893|Alfred Werner|CH:Zürich|Coordination chemistry|Hoá học phối trí|Metal ions hold molecules around them in fixed shapes.|Ion kim loại giữ các phân tử quanh mình theo hình cố định.|Alfred Werner
+l|1894|Emil Fischer|DE:Berlin|Lock and key|Khoá và chìa|An enzyme fits only the right molecule.|Enzyme chỉ vừa với đúng phân tử của nó.|Enzyme
+l|1894|Wilhelm Ostwald|DE:Leipzig|Catalyst defined|Định nghĩa chất xúc tác|A catalyst changes the speed, not the balance.|Chất xúc tác đổi tốc độ, không đổi cân bằng.|Wilhelm Ostwald
+u|1894|Rheinisch-Westfälische Sprengstoff|DE:Cologne|Pentaerythritol tetranitrate (PETN)|=|A powerful explosive, later also a heart medicine.|Thuốc nổ mạnh, về sau cũng là thuốc tim.|Pentaerythritol tetranitrate
+h|1895|Carl von Linde|DE:Munich|Linde air liquefaction|Hoá lỏng không khí Linde|Air cooled itself until it became liquid.|Không khí tự làm lạnh mình tới khi hoá lỏng.|Hampson–Linde cycle
+p|1895|Wilhelm Conrad Röntgen|DE:Würzburg|X-rays|Tia X|They later revealed how atoms sit in crystals.|Về sau chúng cho thấy nguyên tử nằm thế nào trong tinh thể.|X-ray
+c|1895|Emil Fischer;Arthur Speier|DE:Berlin|Fischer esterification|Ester hoá Fischer|Acid plus alcohol gives a fruity ester.|Acid cộng alcohol cho ester thơm mùi quả.|Fischer–Speier esterification
+l|1896|Svante Arrhenius|SE:Stockholm|Carbon dioxide warms the Earth|Carbon dioxide làm Trái Đất ấm lên|He worked out how much warmer more of the gas would make us.|Ông tính ra thêm khí này thì Trái Đất ấm lên bao nhiêu.|Svante Arrhenius
+c|1896|Paul Walden|LV:Riga|Walden inversion|Nghịch đảo Walden|A molecule flipped like an umbrella in the wind.|Phân tử lật như chiếc ô trước gió.|Walden inversion
+c|1897|Paul Sabatier;Jean-Baptiste Senderens|FR:Toulouse|Hydrogenation with nickel|Hydrogen hoá nhờ nickel|Nickel lets hydrogen add to double bonds, as in making margarine.|Nickel giúp hydrogen gắn vào liên kết đôi, như khi làm bơ thực vật.|Hydrogenation
+s|1897|Felix Hoffmann|DE:Wuppertal|Aspirin for medicine|Aspirin làm thuốc|At Bayer he made pure acetylsalicylic acid, sold from 1899.|Ở Bayer ông làm ra acetylsalicylic acid tinh khiết, bán từ 1899.|Felix Hoffmann
+s|1897|Eduard Buchner|DE:Tübingen|Fermentation without cells|Lên men không cần tế bào|Yeast juice alone turned sugar into alcohol.|Chỉ nước ép men cũng biến đường thành cồn.|Eduard Buchner
+s|1897|John Jacob Abel|US:Baltimore|Epinephrine (first extract)|Epinephrine (chiết lần đầu)|He isolated a form of the hormone from adrenal glands.|Ông tách được một dạng của hormone từ tuyến thượng thận.|Y
+s|1898|Hans von Pechmann|DE|Polyethylene (by accident)|Polyethylene (tình cờ)|A white waxy film formed from diazomethane.|Màng trắng như sáp hình thành từ diazomethane.|Polyethylene
+s|1898|Georg Friedrich Henning|DE|RDX|=|Patented as medicine, later a military explosive.|Đăng kí bằng làm thuốc, về sau là thuốc nổ quân sự.|RDX
+s|1898|Emil Fischer|DE:Berlin|Purine|=|The parent ring of caffeine and of two DNA letters.|Vòng gốc của caffeine và của hai chữ cái DNA.|Purine
+h|1898|James Dewar|GB:London|Liquid hydrogen|Hydrogen lỏng|He reached about 20 degrees above absolute zero.|Ông xuống tới khoảng 20 độ trên độ không tuyệt đối.|Liquid hydrogen
+s|1898|Alfred Einhorn|DE:Munich|Polycarbonate (first seen)|Polycarbonate (lần đầu thấy)|The tough clear plastic waited half a century for use.|Nhựa trong và bền này đợi nửa thế kỉ mới được dùng.|Polycarbonate
+g|1899|Waldemar Jungner|SE|Nickel–cadmium battery|Pin nickel–cadmium|The first rechargeable alkaline battery.|Pin kiềm sạc lại được đầu tiên.|Nickel–cadmium battery
+c|1899|Adolf von Baeyer;Victor Villiger@CH|DE:Munich|Baeyer–Villiger oxidation|Oxi hoá Baeyer–Villiger|It slips an oxygen atom next to a ketone.|Phản ứng chèn một nguyên tử oxygen cạnh ketone.|Baeyer–Villiger oxidation

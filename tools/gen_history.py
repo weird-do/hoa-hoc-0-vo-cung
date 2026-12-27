@@ -2,7 +2,8 @@
 """Build js/data/history/ from tools/history/*.txt.
 
 To add entries: put a new .txt file (or lines) in tools/history/ using the
-columns documented in elements.txt / milestones.txt, then run this script.
+columns documented in elements.txt / milestones.txt / chem-1.txt, then run
+this script.
 Data files are named by content hash and listed in sw.js for offline use.
 """
 import glob, hashlib, json, os, re, sys
@@ -11,7 +12,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "tools", "history")
 OUT = os.path.join(ROOT, "js", "data", "history")
 WIKI = "https://en.wikipedia.org/wiki/"
-KINDS = "adinrexm"
+KINDS = "adinrexsclphbgum"
+ELEMENT = "adinrex"
 CHUNK = 120
 
 errors = []
@@ -85,6 +87,20 @@ def sources(at, text, zs, names):
     return out
 
 
+def chem_sources(at, text, year):
+    out = []
+    for a in filter(None, (s.strip() for s in text.split(";"))):
+        if ">" in a:
+            label, url = a.split(">", 1)
+            out.append([label.strip(), url.strip()])
+            continue
+        title = "%s in science" % year if a == "Y" else a
+        out.append(["Wikipedia: " + title, WIKI + title.replace(" ", "_").replace("?", "%3F")])
+    if not out:
+        errors.append(at + ": no source")
+    return out
+
+
 def main():
     names = elements()
     countries, cities, then = places()
@@ -92,12 +108,17 @@ def main():
     for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
         if os.path.basename(path) == "places.txt":
             continue
+        chem = os.path.basename(path).startswith("chem-")
         for at, c in rows(path):
-            if len(c) < 8 or c[0] not in KINDS:
+            if c[0] not in KINDS or (len(c) != 9 if chem else len(c) < 8):
                 errors.append("%s: bad row (%d columns)" % (at, len(c)))
                 continue
             c = [re.sub(r'"([^"]*)"', "“\\1”", x) for x in c]
-            kind, year, what, who, where, vi, en, src = c[:8]
+            if chem:
+                kind, year, who, where, name, name_vi, en, vi, src = c
+                what = ""
+            else:
+                kind, year, what, who, where, vi, en, src = c[:8]
             it = {"k": kind, "y": int(year.lstrip("~"))}
             if year.startswith("~"):
                 it["a"] = 1
@@ -108,6 +129,9 @@ def main():
             if zs:
                 it["z"] = zs
                 scene = c[8][2:] if len(c) > 8 and c[8].startswith("s=") else ""
+            elif chem:
+                scene = ""
+                it["n"] = [name if name_vi == "=" else name_vi, name]
             else:
                 scene = what
                 it["n"] = [c[8], c[9]]
@@ -115,14 +139,14 @@ def main():
                 it["m"] = scene
             it["w"] = people(at, who, countries)
             it["p"] = []
-            for key in filter(None, (p.strip() for p in where.split(","))):
+            for key in filter(None, (p.strip() for p in re.split("[,;]", where))):
                 if key not in cities and key not in countries:
                     errors.append("%s: unknown place %s" % (at, key))
                     continue
                 old = old_name(then, key, it["y"])
                 it["p"].append([key, old] if old else [key])
             it["t"] = [vi, en]
-            it["s"] = sources(at, src, zs, names)
+            it["s"] = chem_sources(at, src, it["y"]) if chem else sources(at, src, zs, names)
             if not vi or not en:
                 errors.append(at + ": missing text")
             items.append(it)
@@ -131,6 +155,12 @@ def main():
     for z in names:
         if found.count(z) != 1:
             errors.append("element %d appears %d times as a/d" % (z, found.count(z)))
+    seen = {}
+    for it in items:
+        key = (it["y"], it["n"][1].lower()) if "n" in it else None
+        if key and key in seen:
+            errors.append("%s %s appears twice" % key)
+        seen[key] = 1
     if errors:
         sys.exit("\n".join(errors))
 
@@ -142,10 +172,13 @@ def main():
             if len(cur) >= CHUNK:
                 chunks.append(cur)
                 cur = []
-            years.append([it["y"], 0, 0, len(chunks), it.get("a", 0)])
+            years.append([it["y"], 0, 0, len(chunks), it.get("a", 0), {}])
         n = len(it["z"]) if it["k"] in "ad" else 0
+        years[-1][4] &= it.get("a", 0)
         years[-1][1] += n
         years[-1][2] += 0 if n else 1
+        kind = "e" if it["k"] in ELEMENT else it["k"]
+        years[-1][5][kind] = years[-1][5].get(kind, 0) + 1
         cur.append(it)
     chunks.append(cur)
 

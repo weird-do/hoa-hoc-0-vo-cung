@@ -5,8 +5,14 @@
   var KINDS = {
     d: ["Phát hiện", "Discovered"], a: ["Biết từ thời cổ", "Known since antiquity"], i: ["Tách được lần đầu", "First isolated"],
     n: ["Nhận ra là nguyên tố", "Shown to be an element"], r: ["Tìm thấy lần nữa", "Found again"], e: ["Dấu hiệu sớm", "Early sign"],
-    x: ["Còn tranh cãi hoặc bị bác", "Disputed or rejected"], m: ["Dấu mốc hoá học", "Chemistry milestone"]
+    x: ["Còn tranh cãi hoặc bị bác", "Disputed or rejected"], s: ["Chất mới", "New substance"], c: ["Phản ứng", "Reaction"], l: ["Định luật, thuyết", "Law or theory"],
+    p: ["Hiện tượng", "Phenomenon"], h: ["Phương pháp", "Method"], b: ["Cấu trúc", "Structure"], g: ["Dụng cụ", "Instrument"], u: ["Vật liệu, ứng dụng", "Material or use"], m: ["Dấu mốc khác", "Other milestone"]
   };
+  var TYPES = [
+    ["e", "nguyên tố", "element", "elements"], ["s", "chất mới", "new substance", "new substances"], ["c", "phản ứng", "reaction", "reactions"], ["l", "định luật, thuyết", "law or theory", "laws and theories"],
+    ["p", "hiện tượng", "phenomenon", "phenomena"], ["h", "phương pháp", "method", "methods"], ["b", "cấu trúc", "structure", "structures"], ["g", "dụng cụ", "instrument", "instruments"],
+    ["u", "vật liệu, ứng dụng", "material or use", "materials and uses"], ["m", "dấu mốc khác", "other milestone", "other milestones"]
+  ];
   var ALIAS = { anh: "GB", uk: "GB", england: "GB", britain: "GB", "great britain": "GB", "nuoc anh": "GB", "hoa ky": "US", usa: "US", us: "US", america: "US", "nuoc my": "US", "nuoc phap": "FR", "nuoc duc": "DE", "nuoc nga": "RU", italia: "IT", nhat: "JP" };
 
   function T(vi, en) { return Chem.isEN() ? en : vi; }
@@ -17,6 +23,10 @@
   function plural(n, one, many) { return n + " " + (n === 1 ? one : many); }
   function isNew(it) { return it.k === "d" || it.k === "a"; }
   function code(key) { return key.split(":")[0]; }
+  function typeOf(it) { return "adinrex".indexOf(it.k) >= 0 ? "e" : it.k; }
+  function tally(items) { var c = {}; items.forEach(function (it) { var k = typeOf(it); c[k] = (c[k] || 0) + 1; }); return c; }
+  function total(c) { return Object.keys(c).reduce(function (s, k) { return s + c[k]; }, 0); }
+  function upper(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
 
   function get(name) { return fetch(DATA + name).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }); }
   function loadIndex() {
@@ -39,12 +49,11 @@
     if (y <= -100000) return "<b>" + num(Math.round(-y / 1e5) / 10) + "</b><small>" + T("triệu năm", "million yrs") + "</small>";
     return y < 0 ? "<b>" + num(-y) + "</b><small>" + T("TCN", "BC") + "</small>" : "<b>" + y + "</b>";
   }
-  function countText(el, other) {
-    var a = [];
-    if (el) a.push(T(el + " nguyên tố mới", plural(el, "new element", "new elements")));
-    if (other) a.push(T(other + (el ? " việc khác" : " sự kiện"), plural(other, el ? "other event" : "event", el ? "other events" : "events")));
-    return a.join(" · ");
+  function recorded(n) { return T("Đã ghi nhận " + n + " mục", plural(n, "entry", "entries") + " recorded"); }
+  function breakdown(c) {
+    return TYPES.filter(function (k) { return c[k[0]]; }).map(function (k) { var n = c[k[0]]; return T(n + " " + k[1], plural(n, k[2], k[3])); }).join(" · ");
   }
+  function countText(c) { return recorded(total(c)) + ": " + breakdown(c); }
 
   function person(w) {
     return "<b>" + esc(L(w[0])) + "</b>" + (w[1] ? " (" + L(index.countries[w[1]]) + ")" : "");
@@ -65,7 +74,7 @@
     return h("article.hy-card" + (isNew(it) ? ".new" : ""), { html:
       (tiles ? '<div class="hy-els' + (it.z.length > 1 ? " many" : "") + '">' + tiles + "</div>" : "") +
       '<div class="hy-tx">' + (dated ? '<button type="button" class="hy-jump" data-y="' + it.y + '">' + yearText(it.y, it.a) + "</button>" : "") +
-      '<span class="hy-kind">' + L(KINDS[it.k]) + "</span><h3>" + esc(names(it).join(", ")) + "</h3>" +
+      '<span class="hy-kind">' + L(KINDS[it.k]) + "</span><h3>" + esc(it.z ? upper(names(it).join(", ")) : L(it.n)) + "</h3>" +
       "<p>" + esc(L(it.t)) + '</p><dl><dt>' + T("Ai", "Who") + "</dt><dd>" + who + "</dd><dt>" + T("Ở đâu", "Where") + "</dt><dd>" + where + "</dd></dl>" +
       '<div class="hy-links">' + (it.m ? '<button type="button" class="hy-scene" data-m="' + it.m + '">' + T("Xem cảnh", "See the scene") + "</button>" : "") +
       "<span>" + T("Nguồn:", "Source:") + "</span>" + it.s.map(function (s) { return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(s[0]) + "</a>"; }).join("") + "</div></div>" });
@@ -153,44 +162,72 @@
 
   TL.years = function (timeline) {
     var cur = null, mode = null, shown = 0, list = [], cols = {}, timer = 0, ticket = 0, world = null;
-    var input = h("input", { type: "search", id: "hy-q", autocomplete: "off", enterkeyhint: "search", placeholder: T("Gõ năm, nguyên tố, người, nước", "Year, element, person, country") });
-    var sub = h("p.hy-sub"), rail = h("div.hy-rail"), track = h("div.hy-track", {}, [rail]), head = h("div.hy-head", { "aria-live": "polite" }), cards = h("div.hy-cards"), more = h("button.hy-more", { type: "button" }), side = h("div.hy-side"), chips = h("div.hy-chips");
+    var input = h("input", { type: "search", id: "hy-q", autocomplete: "off", enterkeyhint: "search", placeholder: T("Gõ năm, chất, người, nước", "Year, substance, person, country") });
+    var sub = h("p.hy-sub"), rail = h("div.hy-rail"), track = h("div.hy-track", {}, [rail]), head = h("div.hy-head", { "aria-live": "polite" }), cards = h("div.hy-cards"), more = h("button.hy-more", { type: "button" }), side = h("div.hy-side"), chips = h("div.hy-chips"), types = h("div.hy-types", { role: "group", "aria-label": T("Lọc theo loại", "Filter by type") }), type = null, raw = null, sums = {}, segs = {};
     var prev = h("button.tl-arrow", { type: "button", "aria-label": T("Năm có phát hiện trước đó", "Previous year with a discovery"), html: "‹", on: { click: function () { step(-1); } } });
     var next = h("button.tl-arrow", { type: "button", "aria-label": T("Năm có phát hiện tiếp theo", "Next year with a discovery"), html: "›", on: { click: function () { step(1); } } });
     var body = h("div.hy-body", {}, [h("div.hy-main", {}, [head, cards, more]), side]);
     var strip = h("div.hy-strip", {}, [prev, track, next]);
     var el = h("section.hy", { "aria-label": T("Tìm ra theo năm", "Discoveries by year") }, [
-      h("div.hy-top", {}, [h("div", {}, [h("h2", { text: T("Tìm ra theo năm", "Discoveries by year") }), sub]), h("label.hy-find", { for: "hy-q" }, [h("span", { text: T("Tới năm hoặc tìm", "Go to a year or search") }), input])]), strip, body]);
+      h("div.hy-top", {}, [h("div", {}, [h("h2", { text: T("Tìm ra theo năm", "Discoveries by year") }), sub]), h("label.hy-find", { for: "hy-q" }, [h("span", { text: T("Tới năm hoặc tìm", "Go to a year or search") }), input])]), types, strip, body]);
 
     function wide() { return window.innerWidth >= 820; }
     function at(y) { for (var i = 0; i < index.years.length; i++) if (index.years[i][0] === y) return i; return -1; }
-    function step(d) { var i = at(cur) + d; if (index.years[i]) { input.value = ""; pick(index.years[i][0]); } }
+    function count(y) { return type ? y[5][type] || 0 : y[1] + y[2]; }
+    function beside(i, d) { do i += d; while (index.years[i] && !count(index.years[i])); return index.years[i]; }
+    function step(d) { var y = beside(at(cur), d); if (y) { input.value = ""; pick(y[0]); } }
+    function keep(items) { return type ? items.filter(function (it) { return typeOf(it) === type; }) : items; }
+
+    function bars() {
+      var most = 1, unit;
+      index.years.forEach(function (y) { most = Math.max(most, count(y)); });
+      unit = Math.min(9, 58 / most);
+      el.style.setProperty("--u", unit + "px"); el.classList.toggle("dense", unit < 5);
+      index.years.forEach(function (y) {
+        var c = cols[y[0]], n = count(y), e = type ? (type === "e" ? y[1] : 0) : y[1];
+        c.hidden = !n; c.querySelector(".e").style.setProperty("--n", Math.min(n, e)); c.querySelector(".o").style.setProperty("--n", Math.max(0, n - e));
+      });
+      Object.keys(segs).forEach(function (g) {
+        var n = index.years.reduce(function (s, y) { return s + (group(y[0]) === +g ? count(y) : 0); }, 0);
+        segs[g].hidden = !n; segs[g].querySelector("span").lastChild.textContent = " " + T(n + " mục", plural(n, "entry", "entries"));
+      });
+      [].forEach.call(types.children, function (b) { b.setAttribute("aria-pressed", String((b.dataset.t || null) === type)); });
+    }
+    function choose(k) {
+      type = k === type ? null : k; bars();
+      if (mode) { if (mode.y != null) none(mode.y); else fill(raw.items, raw.title, raw.note, true); center(); return; }
+      if (!count(index.years[at(cur)])) {
+        var i = at(cur), a = beside(i, -1), b = beside(i, 1);
+        cur = (!a || (b && b[0] - cur < cur - a[0]) ? b : a)[0];
+      }
+      input.value = ""; pick(cur, true);
+    }
 
     function build() {
-      var most = 1, gs = {}, order = [];
-      index.years.forEach(function (y) { most = Math.max(most, y[1] + y[2]); var g = group(y[0]); if (!gs[g]) { gs[g] = []; order.push(g); } gs[g].push(y); });
-      var unit = Math.min(9, 58 / most);
-      el.style.setProperty("--u", unit + "px"); el.classList.toggle("dense", unit < 5);
+      var gs = {}, order = [];
+      index.years.forEach(function (y) { Object.keys(y[5]).forEach(function (k) { sums[k] = (sums[k] || 0) + y[5][k]; }); var g = group(y[0]); if (!gs[g]) { gs[g] = []; order.push(g); } gs[g].push(y); });
       order.sort(function (a, b) { return a - b; }).forEach(function (g) {
-        var row = h("div.hy-row"), n = 0;
+        var row = h("div.hy-row");
         gs[g].forEach(function (y) {
-          n += y[1];
-          row.appendChild(cols[y[0]] = h("button.hy-y", { type: "button", tabindex: "-1", "aria-label": yearText(y[0], y[4]) + ": " + countText(y[1], y[2]), html: '<span class="hy-bar"><i class="o" style="--n:' + y[2] + '"></i><i class="e" style="--n:' + y[1] + '"></i></span>' + shortYear(y[0]), on: { click: function () { input.value = ""; pick(y[0]); } } }));
+          row.appendChild(cols[y[0]] = h("button.hy-y", { type: "button", tabindex: "-1", "aria-label": yearText(y[0], y[4]) + ". " + countText(y[5]), html: '<span class="hy-bar"><i class="o"></i><i class="e"></i></span>' + shortYear(y[0]), on: { click: function () { input.value = ""; pick(y[0]); } } }));
         });
-        rail.appendChild(h("div.hy-seg", {}, [h("span.hy-seg-n", {}, [h("b", { text: groupName(g) }), " " + T(n + " nguyên tố", plural(n, "element", "elements"))]), row]));
+        rail.appendChild(segs[g] = h("div.hy-seg", {}, [h("span.hy-seg-n", {}, [h("b", { text: groupName(g) }), " "]), row]));
       });
       var places = Object.keys(index.countries).filter(function (c) { return index.countries[c][5]; });
-      sub.innerHTML = '<span><i class="e"></i>' + T("nguyên tố mới", "new element") + '</span><span><i class="o"></i>' + T("sự kiện khác", "other event") + "</span><span>" +
-        T("118 nguyên tố, " + index.items + " mục, " + index.years.length + " năm, " + places.length + " nước", "118 elements, " + index.items + " entries, " + index.years.length + " years, " + places.length + " countries") + "</span>";
+      sub.innerHTML = '<span><i class="e"></i>' + T("nguyên tố mới", "new element") + '</span><span><i class="o"></i>' + T("phát hiện khác", "other discovery") + "</span><span>" +
+        T("Đã ghi nhận " + index.items + " mục, " + index.years.length + " năm, " + places.length + " nước. Còn bổ sung tiếp.", index.items + " entries recorded, " + index.years.length + " years, " + places.length + " countries. More to come.") + "</span>";
+      types.appendChild(h("button.hy-type", { type: "button", "data-t": "", html: T("Tất cả", "All") + " <b>" + index.items + "</b>", on: { click: function () { if (type) choose(type); } } }));
+      TYPES.forEach(function (k) { if (sums[k[0]]) types.appendChild(h("button.hy-type", { type: "button", "data-t": k[0], html: esc(upper(T(k[1], k[3]))) + " <b>" + sums[k[0]] + "</b>", on: { click: function () { choose(k[0]); } } })); });
+      bars();
       world = map(); side.appendChild(world); side.appendChild(chips);
       world.addEventListener("click", function (e) { var c = world.near(e); if (c) country(c); });
       places.sort(function (a, b) { return index.countries[b][5] - index.countries[a][5]; }).forEach(function (c) {
         var n = index.countries[c];
-        chips.appendChild(h("button.hy-chip", { type: "button", "data-c": c, "aria-label": L(n) + ": " + countText(n[4], n[5] - n[4]), html: esc(L(n)) + " <b>" + n[5] + "</b>", on: { click: function () { mode && mode.c === c ? (input.value = "", pick(cur)) : country(c); } } }));
+        chips.appendChild(h("button.hy-chip", { type: "button", "data-c": c, "aria-label": L(n) + ". " + recorded(n[5]), html: esc(L(n)) + " <b>" + n[5] + "</b>", on: { click: function () { mode && mode.c === c ? (input.value = "", pick(cur)) : country(c); } } }));
       });
-      side.appendChild(h("details.hy-how", {}, [h("summary", { text: T("Số liệu này từ đâu?", "Where does this come from?") }), h("p", { html: T(
-        "Năm lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm. Nước trong ngoặc sau tên người là quê của người ấy. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
-        "Years follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years. A country in brackets after a name is where that person came from. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") })]));
+      side.appendChild(h("details.hy-how", {}, [h("summary", { text: T("Số liệu này từ đâu?", "Where does this come from?") }), h("div", { html: "<p>" + T(
+        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Năm của mỗi mục đã được đối chiếu với bài nguồn. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc sau tên người là quê của người ấy. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
+        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. The year of each entry was checked against its source. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets after a name is where that person came from. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
     }
 
     function center(smooth) {
@@ -199,7 +236,9 @@
       if (smooth && !TL.still() && track.scrollTo) track.scrollTo({ left: x, behavior: "smooth" }); else track.scrollLeft = x;
     }
     function fill(items, title, note, dated) {
-      list = items; shown = 0; cards.innerHTML = ""; cards.classList.toggle("dated", !!dated);
+      raw = { items: items, title: title, note: note };
+      list = items = keep(items);
+      if (note == null) { var c = tally(items); note = !items.length ? T("Không có mục nào thuộc loại này.", "Nothing of this type.") : type ? T("Đã ghi nhận " + breakdown(c), breakdown(c) + " recorded") : countText(c); } shown = 0; cards.innerHTML = ""; cards.classList.toggle("dated", !!dated);
       head.innerHTML = "<h3>" + title + "</h3>" + (note ? "<p>" + note + "</p>" : "");
       mode = dated ? mode || {} : null;
       el.classList.toggle("finding", !!dated);
@@ -222,10 +261,10 @@
       var i = at(y); if (i < 0) return;
       var row = index.years[i], t = ++ticket; cur = last = y; mode = null;
       Object.keys(cols).forEach(function (k) { var on = +k === y; cols[k].classList.toggle("on", on); cols[k].tabIndex = on ? 0 : -1; if (on) cols[k].setAttribute("aria-current", "true"); else cols[k].removeAttribute("aria-current"); });
-      prev.disabled = i === 0; next.disabled = i === index.years.length - 1;
+      prev.disabled = !beside(i, -1); next.disabled = !beside(i, 1);
       center(!quiet);
       loadPart(row[3]).then(function (d) {
-        if (t === ticket) fill(d.filter(function (it) { return it.y === y; }), yearText(y, row[4]), countText(row[1], row[2]));
+        if (t === ticket) fill(d.filter(function (it) { return it.y === y; }), yearText(y, row[4]));
       }).catch(function () { if (t === ticket) broken(function () { pick(y); }); });
     }
     function search(work) {
@@ -235,9 +274,8 @@
     function country(c) {
       input.value = L(index.countries[c]);
       search(function (d) {
-        var r = d.filter(function (it) { return inCountry(it, c); }), n = r.reduce(function (s, it) { return s + (isNew(it) ? it.z.length : 0); }, 0);
         mode = { c: c };
-        fill(r, L(index.countries[c]), T(r.length + " mục, trong đó " + n + " nguyên tố mới", plural(r.length, "entry", "entries") + ", including " + plural(n, "new element", "new elements")), true);
+        fill(d.filter(function (it) { return inCountry(it, c); }), L(index.countries[c]), null, true);
       });
     }
     function ask(q, sure) {
@@ -247,7 +285,7 @@
       if (m) {
         if (m[1].length < 3 && !m[2] && !sure) return;
         var y = m[2] ? -m[1] : +m[1];
-        if (at(y) >= 0) { pick(y); return; }
+        if (at(y) >= 0) { if (type && !count(index.years[at(y)])) choose(type); pick(y); return; }
         if (m[1].length > 3 || sure || m[2]) none(y);
         return;
       }
@@ -256,15 +294,15 @@
       if (c) { country(c); return; }
       search(function (d) {
         var r = find(d, q); mode = {};
-        fill(r, "“" + esc(q) + "”", r.length ? T(r.length + " mục", plural(r.length, "entry", "entries")) : T("Chưa thấy mục nào. Thử tên nguyên tố, tên người, nước hoặc một năm.", "Nothing found. Try an element, a person, a country or a year."), true);
+        fill(r, "“" + esc(q) + "”", r.length ? null : T("Chưa thấy mục nào. Thử tên nguyên tố, tên chất, tên người, nước hoặc một năm.", "Nothing found. Try an element, a substance, a person, a country or a year."), true);
       });
     }
     function none(y) {
-      ticket++; mode = {};
+      ticket++; mode = { y: y };
       var before = null, after = null;
       index.years.forEach(function (r) { if (r[0] < y) before = r; else if (!after) after = r; });
       fill([], yearText(y), T("Kho hiện chưa ghi phát hiện nào trong năm này. Gần nhất:", "No discovery is recorded for this year yet. Nearest:"), true);
-      [before, after].forEach(function (r) { if (r) head.insertBefore(h("button.hy-clear", { type: "button", text: yearText(r[0], r[4]), on: { click: function () { input.value = ""; pick(r[0]); } } }), head.lastChild); });
+      [before, after].forEach(function (r) { if (r) head.insertBefore(h("button.hy-clear", { type: "button", text: yearText(r[0], r[4]), on: { click: function () { input.value = ""; go(r[0]); } } }), head.lastChild); });
       head.lastChild.remove();
     }
     function broken(again) {
@@ -281,17 +319,18 @@
     });
     cards.addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return;
-      if (b.dataset.y) { input.value = ""; pick(+b.dataset.y); el.scrollIntoView({ block: "start", behavior: TL.still() ? "auto" : "smooth" }); }
+      if (b.dataset.y) { input.value = ""; go(+b.dataset.y); el.scrollIntoView({ block: "start", behavior: TL.still() ? "auto" : "smooth" }); }
       if (b.dataset.m) { TL.list.some(function (m, i) { if (m.id === b.dataset.m) timeline.go(i); return m.id === b.dataset.m; }); timeline.scrollIntoView({ block: "center", behavior: TL.still() ? "auto" : "smooth" }); }
     });
     function link() {
       var cards = timeline.querySelectorAll(".tl-card");
       TL.list.forEach(function (m, i) {
         var y = index.scenes[m.id], text = y == null || y <= -10000 ? T("Theo năm", "By year") : yearText(y).replace(/^\d+$/, T("Năm ", "Year ") + "$&");
-        cards[i].querySelector(".tl-go").insertAdjacentElement("afterend", h("button.tl-year", { type: "button", html: text + ' <span aria-hidden="true">↓</span>', on: { click: function () { input.value = ""; pick(y == null ? cur : y); el.scrollIntoView({ block: "start", behavior: TL.still() ? "auto" : "smooth" }); } } }));
+        cards[i].querySelector(".tl-go").insertAdjacentElement("afterend", h("button.tl-year", { type: "button", html: text + ' <span aria-hidden="true">↓</span>', on: { click: function () { input.value = ""; go(y == null ? cur : y); el.scrollIntoView({ block: "start", behavior: TL.still() ? "auto" : "smooth" }); } } }));
       });
     }
-    timeline.onpick = function (m) { if (index && index.scenes[m.id] != null && !input.value) pick(index.scenes[m.id]); };
+    timeline.onpick = function (m) { if (index && index.scenes[m.id] != null && !input.value) go(index.scenes[m.id]); };
+    function go(y) { if (type && !count(index.years[at(y)])) choose(type); pick(y); }
 
     var width = 0;
     function fit() { var w = track.clientWidth; if (w === width || !index) return; width = w; center(); if (world) world.show([].concat.apply([], list.map(function (it) { return it.p.map(function (p) { return p[0]; }); }))); }

@@ -1,0 +1,91 @@
+# kind | year (~ = estimate) | who; who (@CC = home country) | places (CC or CC:City) | name en | name vi (= same) | en | vi | Wikipedia articles (default: name en)
+# kinds: s substance, c reaction, h method, l theory, p phenomenon, g instrument, u material or use, b structure, m other milestone
+u|~-7200||JO:Ain Ghazal|Lime plaster|Vữa vôi|People burned limestone into lime and used it as plaster for floors and statues.|Người ta nung đá vôi thành vôi để trát sàn và đắp tượng.|Lime plaster
+s|~-4000||PE:Huaca Prieta|Indigo dye|Màu chàm|The oldest known cloth dyed with plant indigo comes from Peru.|Tấm vải nhuộm chàm từ cây cổ nhất từng biết nằm ở Peru.|Indigo dye
+s|~-3250||EG|Egyptian blue|Màu xanh Ai Cập|One of the first synthetic pigments: calcium copper silicate made by heating sand, lime and copper.|Một trong những chất màu nhân tạo đầu tiên: calcium copper silicate, nung từ cát, vôi và đồng.|Egyptian blue
+u|~-2800||IQ|Soap|Xà phòng|A soap-like mix of fat and ash was made in ancient Babylon.|Người Babylon cổ làm ra chất giống xà phòng từ mỡ và tro.|Soap
+u|~-1600||MX|Natural rubber|Cao su thiên nhiên|Peoples of Mesoamerica turned tree latex into balls and figures.|Các dân tộc Trung Mỹ biến nhựa cây thành bóng và tượng nhỏ.|Natural rubber
+s|~-1570||LB|Tyrian purple|Màu tía Tyre|Phoenicians drew a costly purple dye from sea snails.|Người Phoenicia lấy màu nhuộm tía đắt giá từ ốc biển.|Tyrian purple
+h|~-1200|Tapputi|IQ:Assur|Distilled perfume|Chưng nước hoa|One of the first chemists known by name: a perfume maker on a clay tablet.|Một trong những nhà hoá học đầu tiên còn lại tên: người làm nước hoa, được ghi trên bảng đất sét.|Tapputi
+l|~-450|Empedocles|IT:Agrigento|Four elements|Bốn nguyên tố|He taught that everything is made of earth, air, fire and water.|Ông cho rằng mọi vật làm từ đất, khí, lửa và nước.|Empedocles
+l|~-440|Leucippus;Democritus|GR|Idea of the atom|Ý tưởng về nguyên tử|They argued that matter is made of tiny pieces that cannot be cut.|Họ cho rằng vật chất gồm những hạt nhỏ không thể chia cắt.|Timeline of chemistry;Atomism
+u|~-500||IN|Wootz steel|Thép wootz|Crucible steel from southern India was traded across Asia and beyond.|Thép nấu trong nồi kín ở miền nam Ấn Độ được bán đi khắp châu Á và xa hơn.|Wootz steel
+u|~-150||IT|Roman concrete|Bê tông La Mã|Lime mixed with volcanic ash set hard, even under water.|Vôi trộn tro núi lửa đông cứng được cả dưới nước.|Roman concrete
+u|105|Cai Lun|CN|Paper|Giấy|He is credited with making paper from bark, rags and nets.|Ông được ghi công làm giấy từ vỏ cây, giẻ và lưới cũ.|Cai Lun
+m|~300|Zosimos of Panopolis|EG|Oldest known alchemy books|Sách giả kim cổ nhất còn biết|He described stills and wrote about changing one substance into another.|Ông mô tả nồi chưng và viết về việc biến chất này thành chất khác.|Zosimos of Panopolis
+u|~672|Kallinikos of Heliopolis|TR:Istanbul|Greek fire|Lửa Hy Lạp|A secret liquid that burned on water, used by the Byzantine navy.|Chất lỏng bí mật cháy được cả trên mặt nước, hải quân Byzantine dùng.|Greek fire
+s|~850|{những tác giả ký tên Jabir ibn Hayyan/authors writing as Jabir ibn Hayyan}|IQ|Ammonium chloride from organic matter|Ammonium chloride từ chất hữu cơ|Books under this name tell how to make sal ammoniac from hair, blood and plants.|Sách mang tên này dạy cách lấy muối sal ammoniac từ tóc, máu và cây cỏ.|Jabir ibn Hayyan
+h|~900|Abu Bakr al-Razi|IR|Sorting and distilling salts|Phân loại và chưng cất các muối|He grouped substances into kinds and distilled salts and vitriols.|Ông chia các chất thành nhóm và chưng cất muối, phèn.|Timeline of chemistry;Abu Bakr al-Razi
+u|~1044||CN|First written gunpowder recipes|Công thức thuốc súng thành văn đầu tiên|The military manual Wujing Zongyao gives three formulas.|Sách quân sự Vũ kinh tổng yếu ghi ba công thức.|Wujing Zongyao
+h|~1250|Taddeo Alderotti|IT:Bologna|Strong alcohol by repeated distillation|Cồn mạnh nhờ chưng nhiều lần|A water-cooled still gave ethanol about 90% pure.|Nồi chưng làm lạnh bằng nước cho ethanol tinh khiết khoảng 90%.|Taddeo Alderotti;Timeline of chemistry
+s|~1300|Pseudo-Geber|IT|Nitric acid|=|His writings give an early recipe for the strong acid that dissolves silver.|Sách của ông ghi công thức sớm của acid mạnh hoà tan được bạc.|Nitric acid;Pseudo-Geber
+u|~1450|Angelo Barovier|IT:Murano|Cristallo clear glass|Thuỷ tinh trong cristallo|Glassmakers of Murano learned to make almost colourless glass.|Thợ thuỷ tinh Murano học được cách làm thuỷ tinh gần như không màu.|Cristallo
+m|1500|Hieronymus Brunschwig|FR:Strasbourg|Book of distillation|Sách về chưng cất|His manual shows how to build stills and treat herbs.|Sách dạy dựng nồi chưng và xử lí cây thuốc.|Hieronymus Brunschwig
+l|~1530|Paracelsus|CH|Chemistry for medicine|Hoá học chữa bệnh|He treated illness with minerals and chemicals, the start of medical chemistry.|Ông chữa bệnh bằng khoáng và hoá chất, mở đầu hoá dược.|Paracelsus;Iatrochemistry
+s|1540|Valerius Cordus|DE|Diethyl ether|=|He made “sweet oil of vitriol” from alcohol and sulfuric acid.|Ông làm ra “dầu vitriol ngọt” từ cồn và sulfuric acid.|Diethyl ether
+m|1540|Vannoccio Biringuccio|IT|De la pirotechnia|=|The first printed book covering metalworking as a whole.|Cuốn sách in đầu tiên nói trọn nghề luyện kim.|Vannoccio Biringuccio
+h|1554|Bartolomé de Medina@ES|MX:Pachuca|Patio process|Quy trình patio|Mercury pulled silver out of poor ore on open yards.|Dùng thuỷ ngân kéo bạc ra khỏi quặng nghèo ngay ngoài sân.|Patio process
+m|1556|Georgius Agricola|DE|De re metallica|=|A richly illustrated guide to mining, assaying and smelting.|Sách nhiều hình về khai mỏ, thử quặng và nấu kim loại.|De re metallica
+m|1597|Andreas Libavius|DE|Alchemia|=|Often called the first chemistry textbook.|Thường được gọi là sách giáo khoa hoá học đầu tiên.|Andreas Libavius
+s|1603|Vincenzo Cascariolo|IT:Bologna|Bologna stone (barium sulfide)|Đá Bologna (barium sulfide)|Roasted barite glowed in the dark after sitting in sunlight.|Đá barite nung xong, phơi nắng rồi thì phát sáng trong bóng tối.|Barium sulfide
+m|1615|Jean Beguin|FR|First chemical equation|Sơ đồ phản ứng đầu tiên|His textbook drew a reaction as a diagram.|Sách của ông vẽ một phản ứng thành sơ đồ.|Jean Beguin
+s|1625|Johann Rudolf Glauber@DE|AT|Sodium sulfate (Glauber's salt)|Sodium sulfate (muối Glauber)|He found the “wonderful salt” in spring water.|Ông tìm thấy “muối thần kì” trong nước suối.|Sodium sulfate
+s|1633|Fabrizio Bartoletti|IT|Lactose|=|First crude isolation of the sugar in milk.|Lần đầu tách thô được đường trong sữa.|Lactose
+l|1648|Jan Baptist van Helmont|BE|Gases as a kind of matter|Khí là một dạng vật chất|His book, printed after his death, gave us the word “gas”.|Cuốn sách in sau khi ông mất đã cho chúng ta từ “gas”.|Jan Baptist van Helmont
+s|1659|Johann Rudolf Glauber@DE|NL|Ammonium nitrate|=|He mixed ammonium carbonate with nitric acid.|Ông trộn ammonium carbonate với nitric acid.|Timeline of explosives
+m|1661|Robert Boyle@IE|GB|The Sceptical Chymist|=|He asked chemists to rely on experiments and rethink what an element is.|Ông kêu gọi dựa vào thí nghiệm và nghĩ lại nguyên tố là gì.|The Sceptical Chymist
+l|1662|Robert Boyle@IE|GB:Oxford|Boyle's law|Định luật Boyle|At constant temperature, squeezing a gas to half its volume doubles its pressure.|Ở nhiệt độ không đổi, nén khí còn nửa thể tích thì áp suất tăng gấp đôi.|Boyle's law
+l|1667|Johann Joachim Becher|DE|Start of phlogiston theory|Mở đầu thuyết phlogiston|He blamed burning on a “fatty earth” inside things. Wrong, but it led to many tests.|Ông cho rằng vật cháy nhờ “đất béo” bên trong. Sai, nhưng dẫn tới nhiều thí nghiệm.|Phlogiston theory
+l|1703|Georg Ernst Stahl|DE:Halle|Phlogiston theory|Thuyết phlogiston|He gave the idea its name: burning releases “phlogiston”. Lavoisier later disproved it.|Ông đặt tên cho ý tưởng: cháy là nhả “phlogiston”. Về sau Lavoisier bác bỏ.|Phlogiston theory
+s|1706|Johann Jacob Diesbach|DE:Berlin|Prussian blue|Xanh Phổ|A spoiled batch of red gave the first modern synthetic pigment.|Một mẻ màu đỏ hỏng cho ra chất màu tổng hợp hiện đại đầu tiên.|Prussian blue
+u|1709|Johann Friedrich Böttger;Ehrenfried Walther von Tschirnhaus|DE:Dresden|European porcelain|Sứ châu Âu|Europe finally made hard white porcelain like China's.|Châu Âu cuối cùng làm được sứ trắng cứng như Trung Quốc.|Johann Friedrich Böttger
+h|1709|Abraham Darby|GB:Coalbrookdale|Iron smelted with coke|Luyện gang bằng than cốc|Coke replaced charcoal and made cheap iron possible.|Than cốc thay than củi, giúp gang rẻ đi.|Abraham Darby I
+g|1713|Daniel Gabriel Fahrenheit@PL|NL|Mercury thermometer|Nhiệt kế thuỷ ngân|Mercury in glass made temperature readings repeatable.|Thuỷ ngân trong ống thuỷ tinh giúp đo nhiệt độ lặp lại được.|Mercury-in-glass thermometer
+l|1718|Étienne François Geoffroy|FR:Paris|First affinity table|Bảng ái lực đầu tiên|It listed which substance pushes another out of a compound.|Bảng ghi chất nào đẩy được chất nào ra khỏi hợp chất.|Étienne François Geoffroy
+h|1738|William Champion|GB:Bristol|Distilled zinc|Chưng cất kẽm|He patented making zinc metal from its ore with charcoal.|Ông được cấp bằng cho cách lấy kẽm từ quặng bằng than củi.|William Champion (metallurgist)
+h|1740|Benjamin Huntsman|GB:Sheffield|Crucible steel|Thép nồi nung|Melting steel in clay pots gave an even, hard metal.|Nấu chảy thép trong nồi đất cho kim loại cứng và đều.|Benjamin Huntsman
+h|1746|John Roebuck|GB:Birmingham|Lead chamber process|Quy trình buồng chì|Lead-lined rooms made sulfuric acid by the ton.|Buồng lót chì làm ra sulfuric acid hàng tấn.|Lead chamber process
+s|1747|Andreas Sigismund Marggraf|DE:Berlin|Sugar from beets|Đường từ củ cải|He found that beets hold the same sugar as cane.|Ông thấy củ cải chứa cùng loại đường với mía.|Andreas Sigismund Marggraf
+p|1752|Thomas Melvill|GB|Salt flames show separate colours|Ngọn lửa muối cho vạch màu riêng|Through a prism, flames with salts gave bright separate bands: an early step to spectroscopy.|Nhìn qua lăng kính, lửa có muối cho dải sáng riêng: bước đầu của quang phổ.|Thomas Melvill
+s|1754|Joseph Black|GB|Carbon dioxide (“fixed air”)|Carbon dioxide (“khí cố định”)|He weighed the gas that limestone gives off when heated or treated with acid.|Ông cân lượng khí đá vôi nhả ra khi nung hoặc gặp acid.|Timeline of chemistry;Carbon dioxide
+h|1756|John Smeaton|GB|Hydraulic lime|Vôi thuỷ lực|His mortar hardened under water, a step towards modern cement.|Vữa của ông đông cứng dưới nước, bước đầu tới xi măng ngày nay.|Y;John Smeaton
+s|1760|Louis Claude Cadet de Gassicourt|FR:Paris|Cadet's fuming liquid|Chất lỏng bốc khói Cadet|An evil-smelling arsenic liquid, often called the first organometallic compound made.|Chất lỏng arsenic hôi, thường được coi là hợp chất cơ kim đầu tiên làm ra.|Cadet's fuming liquid
+p|1761|Joseph Black|GB:Glasgow|Latent heat|Nhiệt ẩn|Ice takes in heat as it melts without getting warmer.|Nước đá thu nhiệt khi tan mà không nóng lên.|Latent heat;Joseph Black
+m|1766|Pierre Macquer|FR|Dictionary of chemistry|Từ điển hoá học|The first dictionary of the science, soon translated across Europe.|Từ điển đầu tiên của ngành, sớm được dịch khắp châu Âu.|Pierre Macquer
+u|1767|Joseph Priestley|GB:Leeds|Carbonated water|Nước có ga|He held water over a brewing vat and it turned fizzy.|Ông đặt nước phía trên thùng ủ bia và nước hoá sủi bọt.|Carbonated water
+s|1769|Carl Wilhelm Scheele|SE|Tartaric acid|=|He isolated the acid of grapes and wine.|Ông tách được acid của nho và rượu vang.|Tartaric acid
+s|1771|Peter Woulfe@IE|GB|Picric acid|=|Nitric acid on indigo gave a yellow dye that later became an explosive.|Nitric acid tác dụng với chàm cho màu vàng, về sau thành thuốc nổ.|Picric acid
+s|1772|Joseph Priestley|GB|Nitrous oxide|=|He made laughing gas from damp iron filings.|Ông làm ra khí cười từ mạt sắt ẩm.|Nitrous oxide
+s|1772|Joseph Priestley|GB|Hydrogen chloride gas|Khí hydrogen chloride|He collected the gas over mercury, since water swallows it.|Ông thu khí qua thuỷ ngân, vì nước hoà tan hết nó.|Hydrogen chloride
+s|1773|Hilaire Rouelle|FR|Urea|=|He took it out of urine as crystals.|Ông tách nó ra khỏi nước tiểu dưới dạng tinh thể.|Urea
+s|1756|Joseph Black|GB:Glasgow|Ammonia gas|Khí ammonia|He was the first to collect it as a pure gas.|Ông là người đầu tiên thu được nó ở dạng khí tinh khiết.|Ammonia
+s|1775|Carl Wilhelm Scheele|SE|Scheele's green|Xanh Scheele|A bright copper arsenite pigment used on wallpaper, and poisonous.|Chất màu copper arsenite rực rỡ dùng cho giấy dán tường, nhưng độc.|Scheele's green
+s|1775|Carl Wilhelm Scheele|SE|Arsenic acid and arsine|Arsenic acid và arsine|Zinc in arsenic acid gave off a poisonous gas.|Kẽm trong arsenic acid nhả ra khí độc.|Arsine
+s|1776|Carl Wilhelm Scheele|SE|Oxalic acid from sugar|Oxalic acid từ đường|He treated sugar with nitric acid.|Ông cho đường tác dụng với nitric acid.|Oxalic acid
+s|1776|Carl Wilhelm Scheele|SE|Uric acid|=|He found it in kidney stones.|Ông tìm thấy nó trong sỏi thận.|Uric acid
+s|1777|Carl Wilhelm Scheele|SE|Hydrogen sulfide|=|He described the gas that smells of rotten eggs.|Ông mô tả loại khí mùi trứng thối.|Hydrogen sulfide
+l|1777|Antoine Lavoisier|FR:Paris|Burning takes up oxygen|Cháy là lấy oxygen|He explained burning and rusting as joining with a part of the air.|Ông giải thích cháy và gỉ là kết hợp với một phần của không khí.|Antoine Lavoisier
+p|1779|Jan Ingenhousz@NL|GB|Photosynthesis needs light|Quang hợp cần ánh sáng|Plants give off oxygen only in light and only from green parts.|Cây chỉ nhả oxygen khi có ánh sáng và chỉ từ phần xanh.|Jan Ingenhousz;Photosynthesis
+s|1780|Carl Wilhelm Scheele|SE|Lactic acid|=|He isolated it from sour milk.|Ông tách nó từ sữa chua.|Lactic acid
+s|1780|Carl Wilhelm Scheele|SE|Lactose is a sugar|Lactose là một loại đường|He recognised milk sugar as a true sugar.|Ông nhận ra đường sữa đúng là một loại đường.|Lactose
+s|1782|Carl Wilhelm Scheele|SE|Hydrogen cyanide|=|He made the deadly acid from the pigment Prussian blue.|Ông làm ra acid cực độc này từ chất màu xanh Phổ.|Hydrogen cyanide
+g|1782|Antoine Lavoisier;Pierre-Simon Laplace|FR:Paris|Ice calorimeter|Nhiệt lượng kế băng|Melted ice showed how much heat a reaction gives.|Lượng băng tan cho biết phản ứng toả bao nhiêu nhiệt.|Calorimeter
+l|1783|Antoine Lavoisier;Henry Cavendish@GB|FR;GB|Water is a compound|Nước là hợp chất|Burning hydrogen in oxygen makes water, so water is not an element.|Đốt hydrogen trong oxygen ra nước, nên nước không phải nguyên tố.|Henry Cavendish;Antoine Lavoisier
+s|1784|Carl Wilhelm Scheele|SE|Citric acid|=|He crystallised it from lemon juice.|Ông kết tinh nó từ nước chanh.|Citric acid
+s|1785|Carl Wilhelm Scheele|SE|Malic acid|=|He isolated the sour acid of apples.|Ông tách được chất chua của táo.|Malic acid
+l|1784|René Just Haüy|FR:Paris|Crystals are stacks of tiny blocks|Tinh thể là các khối nhỏ xếp chồng|He explained crystal shapes by repeating small units.|Ông giải thích hình dạng tinh thể bằng những đơn vị nhỏ lặp lại.|René Just Haüy
+h|1785|Claude Louis Berthollet|FR|Chlorine bleaching|Tẩy trắng bằng chlorine|Chlorine whitened cloth in hours instead of weeks in the sun.|Chlorine tẩy trắng vải trong vài giờ thay vì phơi nắng nhiều tuần.|Claude Louis Berthollet
+l|1787|Jacques Charles|FR|Charles's law|Định luật Charles|A gas grows evenly as it warms at constant pressure.|Khí nở đều khi nóng lên ở áp suất không đổi.|Charles's law
+m|1787|Louis-Bernard Guyton de Morveau;Antoine Lavoisier;Claude Louis Berthollet;Antoine-François de Fourcroy|FR:Paris|New names for chemicals|Cách gọi tên mới cho hoá chất|Names now said what a substance is made of. We still use the system.|Tên gọi cho biết chất làm từ gì. Ngày nay ta vẫn dùng cách này.|Y;Louis-Bernard Guyton de Morveau
+h|1791|Nicolas Leblanc|FR|Leblanc process|Quy trình Leblanc|It made washing soda from common salt for glass and soap.|Quy trình làm soda từ muối ăn để nấu thuỷ tinh và xà phòng.|Leblanc process
+l|1792|Jeremias Benjamin Richter|DE|Stoichiometry|Hệ thức lượng (stoichiometry)|He measured how much acid neutralises how much base.|Ông đo bao nhiêu acid thì trung hoà bao nhiêu base.|Jeremias Benjamin Richter
+s|1795||NL|Ethylene (“olefiant gas”)|Ethylene (“khí sinh dầu”)|Four Dutch chemists found it forms an oil with chlorine.|Bốn nhà hoá học Hà Lan thấy nó tạo dầu khi gặp chlorine.|Ethylene
+h|1796|James Parker|GB|Roman cement|Xi măng La Mã (Parker)|He patented a quick-setting natural cement.|Ông được cấp bằng cho loại xi măng tự nhiên đông nhanh.|Roman cement
+l|1797|Smithson Tennant|GB|Diamond is pure carbon|Kim cương là carbon tinh khiết|Burning diamond gave only carbon dioxide.|Đốt kim cương chỉ ra carbon dioxide.|Y;Smithson Tennant
+l|1797|Joseph Proust@FR|ES|Law of definite proportions|Định luật thành phần không đổi|A compound always holds its elements in the same ratio by mass.|Một hợp chất luôn chứa các nguyên tố theo cùng tỉ lệ khối lượng.|Law of definite proportions
+h|1799|Charles Tennant|GB:Glasgow|Bleaching powder|Bột tẩy|Chlorine soaked up by lime could be shipped as a dry powder.|Chlorine hấp thụ vào vôi thành bột khô dễ chở đi.|Charles Tennant
+g|1800|Alessandro Volta|IT|Voltaic pile|Pin Volta|Stacked metal discs gave the first steady electric current.|Chồng đĩa kim loại cho dòng điện ổn định đầu tiên.|Voltaic pile
+c|1800|William Nicholson;Anthony Carlisle|GB:London|Electrolysis of water|Điện phân nước|Electric current split water into hydrogen and oxygen.|Dòng điện tách nước thành hydrogen và oxygen.|Electrolysis of water
+s|1800|Edward Charles Howard|GB|Mercury fulminate|=|A touchy explosive that later fired cartridges and dynamite.|Chất nổ rất nhạy, về sau dùng làm kíp nổ.|Mercury(II) fulminate
+p|1800|William Herschel@DE|GB|Infrared light|Tia hồng ngoại|A thermometer placed beyond red light warmed up.|Nhiệt kế đặt ngoài vùng đỏ vẫn nóng lên.|Infrared
+p|1801|Johann Wilhelm Ritter|DE|Ultraviolet light|Tia tử ngoại|Silver chloride darkened fastest beyond violet light.|Silver chloride sẫm màu nhanh nhất ở ngoài vùng tím.|Ultraviolet

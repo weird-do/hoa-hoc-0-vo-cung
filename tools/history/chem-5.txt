@@ -1,0 +1,130 @@
+p|1931|Harold Urey|US:New York|Deuterium|=|Heavy hydrogen: the same element with an extra neutron.|Hydrogen nặng: cùng nguyên tố nhưng thêm một neutron.|Deuterium
+l|1931|Erich Hückel|DE|Hückel's rule|Quy tắc Hückel|Flat rings with 4n+2 shared electrons are extra stable.|Vòng phẳng có 4n+2 electron dùng chung thì rất bền.|Hückel's rule
+u|1931|Samuel Stephens Kistler|US|Aerogel|=|A solid that is almost all air.|Chất rắn gần như toàn không khí.|Aerogel
+g|1931|Ernst Ruska;Max Knoll|DE:Berlin|Electron microscope|Kính hiển vi điện tử|Electrons see far smaller things than light can.|Electron nhìn được vật nhỏ hơn nhiều so với ánh sáng.|Electron microscope
+l|1931|Linus Pauling;John C. Slater|US|Hybrid orbitals|Orbital lai hoá|Mixing orbitals explains why carbon points four ways.|Trộn orbital giải thích vì sao carbon hướng ra bốn phía.|Orbital hybridisation
+p|1932|James Chadwick|GB:Cambridge|Neutron|=|The missing neutral particle of the nucleus.|Hạt trung hoà còn thiếu của hạt nhân.|Neutron
+l|1932|Linus Pauling|US:Pasadena|Electronegativity scale|Thang độ âm điện|It ranks how strongly atoms pull on shared electrons.|Xếp hạng nguyên tử hút electron dùng chung mạnh tới đâu.|Electronegativity
+s|1932|Charles Glen King;Albert Szent-Györgyi|US:Pittsburgh;HU:Szeged|Vitamin C cures scurvy|Vitamin C chữa bệnh scurvy|Hexuronic acid turned out to be the long-sought vitamin.|Hexuronic acid hoá ra chính là vitamin được tìm bấy lâu.|Charles Glen King
+c|1932|Hans Adolf Krebs;Kurt Henseleit|DE:Freiburg|Urea cycle|Chu trình urea|How the liver turns waste nitrogen into urea.|Cách gan biến nitrogen thải thành urea.|Urea cycle
+s|1932|Gerhard Domagk;Josef Klarer;Fritz Mietzsch|DE:Wuppertal|Prontosil|=|The first sulfa drug: it stopped infections inside the body.|Thuốc sulfa đầu tiên: chặn nhiễm trùng ngay trong cơ thể.|Prontosil
+s|1933|Gilbert N. Lewis|US:Berkeley|Pure heavy water|Nước nặng tinh khiết|He split away light water by electrolysis.|Ông tách bớt nước thường bằng điện phân.|Heavy water
+h|1933|Eric Fawcett;Reginald Gibson|GB:Northwich|Polyethylene by high pressure|Polyethylene nhờ áp suất cao|A leak let in oxygen and a white wax formed.|Chỗ rò cho oxygen lọt vào và sáp trắng hình thành.|Polyethylene
+l|1935|Edward D. Hughes;Christopher Kelk Ingold|GB:London|How substitutions happen (SN1, SN2)|Phản ứng thế diễn ra thế nào (SN1, SN2)|He named and explained reaction paths step by step.|Ông đặt tên và giải thích đường đi của phản ứng từng bước.|Nucleophilic substitution
+s|1933|Tadeusz Reichstein@PL;Norman Haworth@GB|CH:Zürich;GB:Birmingham|Vitamin C synthesis|Tổng hợp vitamin C|The first vitamin made in the laboratory.|Vitamin đầu tiên được làm trong phòng thí nghiệm.|Tadeusz Reichstein
+p|1934|Irène Joliot-Curie;Frédéric Joliot-Curie|FR:Paris|Artificial radioactivity|Phóng xạ nhân tạo|They made ordinary elements radioactive.|Họ làm cho nguyên tố thường trở nên phóng xạ.|Irène Joliot-Curie
+b|1934|J. D. Bernal;Dorothy Hodgkin|GB:Cambridge|First X-ray pattern of a protein|Ảnh nhiễu xạ tia X đầu tiên của protein|Wet pepsin crystals gave sharp spots.|Tinh thể pepsin ướt cho đốm rõ nét.|Y;Dorothy Hodgkin
+s|1934|Hans Andersag|DE:Wuppertal|Chloroquine|=|It became the main malaria drug after the war.|Sau chiến tranh nó thành thuốc sốt rét chính.|Chloroquine
+s|1934|Adolf Butenandt|DE|Progesterone|=|Four groups isolated the pregnancy hormone that year.|Bốn nhóm cùng tách được hormone thai kì trong năm đó.|Progesterone
+g|1934|Arnold Orville Beckman|US:Pasadena|pH meter|Máy đo pH|Built to test the sourness of lemon juice.|Làm ra để đo độ chua của nước chanh.|PH meter
+s|1935|Ernst Laqueur@DE|NL:Amsterdam|Testosterone|=|Isolated from bull testes; made from cholesterol the same year.|Tách từ tinh hoàn bò; cùng năm được làm từ cholesterol.|Y;Testosterone
+s|1935|Wendell Meredith Stanley|US:Princeton|A virus as crystals|Virus ở dạng tinh thể|Tobacco mosaic virus could be stored like a chemical.|Virus khảm thuốc lá cất giữ được như hoá chất.|Wendell Meredith Stanley
+l|1935|Henry Eyring@MX;Michael Polanyi@HU|US:Princeton;GB:Manchester|Transition state theory|Thuyết trạng thái chuyển tiếp|Reacting molecules pass over an energy hill.|Phân tử phản ứng phải vượt qua một ngọn đồi năng lượng.|Transition state theory
+h|1938|Katharine Burr Blodgett|US:Schenectady|Invisible glass|Thuỷ tinh vô hình|Layers one molecule thick stopped glare.|Các lớp dày một phân tử làm hết loá.|Katharine Burr Blodgett
+s|1936|Gerhard Schrader|DE|Tabun|=|A search for insecticides led to the first nerve gas.|Tìm thuốc trừ sâu lại ra chất độc thần kinh đầu tiên.|Tabun (nerve agent)
+l|1937|Hans Adolf Krebs@DE|GB:Sheffield|Citric acid cycle|Chu trình citric acid|How cells burn food step by step.|Cách tế bào đốt thức ăn từng bước.|Citric acid cycle
+u|1937|Otto Bayer|DE:Leverkusen|Polyurethane|=|Now in foam mattresses, shoes and paint.|Nay có trong nệm mút, giày và sơn.|Polyurethane
+s|1937|Conrad Elvehjem|US:Madison|Niacin cures pellagra|Niacin chữa bệnh pellagra|A simple acid was the missing vitamin.|Một acid đơn giản chính là vitamin còn thiếu.|Conrad Elvehjem
+s|1937|Daniel Bovet@CH|FR:Paris|First antihistamine|Thuốc kháng histamine đầu tiên|The start of allergy medicine.|Khởi đầu của thuốc dị ứng.|Daniel Bovet
+s|1937|Michael Sveda|US|Cyclamate|=|A graduate student's cigarette tasted sweet.|Điếu thuốc của một nghiên cứu sinh bỗng có vị ngọt.|Cyclamate
+u|1938|Roy J. Plunkett|US|Teflon (PTFE)|=|A gas cylinder seemed empty, but held a slippery white powder.|Bình khí tưởng rỗng lại chứa bột trắng trơn.|Polytetrafluoroethylene
+s|1938|Albert Hofmann|CH:Basel|LSD|=|Its strong effect on the mind was found in 1943.|Tác động mạnh lên tâm trí được thấy năm 1943.|LSD
+p|1938|Otto Hahn;Fritz Strassmann;Lise Meitner@AT|DE:Berlin|Nuclear fission|Phân hạch hạt nhân|Barium turned up where uranium had been: the nucleus had split.|Có barium ở chỗ vốn là uranium: hạt nhân đã vỡ đôi.|Nuclear fission
+u|1932|Russell Games Slayter|US|Glass wool|Bông thuỷ tinh|Fine glass threads keep heat in.|Sợi thuỷ tinh mảnh giữ nhiệt.|Fiberglass
+u|1938|Paul Schlack|DE:Berlin|Nylon 6 (Perlon)|=|A nylon made from a single starting ring.|Loại nylon làm từ một vòng ban đầu.|Nylon 6
+h|1938|Stephen Brunauer@HU;Paul Hugh Emmett;Edward Teller@HU|US|BET surface area|Diện tích bề mặt BET|Gas sticking to powder tells its surface area.|Lượng khí bám vào bột cho biết diện tích bề mặt.|BET theory
+s|1939|Paul Hermann Müller|CH:Basel|DDT kills insects|DDT diệt côn trùng|It saved many from malaria, then harmed birds.|Nó cứu nhiều người khỏi sốt rét, rồi gây hại cho chim.|DDT
+s|1939|Edward Adelbert Doisy|US:St. Louis|Vitamin K structure|Cấu trúc vitamin K|The vitamin that lets blood clot; Henrik Dam found it.|Vitamin giúp máu đông; Henrik Dam là người tìm ra nó.|Vitamin K
+m|1939|Linus Pauling|US|The Nature of the Chemical Bond|=|A book that taught chemists to think in orbitals and shapes.|Cuốn sách dạy nhà hoá học nghĩ bằng orbital và hình dạng.|Y
+s|1939|René Dubos@FR|US:New York|Gramicidin|=|A soil germ yielded the first antibiotic used in clinics.|Vi khuẩn đất cho kháng sinh đầu tiên dùng trong điều trị.|René Dubos
+s|1940|Martin Kamen@CA;Sam Ruben|US:Berkeley|Carbon-14|=|The isotope that dates old bones and wood.|Đồng vị giúp tính tuổi xương và gỗ cổ.|Carbon-14
+s|1940|Howard Florey@AU;Ernst Chain@DE;Norman Heatley|GB:Oxford|Penicillin as a drug|Penicillin thành thuốc|Purified mould juice cured infected mice.|Nước nấm mốc tinh chế chữa khỏi chuột nhiễm trùng.|Howard Florey
+s|1940|Selman Waksman;H. Boyd Woodruff|US|Actinomycin|=|The first antibiotic from soil bacteria called actinomycetes.|Kháng sinh đầu tiên từ xạ khuẩn trong đất.|Dactinomycin
+u|1941|John Rex Whinfield;James Tennant Dickson|GB:Manchester|PET polyester|Polyester PET|Now in drink bottles and clothes.|Nay có trong chai nước và quần áo.|Polyethylene terephthalate
+s|1941|Herschel K. Mitchell;Esmond E. Snell;Roger J. Williams|US:Austin|Folic acid|=|Named after leaves: it came from tonnes of spinach.|Tên gọi theo “lá”: lấy từ hàng tấn rau bina.|Folate
+h|1941|Archer Martin;Richard Synge|GB:Leeds|Partition chromatography|Sắc kí phân bố|Two liquids separate very similar molecules.|Hai chất lỏng tách được những phân tử rất giống nhau.|Partition chromatography
+h|1940|William Justin Kroll@LU|US|Kroll process for titanium|Quy trình Kroll làm titanium|Magnesium frees titanium metal for aircraft.|Magnesium giải phóng titanium để làm máy bay.|William Justin Kroll
+u|1942|Harry Coover|US|Superglue|Keo siêu dính|Too sticky for gun sights, perfect as glue.|Quá dính để làm ống ngắm, lại hợp làm keo.|Cyanoacrylate
+s|1942|Louis Fieser|US:Cambridge|Napalm|=|A thickened petrol that caused terrible burns in war.|Xăng làm đặc gây bỏng khủng khiếp trong chiến tranh.|Napalm
+s|1943|Albert Schatz;Selman Waksman|US|Streptomycin|=|The first cure for tuberculosis.|Thuốc đầu tiên chữa được lao.|Streptomycin
+c|1944|Robert Burns Woodward;William von Eggers Doering|US:Cambridge|Quinine synthesis|Tổng hợp quinine|A landmark in building complex molecules.|Dấu mốc trong việc dựng phân tử phức tạp.|Quinine total synthesis
+h|1944|Archer Martin;A. H. Gordon;R. Consden|GB:Leeds|Paper chromatography|Sắc kí giấy|A strip of filter paper separates amino acids.|Một dải giấy lọc tách được các amino acid.|Paper chromatography
+l|1944|Oswald Avery@CA;Colin MacLeod@CA;Maclyn McCarty|US:New York|Genes are made of DNA|Gene làm từ DNA|DNA alone passed a trait from one germ to another.|Chỉ riêng DNA cũng chuyển được tính trạng giữa vi khuẩn.|Avery–MacLeod–McCarty experiment
+p|1945|Felix Bloch@CH;Edward Mills Purcell|US|Nuclear magnetic resonance|Cộng hưởng từ hạt nhân|Atoms in a magnet answer to radio waves. It now reads molecules and scans bodies.|Nguyên tử trong nam châm đáp lại sóng radio. Nay dùng đọc phân tử và chụp cơ thể.|Timeline of chemistry
+b|1945|Dorothy Hodgkin|GB:Oxford|Structure of penicillin|Cấu trúc penicillin|X-rays revealed its strained four-membered ring.|Tia X cho thấy vòng bốn cạnh bị căng.|Dorothy Hodgkin
+u|1946|Earl Tupper|US|Tupperware|=|Sealed boxes brought polyethylene into kitchens.|Hộp kín đưa polyethylene vào bếp.|Tupperware
+s|1945|Benjamin Minge Duggar|US|Chlortetracycline|=|The first tetracycline antibiotic, golden yellow.|Kháng sinh tetracycline đầu tiên, màu vàng óng.|Chlortetracycline
+h|1946|Willard Libby|US:Chicago|Radiocarbon dating|Tính tuổi bằng carbon phóng xạ|The remaining carbon-14 tells the age of once-living things.|Lượng carbon-14 còn lại cho biết tuổi của vật từng sống.|Radiocarbon dating
+b|1946|Robert Robinson|GB:Oxford|Structure of strychnine|Cấu trúc strychnine|Seven joined rings, solved 128 years after its isolation.|Bảy vòng dính nhau, giải được sau 128 năm kể từ khi tách.|Y;Robert Robinson (chemist)
+l|1950|Melvin Calvin;Andrew Benson;James Bassham|US:Berkeley|Calvin cycle|Chu trình Calvin|Carbon-14 traced how plants turn air into sugar.|Carbon-14 cho thấy cây biến không khí thành đường ra sao.|Calvin cycle
+s|1947|Mildred Rebstock;Quentin Bartz|US:Detroit|Chloramphenicol|=|Soon the first antibiotic made entirely by synthesis.|Sớm trở thành kháng sinh đầu tiên được tổng hợp hoàn toàn.|Chloramphenicol
+h|1947|Erika Cremer@DE|AT:Innsbruck|Gas chromatography|Sắc kí khí|Gas carries a mixture through a tube and sorts it.|Khí đẩy hỗn hợp qua ống và tách từng chất.|Erika Cremer
+s|1948|Philip Showalter Hench;Edward Calvin Kendall|US:Rochester|Cortisone eases arthritis|Cortisone làm dịu viêm khớp|A bedridden patient walked again within days.|Người bệnh nằm liệt đi lại được sau vài ngày.|Cortisone
+s|1949|John Cade|AU:Melbourne|Lithium for the mind|Lithium cho tâm trí|A simple salt calmed bipolar illness.|Một loại muối đơn giản làm dịu bệnh lưỡng cực.|John Cade
+l|1950|Derek Barton|GB|Shape decides reactivity|Hình dạng quyết định phản ứng|How a ring is folded controls what it does.|Cách vòng gấp lại quyết định nó phản ứng ra sao.|Derek Barton
+s|1950|Paul Charpentier|FR|Chlorpromazine|=|The first drug that worked against psychosis.|Thuốc đầu tiên có hiệu quả với loạn thần.|Chlorpromazine
+b|1951|Linus Pauling;Robert Corey;Herman Branson|US:Pasadena|Alpha helix|Xoắn alpha|Proteins coil like springs held by hydrogen bonds.|Protein cuộn như lò xo, giữ bằng liên kết hydrogen.|Alpha helix
+s|1951|Luis E. Miramontes;Carl Djerassi@AT;George Rosenkranz@HU|MX:Mexico City|Norethisterone|=|The hormone behind the first birth-control pills.|Hormone làm nên thuốc tránh thai đầu tiên.|Norethisterone
+h|1951|J. Paul Hogan;Robert Banks|US:Bartlesville|Crystalline polypropylene|Polypropylene kết tinh|A clogged pipe held a new white plastic.|Ống bị nghẹt chứa một loại nhựa trắng mới.|Polypropylene
+s|1951|Thomas J. Kealy;Peter Pauson@DE|US:Pittsburgh|Ferrocene|=|An iron atom between two flat rings, like a sandwich.|Nguyên tử sắt kẹp giữa hai vòng phẳng như bánh kẹp.|Ferrocene
+p|1951|Boris Belousov|RU:Moscow|Oscillating reaction|Phản ứng dao động|A mixture changed colour back and forth by itself.|Hỗn hợp tự đổi màu qua lại.|Belousov–Zhabotinsky reaction
+b|1952|Rosalind Franklin;Raymond Gosling|GB:London|Photo 51 of DNA|Ảnh 51 của DNA|An X-ray cross revealed the helix.|Hình chữ thập trên phim cho thấy dạng xoắn.|Photo 51
+c|1952|Stanley Miller;Harold Urey|US:Chicago|Miller–Urey experiment|Thí nghiệm Miller–Urey|Sparks in simple gases made amino acids. It was published in 1953.|Tia lửa trong khí đơn giản tạo ra amino acid. Công bố năm 1953.|Miller–Urey experiment
+s|1952|J. M. McGuire;Abelardo Aguilar@PH|US|Erythromycin|=|It came from soil collected in the Philippines.|Nó đến từ mẫu đất lấy ở Philippines.|Erythromycin
+h|1952|Alan Walsh@GB|AU:Melbourne|Atomic absorption spectroscopy|Quang phổ hấp thụ nguyên tử|It finds traces of metals in water and food.|Phát hiện vết kim loại trong nước và thức ăn.|Timeline of chemistry
+b|1953|James Watson@US;Francis Crick@GB|GB:Cambridge|Double helix of DNA|Chuỗi xoắn kép DNA|Two strands hold the code of life, paired letter by letter.|Hai sợi giữ mã sự sống, ghép cặp từng chữ.|Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid
+c|1953|Karl Ziegler@DE;Giulio Natta@IT|DE:Mülheim;IT:Milan|Ziegler–Natta catalysts|Xúc tác Ziegler–Natta|They grow straight plastic chains at low pressure.|Chúng cho mạch nhựa thẳng ở áp suất thấp.|Ziegler–Natta catalyst
+s|1953|Vincent du Vigneaud|US:New York|Oxytocin synthesis|Tổng hợp oxytocin|The first peptide hormone made in the laboratory.|Hormone peptide đầu tiên được làm trong phòng thí nghiệm.|Oxytocin
+u|1953|Hermann Schnell;Daniel Fox|DE;US|Polycarbonate plastic|Nhựa polycarbonate|Tough and clear, used in helmets and discs.|Bền và trong, dùng làm mũ bảo hiểm và đĩa.|Polycarbonate
+c|1954|Georg Wittig|DE:Tübingen|Wittig reaction|Phản ứng Wittig|It places a double bond exactly where wanted.|Phản ứng đặt liên kết đôi đúng chỗ mong muốn.|Wittig reaction
+c|1954|Robert Burns Woodward|US:Cambridge|Strychnine synthesis|Tổng hợp strychnine|One of the most tangled natural molecules built by hand.|Một trong những phân tử thiên nhiên rối nhất được dựng bằng tay người.|Strychnine total synthesis
+g|1954|Daryl Chapin;Calvin Fuller;Gerald Pearson|US|Silicon solar cell|Pin mặt trời silicon|About 6% efficient: the first useful one.|Hiệu suất khoảng 6%: loại dùng được đầu tiên.|Daryl Chapin
+u|1954|Tracy Hall|US:Schenectady|Synthetic diamond|Kim cương nhân tạo|Heat and huge pressure turned carbon to diamond.|Nhiệt và áp suất cực lớn biến carbon thành kim cương.|Synthetic diamond
+s|1955|Leo Sternbach@HR|US|Chlordiazepoxide (Librium)|=|The first benzodiazepine calming drug.|Thuốc an thần nhóm benzodiazepine đầu tiên.|Y
+b|1955|Frederick Sanger|GB:Cambridge|Sequence of insulin|Trình tự insulin|The first protein read amino acid by amino acid.|Protein đầu tiên được đọc từng amino acid.|Frederick Sanger
+c|1957|Herbert C. Brown|US:West Lafayette|Hydroboration|=|Boron adds water to double bonds the “wrong” way round.|Boron giúp cộng nước vào liên kết đôi theo chiều “ngược”.|Hydroboration–oxidation reaction
+b|1956|Dorothy Hodgkin|GB:Oxford|Structure of vitamin B12|Cấu trúc vitamin B12|The largest molecule mapped by X-rays at that time.|Phân tử lớn nhất được vẽ bằng tia X lúc đó.|Y;Dorothy Hodgkin
+l|1956|Rudolph A. Marcus@CA|US|Marcus theory|Thuyết Marcus|It explains how fast an electron jumps between molecules.|Thuyết giải thích electron nhảy giữa hai phân tử nhanh chậm ra sao.|Marcus theory
+s|1957|Alick Isaacs;Jean Lindenmann@CH|GB:London|Interferon|=|Cells release it to warn others of a virus.|Tế bào tiết ra nó để báo cho nhau có virus.|Interferon
+b|1958|John Kendrew|GB:Cambridge|First protein in 3D: myoglobin|Protein đầu tiên ở dạng 3D: myoglobin|A knotted chain, far messier than expected.|Một chuỗi gấp khúc, rối hơn dự đoán nhiều.|Myoglobin
+u|1958|Joseph Shivers|US|Spandex|=|A thread that stretches to several times its length.|Sợi co giãn gấp nhiều lần chiều dài.|Spandex
+s|1958|Paul Janssen|BE|Haloperidol|=|A strong medicine for psychosis.|Thuốc mạnh trị loạn thần.|Haloperidol
+s|1958|Macfarlan Smith|GB:Edinburgh|Denatonium|=|The bitterest substance known, added to stop people drinking poisons.|Chất đắng nhất từng biết, cho thêm để không ai uống nhầm chất độc.|Denatonium
+u|1959|Lewis Urry@CA|US|Alkaline battery|Pin kiềm|The long-lasting battery in most toys and torches.|Loại pin bền có trong hầu hết đồ chơi và đèn pin.|Lewis Urry
+h|1959|Alastair Pilkington|GB|Float glass|Kính nổi|Molten glass floats on tin and comes out perfectly flat.|Thuỷ tinh lỏng nổi trên thiếc và ra tấm phẳng tuyệt đối.|Y
+b|1959|Max Perutz@AT|GB:Cambridge|Structure of haemoglobin|Cấu trúc hemoglobin|It showed how blood picks up oxygen.|Cho thấy máu nhận oxygen thế nào.|Hemoglobin
+c|1960|Robert Burns Woodward|US:Cambridge|Chlorophyll synthesis|Tổng hợp chlorophyll|The green of leaves built from small parts.|Màu xanh của lá được dựng từ những phần nhỏ.|Y;Robert Burns Woodward
+g|1960|Theodore Maiman|US:Malibu|Laser|=|Its pure light now follows single reactions.|Ánh sáng thuần của nó nay theo dõi từng phản ứng.|Laser
+s|1961|Stewart Adams;John Nicholson|GB:Nottingham|Ibuprofen|=|Tested against its inventor's own headache.|Được thử để chữa chính cơn đau đầu của người phát minh.|Ibuprofen
+c|1962|Neil Bartlett@GB|CA:Vancouver|First noble gas compound|Hợp chất khí hiếm đầu tiên|Xenon was no longer “inert”.|Xenon không còn “trơ” nữa.|Xenon hexafluoroplatinate
+c|1962|George Olah@HU|CA|Stable carbocations in superacid|Carbocation bền trong siêu acid|Short-lived ions held still long enough to study.|Ion sống rất ngắn được giữ lại đủ lâu để nghiên cứu.|Timeline of chemistry
+s|1962|James Black|GB|Propranolol|=|The first widely used beta blocker for the heart.|Thuốc chẹn beta đầu tiên dùng rộng rãi cho tim.|Y;Propranolol
+s|1962|George Lesher|US|Nalidixic acid|=|The first of the quinolone antibiotics.|Kháng sinh đầu tiên của nhóm quinolone.|Nalidixic acid
+g|1962|Nick Holonyak|US|Visible light LED|Đèn LED phát sáng nhìn thấy|A gallium compound glowed red.|Hợp chất gallium phát sáng đỏ.|Nick Holonyak
+h|1963|Robert Bruce Merrifield|US:New York|Solid-phase peptide synthesis|Tổng hợp peptide trên pha rắn|Chains grow on tiny beads, so washing is easy.|Mạch lớn dần trên hạt nhỏ, nên rửa rất dễ.|Peptide synthesis
+l|1963|Ralph Pearson|US|Hard and soft acids and bases|Acid và base cứng, mềm|Like prefers like when ions pair up.|Ion ghép cặp theo kiểu “giống tìm giống”.|HSAB theory
+s|1964|Jerome Horwitz|US:Detroit|Zidovudine (AZT)|=|Made against cancer, later the first HIV drug.|Làm ra để trị ung thư, về sau là thuốc HIV đầu tiên.|Zidovudine
+l|1964|Walter Kohn@AT;Pierre Hohenberg@FR|FR:Paris|Density functional theory|Thuyết phiếm hàm mật độ|Electron density alone gives a molecule's energy.|Chỉ cần mật độ electron là tính được năng lượng phân tử.|Density functional theory
+u|1965|Stephanie Kwolek|US:Wilmington|Kevlar|=|A fibre five times stronger than steel for its weight.|Sợi bền gấp năm lần thép cùng khối lượng.|Kevlar
+s|1965|Wang Yinglai;Niu Jingyi|CN:Shanghai|Synthetic insulin|Insulin tổng hợp|Chinese teams built a working protein by hand.|Các nhóm Trung Quốc dựng được một protein hoạt động.|Y;Niu Jingyi
+l|1965|Robert Burns Woodward;Roald Hoffmann@PL|US:Cambridge|Woodward–Hoffmann rules|Quy tắc Woodward–Hoffmann|Orbital symmetry decides how rings open and close.|Tính đối xứng của orbital quyết định vòng mở và khép ra sao.|Woodward–Hoffmann rules
+c|1965|Geoffrey Wilkinson|GB:London|Wilkinson's catalyst|Xúc tác Wilkinson|A dissolved rhodium compound adds hydrogen gently.|Hợp chất rhodium tan giúp cộng hydrogen nhẹ nhàng.|Wilkinson's catalyst
+s|1965|James M. Schlatter|US|Aspartame|=|He licked his finger and found a sweetener.|Ông liếm ngón tay và tìm ra chất tạo ngọt.|Aspartame
+c|1966|Hitoshi Nozaki;Ryōji Noyori|JP:Kyoto|Asymmetric catalysis|Xúc tác bất đối xứng|A copper complex made more of one mirror form.|Phức copper tạo nhiều hơn một dạng trong cặp đối xứng gương.|Y;Ryōji Noyori;Timeline of chemistry
+s|1966|Monroe Wall;Mansukh Wani@IN|US|Camptothecin|=|A cancer-fighting substance from a Chinese tree.|Chất chống ung thư từ cây hỉ ở Trung Quốc.|Camptothecin
+s|1967|Charles J. Pedersen@KR|US|Crown ethers|Ether vương miện|Ring molecules that wear a metal ion like a crown.|Phân tử vòng ôm ion kim loại như đội vương miện.|Crown ether
+u|1968|George H. Heilmeier|US|Liquid crystal display|Màn hình tinh thể lỏng|A voltage switches a liquid from clear to cloudy.|Điện áp làm chất lỏng từ trong hoá đục.|Liquid-crystal display
+u|1968|Spencer Silver|US|Sticky-note glue|Keo giấy nhớ|A weak glue that peels off again and again.|Loại keo yếu, bóc ra dán lại nhiều lần.|Spencer Silver
+b|1969|Dorothy Hodgkin|GB:Oxford|Structure of insulin|Cấu trúc insulin|Solved after 35 years of work.|Giải được sau 35 năm miệt mài.|Dorothy Hodgkin
+u|1970|Robert D. Maurer;Donald Keck;Peter C. Schultz|US:Corning|Low-loss optical fibre|Sợi quang ít hao hụt|Very pure glass carries light for kilometres.|Thuỷ tinh rất tinh khiết dẫn ánh sáng nhiều kilômét.|Optical fiber
+m|1970|John Pople@GB|US:Pittsburgh|Gaussian program|Chương trình Gaussian|Computers could now work out molecules for any chemist.|Máy tính giờ tính được phân tử cho mọi nhà hoá học.|Gaussian (software)
+c|1971|Yves Chauvin|FR|How metathesis works|Cơ chế hoán vị olefin|A metal–carbon double bond passes from hand to hand.|Liên kết đôi kim loại–carbon chuyền từ tay này sang tay khác.|Timeline of chemistry
+s|1971|Tu Youyou|CN:Beijing|Artemisinin|=|An old herbal book led to a new malaria cure; the pure substance came in 1972.|Sách thuốc cổ dẫn tới thuốc sốt rét mới; chất tinh khiết có năm 1972.|Tu Youyou
+b|1971|Monroe Wall;Mansukh Wani@IN|US|Paclitaxel (Taxol)|=|A cancer drug from yew bark.|Thuốc ung thư từ vỏ cây thuỷ tùng.|Paclitaxel
+c|1971|Tsutomu Mizoroki|JP:Tokyo|Heck reaction|Phản ứng Heck|Palladium joins a ring to a double bond; Heck reported it in 1972.|Palladium nối vòng với liên kết đôi; Heck công bố năm 1972.|Heck reaction
+c|1972|Robert Burns Woodward;Albert Eschenmoser@CH|US:Cambridge;CH:Zürich|Vitamin B12 synthesis|Tổng hợp vitamin B12|About a hundred people worked for over ten years.|Khoảng một trăm người làm hơn mười năm.|Vitamin B12 total synthesis
+u|1972|Akira Fujishima;Kenichi Honda|JP|Water split by light|Ánh sáng tách nước|Titanium dioxide in sunlight made hydrogen.|Titanium dioxide dưới ánh nắng sinh ra hydrogen.|Photocatalysis
+s|1973|Akira Endo|JP:Tokyo|Mevastatin, the first statin|Mevastatin, statin đầu tiên|A mould substance that lowers cholesterol.|Chất từ nấm mốc làm giảm cholesterol.|Y
+h|1973|Paul Lauterbur|US:Stony Brook|Magnetic resonance imaging|Chụp cộng hưởng từ|Magnets and radio waves drew the inside of water tubes.|Nam châm và sóng radio vẽ được bên trong ống nước.|Paul Lauterbur
+l|1974|Mario Molina@MX;F. Sherwood Rowland|US:Irvine|CFCs harm the ozone layer|CFC làm hại tầng ozone|Spray-can gases break up ozone high in the air.|Khí trong bình xịt phá ozone trên cao.|Mario Molina
+c|1975|Kenkichi Sonogashira|JP:Osaka|Sonogashira coupling|Ghép nối Sonogashira|It joins triple bonds to rings with palladium and copper.|Nối liên kết ba với vòng nhờ palladium và copper.|Sonogashira coupling

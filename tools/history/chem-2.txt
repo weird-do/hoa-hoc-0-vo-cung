@@ -1,0 +1,131 @@
+s|1800|William Cruickshank|GB:London|Carbon monoxide told apart|Phân biệt carbon monoxide|William Cruickshank showed the poisonous gas holds only carbon and oxygen.|William Cruickshank cho thấy khí độc này chỉ có carbon và oxygen.|Carbon monoxide
+l|1801|John Dalton|GB:Manchester|Dalton's law of partial pressures|Định luật áp suất riêng phần Dalton|Each gas in a mixture pushes as if it were alone.|Mỗi khí trong hỗn hợp gây áp suất như khi ở một mình.|Dalton's law
+l|1802|Joseph Louis Gay-Lussac|FR|Gas volume grows with temperature|Thể tích khí tăng theo nhiệt độ|He measured that all gases expand by the same share per degree.|Ông đo được mọi khí nở cùng một tỉ lệ cho mỗi độ.|Joseph Louis Gay-Lussac
+h|1802|Thomas Wedgwood;Humphry Davy|GB:London|Pictures with silver nitrate|Ảnh bằng silver nitrate|Light drew images on treated paper, but they soon faded.|Ánh sáng vẽ hình lên giấy tẩm chất, nhưng hình sớm mất.|Thomas Wedgwood (photographer)
+l|1803|William Henry|GB:Manchester|Henry's law|Định luật Henry|The more a gas presses on a liquid, the more of it dissolves.|Khí ép lên chất lỏng càng mạnh thì tan càng nhiều.|Henry's law
+s|1804|Friedrich Sertürner|DE:Paderborn|Morphine|=|The first active substance ever isolated from a plant, opium poppy.|Hoạt chất đầu tiên tách được từ cây, ở đây là cây thuốc phiện.|Morphine
+h|1805|Luigi Brugnatelli|IT|Electroplating|Mạ điện|He used Volta's pile to cover silver with gold.|Ông dùng pin Volta phủ vàng lên bạc.|Electroplating
+s|1806|Louis Nicolas Vauquelin;Pierre Jean Robiquet|FR|Asparagine|=|The first amino acid isolated, from asparagus juice.|Amino acid đầu tiên tách được, từ nước măng tây.|Asparagine
+l|1808|Joseph Louis Gay-Lussac|FR|Law of combining volumes|Định luật thể tích kết hợp|Gases react in simple whole-number volumes.|Các khí phản ứng theo tỉ lệ thể tích là số nguyên đơn giản.|Gay-Lussac's law
+s|1810|William Hyde Wollaston|GB|Cystine|=|He found it in a bladder stone.|Ông tìm thấy nó trong sỏi bàng quang.|Cystine
+s|1810|Pierre Jean Robiquet|FR:Paris|Cantharidin|=|He isolated the blistering agent of the Spanish fly beetle.|Ông tách được chất gây phồng da của bọ cánh cứng Tây Ban Nha.|Cantharidin
+l|1811|Amedeo Avogadro|IT|Avogadro's law|Định luật Avogadro|Equal volumes of gas hold equal numbers of molecules.|Thể tích khí bằng nhau chứa số phân tử bằng nhau.|Avogadro's law
+c|1811|Gottlieb Kirchhoff@DE|RU|Sugar from starch with acid|Đường từ tinh bột nhờ acid|Acid turned starch into sugar without being used up: early catalysis.|Acid biến tinh bột thành đường mà không bị dùng hết: xúc tác thời đầu.|Gottlieb Kirchhoff
+s|1812|Pierre Louis Dulong|FR|Nitrogen trichloride|=|The violent explosive cost him a finger and an eye.|Chất nổ dữ dội này làm ông mất một ngón tay và một mắt.|Nitrogen trichloride
+s|1812|John Davy|GB|Phosgene|=|He made it with sunlight from carbon monoxide and chlorine.|Ông dùng ánh nắng cho carbon monoxide kết hợp với chlorine.|Phosgene
+l|1812|Friedrich Mohs|DE|Mohs hardness scale|Thang độ cứng Mohs|A harder mineral scratches a softer one, from talc to diamond.|Khoáng cứng hơn rạch được khoáng mềm hơn, từ talc tới kim cương.|Mohs scale
+l|1813|Jöns Jacob Berzelius|SE:Stockholm|Letters as element symbols|Kí hiệu nguyên tố bằng chữ|He proposed the letters and formulas we still write today.|Ông đề xuất chữ và công thức mà ta vẫn viết ngày nay.|Jöns Jacob Berzelius
+s|1814|Wilhelm Sattler;Friedrich Russ|DE:Schweinfurt|Paris green|Xanh Paris|A bright copper-arsenic pigment, later a rat and insect poison.|Chất màu copper-arsenic rực rỡ, về sau làm thuốc diệt chuột và sâu.|Paris green
+p|1814|Joseph von Fraunhofer|DE|Dark lines in sunlight|Vạch tối trong ánh sáng Mặt Trời|He mapped hundreds of missing colours, later used to identify elements.|Ông vẽ hàng trăm vạch màu bị thiếu, về sau dùng để nhận ra nguyên tố.|Fraunhofer lines
+l|1815|William Prout|GB|Prout's hypothesis|Giả thuyết Prout|He guessed that every atom is built from hydrogen.|Ông đoán mọi nguyên tử đều ghép từ hydrogen.|Prout's hypothesis
+s|1815|Michel Eugène Chevreul|FR|Cholesterol named|Đặt tên cho cholesterol|He purified the waxy matter of gallstones.|Ông tinh chế chất sáp trong sỏi mật.|Cholesterol
+g|1815|Humphry Davy|GB|Miner's safety lamp|Đèn an toàn cho thợ mỏ|A wire mesh kept the flame from setting off mine gas.|Lưới kim loại ngăn ngọn lửa làm nổ khí mỏ.|Davy lamp
+s|1817|Pierre Joseph Pelletier;Joseph Bienaimé Caventou|FR:Paris|Chlorophyll|=|They named the green matter of leaves.|Họ đặt tên cho chất xanh của lá.|Chlorophyll
+s|1818|Pierre Joseph Pelletier;Joseph Bienaimé Caventou|FR:Paris|Strychnine|=|A strong poison from the St Ignatius bean.|Chất độc mạnh từ hạt mã tiền.|Strychnine
+s|1818|Louis Jacques Thénard|FR|Hydrogen peroxide|=|He called it “oxidised water”.|Ông gọi nó là “nước bị oxi hoá”.|Hydrogen peroxide
+s|1819|Friedlieb Ferdinand Runge|DE|Caffeine|=|Goethe handed him coffee beans; he took out pure caffeine.|Goethe đưa ông hạt cà phê; ông tách được caffeine tinh khiết.|Caffeine
+l|1819|Pierre Louis Dulong;Alexis Thérèse Petit|FR:Paris|Dulong–Petit law|Định luật Dulong–Petit|Heat needed per atom is nearly the same for many solids.|Nhiệt cần cho mỗi nguyên tử gần như nhau ở nhiều chất rắn.|Dulong–Petit law
+l|1819|Eilhard Mitscherlich|DE|Isomorphism|Đồng hình|Compounds of similar make-up form crystals of the same shape.|Hợp chất có thành phần giống nhau tạo tinh thể cùng hình.|Eilhard Mitscherlich
+s|1819|John Kidd|GB|Naphthalene|=|He described the white crystals from coal tar.|Ông mô tả tinh thể trắng lấy từ nhựa than đá.|Naphthalene
+s|1820|Pierre Joseph Pelletier;Joseph Bienaimé Caventou|FR:Paris|Quinine|=|The malaria drug, isolated from cinchona bark.|Thuốc trị sốt rét, tách từ vỏ cây canh-ki-na.|Quinine
+s|1820|Henri Braconnot|FR:Nancy|Glycine|=|He boiled gelatin with sulfuric acid.|Ông đun gelatin với sulfuric acid.|Glycine
+p|1821|Thomas Johann Seebeck|DE|Thermoelectric effect|Hiệu ứng nhiệt điện|Two metals joined at different temperatures made a current.|Hai kim loại nối nhau ở nhiệt độ khác nhau tạo ra dòng điện.|Thermoelectric effect
+s|1820|Michael Faraday|GB:London|Hexachloroethane and tetrachloroethylene|Hexachloroethane và tetrachloroethylene|The first compounds of only carbon and chlorine.|Những hợp chất đầu tiên chỉ có carbon và chlorine.|Hexachloroethane
+s|1822|Georges-Simon Serullas|FR|Iodoform|=|The yellow solid later became a wound disinfectant.|Chất rắn vàng về sau dùng sát trùng vết thương.|Iodoform
+c|1823|Johann Wolfgang Döbereiner|DE:Jena|Platinum lights hydrogen|Platinum châm lửa hydrogen|Platinum sponge made hydrogen burn in air, giving the first gas lighter.|Platinum xốp làm hydrogen cháy trong không khí, thành bật lửa khí đầu tiên.|Döbereiner's lamp
+p|1823|Michael Faraday|GB:London|Liquid chlorine|Hoá lỏng chlorine|Pressure and cold turned a gas into a liquid.|Áp suất và lạnh biến khí thành chất lỏng.|Michael Faraday
+l|1823|Michel Eugène Chevreul|FR|What fats are made of|Mỡ làm từ gì|Fats split into glycerol and fatty acids.|Mỡ tách thành glycerol và acid béo.|Michel Eugène Chevreul
+u|1824|Joseph Aspdin|GB:Leeds|Portland cement|Xi măng Portland|The grey powder behind most modern concrete.|Bột xám làm nên hầu hết bê tông ngày nay.|Portland cement
+s|1825|Michael Faraday|GB:London|Benzene|=|He found it in the oil left by lighting gas.|Ông tìm thấy nó trong dầu còn lại của khí thắp đèn.|Benzene
+l|1825|Friedrich Wöhler;Justus von Liebig|DE|Isomers|Đồng phân|Two different substances had the same formula.|Hai chất khác nhau lại có cùng công thức.|Y
+s|1826|Otto Unverdorben|DE|Aniline|=|He distilled indigo and got the base of later dyes.|Ông chưng cất chàm và được chất gốc của các màu nhuộm sau này.|Aniline
+s|1826|Pierre Jean Robiquet|FR|Alizarin|=|He isolated the red dye of madder root.|Ông tách được màu đỏ của rễ cây thiên thảo.|Alizarin
+u|1826|John Walker|GB:Stockton-on-Tees|Friction match|Diêm quẹt|A coated stick lit when struck on rough paper.|Que tẩm chất cháy khi quẹt vào giấy nhám.|John Walker (inventor)
+h|1826|Nicéphore Niépce|FR|First lasting photograph|Bức ảnh đầu tiên giữ được|Bitumen hardened in light for hours or days.|Nhựa đường cứng lại khi phơi sáng nhiều giờ hoặc nhiều ngày.|View from the Window at Le Gras
+p|1827|Robert Brown|GB|Brownian motion|Chuyển động Brown|Tiny grains jiggled in water, later proof of molecules.|Hạt nhỏ rung lắc trong nước, về sau là bằng chứng về phân tử.|Brownian motion
+l|1827|William Prout|GB|Food groups: sugars, fats, proteins|Nhóm thức ăn: đường bột, béo, đạm|He sorted food into the three groups we still use.|Ông chia thức ăn thành ba nhóm mà nay vẫn dùng.|William Prout
+s|1827|William Christopher Zeise|DK:Copenhagen|Zeise's salt|Muối Zeise|A platinum salt holding ethylene, one of the first organometallic compounds.|Muối platinum giữ ethylene, một trong những hợp chất cơ kim đầu tiên.|Y;Zeise's salt
+c|1828|Friedrich Wöhler|DE:Berlin|Urea made in a flask|Urea làm trong bình|A substance of living things came from plain salts.|Một chất của cơ thể sống được làm từ muối thường.|Wöhler synthesis
+l|1829|Johann Wolfgang Döbereiner|DE:Jena|Triads of elements|Bộ ba nguyên tố|He saw groups of three similar elements, a step towards the periodic table.|Ông thấy các nhóm ba nguyên tố giống nhau, một bước tới bảng tuần hoàn.|Döbereiner's triads
+s|1830|Pierre Jean Robiquet;Antoine Boutron-Charlard|FR|Amygdalin|=|They isolated it from bitter almonds.|Họ tách nó từ hạnh nhân đắng.|Amygdalin
+s|1831|Samuel Guthrie|US|Chloroform|=|Guthrie, Liebig and Soubeiran made it independently.|Guthrie, Liebig và Soubeiran làm ra nó độc lập với nhau.|Chloroform
+h|1831|Peregrine Phillips|GB:Bristol|Contact process|Quy trình tiếp xúc|A platinum catalyst made strong sulfuric acid.|Xúc tác platinum cho sulfuric acid đậm đặc.|Contact process
+g|1831|Justus von Liebig|DE:Giessen|Kaliapparat|=|Five glass bulbs caught carbon dioxide and made organic analysis quick.|Năm bầu thuỷ tinh giữ carbon dioxide, giúp phân tích chất hữu cơ nhanh.|Kaliapparat
+l|1831|Thomas Graham|GB:Glasgow|Graham's law|Định luật Graham|Light gases spread faster than heavy ones.|Khí nhẹ lan nhanh hơn khí nặng.|Graham's law
+s|1832|Pierre Jean Robiquet|FR|Codeine|=|A milder painkiller found in opium.|Thuốc giảm đau nhẹ hơn tìm thấy trong thuốc phiện.|Codeine
+s|1832|Jean-Baptiste Dumas;Auguste Laurent|FR:Paris|Anthracene|=|They found it in coal tar.|Họ tìm thấy nó trong nhựa than đá.|Anthracene
+l|1832|Friedrich Wöhler;Justus von Liebig|DE|Benzoyl radical|Gốc benzoyl|A group of atoms stayed together through many reactions.|Một nhóm nguyên tử đi cùng nhau qua nhiều phản ứng.|Benzoyl group;Y
+s|1833|Anselme Payen;Jean-François Persoz@CH|FR:Paris|Diastase, the first enzyme|Diastase, enzyme đầu tiên|A malt extract turned starch into sugar.|Chất chiết từ mạch nha biến tinh bột thành đường.|Diastase
+l|1833|Michael Faraday|GB:London|Faraday's laws of electrolysis|Định luật điện phân Faraday|The amount split off matches the charge passed.|Lượng chất tách ra tỉ lệ với điện lượng đi qua.|Faraday's laws of electrolysis
+s|1834|Friedlieb Ferdinand Runge|DE|Phenol|=|He extracted “carbolic acid” from coal tar.|Ông chiết “carbolic acid” từ nhựa than đá.|Phenol
+s|1834|Justus von Liebig|DE|Melamine|=|A nitrogen-rich compound that later became hard plastic.|Hợp chất giàu nitrogen, về sau làm nhựa cứng.|Melamine
+s|1834|Jean-Baptiste Dumas;Eugène-Melchior Péligot|FR:Paris|Methanol explained|Hiểu rõ methanol|They found the make-up of wood alcohol and coined “methylene”.|Họ tìm ra thành phần của cồn gỗ và đặt từ “methylene”.|Methanol
+l|1834|Émile Clapeyron|FR|Ideal gas law|Phương trình khí lí tưởng|He joined the gas laws into one equation.|Ông gộp các định luật khí thành một phương trình.|Ideal gas law
+s|1835|Henri Victor Regnault|FR|Vinyl chloride|=|The gas from which PVC is made.|Loại khí dùng làm ra PVC.|Vinyl chloride
+l|1835|Jöns Jacob Berzelius|SE:Stockholm|Catalysis named|Đặt tên cho xúc tác|He coined the word for substances that speed reactions.|Ông đặt từ cho những chất làm phản ứng nhanh hơn.|Catalysis
+s|1836|Edmund Davy|IE:Dublin|Acetylene|=|He made the bright-burning gas by accident.|Ông tình cờ làm ra khí cháy rất sáng này.|Acetylene
+h|1836|James Marsh|GB|Marsh test for arsenic|Phép thử arsenic Marsh|A dark mirror on glass gave poisoners away.|Lớp gương sẫm trên thuỷ tinh vạch mặt kẻ đầu độc.|Marsh test
+g|1836|John Frederic Daniell|GB:London|Daniell cell|Pin Daniell|Zinc and copper gave a steady current for telegraphs.|Kẽm và đồng cho dòng điện ổn định dùng cho điện báo.|Daniell cell
+s|1836|Theodor Schwann|DE:Berlin|Pepsin|=|The first enzyme taken from an animal.|Enzyme đầu tiên lấy từ động vật.|Pepsin
+s|1838|Raffaele Piria@IT|FR|Salicylic acid from willow|Salicylic acid từ cây liễu|He turned willow-bark salicin into the acid.|Ông biến salicin của vỏ liễu thành acid này.|Salicylic acid
+l|1838|Gerardus Johannes Mulder|NL|Proteins named|Đặt tên cho protein|Berzelius suggested the word for the matter Mulder studied.|Berzelius gợi ý từ này cho chất mà Mulder nghiên cứu.|Protein
+l|1838|Anselme Payen|FR:Paris|Cellulose|=|He isolated it from plants and found its formula.|Ông tách nó từ cây và tìm ra công thức.|Cellulose
+h|1838|Moritz von Jacobi@DE|RU:Saint Petersburg|Electrotyping|Đúc điện|Current laid down copper in exact copies of a mould.|Dòng điện phủ đồng thành bản sao đúng khuôn.|Electrotyping
+s|1839|Eduard Simon|DE:Berlin|Polystyrene|=|An oil from tree resin thickened into a jelly.|Dầu từ nhựa cây đặc lại như thạch.|Polystyrene
+h|1839|Louis Daguerre|FR:Paris|Daguerreotype|=|Silver plates and mercury vapour gave sharp photographs.|Bản bạc và hơi thuỷ ngân cho ảnh sắc nét.|Daguerreotype
+u|1839|Charles Goodyear|US|Vulcanised rubber|Cao su lưu hoá|Sulfur and heat made rubber tough and stretchy. He patented it in 1844.|Sulfur và nhiệt làm cao su dai và đàn hồi. Ông được cấp bằng năm 1844.|Vulcanization
+g|1839|William Robert Grove|GB|Fuel cell|Pin nhiên liệu|Hydrogen and oxygen made electricity and water.|Hydrogen và oxygen tạo ra điện và nước.|Fuel cell
+p|1839|Edmond Becquerel|FR:Paris|Photovoltaic effect|Hiệu ứng quang điện (quang voltaic)|Light on electrodes in acid made a voltage.|Ánh sáng chiếu vào điện cực trong acid tạo ra điện áp.|Photovoltaic effect
+s|1839|Christian Friedrich Schönbein@DE|CH:Basel|Ozone|=|He named the sharp smell near electric sparks.|Ông đặt tên cho mùi hắc gần tia lửa điện.|Ozone
+l|1840|Germain Hess@CH|RU:Saint Petersburg|Hess's law|Định luật Hess|The heat of a reaction does not depend on the route.|Nhiệt của phản ứng không phụ thuộc đường đi.|Hess's law
+h|1840|Justus von Liebig|DE:Giessen|Mineral plant food|Phân khoáng cho cây|He argued that plants need minerals, opening the way to fertiliser.|Ông cho rằng cây cần khoáng chất, mở đường cho phân bón.|Justus von Liebig
+l|1840|Jöns Jacob Berzelius|SE|Allotropes|Dạng thù hình|One element can take several forms, like diamond and graphite.|Một nguyên tố có thể có nhiều dạng, như kim cương và than chì.|Allotropy
+s|1841|Alexander Woskresensky|RU|Theobromine|=|He found the bitter substance of cacao beans.|Ông tìm ra chất đắng của hạt ca cao.|Theobromine
+h|1841|Robert Bunsen|DE:Marburg|Zinc–carbon battery|Pin kẽm–carbon|Carbon replaced costly platinum.|Carbon thay cho platinum đắt tiền.|Bunsen cell
+h|1842|John Herschel|GB|Cyanotype|=|Iron salts gave blue prints, later used for technical drawings.|Muối sắt cho bản in xanh, về sau dùng cho bản vẽ kĩ thuật.|Cyanotype
+u|1842|Crawford Long|US|Ether for surgery|Ether khi mổ|He removed a tumour while the patient slept.|Ông cắt khối u khi người bệnh ngủ mê.|Crawford Long
+c|1842|Nikolay Zinin|RU:Kazan|Zinin reduction|Phản ứng khử Zinin|Nitrobenzene became aniline, the start of the dye industry's supply.|Nitrobenzene thành aniline, nguồn nguyên liệu cho ngành nhuộm.|Zinin reaction
+u|1842|John Bennet Lawes|GB|Superphosphate fertiliser|Phân superphosphate|Bones treated with sulfuric acid fed crops faster.|Xương xử lí bằng sulfuric acid nuôi cây nhanh hơn.|John Bennet Lawes
+s|1844|Adolphe Wurtz|FR:Paris|Copper hydride|=|One of the first metal hydrides made.|Một trong những hydride kim loại đầu tiên làm ra.|Y
+u|1844|Gustaf Erik Pasch|SE|Safety match|Diêm an toàn|Red phosphorus went on the box, not on the match.|Phosphorus đỏ nằm trên vỏ hộp, không nằm trên que.|Gustaf Erik Pasch
+s|1844|Antoine Jérôme Balard|FR|Amyl nitrite|=|Its vapour later eased heart pain.|Hơi của nó về sau dùng làm dịu cơn đau tim.|Amyl nitrite;History of Medicine>https://www.historyofmedicine.com/id/2387
+c|1845|Hermann Kolbe|DE:Marburg|Acetic acid from inorganic matter|Acetic acid từ chất vô cơ|He built an organic acid starting from carbon disulfide.|Ông làm ra acid hữu cơ bắt đầu từ carbon disulfide.|Hermann Kolbe
+s|1845|Edmond Frémy|FR|Frémy's salt|Muối Frémy|A stable purple radical that oxidises other molecules.|Gốc tự do bền màu tím, oxi hoá các phân tử khác.|Frémy's salt
+s|1846|Christian Friedrich Schönbein@DE|CH:Basel|Nitrocellulose (guncotton)|Nitrocellulose (bông thuốc súng)|Cotton dipped in acids burned in a flash.|Bông nhúng acid cháy bùng trong nháy mắt.|Nitrocellulose
+s|1846|Ascanio Sobrero|IT:Turin|Nitroglycerin|=|He warned that the oily explosive was too dangerous to use.|Ông cảnh báo chất nổ dạng dầu này quá nguy hiểm.|Nitroglycerin
+u|1846|William T. G. Morton|US:Boston|Public ether anaesthesia|Gây mê bằng ether trước công chúng|Surgery without pain was shown in Boston.|Ca mổ không đau được trình diễn ở Boston.|William T. G. Morton
+h|1846|Abraham Gesner|CA|Kerosene|Dầu hoả|He distilled a clean lamp oil from coal.|Ông chưng cất dầu đèn sạch từ than.|Kerosene
+s|1846|Justus von Liebig|DE:Giessen|Tyrosine|=|He found the amino acid in cheese protein.|Ông tìm ra amino acid này trong đạm phô mai.|Tyrosine
+u|1847|James Young Simpson|GB:Edinburgh|Chloroform anaesthesia|Gây mê bằng chloroform|He tried it on himself, then on patients in childbirth.|Ông thử trên chính mình, rồi dùng cho người sinh con.|James Young Simpson
+l|1848|Louis Pasteur|FR:Paris|Left- and right-handed molecules|Phân tử tay trái và tay phải|He sorted mirror-image crystals of tartaric acid by hand.|Ông nhặt tay tách tinh thể đối xứng gương của tartaric acid.|Louis Pasteur
+l|1848|William Thomson, Lord Kelvin|GB:Glasgow|Absolute temperature|Nhiệt độ tuyệt đối|He set zero where heat motion ends.|Ông đặt số không ở nơi chuyển động nhiệt chấm dứt.|Kelvin
+s|1848|Edward Frankland@GB|DE|Diethylzinc|=|One of the first compounds with a metal–carbon bond.|Một trong những hợp chất đầu tiên có liên kết kim loại–carbon.|Diethylzinc
+s|1849|Adolphe Wurtz|FR:Paris|Methylamine|=|The simplest organic base.|Base hữu cơ đơn giản nhất.|Methylamine
+c|1850|Alexander Williamson|GB:London|Williamson ether synthesis|Tổng hợp ether Williamson|It showed how ethers are built.|Phản ứng cho thấy ether được ghép thế nào.|Williamson ether synthesis
+l|1850|Ludwig Wilhelmy|DE|First measured reaction rate|Đo tốc độ phản ứng lần đầu|He timed how acid splits cane sugar.|Ông theo dõi acid tách đường mía nhanh chậm ra sao.|Ludwig Wilhelmy
+s|1850|John Williams Reynolds|GB|Propylene|=|He found the gas while heating amyl alcohol.|Ông thấy khí này khi nung amyl alcohol.|Propylene
+h|1850|James Young|GB|Paraffin from coal|Paraffin từ than|His patent opened the oil refining trade.|Bằng sáng chế của ông mở đầu nghề lọc dầu.|James Young (chemist)
+h|1851|Frederick Scott Archer|GB|Wet collodion photography|Ảnh collodion ướt|Glass negatives allowed many sharp copies.|Âm bản thuỷ tinh cho phép in nhiều bản sắc nét.|Collodion process
+l|1852|August Beer|DE|Beer–Lambert law|Định luật Beer–Lambert|The darker the solution looks, the more substance it holds.|Dung dịch càng sẫm thì chứa càng nhiều chất.|Beer–Lambert law
+l|1852|Edward Frankland|GB:Manchester|Idea of valence|Ý tưởng hoá trị|Each atom joins only a fixed number of others.|Mỗi nguyên tử chỉ nối với một số nguyên tử nhất định.|Edward Frankland
+s|1853|Charles Frédéric Gerhardt|FR:Strasbourg|Acetylsalicylic acid|=|He first made the compound later sold as aspirin.|Ông là người đầu tiên làm ra chất về sau bán với tên aspirin.|Aspirin
+c|1853|Stanislao Cannizzaro|IT|Cannizzaro reaction|Phản ứng Cannizzaro|One aldehyde turned into an alcohol and an acid.|Một aldehyde biến thành alcohol và acid.|Cannizzaro reaction
+g|1855|Robert Bunsen;Peter Desaga|DE:Heidelberg|Bunsen burner|Đèn Bunsen|A hot, clean flame that made flame colours visible.|Ngọn lửa nóng và sạch, nhìn rõ được màu ngọn lửa.|Bunsen burner
+s|1855|Friedrich Gaedcke|DE|Cocaine|=|He isolated it from coca leaves.|Ông tách nó từ lá coca.|Cocaine
+c|1855|Adolphe Wurtz|FR:Paris|Wurtz reaction|Phản ứng Wurtz|Sodium joins two carbon chains into one.|Sodium nối hai mạch carbon thành một.|Y;Wurtz reaction
+h|1855|Henry Bessemer|GB|Bessemer process|Quy trình Bessemer|Air blown through molten iron made cheap steel.|Thổi không khí qua gang lỏng cho thép rẻ.|Bessemer process
+h|1855|Benjamin Silliman Jr.|US|Petroleum split by distillation|Chưng cất phân đoạn dầu mỏ|He showed crude oil can give light, lubricants and more.|Ông cho thấy dầu thô cho ra dầu đèn, dầu nhờn và nhiều thứ khác.|Benjamin Silliman Jr.
+s|1856|William Henry Perkin|GB:London|Mauveine|=|Aged 18, he made the first mass-produced synthetic dye.|Mới 18 tuổi, ông làm ra màu nhuộm tổng hợp đầu tiên bán đại trà.|Mauveine
+u|1856|Alexander Parkes|GB:Birmingham|Parkesine|=|The first man-made plastic, from treated cellulose.|Chất dẻo nhân tạo đầu tiên, từ cellulose đã xử lí.|Alexander Parkes
+s|1856|Adolphe Wurtz|FR:Paris|Ethylene glycol|=|The liquid now used as antifreeze.|Chất lỏng ngày nay dùng chống đông.|Ethylene glycol
+l|1857|August Kekulé|DE:Heidelberg|Carbon makes four bonds|Carbon tạo bốn liên kết|The rule behind all organic structures.|Quy tắc nền của mọi cấu trúc hữu cơ.|August Kekulé
+l|1858|August Kekulé@DE;Archibald Scott Couper@GB|FR;DE|Carbon atoms link in chains|Nguyên tử carbon nối thành mạch|Both saw that carbon joins to itself; Couper drew bonds as lines.|Cả hai thấy carbon nối với nhau; Couper vẽ liên kết bằng gạch.|Archibald Scott Couper
+c|1858|Peter Griess@DE|GB|Diazo compounds|Hợp chất diazo|They opened the way to azo dyes.|Chúng mở đường cho màu nhuộm azo.|Peter Griess
+s|1859|Benjamin Collins Brodie|GB:Oxford|Graphite oxide|=|He treated graphite with a strong oxidiser.|Ông cho than chì gặp chất oxi hoá mạnh.|Graphite oxide
+h|1859|Robert Bunsen;Gustav Kirchhoff|DE:Heidelberg|Spectral analysis|Phân tích quang phổ|Each element has its own set of coloured lines.|Mỗi nguyên tố có bộ vạch màu riêng.|Robert Bunsen
+s|1859|Aleksandr Butlerov|RU:Kazan|Hexamine|=|He made it from formaldehyde and ammonia.|Ông làm ra nó từ formaldehyde và ammonia.|Hexamethylenetetramine
+s|1859|August Wilhelm von Hofmann@DE|GB:London|Sorbic acid|=|He distilled it from rowan berry oil; now a food preservative.|Ông chưng từ dầu quả thanh lương trà; nay là chất bảo quản thực phẩm.|Sorbic acid
+g|1859|Gaston Planté|FR:Paris|Lead–acid battery|Ắc quy chì–acid|The first battery that could be charged again.|Pin đầu tiên sạc lại được.|Lead–acid battery
+c|1860|Hermann Kolbe|DE:Marburg|Kolbe–Schmitt reaction|Phản ứng Kolbe–Schmitt|It makes salicylic acid from phenol and carbon dioxide.|Phản ứng cho salicylic acid từ phenol và carbon dioxide.|Hermann Kolbe;Kolbe–Schmitt reaction
+m|1860|Stanislao Cannizzaro@IT|DE:Karlsruhe|Karlsruhe Congress|Hội nghị Karlsruhe|Chemists met for the first time and settled atomic weights.|Các nhà hoá học lần đầu họp mặt và thống nhất khối lượng nguyên tử.|Karlsruhe Congress
+g|1860|Emil Erlenmeyer|DE:Heidelberg|Erlenmeyer flask|Bình Erlenmeyer|A cone-shaped flask that can be swirled without spilling.|Bình hình nón lắc được mà không đổ.|Erlenmeyer flask
