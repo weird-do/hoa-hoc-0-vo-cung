@@ -44,18 +44,21 @@ async function data(br) {
         if (y[1] !== count[y[0]][0] || y[2] !== count[y[0]][1]) bad.push(y[0] + ": wrong count");
         if (JSON.stringify(Object.entries(y[5]).sort()) !== JSON.stringify(Object.entries(types[y[0]]).sort())) bad.push(y[0] + ": wrong count by type");
         el.pick(y[0]); await new Promise((f) => setTimeout(f, 0)); await new Promise((f) => setTimeout(f, 0));
-        const more = el.querySelector(".hy-more"); if (!more.hidden) more.click();
+        const more = el.querySelector(".hy-more"); while (!more.hidden) more.click();
         const n = el.querySelectorAll(".hy-card").length; if (n !== items.filter((it) => it.y === y[0]).length) bad.push(y[0] + ": shows " + n + " cards");
         const head = el.querySelector(".hy-head p").textContent, nums = head.match(/\d+/g).map(Number);
         if (nums[0] !== n || nums.slice(1).reduce((a, b) => a + b, 0) !== n) bad.push(y[0] + ": heading says " + head);
         text.push(el.querySelector(".hy-main").innerText);
       }
       text.push(el.querySelector(".hy-top").innerText, el.querySelector(".hy-side").textContent, el.querySelector(".hy-rail").innerText);
-      return { bad, text: text.join("\n"), n: items.length };
+      const ore = items.filter((it) => it.k === "o");
+      if (ore.length < 5000) bad.push("only " + ore.length + " minerals");
+      ore.forEach((it) => { if (it.i && Math.abs(+it.i.slice(0, 4) - it.y) > 0) bad.push(it.y + " " + it.n + ": year differs from " + it.i); if (it.y > new Date().getFullYear() || it.y < 1500) bad.push(it.n + ": year " + it.y); });
+      return { bad, text: text.join("\n"), proper: Object.values(index.cities).map((c) => c[1]).concat(ore.map((it) => [].concat(it.n).pop())) };
     });
     r.bad.forEach((b) => fail.push(lang + " " + b));
-    ok(!/undefined|NaN|\[object/.test(r.text), lang + ": broken text");
-    const left = r.text.replace(/Lazăr/g, "").match(new RegExp(".{0,30}" + VI.source + ".{0,20}", "i"));
+    ok(!/undefined|\bNaN\b|\[object/.test(r.text), lang + ": broken text");
+    const left = r.proper.filter((p) => VI.test(p)).reduce((s, p) => s.split(p).join(""), r.text.replace(/Lazăr/g, "")).match(new RegExp(".{0,30}" + VI.source + ".{0,20}", "i"));
     ok(lang === "vi" || !left, "en: Vietnamese text left: " + (left || [""])[0]);
     await ctx.close();
   }
@@ -78,13 +81,16 @@ async function controls(br) {
   await box.fill("1999"); await settle(page, "1999"); await box.fill(String(gap[0])); ok(await settle(page, String(gap[0])), "empty year is explained");
   ok(await page.locator(".hy-card").count() === 0 && await page.locator(".hy-clear").count() === 2, "empty year offers the two nearest years");
   await page.locator(".hy-clear").first().click(); ok(await settle(page, String(gap[1])), "nearest year button");
-  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"]]) {
-    await box.fill(q); await page.waitForTimeout(450);
+  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"]]) {
+    await box.fill(q); await settle(page, q); await page.waitForTimeout(100);
     while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
     ok((await page.locator(".hy-cards").innerText()).includes(want), "search " + q + " finds " + want);
   }
   await box.fill("zzzz"); await page.waitForTimeout(450); ok(await page.locator(".hy-card").count() === 0 && (await page.locator(".hy-head").innerText()).includes("Chưa thấy"), "empty search says so");
   await box.fill(""); ok(await settle(page, String(gap[1])), "clearing the box returns to the year");
+  const all = await page.locator(".hy-chip").count(), short = await page.locator(".hy-chip:visible").count();
+  ok(short === 24 && all > 100, "countries are folded: " + short + " of " + all);
+  await page.locator(".hy-all").click(); ok(await page.locator(".hy-chip:visible").count() === all && await page.locator(".hy-all").count() === 0, "all countries can be shown");
   const chip = page.locator('.hy-chip[data-c="FR"]'), n = +(await chip.locator("b").innerText());
   await chip.click(); ok(await settle(page, "Pháp"), "country button");
   while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
@@ -132,7 +138,7 @@ async function layout(br) {
   await Promise.all([[1920, 1080], [1280, 720], [820, 1180], [390, 844], [320, 568]].map(async ([width, height]) => {
     for (const lang of ["vi", "en"]) {
       const { ctx, page } = await open(br, width < 500 ? { ...devices["iPhone 13"], viewport: { width, height } } : { viewport: { width, height } }, lang);
-      for (const q of ["1898", "1787", "1937", "1913", "26000 TCN", "Pháp"]) {
+      for (const q of ["2018", "1898", "1787", "1937", "1913", "26000 TCN", "Pháp"]) {
         await page.evaluate((v) => document.querySelector(".hy").ask(v, true), q); await page.waitForTimeout(250);
         const r = await page.evaluate(() => {
           const el = document.querySelector(".hy"), b = el.getBoundingClientRect(), out = [];

@@ -6,12 +6,12 @@
     d: ["Phát hiện", "Discovered"], a: ["Biết từ thời cổ", "Known since antiquity"], i: ["Tách được lần đầu", "First isolated"],
     n: ["Nhận ra là nguyên tố", "Shown to be an element"], r: ["Tìm thấy lần nữa", "Found again"], e: ["Dấu hiệu sớm", "Early sign"],
     x: ["Còn tranh cãi hoặc bị bác", "Disputed or rejected"], s: ["Chất mới", "New substance"], c: ["Phản ứng", "Reaction"], l: ["Định luật, thuyết", "Law or theory"],
-    p: ["Hiện tượng", "Phenomenon"], h: ["Phương pháp", "Method"], b: ["Cấu trúc", "Structure"], g: ["Dụng cụ", "Instrument"], u: ["Vật liệu, ứng dụng", "Material or use"], m: ["Dấu mốc khác", "Other milestone"]
+    p: ["Hiện tượng", "Phenomenon"], h: ["Phương pháp", "Method"], b: ["Cấu trúc", "Structure"], g: ["Dụng cụ", "Instrument"], u: ["Vật liệu, ứng dụng", "Material or use"], m: ["Dấu mốc khác", "Other milestone"], o: ["Khoáng vật", "Mineral"]
   };
   var TYPES = [
     ["e", "nguyên tố", "element", "elements"], ["s", "chất mới", "new substance", "new substances"], ["c", "phản ứng", "reaction", "reactions"], ["l", "định luật, thuyết", "law or theory", "laws and theories"],
     ["p", "hiện tượng", "phenomenon", "phenomena"], ["h", "phương pháp", "method", "methods"], ["b", "cấu trúc", "structure", "structures"], ["g", "dụng cụ", "instrument", "instruments"],
-    ["u", "vật liệu, ứng dụng", "material or use", "materials and uses"], ["m", "dấu mốc khác", "other milestone", "other milestones"]
+    ["u", "vật liệu, ứng dụng", "material or use", "materials and uses"], ["o", "khoáng vật", "mineral", "minerals"], ["m", "dấu mốc khác", "other milestone", "other milestones"]
   ];
   var ALIAS = { anh: "GB", uk: "GB", england: "GB", britain: "GB", "great britain": "GB", "nuoc anh": "GB", "hoa ky": "US", usa: "US", us: "US", america: "US", "nuoc my": "US", "nuoc phap": "FR", "nuoc duc": "DE", "nuoc nga": "RU", italia: "IT", nhat: "JP" };
 
@@ -34,8 +34,27 @@
     return loading;
   }
   function loadPart(i) {
-    if (!parts[i]) { parts[i] = get(index.files[i]); parts[i].catch(function () { delete parts[i]; }); }
+    if (!parts[i]) { parts[i] = get(index.files[i]).then(settle); parts[i].catch(function () { delete parts[i]; }); }
     return parts[i];
+  }
+  function settle(items) {
+    items.forEach(function (it) {
+      it.p.forEach(function (p) { if (p.length > 2 && !index.cities[p[0]]) { var name = p[0].slice(p[0].indexOf(":") + 1); index.cities[p[0]] = [name, name, p[2], p[3], 1]; } });
+      if (it.k === "o") mineral(it);
+    });
+    return items;
+  }
+  function mineral(it) {
+    var wiki = "https://en.wikipedia.org/wiki/", page = "List_of_minerals_recognized_by_the_International_Mineralogical_Association_(" + it.g + ")";
+    var f = it.f ? [" có công thức " + it.f, " with formula " + it.f] : ["", ""];
+    it.t = it.i ? ["Khoáng vật" + f[0] + ", hồ sơ IMA số " + it.i + ".", "Mineral" + f[1] + ", IMA number " + it.i + "."]
+      : it.b ? ["Khoáng vật" + f[0] + ". Con người dùng từ lâu trước đó; năm ghi là năm có mô tả hoặc tên như ngày nay.", "Mineral" + f[1] + ". In use long before; the year is that of its modern description or name."]
+        : ["Khoáng vật" + f[0] + ". Năm ghi là năm được mô tả hoặc đặt tên.", "Mineral" + f[1] + ". The year is that of its description or naming."];
+    it.s = [];
+    if (it.u) it.s.push(["Wikipedia: " + it.u, wiki + encodeURIComponent(it.u.replace(/ /g, "_"))]);
+    it.s.push([["Danh mục IMA", "IMA list"], wiki + page]);
+    if (it.q) it.s.push(["Wikidata", "https://www.wikidata.org/wiki/Q" + it.q]);
+    if (it.d) it.s.push(["Mindat", "https://www.mindat.org/min-" + it.d + ".html"]);
   }
   function loadAll() { return Promise.all(index.files.map(function (f, i) { return loadPart(i); })).then(function (all) { return [].concat.apply([], all); }); }
   TL.history = { index: loadIndex, all: function () { return loadIndex().then(loadAll); }, kinds: KINDS };
@@ -69,26 +88,27 @@
       var e = Chem.ELEMENTS[z - 1];
       return '<a class="hy-el" href="#/element/' + z + '" style="--k:' + Chem.CATS[e.cat].color + '" aria-label="' + esc(Chem.elName(e)) + '"><small>' + z + "</small><b>" + e.sym + "</b></a>";
     }).join("") : "";
-    var who = it.w.length ? it.w.map(person).join(", ") : "<i>" + T("không rõ", "unknown") + "</i>";
-    var where = it.p.length ? it.p.map(place).join("; ") : "<i>" + T("không rõ", "unknown") + "</i>";
-    return h("article.hy-card" + (isNew(it) ? ".new" : ""), { html:
+    var none = "<i>" + (it.k === "o" ? T("chưa ghi", "not recorded yet") : T("không rõ", "unknown")) + "</i>";
+    var who = it.w.length ? it.w.map(person).join(", ") : none;
+    var where = it.p.length ? it.p.map(place).join("; ") : none;
+    return h("article.hy-card" + (isNew(it) ? ".new" : it.k === "o" ? ".ore" : ""), { html:
       (tiles ? '<div class="hy-els' + (it.z.length > 1 ? " many" : "") + '">' + tiles + "</div>" : "") +
       '<div class="hy-tx">' + (dated ? '<button type="button" class="hy-jump" data-y="' + it.y + '">' + yearText(it.y, it.a) + "</button>" : "") +
       '<span class="hy-kind">' + L(KINDS[it.k]) + "</span><h3>" + esc(it.z ? upper(names(it).join(", ")) : L(it.n)) + "</h3>" +
-      "<p>" + esc(L(it.t)) + '</p><dl><dt>' + T("Ai", "Who") + "</dt><dd>" + who + "</dd><dt>" + T("Ở đâu", "Where") + "</dt><dd>" + where + "</dd></dl>" +
+      "<p>" + esc(L(it.t)) + '</p><dl><dt>' + T("Ai", "Who") + "</dt><dd>" + who + "</dd>" + (it.p.length || !it.w.some(function (w) { return w[1]; }) ? "<dt>" + T("Ở đâu", "Where") + "</dt><dd>" + where + "</dd>" : "") + "</dl>" +
       '<div class="hy-links">' + (it.m ? '<button type="button" class="hy-scene" data-m="' + it.m + '">' + T("Xem cảnh", "See the scene") + "</button>" : "") +
-      "<span>" + T("Nguồn:", "Source:") + "</span>" + it.s.map(function (s) { return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(s[0]) + "</a>"; }).join("") + "</div></div>" });
+      "<span>" + T("Nguồn:", "Source:") + "</span>" + it.s.map(function (s) { return '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener noreferrer">' + esc(L(s[0])) + "</a>"; }).join("") + "</div></div>" });
   }
 
   function blob(it) {
-    if (it.q) return it.q;
+    if (it.blob) return it.blob;
     var a = [], b = [];
     (it.z || []).forEach(function (z) { var e = Chem.ELEMENTS[z - 1]; a.push(e.name, e.vn || "", e.sym); });
-    if (it.n) a.push(it.n[0], it.n[1]);
+    if (it.n) a.push([].concat(it.n).join(" "));
     it.w.forEach(function (w) { a.push([].concat(w[0]).join(" ")); if (w[1]) b.push(index.countries[w[1]].slice(0, 2).join(" ")); });
     it.p.forEach(function (p) { b.push(index.countries[code(p[0])].slice(0, 2).join(" "), (index.cities[p[0]] || []).slice(0, 2).join(" "), (p[1] || []).join(" ")); });
     b.push(KINDS[it.k].join(" "), String(Math.abs(it.y)));
-    return (it.q = [a.join(" "), b.join(" "), it.t.join(" ")].map(function (s) { return [" " + s.toLowerCase().normalize("NFC"), " " + Chem.norm(s)]; }));
+    return (it.blob = [a.join(" "), b.join(" "), it.t.join(" ")].map(function (s) { return [" " + s.toLowerCase().normalize("NFC"), " " + Chem.norm(s)]; }));
   }
   function inCountry(it, cc) { return it.p.some(function (p) { return code(p[0]) === cc; }) || it.w.some(function (w) { return w[1] === cc; }); }
   function countryOf(q) {
@@ -99,11 +119,12 @@
   function find(items, q) {
     var low = q.toLowerCase().normalize("NFC"), plain = low === low.normalize("NFD").replace(/[\u0300-\u036f]/g, "") && low.indexOf("đ") < 0;
     var words = (plain ? Chem.norm(q) : low).split(/[\s,;]+/).filter(Boolean), sym = Chem.ELEMENTS.filter(function (e) { return e.sym.toLowerCase() === low; })[0], out = [];
+    var tests = words.map(function (w) { return new RegExp("[^\\p{L}\\d]" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "u"); });
     items.forEach(function (it, i) {
       var score = 0, f = blob(it);
       if (sym && it.z && it.z.indexOf(sym.Z) >= 0) score = 30;
-      var hit = words.every(function (w) {
-        for (var k = 0; k < 3; k++) if (f[k][plain ? 1 : 0].search(new RegExp("[^\\p{L}\\d]" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "u")) >= 0) { score += [8, 4, 1][k]; return true; }
+      var hit = tests.every(function (w) {
+        for (var k = 0; k < 3; k++) if (w.test(f[k][plain ? 1 : 0])) { score += [8, 4, 1][k]; return true; }
         return false;
       });
       if (hit || score >= 30) out.push([score + (isNew(it) ? 2 : 0), i, it]);
@@ -115,7 +136,7 @@
 
   function map() {
     var win = [0, 0, 720], dots = h("div.hy-dots", { "aria-hidden": "true" }), land = h("div.hy-land", { html: '<svg viewBox="0 0 720 282" role="img" aria-label="' + T("Bản đồ thế giới", "World map") + '"><path d="' + TL.land + '"/></svg>' }), el = h("div.hy-map", {}, [land, dots]);
-    var known = Object.keys(index.cities).concat(Object.keys(index.countries).filter(function (c) { return index.countries[c][5]; }));
+    var known = Object.keys(index.cities).filter(function (c) { return !index.cities[c][4]; }).concat(Object.keys(index.countries).filter(function (c) { return index.countries[c][5]; }));
     el.show = function (keys) {
       var on = {}, boxes = [], w = el.clientWidth || 360, scale;
       dots.innerHTML = "";
@@ -179,13 +200,13 @@
     function keep(items) { return type ? items.filter(function (it) { return typeOf(it) === type; }) : items; }
 
     function bars() {
-      var most = 1, unit;
+      var most = 1;
       index.years.forEach(function (y) { most = Math.max(most, count(y)); });
-      unit = Math.min(9, 58 / most);
-      el.style.setProperty("--u", unit + "px"); el.classList.toggle("dense", unit < 5);
       index.years.forEach(function (y) {
-        var c = cols[y[0]], n = count(y), e = type ? (type === "e" ? y[1] : 0) : y[1];
-        c.hidden = !n; c.querySelector(".e").style.setProperty("--n", Math.min(n, e)); c.querySelector(".o").style.setProperty("--n", Math.max(0, n - e));
+        var c = cols[y[0]], n = count(y), m = y[5].o || 0, part = type ? { e: type === "e" ? n : 0, m: type === "o" ? n : 0 } : { e: y[1], m: m }, tall = Math.max(4, 44 * Math.sqrt(n / most));
+        part.o = Math.max(0, n - part.e - part.m);
+        c.hidden = !n; c.querySelector("em").textContent = n;
+        ["o", "m", "e"].forEach(function (k) { var b = c.querySelector("." + k); b.hidden = !part[k]; b.style.height = Math.max(3, tall * part[k] / n) + "px"; });
       });
       Object.keys(segs).forEach(function (g) {
         var n = index.years.reduce(function (s, y) { return s + (group(y[0]) === +g ? count(y) : 0); }, 0);
@@ -209,14 +230,14 @@
       order.sort(function (a, b) { return a - b; }).forEach(function (g) {
         var row = h("div.hy-row");
         gs[g].forEach(function (y) {
-          row.appendChild(cols[y[0]] = h("button.hy-y", { type: "button", tabindex: "-1", "aria-label": yearText(y[0], y[4]) + ". " + countText(y[5]), html: '<span class="hy-bar"><i class="o"></i><i class="e"></i></span>' + shortYear(y[0]), on: { click: function () { input.value = ""; pick(y[0]); } } }));
+          row.appendChild(cols[y[0]] = h("button.hy-y", { type: "button", tabindex: "-1", "aria-label": yearText(y[0], y[4]) + ". " + countText(y[5]), html: '<span class="hy-bar"><em></em><i class="o"></i><i class="m"></i><i class="e"></i></span>' + shortYear(y[0]), on: { click: function () { input.value = ""; pick(y[0]); } } }));
         });
         rail.appendChild(segs[g] = h("div.hy-seg", {}, [h("span.hy-seg-n", {}, [h("b", { text: groupName(g) }), " "]), row]));
       });
       var places = Object.keys(index.countries).filter(function (c) { return index.countries[c][5]; });
-      sub.innerHTML = '<span><i class="e"></i>' + T("nguyên tố mới", "new element") + '</span><span><i class="o"></i>' + T("phát hiện khác", "other discovery") + "</span><span>" +
-        T("Đã ghi nhận " + index.items + " mục, " + index.years.length + " năm, " + places.length + " nước. Còn bổ sung tiếp.", index.items + " entries recorded, " + index.years.length + " years, " + places.length + " countries. More to come.") + "</span>";
-      types.appendChild(h("button.hy-type", { type: "button", "data-t": "", html: T("Tất cả", "All") + " <b>" + index.items + "</b>", on: { click: function () { if (type) choose(type); } } }));
+      sub.innerHTML = '<span><i class="e"></i>' + T("nguyên tố mới", "new element") + '</span><span><i class="m"></i>' + T("khoáng vật", "mineral") + '</span><span><i class="o"></i>' + T("phát hiện khác", "other discovery") + "</span><span>" +
+        T("Đã ghi nhận " + num(index.items) + " mục, " + index.years.length + " năm, " + places.length + " nước và vùng lãnh thổ. Còn bổ sung tiếp.", num(index.items) + " entries recorded, " + index.years.length + " years, " + places.length + " countries and territories. More to come.") + "</span>";
+      types.appendChild(h("button.hy-type", { type: "button", "data-t": "", html: T("Tất cả", "All") + " <b>" + num(index.items) + "</b>", on: { click: function () { if (type) choose(type); } } }));
       TYPES.forEach(function (k) { if (sums[k[0]]) types.appendChild(h("button.hy-type", { type: "button", "data-t": k[0], html: esc(upper(T(k[1], k[3]))) + " <b>" + sums[k[0]] + "</b>", on: { click: function () { choose(k[0]); } } })); });
       bars();
       world = map(); side.appendChild(world); side.appendChild(chips);
@@ -225,9 +246,13 @@
         var n = index.countries[c];
         chips.appendChild(h("button.hy-chip", { type: "button", "data-c": c, "aria-label": L(n) + ". " + recorded(n[5]), html: esc(L(n)) + " <b>" + n[5] + "</b>", on: { click: function () { mode && mode.c === c ? (input.value = "", pick(cur)) : country(c); } } }));
       });
+      if (places.length > 24) {
+        chips.classList.add("short");
+        side.appendChild(h("button.hy-all", { type: "button", text: T("Xem cả " + places.length + " nước và vùng lãnh thổ", "Show all " + places.length + " countries and territories"), on: { click: function (e) { chips.classList.remove("short"); e.target.remove(); } } }));
+      }
       side.appendChild(h("details.hy-how", {}, [h("summary", { text: T("Số liệu này từ đâu?", "Where does this come from?") }), h("div", { html: "<p>" + T(
-        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Năm của mỗi mục đã được đối chiếu với bài nguồn. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc sau tên người là quê của người ấy. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
-        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. The year of each entry was checked against its source. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets after a name is where that person came from. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
+        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Năm của mỗi mục đã được đối chiếu với bài nguồn. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Khoáng vật lấy từ danh mục của Hiệp hội Khoáng vật học Quốc tế (IMA) trên Wikipedia. Từ năm 1959, năm ghi theo số hồ sơ IMA; trước đó là năm được mô tả hoặc đặt tên. Công thức và nơi tìm thấy phần lớn lấy từ Wikidata. “Chưa ghi” nghĩa là nguồn có thể có nhưng kho này chưa có. Độ cao cột tăng theo căn bậc hai của số mục, nên hãy nhìn con số trên cột.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc sau tên người là quê của người ấy. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
+        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. The year of each entry was checked against its source. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>Minerals come from the International Mineralogical Association (IMA) lists on Wikipedia. From 1959 the year is the one in the IMA number; before that, the year of description or naming. Formulas and localities come mostly from Wikidata. “Not recorded yet” means a source may exist but is not in this list. Bar height grows with the square root of the count, so read the number above the bar.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets after a name is where that person came from. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
     }
 
     function center(smooth) {

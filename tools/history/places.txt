@@ -1,29 +1,76 @@
 # country | code | vi | en | lat | lon
 # city | code:key | vi | en | lat | lon
 # then | code or code:key | from | to | vi | en    (name of the country at that time)
+country|AD|Andorra|Andorra|42.5|1.6
+country|AE|Các Tiểu vương quốc Ả Rập Thống nhất|United Arab Emirates|24.4|54.3
+country|AF|Afghanistan|Afghanistan|33|66
+country|AG|Antigua và Barbuda|Antigua and Barbuda|17.1|-61.9
+country|AL|Albania|Albania|41|20
+country|AM|Armenia|Armenia|40.4|45
+country|AO|Angola|Angola|-12.3|17.4
+country|AQ|Nam Cực|Antarctica|-90|0
+country|AR|Argentina|Argentina|-34|-64
 country|AT|Áo|Austria|47.6|14.2
 country|AU|Úc|Australia|-25.3|133.8
+country|AZ|Azerbaijan|Azerbaijan|40.3|47.7
+country|BA|Bosnia và Herzegovina|Bosnia and Herzegovina|44|18
+country|BB|Barbados|Barbados|13.2|-59.6
+country|BD|Bangladesh|Bangladesh|24|89.9
 country|BE|Bỉ|Belgium|50.6|4.6
+country|BF|Burkina Faso|Burkina Faso|12.3|-2.1
 country|BG|Bulgaria|Bulgaria|42.7|25.4
+country|BH|Bahrain|Bahrain|26.1|50.6
+country|BI|Burundi|Burundi|-3.7|29.8
+country|BJ|Benin|Benin|8.8|2.2
+country|BN|Brunei|Brunei|4.4|114.6
+country|BO|Bolivia|Bolivia|-17.1|-65
+country|BR|Brazil|Brazil|-14|-53
+country|BT|Bhutan|Bhutan|27.4|90.5
+country|BW|Botswana|Botswana|-22.2|23.7
 country|BY|Belarus|Belarus|53.7|28
 country|CA|Canada|Canada|56.1|-106.3
+country|CD|Cộng hoà Dân chủ Congo|Democratic Republic of the Congo|-2.9|23.7
+country|CF|Cộng hoà Trung Phi|Central African Republic|6.7|20.9
+country|CG|Cộng hoà Congo|Republic of the Congo|-0.8|15.4
 country|CH|Thuỵ Sĩ|Switzerland|46.8|8.2
+country|CI|Bờ Biển Ngà|Ivory Coast|8|-6
+country|CL|Chile|Chile|-33|-71
+country|CM|Cameroon|Cameroon|5.1|12.7
 country|CN|Trung Quốc|China|35.9|104.2
 country|CO|Colombia|Colombia|4.6|-74.3
+country|CR|Costa Rica|Costa Rica|10|-84
+country|CU|Cuba|Cuba|22|-79.5
+country|CV|Cabo Verde|Cape Verde|15.3|-23.7
 country|CY|Síp|Cyprus|35.1|33.2
 country|CZ|Séc|Czechia|49.8|15.5
 country|DE|Đức|Germany|51.2|10.4
 country|DK|Đan Mạch|Denmark|56.2|9.5
+country|DO|Cộng hoà Dominica|Dominican Republic|18.8|-70.2
+country|DZ|Algeria|Algeria|28|1
 country|EC|Ecuador|Ecuador|-1.8|-78.2
 country|EE|Estonia|Estonia|58.6|25
 country|EG|Ai Cập|Egypt|27|30
+country|EH|Tây Sahara|Western Sahara|25|-13
+country|ER|Eritrea|Eritrea|15.5|38.2
 country|ES|Tây Ban Nha|Spain|40.4|-3.7
+country|ET|Ethiopia|Ethiopia|9|40
 country|FI|Phần Lan|Finland|62|25.7
+country|FJ|Fiji|Fiji|-18|178
 country|FR|Pháp|France|46.6|2.4
+country|GA|Gabon|Gabon|-0.7|11.5
 country|GB|Vương quốc Anh|United Kingdom|53|-1.7
+country|GE|Gruzia|Georgia|42|44
+country|GH|Ghana|Ghana|7.9|-1
+country|GL|Greenland|Greenland|72|-40
+country|GM|Gambia|The Gambia|13.5|-15.5
+country|GN|Guinea|Guinea|10|-11
 country|GR|Hy Lạp|Greece|39.1|21.8
+country|GT|Guatemala|Guatemala|15.5|-90.2
+country|GY|Guyana|Guyana|5.7|-59.3
 country|HK|Hồng Kông|Hong Kong|22.3|114.2
+country|HN|Honduras|Honduras|14.6|-86.8
 country|HR|Croatia|Croatia|45.2|15.5
+country|HT|Haiti|Haiti|19|-72.8
 country|HU|Hungary|Hungary|47.2|19.5
 country|ID|Indonesia|Indonesia|-2|118
 country|IE|Ireland|Ireland|53.4|-8
@@ -31,29 +78,106 @@ country|IL|Israel|Israel|31.4|35
 country|IN|Ấn Độ|India|21|78.9
 country|IQ|Iraq|Iraq|33.2|43.7
 country|IR|Iran|Iran|32.6|54.3
+country|IS|Iceland|Iceland|65|-19
 country|IT|Ý|Italy|42.8|12.6
+country|JM|Jamaica|Jamaica|18.2|-77.4
 country|JO|Jordan|Jordan|31.2|36.5
 country|JP|Nhật Bản|Japan|36.2|138.3
+country|KE|Kenya|Kenya|0.1|38
+country|KG|Kyrgyzstan|Kyrgyzstan|41|75
+country|KH|Campuchia|Cambodia|12.5|105
+country|KP|Triều Tiên|North Korea|40|127
 country|KR|Hàn Quốc|South Korea|36.4|127.9
+country|KW|Kuwait|Kuwait|29.2|47.6
+country|KZ|Kazakhstan|Kazakhstan|48|68
+country|LA|Lào|Laos|18.2|104.1
 country|LB|Lebanon|Lebanon|33.9|35.9
+country|LI|Liechtenstein|Liechtenstein|47.1|9.6
+country|LK|Sri Lanka|Sri Lanka|7|81
+country|LR|Liberia|Liberia|6.5|-9.8
+country|LS|Lesotho|Lesotho|-29.6|28.2
 country|LT|Lithuania|Lithuania|55.2|23.9
 country|LU|Luxembourg|Luxembourg|49.8|6.1
 country|LV|Latvia|Latvia|56.9|24.9
+country|LY|Libya|Libya|27|17
+country|MA|Maroc|Morocco|32|-6
+country|MC|Monaco|Monaco|43.7|7.4
+country|MD|Moldova|Moldova|47.2|28.5
+country|ME|Montenegro|Montenegro|42.8|19.2
+country|MG|Madagascar|Madagascar|-20|47
+country|MK|Bắc Macedonia|North Macedonia|41.6|21.7
+country|ML|Mali|Mali|17|-4
+country|MM|Myanmar|Myanmar|22|96
+country|MN|Mông Cổ|Mongolia|46|105
+country|MR|Mauritania|Mauritania|21|-11
+country|MT|Malta|Malta|35.9|14.4
+country|MU|Mauritius|Mauritius|-20.2|57.5
+country|MW|Malawi|Malawi|-13|34
 country|MX|Mexico|Mexico|23.6|-102.5
+country|MY|Malaysia|Malaysia|3.8|102.3
+country|MZ|Mozambique|Mozambique|-19|35
+country|NA|Namibia|Namibia|-23|17
+country|NC|New Caledonia|New Caledonia|-21.2|165.3
+country|NE|Niger|Niger|17|10
+country|NG|Nigeria|Nigeria|9|8
+country|NI|Nicaragua|Nicaragua|13|-85
 country|NL|Hà Lan|Netherlands|52.1|5.3
 country|NO|Na Uy|Norway|61|9
+country|NP|Nepal|Nepal|28|84
 country|NZ|New Zealand|New Zealand|-41|174
+country|OM|Oman|Oman|21|57
+country|PA|Panama|Panama|8.6|-80.4
 country|PE|Peru|Peru|-9.2|-75
+country|PG|Papua New Guinea|Papua New Guinea|-6.3|147
 country|PH|Philippines|Philippines|12.8|122.9
+country|PK|Pakistan|Pakistan|30|71
 country|PL|Ba Lan|Poland|51.9|19.1
+country|PR|Puerto Rico|Puerto Rico|18.2|-66.5
+country|PS|Palestine|Palestine|32|35.2
+country|PT|Bồ Đào Nha|Portugal|38.7|-9.2
+country|PY|Paraguay|Paraguay|-23.5|-58
+country|QA|Qatar|Qatar|25.3|51.2
+country|RE|Réunion|Réunion|-21.1|55.5
 country|RO|Romania|Romania|45.9|25
 country|RS|Serbia|Serbia|44|21
 country|RU|Nga|Russia|61.5|95
+country|RW|Rwanda|Rwanda|-2|30
+country|SA|Ả Rập Xê Út|Saudi Arabia|23.7|44.1
+country|SD|Sudan|Sudan|15|32
 country|SE|Thuỵ Điển|Sweden|60.5|15.5
+country|SG|Singapore|Singapore|1.3|103.8
+country|SI|Slovenia|Slovenia|46|15
+country|SK|Slovakia|Slovakia|48.7|19.7
+country|SL|Sierra Leone|Sierra Leone|8.5|-12.1
+country|SN|Senegal|Senegal|14.4|-14.3
+country|SO|Somalia|Somalia|6|47
+country|SR|Suriname|Suriname|4|-56
+country|SV|El Salvador|El Salvador|13.7|-88.9
+country|SY|Syria|Syria|35.2|38.6
+country|SZ|Eswatini|Eswatini|-26.5|31.4
+country|TD|Chad|Chad|15.5|19.4
+country|TG|Togo|Togo|8.2|1.2
+country|TH|Thái Lan|Thailand|14|101
+country|TJ|Tajikistan|Tajikistan|38.6|71.4
+country|TM|Turkmenistan|Turkmenistan|39|60
+country|TN|Tunisia|Tunisia|34|10
 country|TR|Thổ Nhĩ Kỳ|Turkey|39|35.2
+country|TT|Trinidad và Tobago|Trinidad and Tobago|10.7|-61.5
+country|TW|Đài Loan|Taiwan|24|121
+country|TZ|Tanzania|Tanzania|-6.3|34.9
 country|UA|Ukraina|Ukraine|49|31.4
+country|UG|Uganda|Uganda|1.3|32.4
 country|US|Mỹ|United States|39.8|-98.6
+country|UY|Uruguay|Uruguay|-33|-56
+country|UZ|Uzbekistan|Uzbekistan|41|66
+country|VE|Venezuela|Venezuela|8|-67
+country|VN|Việt Nam|Vietnam|16|108
+country|VU|Vanuatu|Vanuatu|-16.6|168
+country|XK|Kosovo|Kosovo|42.5|20.8
+country|YE|Yemen|Yemen|15.5|48
 country|ZA|Nam Phi|South Africa|-30.6|22.9
+country|ZM|Zambia|Zambia|-14|28
+country|ZW|Zimbabwe|Zimbabwe|-19|30
 city|AT:Graz|Graz|Graz|47.07|15.44
 city|AT:Innsbruck|Innsbruck|Innsbruck|47.26|11.39
 city|AT:Vienna|Vienna|Vienna|48.21|16.37
@@ -216,11 +340,31 @@ city|US:West Lafayette|West Lafayette, Indiana|West Lafayette, Indiana|40.43|-86
 city|US:Wilmington|Wilmington, Delaware|Wilmington, Delaware|39.75|-75.55
 city|US:Yonkers|Yonkers, New York|Yonkers, New York|40.93|-73.9
 city|ZA:Wonderwerk|hang Wonderwerk|Wonderwerk Cave|-27.85|23.55
+then|AM|1922|1991|Liên Xô|the Soviet Union
+then|AR|1536|1815|thuộc địa Tây Ban Nha|a Spanish colony
 then|AT|1500|1866|Quân chủ Habsburg|the Habsburg monarchy
 then|AT|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
 then|AT|1938|1945|bị sáp nhập vào Đức|annexed by Germany
+then|AU|1788|1900|các thuộc địa của Anh|the British colonies
+then|AZ|1922|1991|Liên Xô|the Soviet Union
+then|BA|1878|1918|do Áo – Hung cai quản|under Austria-Hungary
+then|BA|1929|1991|Nam Tư|Yugoslavia
+then|BD|1858|1946|Ấn Độ thuộc Anh|British India
 then|BE|1556|1713|Hà Lan thuộc Tây Ban Nha|the Spanish Netherlands
+then|BI|1922|1961|Ruanda-Urundi, do Bỉ cai quản|Ruanda-Urundi, under Belgium
+then|BO|1535|1824|thuộc địa Tây Ban Nha|a Spanish colony
+then|BR|1500|1814|thuộc địa Bồ Đào Nha|a Portuguese colony
+then|BW|1885|1965|Bechuanaland, thuộc Anh|Bechuanaland, a British protectorate
+then|BY|1945|1991|Liên Xô|the Soviet Union
+then|CD|1885|1907|Nhà nước Tự do Congo|the Congo Free State
+then|CD|1908|1959|Congo thuộc Bỉ|the Belgian Congo
+then|CD|1971|1996|Zaire|Zaire
+then|CG|1910|1957|châu Phi Xích Đạo thuộc Pháp|French Equatorial Africa
+then|CL|1541|1817|thuộc địa Tây Ban Nha|a Spanish colony
+then|CN|1644|1911|nhà Thanh|Qing China
 then|CO|1500|1810|thuộc địa Tây Ban Nha|a Spanish colony
+then|CU|1511|1897|thuộc địa Tây Ban Nha|a Spanish colony
+then|CZ|1526|1866|Quân chủ Habsburg|the Habsburg monarchy
 then|CZ|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
 then|CZ|1919|1992|Tiệp Khắc|Czechoslovakia
 then|DE|1871|1918|Đế quốc Đức|the German Empire
@@ -238,35 +382,96 @@ then|DE:Karlsruhe|1806|1870|Đại công quốc Baden|the Grand Duchy of Baden
 then|DE:Marburg|1803|1866|Tuyển hầu quốc Hessen|the Electorate of Hesse
 then|DE:Schweinfurt|1814|1870|Vương quốc Bayern|the Kingdom of Bavaria
 then|DE:Tübingen|1806|1870|Vương quốc Württemberg|the Kingdom of Württemberg
+then|DZ|1848|1961|thuộc Pháp|part of France
 then|EE|1721|1917|Đế quốc Nga|the Russian Empire
+then|EE|1945|1991|Liên Xô|the Soviet Union
 then|EG|-30|640|thuộc Đế quốc La Mã|part of the Roman Empire
+then|EH|1884|1975|Sahara thuộc Tây Ban Nha|Spanish Sahara
 then|FI|1300|1808|thuộc Thuỵ Điển|part of Sweden
+then|FI|1809|1916|thuộc Đế quốc Nga|part of the Russian Empire
+then|FJ|1874|1969|thuộc địa Anh|a British colony
 then|FR:Strasbourg|1262|1681|thành phố tự do trong Đế quốc La Mã Thần thánh|a free city of the Holy Roman Empire
 then|FR:Strasbourg|1871|1918|Đế quốc Đức|the German Empire
+then|GA|1910|1957|châu Phi Xích Đạo thuộc Pháp|French Equatorial Africa
 then|GB|1707|1800|Vương quốc Đại Anh|the Kingdom of Great Britain
+then|GE|1801|1916|Đế quốc Nga|the Russian Empire
+then|GE|1922|1991|Liên Xô|the Soviet Union
+then|GN|1895|1957|Guinea thuộc Pháp|French Guinea
+then|GY|1831|1965|Guiana thuộc Anh|British Guiana
+then|HR|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
+then|HR|1929|1991|Nam Tư|Yugoslavia
+then|HU|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
 then|ID|1816|1941|Đông Ấn Hà Lan|the Dutch East Indies
 then|IE|1801|1921|thuộc Vương quốc Liên hiệp Anh và Ireland|part of the United Kingdom
+then|IL|1920|1947|Palestine do Anh uỷ trị|Mandatory Palestine
 then|IN|1858|1946|Ấn Độ thuộc Anh|British India
 then|IQ|750|1258|Đế quốc Abbas|the Abbasid Caliphate
 then|IQ:Assur|-1363|-912|Assyria|Assyria
 then|IQ:Telloh|-3100|-2000|Sumer|Sumer
+then|IR|1501|1934|Ba Tư|Persia
+then|IS|1814|1917|thuộc Đan Mạch|part of Denmark
 then|IT|-509|-27|Cộng hoà La Mã|the Roman Republic
 then|IT:Agrigento|-580|-210|Akragas, một thành bang Hy Lạp|Akragas, a Greek city
 then|IT:Bologna|1512|1796|thuộc Lãnh địa Giáo hoàng|part of the Papal States
 then|IT:Murano|1291|1797|Cộng hoà Venezia|the Republic of Venice
 then|IT:Turin|1720|1860|Vương quốc Sardinia|the Kingdom of Sardinia
+then|KE|1920|1962|thuộc địa Anh|a British colony
+then|KG|1922|1991|Liên Xô|the Soviet Union
+then|KP|1910|1944|Triều Tiên thuộc Nhật|Korea under Japanese rule
+then|KR|1910|1944|Triều Tiên thuộc Nhật|Korea under Japanese rule
+then|KZ|1922|1991|Liên Xô|the Soviet Union
 then|LB|-2500|-539|Phoenicia|Phoenicia
+then|LK|1815|1947|Ceylon, thuộc địa Anh|Ceylon, a British colony
+then|LK|1948|1971|Ceylon|Ceylon
+then|LS|1884|1965|Basutoland, thuộc địa Anh|Basutoland, a British colony
 then|LT|1795|1917|Đế quốc Nga|the Russian Empire
+then|LT|1945|1989|Liên Xô|the Soviet Union
 then|LV|1721|1917|Đế quốc Nga|the Russian Empire
+then|LV|1945|1990|Liên Xô|the Soviet Union
+then|MA|1912|1955|xứ bảo hộ của Pháp và Tây Ban Nha|under French and Spanish protectorates
+then|MG|1897|1957|thuộc địa Pháp|a French colony
+then|MK|1500|1911|Đế quốc Ottoman|the Ottoman Empire
+then|MK|1929|1991|Nam Tư|Yugoslavia
+then|MM|1886|1936|thuộc Ấn Độ thuộc Anh|part of British India
+then|MM|1937|1947|Miến Điện thuộc Anh|British Burma
 then|MX|1521|1820|Tân Tây Ban Nha|New Spain
+then|MZ|1891|1974|thuộc địa Bồ Đào Nha|a Portuguese colony
+then|NA|1884|1914|Tây Nam Phi thuộc Đức|German South West Africa
+then|NA|1920|1989|Tây Nam Phi, do Nam Phi cai quản|South West Africa, under South Africa
+then|NG|1914|1959|thuộc địa Anh|a British colony
 then|NL|1588|1794|Cộng hoà Hà Lan|the Dutch Republic
+then|NO|1537|1813|thuộc Đan Mạch|under Denmark
 then|NO|1814|1904|liên minh với Thuỵ Điển|in union with Sweden
+then|NZ|1841|1906|thuộc địa Anh|a British colony
 then|PE|1438|1532|Đế chế Inca|the Inca Empire
 then|PE|1533|1820|thuộc địa Tây Ban Nha|a Spanish colony
+then|PK|1858|1946|Ấn Độ thuộc Anh|British India
 then|PL:Gdańsk|1920|1939|Thành phố Tự do Danzig|the Free City of Danzig
 then|PL:Kraków|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
 then|PL:Warsaw|1815|1914|Đế quốc Nga|the Russian Empire
 then|RO:Sibiu|1711|1866|Transylvania, thuộc Quân chủ Habsburg|Transylvania, under the Habsburg monarchy
+then|RS|1929|1991|Nam Tư|Yugoslavia
 then|RU|1721|1917|Đế quốc Nga|the Russian Empire
 then|RU|1922|1991|Liên Xô|the Soviet Union
+then|RW|1922|1961|Ruanda-Urundi, do Bỉ cai quản|Ruanda-Urundi, under Belgium
+then|SI|1526|1866|Quân chủ Habsburg|the Habsburg monarchy
+then|SI|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
+then|SI|1929|1990|Nam Tư|Yugoslavia
+then|SK|1526|1866|Quân chủ Habsburg|the Habsburg monarchy
+then|SK|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
+then|SK|1919|1938|Tiệp Khắc|Czechoslovakia
+then|SK|1945|1992|Tiệp Khắc|Czechoslovakia
+then|TH|1500|1938|Xiêm|Siam
+then|TJ|1925|1991|Liên Xô|the Soviet Union
+then|TM|1925|1991|Liên Xô|the Soviet Union
 then|TR|395|1453|Đế quốc Đông La Mã|the Byzantine Empire
+then|TR|1454|1922|Đế quốc Ottoman|the Ottoman Empire
+then|TW|1895|1944|thuộc Nhật|under Japanese rule
+then|TZ|1920|1960|Tanganyika, do Anh cai quản|Tanganyika, under Britain
+then|UA|1945|1991|Liên Xô|the Soviet Union
+then|UG|1894|1961|xứ bảo hộ của Anh|a British protectorate
+then|UZ|1925|1991|Liên Xô|the Soviet Union
+then|VN|1887|1953|Đông Dương thuộc Pháp|French Indochina
+then|ZM|1924|1963|Bắc Rhodesia|Northern Rhodesia
+then|ZW|1901|1964|Nam Rhodesia|Southern Rhodesia
+then|ZW|1965|1979|Rhodesia|Rhodesia

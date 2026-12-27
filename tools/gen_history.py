@@ -2,8 +2,8 @@
 """Build js/data/history/ from tools/history/*.txt.
 
 To add entries: put a new .txt file (or lines) in tools/history/ using the
-columns documented in elements.txt / milestones.txt / chem-1.txt, then run
-this script.
+columns documented in elements.txt / milestones.txt / chem-1.txt /
+minerals.txt, then run this script.
 Data files are named by content hash and listed in sw.js for offline use.
 """
 import glob, hashlib, json, os, re, sys
@@ -12,9 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "tools", "history")
 OUT = os.path.join(ROOT, "js", "data", "history")
 WIKI = "https://en.wikipedia.org/wiki/"
-KINDS = "adinrexsclphbgum"
+KINDS = "adinrexsclphbgumo"
 ELEMENT = "adinrex"
-CHUNK = 120
+CHUNK = 60000
 
 errors = []
 
@@ -101,12 +101,51 @@ def chem_sources(at, text, year):
     return out
 
 
+def minerals(countries, cities, then, native):
+    out = []
+    for at, c in rows(os.path.join(SRC, "minerals.txt")):
+        if len(c) != 11:
+            errors.append("%s: bad row (%d columns)" % (at, len(c)))
+            continue
+        name, year, ima, formula, mindat, letter, article, wikidata, who, where, old_use = c
+        it = {"k": "o", "y": int(year), "n": name, "g": letter}
+        if name.lower() in native:
+            it["n"] = [name + " tự nhiên", "Native " + name.lower()]
+        if old_use:
+            it["b"] = 1
+        for key, value in (("f", formula), ("i", ima), ("u", name if article == "=" else article)):
+            if value:
+                it[key] = value
+        for key, value in (("d", mindat), ("q", wikidata)):
+            if value:
+                it[key] = int(value)
+        it["w"] = people(at, who, countries)
+        it["p"] = []
+        for spot in filter(None, (s.strip() for s in where.split(";"))):
+            cc, _, rest = spot.partition(">")
+            if cc not in countries:
+                errors.append("%s: unknown country %s" % (at, cc))
+                continue
+            old = 0 if cc == "DE" and 1949 <= it["y"] <= 1990 else old_name(then, cc, it["y"])
+            if not rest:
+                it["p"].append([cc, old] if old else [cc])
+                continue
+            site, lat, lon = rest.split(">")
+            key = cc + ":" + site
+            if key in cities:
+                it["p"].append([key, old] if old else [key])
+            else:
+                it["p"].append([key, old, float(lat), float(lon)])
+        out.append(it)
+    return out
+
+
 def main():
     names = elements()
     countries, cities, then = places()
     items = []
     for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
-        if os.path.basename(path) == "places.txt":
+        if os.path.basename(path) in ("places.txt", "minerals.txt"):
             continue
         chem = os.path.basename(path).startswith("chem-")
         for at, c in rows(path):
@@ -151,27 +190,29 @@ def main():
                 errors.append(at + ": missing text")
             items.append(it)
 
+    items += minerals(countries, cities, then, set(names.values()) | {"urea", "acetamide"})
     found = [z for it in items if it["k"] in "ad" for z in it["z"]]
     for z in names:
         if found.count(z) != 1:
             errors.append("element %d appears %d times as a/d" % (z, found.count(z)))
     seen = {}
     for it in items:
-        key = (it["y"], it["n"][1].lower()) if "n" in it else None
+        key = (it["y"], (it["n"] if isinstance(it["n"], str) else it["n"][1]).lower(), it["k"] == "o") if "n" in it else None
         if key and key in seen:
-            errors.append("%s %s appears twice" % key)
+            errors.append("%s %s appears twice" % key[:2])
         seen[key] = 1
     if errors:
         sys.exit("\n".join(errors))
 
     order = {k: i for i, k in enumerate(KINDS)}
     items.sort(key=lambda it: (it["y"], order[it["k"]], it.get("z", [999])[0]))
-    years, chunks, cur = [], [], []
+    size = lambda it: len(json.dumps(it, ensure_ascii=False).encode())
+    years, chunks, cur, weight = [], [], [], 0
     for it in items:
         if not years or years[-1][0] != it["y"]:
-            if len(cur) >= CHUNK:
+            if weight >= CHUNK:
                 chunks.append(cur)
-                cur = []
+                cur, weight = [], 0
             years.append([it["y"], 0, 0, len(chunks), it.get("a", 0), {}])
         n = len(it["z"]) if it["k"] in "ad" else 0
         years[-1][4] &= it.get("a", 0)
@@ -180,12 +221,13 @@ def main():
         kind = "e" if it["k"] in ELEMENT else it["k"]
         years[-1][5][kind] = years[-1][5].get(kind, 0) + 1
         cur.append(it)
+        weight += size(it)
     chunks.append(cur)
 
     used, count = set(), {}
     for it in items:
         here = {p[0].split(":")[0] for p in it["p"]} | {w[1] for w in it["w"] if len(w) > 1}
-        used |= here | {p[0] for p in it["p"]}
+        used |= here | {p[0] for p in it["p"] if len(p) < 3}
         for cc in here:
             row = count.setdefault(cc, [0, 0])
             row[0] += len(it["z"]) if it["k"] in "ad" else 0
