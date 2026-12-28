@@ -58,6 +58,13 @@ async function data(br) {
       const ore = items.filter((it) => it.k === "o");
       if (ore.length < 5000) bad.push("only " + ore.length + " minerals");
       ore.forEach((it) => { if (it.i && Math.abs(+it.i.slice(0, 4) - it.y) > 0) bad.push(it.y + " " + it.n + ": year differs from " + it.i); if (it.y > new Date().getFullYear() || it.y < 1500) bad.push(it.n + ": year " + it.y); });
+      const iso = items.filter((it) => it.v), pairs = new Set(iso.map((it) => it.v.join("-")));
+      if (iso.length < 3300 || pairs.size !== iso.length) bad.push(iso.length + " isotopes, " + pairs.size + " different");
+      iso.forEach((it) => {
+        const [z, a] = it.v;
+        if (it.n[1] !== Chem.ELEMENTS[z - 1].name.replace(/^./, (c) => c.toUpperCase()) + "-" + a || !it.t[1].includes(z + " proton") || !it.t[1].includes(a - z + " neutron")) bad.push(it.n[1] + ": wrong text " + it.t[1]);
+        if (it.y < 1896 || it.y > new Date().getFullYear() || !it.w.length || !it.p.length) { if (it.n[1] !== "Arsenic-80") bad.push(it.n[1] + ": year, person or place"); }
+      });
       return { bad, text: text.join("\n"), proper: Object.values(index.cities).map((c) => c[1]).concat(ore.map((it) => [].concat(it.n).pop()), items.flatMap((it) => it.w.map((w) => [].concat(w[0]).pop()))) };
     });
     r.bad.forEach((b) => fail.push(lang + " " + b));
@@ -85,11 +92,13 @@ async function controls(br) {
   await box.fill("1999"); await settle(page, "1999"); await box.fill(String(gap[0])); ok(await settle(page, String(gap[0])), "empty year is explained");
   ok(await page.locator(".hy-card").count() === 0 && await page.locator(".hy-clear").count() === 2, "empty year offers the two nearest years");
   await page.locator(".hy-clear").first().click(); ok(await settle(page, String(gap[1])), "nearest year button");
-  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"], ["Lidocaine", "Nils Löfgren"], ["Albert Hofmann", "Psilocin"], ["thuốc trầm cảm", "Moclobemide"]]) {
+  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"], ["Lidocaine", "Nils Löfgren"], ["Albert Hofmann", "Psilocin"], ["thuốc trầm cảm", "Moclobemide"], ["barium-114", "Chu kì bán rã: 460 ms"], ["Pb-208", "Đồng vị này bền"], ["chì-208", "Lead-208"], ["Hotchkis", "Zirconium-104"], ["GSI", "Darmstadt"], ["đồng vị Aston", "Neon-22"], ["Cinnamaldehyde", "Péligot"]]) {
     await box.fill(q); await settle(page, q); await page.waitForTimeout(100);
     while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
     ok((await page.locator(".hy-cards").innerText()).includes(want), "search " + q + " finds " + want);
   }
+  for (const q of ["đồng vị", "dong vi", "isotopes"]) { await box.fill(q); await settle(page, q); await page.waitForTimeout(100); ok((await page.locator(".hy-card .hy-kind").allInnerTexts()).every((k) => k === "Đồng vị") && await page.locator(".hy-card").count() > 0, "typing " + q + " lists that type"); }
+  await box.fill("Chiozza"); await settle(page, "Chiozza"); await page.waitForTimeout(100); ok(await page.locator(".hy-card").count() === 0, "Chiozza is not credited with the 1834 isolation");
   await box.fill("zzzz"); await page.waitForTimeout(450); ok(await page.locator(".hy-card").count() === 0 && (await page.locator(".hy-head").innerText()).includes("Chưa thấy"), "empty search says so");
   await box.fill(""); ok(await settle(page, String(gap[1])), "clearing the box returns to the year");
   const all = await page.locator(".hy-chip").count(), short = await page.locator(".hy-chip:visible").count();

@@ -3,7 +3,7 @@
 
 To add entries: put a new .txt file (or lines) in tools/history/ using the
 columns documented in elements.txt / milestones.txt / chem-1.txt /
-minerals.txt, then run this script.
+minerals.txt / isotopes.txt, then run this script.
 Data files are named by content hash and listed in sw.js for offline use.
 """
 import glob, hashlib, json, os, re, sys
@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "tools", "history")
 OUT = os.path.join(ROOT, "js", "data", "history")
 WIKI = "https://en.wikipedia.org/wiki/"
-KINDS = "adinrexsclphbgumo"
+KINDS = "adinrexsclphbgumko"
 ELEMENT = "adinrex"
 CHUNK = 60000
 
@@ -140,6 +140,33 @@ def minerals(countries, cities, then, native):
     return out
 
 
+def isotopes(countries, cities, then, names):
+    out, seen = [], set()
+    for at, c in rows(os.path.join(SRC, "isotopes.txt")):
+        if len(c) != 7:
+            errors.append("%s: bad row (%d columns)" % (at, len(c)))
+            continue
+        year, method, who, where, lab, source, nuclides = c
+        if where and where not in cities and where not in countries:
+            errors.append("%s: unknown place %s" % (at, where))
+            continue
+        for pair in nuclides.split():
+            z, a = (int(n) for n in pair.split("-"))
+            if z not in names or a < z or (z, a) in seen:
+                errors.append("%s: bad or repeated nuclide %s" % (at, pair))
+            seen.add((z, a))
+            it = {"k": "k", "y": int(year), "v": [z, a], "x": source, "w": people(at, who, countries), "p": []}
+            if method:
+                it["r"] = method
+            if lab:
+                it["l"] = lab
+            if where:
+                old = old_name(then, where, it["y"])
+                it["p"] = [[where, old] if old else [where]]
+            out.append(it)
+    return out
+
+
 def main():
     names = elements()
     countries, cities, then = places()
@@ -150,7 +177,7 @@ def main():
         by_name.setdefault(name, []).append(cas)
     items = []
     for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
-        if os.path.basename(path) in ("places.txt", "minerals.txt"):
+        if os.path.basename(path) in ("places.txt", "minerals.txt", "isotopes.txt"):
             continue
         chem = os.path.basename(path).startswith("chem-")
         for at, c in rows(path):
@@ -206,6 +233,11 @@ def main():
             items.append(it)
 
     items += minerals(countries, cities, then, set(names.values()) | {"urea", "acetamide"})
+    recorded = {it["n"][1].lower() for it in items if it["k"] == "k"}
+    items += isotopes(countries, cities, then, names)
+    for it in items:
+        if "v" in it and "%s-%d" % (names[it["v"][0]], it["v"][1]) in recorded:
+            errors.append("%s-%d is recorded twice" % (names[it["v"][0]], it["v"][1]))
     found = [z for it in items if it["k"] in "ad" for z in it["z"]]
     for z in names:
         if found.count(z) != 1:
@@ -220,7 +252,7 @@ def main():
         sys.exit("\n".join(errors))
 
     order = {k: i for i, k in enumerate(KINDS)}
-    items.sort(key=lambda it: (it["y"], 0 if it["k"] in ELEMENT else 1 if "m" in it else 4 if it["k"] == "o" else 3 if "u" in it else 2, 0 if "u" not in it else 2 - bool(it["w"]) - bool(it["p"] or any(len(w) > 1 and w[1] for w in it["w"])), order[it["k"]], it.get("z", [999])[0]))
+    items.sort(key=lambda it: (it["y"], 0 if it["k"] in ELEMENT else 1 if "m" in it else 5 if it["k"] == "o" else 4 if "v" in it else 3 if "u" in it else 2, 0 if "u" not in it else 2 - bool(it["w"]) - bool(it["p"] or any(len(w) > 1 and w[1] for w in it["w"])), order[it["k"]], it.get("z") or it.get("v") or [999]))
     size = lambda it: len(json.dumps(it, ensure_ascii=False).encode())
     years, chunks, cur, weight = [], [], [], 0
     for it in items:

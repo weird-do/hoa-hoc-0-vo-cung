@@ -65,7 +65,7 @@ s|1823|Jöns Jacob Berzelius@SE||Silicon tetrachloride|=|Inorganic compound SiCl
 s|1824|Eilhard Mitscherlich@DE||Ammonium permanganate|=|Compound NH₄MnO₄, first synthesised.|Hợp chất NH₄MnO₄, tổng hợp được lần đầu.|=|13446-10-1
 s|1824|Georges-Simon Serullas@FR||Cyanogen iodide|=|Compound CIN, first synthesised.|Hợp chất CIN, tổng hợp được lần đầu.|=|506-78-5
 s|1824|Georges-Simon Serullas@FR||Dichloroiodomethane|=|Compound, discovered.|Hợp chất, được phát hiện.|=|
-s|1824|William Christopher Zeise@DK; Jöns Jacob Berzelius@SE||Thiocarbonic acid|=|Acid, first described.|Acid, được mô tả lần đầu.|=|
+s|1824|William Christopher Zeise@DK||Thiocarbonic acid|=|Acid, first described.|Acid, được mô tả lần đầu.|=|
 s|1825|Michael Faraday@GB||Ethanol|=|Organic compound C₂H₆O, first synthesised.|Hợp chất hữu cơ C₂H₆O, tổng hợp được lần đầu.|=|64-17-5
 s|1825|Michael Faraday@GB||Lindane|=|Organohalogen compound C₆H₆Cl₆, first synthesised.|Hợp chất hữu cơ chứa halogen C₆H₆Cl₆, tổng hợp được lần đầu.|=|58-89-9
 s|1825|Henri Braconnot@FR||Pectin|=|Carbohydrate, first isolated.|Carbohydrate, được tách riêng lần đầu.|=|
@@ -95,13 +95,13 @@ s|1832|Michel Eugène Chevreul@FR||Creatine|=|Organic compound C₄H₉N₃O₂,
 s|1832|Carl Reichenbach@DE||Creosote|=|Compound, discovered.|Hợp chất, được phát hiện.|=|
 s|1832|Carl Reichenbach@DE||Pittacal|=|Dye, discovered.|Thuốc nhuộm, được phát hiện.|=|
 s|1832|H.A.L. Wiggers||Trehalose|=|Sugar C₁₂H₂₂O₁₁, isolated.|Đường C₁₂H₂₂O₁₁, được tách riêng.|=|99-20-7
-s|1833|Johann Wolfgang Döbereiner@DE; Justus von Liebig@DE||1-Aminoethanol|=|Organic compound, first synthesised.|Hợp chất hữu cơ, tổng hợp được lần đầu.|=|
+s|1833|Johann Wolfgang Döbereiner@DE||1-Aminoethanol|=|Organic compound, first synthesised.|Hợp chất hữu cơ, tổng hợp được lần đầu.|=|
 s|1833|Heinrich Gustav Magnus@DE||Isethionic acid|=|Organosulfur compound, synthesised.|Hợp chất hữu cơ chứa sulfur, tổng hợp được.|=|
 s|1833|Heinrich Gustav Magnus@DE; C. F. Ammermüller||Periodic acid|=|Compound, discovered.|Hợp chất, được phát hiện.|=|
 s|1834|Friedlieb Ferdinand Runge@DE||Aurin|=|Organic compound C₁₉H₁₄O₃, first synthesised.|Hợp chất hữu cơ C₁₉H₁₄O₃, tổng hợp được lần đầu.|=|603-45-2
 s|1834|Eilhard Mitscherlich@DE||Azobenzene|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1834|Kalbrunner||Bergapten|=|Organic compound C₁₂H₈O₄, isolated.|Hợp chất hữu cơ C₁₂H₈O₄, được tách riêng.|=|484-20-8
-s|1834|Jean-Baptiste Dumas@FR; Eugène-Melchior Péligot@FR; Luigi Chiozza@IT||Cinnamaldehyde|=|Organic compound C₉H₈O, isolated.|Hợp chất hữu cơ C₉H₈O, được tách riêng.|=|14371-10-9
+s|1834|Jean-Baptiste Dumas@FR; Eugène-Melchior Péligot@FR||Cinnamaldehyde|=|Organic compound C₉H₈O, isolated.|Hợp chất hữu cơ C₉H₈O, được tách riêng.|=|14371-10-9
 s|1834|Antoine Jérôme Balard@FR||Dichlorine monoxide|=|Inorganic compound Cl₂O, first synthesised.|Hợp chất vô cơ Cl₂O, tổng hợp được lần đầu.|=|7791-21-1
 s|1834|Michael Faraday@GB||Ethane|=|Organic compound C₂H₆, first synthesised.|Hợp chất hữu cơ C₂H₆, tổng hợp được lần đầu.|=|74-84-0
 s|1834|William Christopher Zeise@DK||Ethanethiol|=|Organosulfur compound C₂H₆S, first described.|Hợp chất hữu cơ chứa sulfur C₂H₆S, được mô tả lần đầu.|=|75-08-1
@@ -150,7 +150,7 @@ s|1843|Jöns Jacob Berzelius@SE||Phosphorus pentasulfide|=|Inorganic compound P�
 s|1844|Hermann von Fehling@DE||Benzonitrile|=|Compound C₇H₅N, described.|Hợp chất C₇H₅N, được mô tả.|=|100-47-0
 s|1844|Edmond Frémy@FR||Potassium osmate|=|Inorganic compound, first described.|Hợp chất vô cơ, được mô tả lần đầu.|=|
 s|1844|Johann Gottlieb@CZ||Propionic acid|=|Organic acid C₃H₆O₂, first described.|Acid hữu cơ C₃H₆O₂, được mô tả lần đầu.|=|79-09-4
-s|1844|Wilhelm Knop@DE; Frank H. Curd||Usnic acid|=|Compound, first isolated.|Hợp chất, được tách riêng lần đầu.|=|
+s|1844|Wilhelm Knop@DE||Usnic acid|=|Compound, first isolated.|Hợp chất, được tách riêng lần đầu.|=|
 s|1845|Adolf Edvard Arppe||Apomorphine|=|Compound C₁₇H₁₇NO₂, first synthesised.|Hợp chất C₁₇H₁₇NO₂, tổng hợp được lần đầu.|=|58-00-4
 s|1845|Adolf Edvard Arppe@FI||Aporphine|=|Alkaloid, discovered.|Alkaloid, được phát hiện.|=|
 s|1845|||Cisplatin|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
@@ -176,7 +176,7 @@ s|1849|Auguste André Thomas Cahours@FR||Trinitroanisole|=|Compound, first synth
 s|1850|Adolph Strecker@DE||Alanine|=|Amino acid C₃H₇NO₂, first synthesised.|Amino acid C₃H₇NO₂, tổng hợp được lần đầu.|=|56-41-7
 s|1850|August Wilhelm von Hofmann@DE||Dimethylaniline|=|Amine C₈H₁₁N, first described.|Amine C₈H₁₁N, được mô tả lần đầu.|=|121-69-7
 s|1850|Johann Gottlieb@CZ||Paramylon|=|Carbohydrate, first described.|Carbohydrate, được mô tả lần đầu.|=|
-s|1850|Thomas Anderson@GB; Auguste André Thomas Cahours@FR||Piperidine|=|Organic compound C₅H₁₁N, first described.|Hợp chất hữu cơ C₅H₁₁N, được mô tả lần đầu.|=|110-89-4
+s|1850|Thomas Anderson@GB||Piperidine|=|Organic compound C₅H₁₁N, first described.|Hợp chất hữu cơ C₅H₁₁N, được mô tả lần đầu.|=|110-89-4
 s|1850|||Sodium nitroprusside|=|Drug Na₂Fe(CN)₅NO·₂H₂O, discovered.|Thuốc Na₂Fe(CN)₅NO·₂H₂O, được phát hiện.|=|13755-38-9
 s|1850|Auguste André Thomas Cahours@FR||Xylene|=|Organic compound, first isolated.|Hợp chất hữu cơ, được tách riêng lần đầu.|=|
 s|1851|||Chlorobenzene|=|Organohalogen compound C₆H₅Cl, first described.|Hợp chất hữu cơ chứa halogen C₆H₅Cl, được mô tả lần đầu.|=|108-90-7
@@ -228,7 +228,7 @@ s|1863|Carl Alexander von Martius@DE||Bismarck brown Y|=|Dye, described.|Thuốc
 s|1863|J. Dale; Heinrich Caro@DE||Induline|=|Dye, discovered.|Thuốc nhuộm, được phát hiện.|=|
 s|1863|||Reinecke's salt|=|Inorganic compound, first described.|Hợp chất vô cơ, được mô tả lần đầu.|=|
 s|1863|Rudolph Weber||Titanium tetraiodide|=|Inorganic compound TiI₄, first described.|Hợp chất vô cơ TiI₄, được mô tả lần đầu.|=|7720-83-4
-s|1864|Edmund Ronalds@GB; Michel Eugène Chevreul@FR||Butane|=|Hydrocarbon C₄H₁₀, discovered.|Hydrocarbon C₄H₁₀, được phát hiện.|=|106-97-8
+s|1864|Edmund Ronalds@GB||Butane|=|Hydrocarbon C₄H₁₀, discovered.|Hydrocarbon C₄H₁₀, được phát hiện.|=|106-97-8
 s|1864|August Wilhelm von Hofmann@DE||Diphenylamine|=|Organic compound C₁₂H₁₁N, discovered.|Hợp chất hữu cơ C₁₂H₁₁N, được phát hiện.|=|122-39-4
 s|1864|Hugo Müller@DE||Hexachlorobenzene|=|Organohalogen compound C₆Cl₆, synthesised.|Hợp chất hữu cơ chứa halogen C₆Cl₆, tổng hợp được.|=|118-74-1
 s|1864|Peter Griess@DE||Phenyl azide|=|Organic compound, discovered.|Hợp chất hữu cơ, được phát hiện.|=|
@@ -316,7 +316,7 @@ s|1881|Koch@FI||Xylose|=|Sugar C₅H₁₀O₅, first isolated.|Đường C₅H�
 s|1882|Viktor Meyer@DE; Alois Janny@CH||Acetone oxime|=|Organic compound C₃H₇NO, first synthesised.|Hợp chất hữu cơ C₃H₇NO, tổng hợp được lần đầu.|=|127-06-0
 s|1882|Walther Hesse@DE||Agar|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1882|Robert Ghnem@CH||Rose bengal|=|Dye, first synthesised.|Thuốc nhuộm, tổng hợp được lần đầu.|=|
-s|1883|Oswald Schmiedeberg@DE; Horace Finnemore||Apocynin|=|Organic compound C₉H₁₀O₃, first described.|Hợp chất hữu cơ C₉H₁₀O₃, được mô tả lần đầu.|=|498-02-2
+s|1883|Oswald Schmiedeberg@DE||Apocynin|=|Organic compound C₉H₁₀O₃, first described.|Hợp chất hữu cơ C₉H₁₀O₃, được mô tả lần đầu.|=|498-02-2
 s|1883|Paul Böttiger|DE|Congo red|=|Salt, first synthesised.|Muối, tổng hợp được lần đầu.|=|
 s|1883|Józef Berlinerblau@PL||Dulcin|=|Sweetener C₉H₁₂N₂O₂, discovered.|Chất tạo ngọt C₉H₁₂N₂O₂, được phát hiện.|=|150-69-6
 s|1883|Theodor Curtius@DE||Ethyl diazoacetate|=|Reagent C₄H₆N₂O₂, discovered.|Thuốc thử C₄H₆N₂O₂, được phát hiện.|=|623-73-4
@@ -352,7 +352,7 @@ s|1888|Siegmund Gabriel@DE||2-Oxazolidinone|=|Heterocyclic compound C₃H₅NO�
 s|1888|Ernst Jahns||Arecoline|=|Stimulant C₈H₁₃NO₂, first isolated.|Chất kích thích C₈H₁₃NO₂, được tách riêng lần đầu.|=|63-75-2
 s|1888|Siegmund Gabriel@DE||Aziridine|=|Organic compound C₂H₅N, discovered.|Hợp chất hữu cơ C₂H₅N, được phát hiện.|=|151-56-4
 s|1888|||Benzeneselenol|=|Organoselenium compound, first described.|Hợp chất hữu cơ chứa selenium, được mô tả lần đầu.|=|
-c|1888|Edmund Drechsel; Walther Borsche||Borsche–Drechsel cyclization|Đóng vòng Borsche–Drechsel|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
+c|1888|Edmund Drechsel||Borsche–Drechsel cyclization|Đóng vòng Borsche–Drechsel|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
 s|1888|A. Hebebrand||Chloroxine|=|Antibacterial C₉H₅Cl₂NO, first synthesised.|Chất kháng khuẩn C₉H₅Cl₂NO, tổng hợp được lần đầu.|=|773-76-2
 c|1888|Combes||Combes quinoline synthesis|Tổng hợp quinoline Combes|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
 s|1888|Edmund Drechsel||Cyclohexanone|=|Organic compound C₆H₁₀O, discovered.|Hợp chất hữu cơ C₆H₁₀O, được phát hiện.|=|108-94-1
@@ -360,8 +360,8 @@ s|1888|Eberhardt||Japanic acid|=|Compound, first isolated.|Hợp chất, đượ
 s|1888|Paul Caspar Freer; William Henry Perkin Jr@GB||Methylcyclopentane|=|Organic compound C₆H₁₂, first synthesised.|Hợp chất hữu cơ C₆H₁₂, tổng hợp được lần đầu.|=|96-37-7
 s|1888|Antoine Joly||Nitrosylruthenium(II) nitrate|=|Ruthenium compound, described.|Hợp chất của ruthenium, được mô tả.|=|
 s|1888|Peter Hermann Stillmark@EE||Ricin|=|Toxin, discovered.|Độc tố, được phát hiện.|=|
-s|1888|Emil Riebeck@DE||Riebeckite|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
-s|1888|Eugen Baumann@DE; Alfred Kast@DE||Sulfonmethane|=|Sedative, first synthesised.|Thuốc an thần, gây ngủ, tổng hợp được lần đầu.|=|
+s|1888|||Riebeckite|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
+s|1888|Eugen Baumann@DE||Sulfonmethane|=|Sedative, first synthesised.|Thuốc an thần, gây ngủ, tổng hợp được lần đầu.|=|
 s|1888|Eugen Baumann@DE; Alfred Kast@DE||Tetronal|=|Anaesthetic, introduced.|Thuốc mê, được đưa ra dùng.|=|
 s|~1888|Albrecht Kossel@DE||Theophylline|=|Drug C₇H₈N₄O₂, first isolated.|Thuốc C₇H₈N₄O₂, được tách riêng lần đầu.|=|58-55-9
 s|1888|J. W. Rodger; T. E. Thorpe||Thiophosphoryl fluoride|=|Inorganic compound PSF₃, discovered.|Hợp chất vô cơ PSF₃, được phát hiện.|=|2404-52-6
@@ -419,7 +419,7 @@ s|1894|Johannes Thiele@PL; Otto Stange||4-Phenyl-1,2,4-triazole-3,5-dione|=|Comp
 s|1894|Henri Moissan@FR||Boron carbide|=|Inorganic compound B₄C, first synthesised.|Hợp chất vô cơ B₄C, tổng hợp được lần đầu.|=|12069-32-8
 s|1894|Albrecht Kossel@DE; Albert Neumann||Cytosine|=|Compound C₄H₅N₃O, discovered.|Hợp chất C₄H₅N₃O, được phát hiện.|=|71-30-7
 s|1894|Hans von Pechmann@DE||Diazomethane|=|Organic compound CH₂N₂, discovered.|Hợp chất hữu cơ CH₂N₂, được phát hiện.|=|334-88-3
-s|1894|Boorsma; Schutte||Dioscorine|=|Alkaloid, first isolated.|Alkaloid, được tách riêng lần đầu.|=|
+s|1894|Boorsma||Dioscorine|=|Alkaloid, first isolated.|Alkaloid, được tách riêng lần đầu.|=|
 c|1894|Alexey Favorsky@RU||Favorskii rearrangement|Chuyển vị Favorskii|Reaction, discovered.|Phản ứng, được phát hiện.|=|
 s|1894|Maurice Meslans@FR||Fluoroform|=|Compound CHF₃, first synthesised.|Hợp chất CHF₃, tổng hợp được lần đầu.|=|75-46-7
 c|1894|John Ulric Nef@CH||Nef reaction|Phản ứng Nef|Reaction, described.|Phản ứng, được mô tả.|=|
@@ -473,14 +473,13 @@ c|1903|Louis Bouveault@FR; Gustave Louis Blanc||Bouveault–Blanc reduction|Kh�
 c|1903|Nikolay Demyanov@RU||Demjanov rearrangement|Chuyển vị Demjanov|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
 s|1904|Julius Nieuwland@US||Lewisite|=|Compound, synthesised.|Hợp chất, tổng hợp được.|=|
 s|1904|Julius Nieuwland@US||Lewisite 2|=|Chemical weapon, first synthesised.|Vũ khí hoá học, tổng hợp được lần đầu.|=|
-s|1904|Lannacher Heilmittel G.m.b.H. Austria||Nicomorphine|=|Ester, first synthesised.|Ester, tổng hợp được lần đầu.|=|
+s|1904|||Nicomorphine|=|Ester, first synthesised.|Ester, tổng hợp được lần đầu.|=|
 s|1905|Richard Willstätter@DE||Cyclooctatetraene|=|Compound C₈H₈, first synthesised.|Hợp chất C₈H₈, tổng hợp được lần đầu.|=|629-20-9
 s|1905|Frederick Daniel Chattaway@GB||Dichloramine-T|=|Antiseptic, first synthesised.|Chất sát khuẩn, tổng hợp được lần đầu.|=|
 c|1905|Alfred Einhorn@DE||Einhorn–Brunner reaction|Phản ứng Einhorn–Brunner|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
 s|1905|Georges Urbain@FR; Charles James@GB||Erbium(III) oxide|=|Inorganic compound Er₂O₃, first synthesised.|Hợp chất vô cơ Er₂O₃, tổng hợp được lần đầu.|=|12061-16-4
 s|1905|Emil Fischer@DE||Metharbital|=|Compound C₉H₁₄N₂O₃, patented.|Hợp chất C₉H₁₄N₂O₃, có bằng sáng chế.|=|50-11-3
 s|1905|||Nitrotriazolone|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
-s|1905|T. Godlewski||Radium-223|=|Compound, discovered.|Hợp chất, được phát hiện.|=|
 s|1905|Otto Ruff@DE; Fritz Eisner||Tungsten hexafluoride|=|Inorganic compound WF₆, first synthesised.|Hợp chất vô cơ WF₆, tổng hợp được lần đầu.|=|7783-82-6
 s|1906|Paul Lebeau@FR||Bromine trifluoride|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1906|||Dunnite|=|Explosive C₆H₆N₄O₇, developed.|Chất nổ C₆H₆N₄O₇, được phát triển.|=|131-74-8
@@ -580,7 +579,7 @@ s|1922|Emil Werner; James Bell||Metformin|=|Drug for diabetes, first described.|
 s|1922|||Triphenylborane|=|Compound C₁₈H₁₅B, first synthesised.|Hợp chất C₁₈H₁₅B, tổng hợp được lần đầu.|=|960-71-4
 s|1922|Georges Chavanne@BE; B. Lejeune@BE||Triptane|=|Organic compound C₇H₁₆, first synthesised.|Hợp chất hữu cơ C₇H₁₆, tổng hợp được lần đầu.|=|464-06-2
 s|1923||DE|Amobarbital|=|Drug C₁₁H₁₈N₂O₃, first synthesised.|Thuốc C₁₁H₁₈N₂O₃, tổng hợp được lần đầu.|=|57-43-2
-s|1923|Henry Gilman@US||Phenylcopper|=|Organometallic compound, first synthesised.|Hợp chất cơ kim, tổng hợp được lần đầu.|=|
+s|1923|||Phenylcopper|=|Organometallic compound, first synthesised.|Hợp chất cơ kim, tổng hợp được lần đầu.|=|
 s|1923|Zellner; Röglsperger||Taraxerol|=|Terpene, first isolated.|Terpene, được tách riêng lần đầu.|=|
 s|1924|Oldřich Turek||1,3,5-Triazido-2,4,6-trinitrobenzene|=|Explosive, first synthesised.|Chất nổ, tổng hợp được lần đầu.|=|
 s|1924|Gelissen||2-Furoyl chloride|=|Organohalogen compound C₅H₃ClO₂, synthesised.|Hợp chất hữu cơ chứa halogen C₅H₃ClO₂, tổng hợp được.|=|527-69-5
@@ -621,7 +620,7 @@ s|1928|Ben Corson; Roger Stoughton||CS gas|=|Tear gas or incapacitating agent C�
 s|1928|||Cerevisterol|=|Steroid, discovered.|Steroid, được phát hiện.|=|
 s|1928||DE|Diacetyldihydromorphine|=|Opioid, developed.|Thuốc giảm đau opioid, được phát triển.|=|
 s|1928|Detlev Müller@DE||Glucose oxidase|=|Compound, first isolated.|Hợp chất, được tách riêng lần đầu.|=|
-s|1928|Parke-Davis@US|US|Methcathinone|=|Stimulant, first synthesised.|Chất kích thích, tổng hợp được lần đầu.|=|
+s|1928||US|Methcathinone|=|Stimulant, first synthesised.|Chất kích thích, tổng hợp được lần đầu.|=|
 s|1928|||Vaccenic acid|=|Fatty acid C₁₈H₃₄O₂, discovered.|Acid béo C₁₈H₃₄O₂, được phát hiện.|=|693-72-1
 s|1929|Willy Lange||Difluorophosphate|=|Compound, first synthesised.|Hợp chất, tổng hợp được lần đầu.|=|
 s|1929|Yoshiyuki Toyama@JP; Tomotaro Tsuchyia@JP||Hiragonic acid|=|Fatty acid, described.|Acid béo, được mô tả.|=|
@@ -742,7 +741,7 @@ s|1936|Otto Ruff@DE; Manfred Giese||Trifluoronitrosomethane|=|Compound, first sy
 s|1936|||Tropine benzilate|=|Ester, first described.|Ester, được mô tả lần đầu.|=|
 s|~1937|Gordon Alles@US||3,4,5-Trimethoxyamphetamine|=|Psychoactive drug, first synthesised.|Chất hướng thần, tổng hợp được lần đầu.|=|
 s|1937|IG Farben@DE||4,7-Dichloroquinoline|=|Antimalarial C₉H₅Cl₂N, first described.|Thuốc trị sốt rét C₉H₅Cl₂N, được mô tả lần đầu.|=|86-98-6
-s|1937|Ernest Fourneau@FR; Rhône-Poulenc@FR||Acedapsone|=|Antibacterial C₁₆H₁₆N₂O₄S, synthesised.|Chất kháng khuẩn C₁₆H₁₆N₂O₄S, tổng hợp được.|=|77-46-3
+s|1937|Ernest Fourneau@FR||Acedapsone|=|Antibacterial C₁₆H₁₆N₂O₄S, synthesised.|Chất kháng khuẩn C₁₆H₁₆N₂O₄S, tổng hợp được.|=|77-46-3
 s|1937|Kleiman; Spencer; Earle; Nieschlag; Barclay||Auricolic acid|=|Fatty acid, first isolated.|Acid béo, được tách riêng lần đầu.|=|
 s|1937|R. Schwarz; M. Schmeißer||Bromine dioxide|=|Compound, first isolated.|Hợp chất, được tách riêng lần đầu.|=|
 s|1937|||Estradiol dipropionate|=|Oestrogen, first synthesised.|Estrogen, tổng hợp được lần đầu.|=|
@@ -777,7 +776,6 @@ s|1939|Felix Haffner@DE; Fritz Sommer@DE||2-Phenyl-3-aminobutane|=|Stimulant, fi
 s|1939|||Dimethyl telluride|=|Organotellurium compound, discovered.|Hợp chất hữu cơ chứa tellurium, được phát hiện.|=|
 s|1939|Brandt; Neubauer||Ferruginol|=|Phenol, first described.|Phenol, được mô tả lần đầu.|=|
 s|1939|||Griseofulvin|=|Antifungal C₁₇H₁₇ClO₆, discovered.|Thuốc kháng nấm C₁₇H₁₇ClO₆, được phát hiện.|=|126-07-8
-s|1939|||Helium-3|=|Compound, discovered.|Hợp chất, được phát hiện.|=|
 s|1939|||Hexestrol diacetate|=|Oestrogen, discovered.|Estrogen, được phát hiện.|=|
 s|1939|||Naphthylaminopropane|=|Drug for addiction, described by this year at the latest.|Thuốc cai nghiện, được mô tả, chậm nhất vào năm này.|=|
 s|1939|||Phytomenadione|=|Vitamin C₃₁H₄₆O₂, first isolated.|Vitamin C₃₁H₄₆O₂, được tách riêng lần đầu.|=|84-80-0
@@ -798,7 +796,7 @@ s|1940|Hieber; Wirschung||Iron tetracarbonyl diiodide|=|Inorganic compound, firs
 s|1940|||Isoprenaline|=|Sympathomimetic drug C₁₁H₁₇NO₃, discovered.|Thuốc kích thích giao cảm C₁₁H₁₇NO₃, được phát hiện.|=|7683-59-2
 s|1940|Wallace & Tiernan Company@US||Mestilbol|=|Oestrogen, developed.|Estrogen, được phát triển.|=|
 s|1940|||Phosphorothioic chloride difluoride|=|Compound PSClF₂, synthesised.|Hợp chất PSClF₂, tổng hợp được.|=|2524-02-9
-s|1940|Erik Waaler@NO; Harry M. Rose@US||Rheumatoid factor|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
+s|1940|Erik Waaler@NO||Rheumatoid factor|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1940|Frederick William Kirkbride@GB||Tetrachloroethylene oxide|=|Compound, synthesised.|Hợp chất, tổng hợp được.|=|
 s|1941|Vladimir Prelog@CH||Adamantane|=|Organic compound C₁₀H₁₆, first synthesised.|Hợp chất hữu cơ C₁₀H₁₆, tổng hợp được lần đầu.|=|281-23-2
 s|1941|Lothrop||Biphenylene|=|Organic compound, first synthesised.|Hợp chất hữu cơ, tổng hợp được lần đầu.|=|
@@ -864,7 +862,7 @@ s|1947|Herman Wachs|US|Piperonyl butoxide|=|Organic compound C₁₉H₃₀O₅,
 s|1947|||Raphanin|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1947||US|Toxaphene|=|Insecticide, first synthesised.|Thuốc trừ sâu, tổng hợp được lần đầu.|=|
 s|1947|||Α-Ethyltryptamine|=|Psychoactive drug, first described.|Chất hướng thần, được mô tả lần đầu.|=|
-s|1948|Borg-Warner Corporation@US||Acrylonitrile butadiene styrene|=|Polymer, patented.|Polymer, có bằng sáng chế.|=|
+s|1948|||Acrylonitrile butadiene styrene|=|Polymer, patented.|Polymer, có bằng sáng chế.|=|
 s|1948|||Amodiaquine|=|Drug for malaria, first synthesised.|Thuốc trị sốt rét, tổng hợp được lần đầu.|=|
 s|1948|W. D. Harris||Aramite|=|Pesticide C₁₅H₂₃ClO₄S, discovered.|Thuốc bảo vệ thực vật C₁₅H₂₃ClO₄S, được phát hiện.|=|140-57-8
 s|1948|Maurício Rocha e Silva@BR||Bradykinin|=|Peptide, discovered.|Peptide, được phát hiện.|=|
@@ -960,7 +958,7 @@ c|1952|Martin Kabachnik; Ellis K. Fields||Kabachnik–Fields reaction|Phản ứ
 s|1952|||Mephentermine|=|Sympathomimetic drug C₁₁H₁₇N, described by this year at the latest.|Thuốc kích thích giao cảm C₁₁H₁₇N, được mô tả, chậm nhất vào năm này.|=|100-92-5
 s|1952|||Myrophine|=|Opioid, developed.|Thuốc giảm đau opioid, được phát triển.|=|
 s|1952|Carlsson||Nootkatin|=|Terpene, first isolated.|Terpene, được tách riêng lần đầu.|=|
-s|1952|Frank B. Colton@US; G. D. Searle & Company@US; Luis E. Miramontes@MX; Carl Djerassi@AT; Syntex@MX||Noretynodrel|=|Progestin C₂₀H₂₆O₂, first synthesised.|Hormone progestin tổng hợp C₂₀H₂₆O₂, tổng hợp được lần đầu.|=|68-23-5
+s|1952|Frank B. Colton@US; G. D. Searle & Company@US||Noretynodrel|=|Progestin C₂₀H₂₆O₂, first synthesised.|Hormone progestin tổng hợp C₂₀H₂₆O₂, tổng hợp được lần đầu.|=|68-23-5
 s|1952|Georg Wittig@DE; K. Clauss||Pentaphenylbismuth|=|Compound, synthesised.|Hợp chất, tổng hợp được.|=|
 s|1952|||Pyrimethamine|=|Drug, discovered; in medical use since 1953.|Thuốc, được phát hiện; dùng làm thuốc từ 1953.|=|
 s|1952|Hoechst AG@DE||Reactive Black 5|=|Dye, first patented.|Thuốc nhuộm, có bằng sáng chế lần đầu.|=|
@@ -991,7 +989,7 @@ s|1953|G. D. Searle & Company@US||Norethandrolone|=|Anabolic steroid, discovered
 s|1953|||Norvinisterone|=|Anabolic steroid, synthesised.|Steroid đồng hoá, tổng hợp được.|=|
 s|1953|||Oxogestone|=|Progestin, synthesised.|Hormone progestin tổng hợp, tổng hợp được.|=|
 s|1953|Wilhelm Schuler@DE; Otto Nieschulz||Pecazine|=|Antipsychotic, first synthesised.|Thuốc chống loạn thần, tổng hợp được lần đầu.|=|
-s|1953|Alfred Winterstein; Hoffmann-La Roche@CH||Phenprocoumon|=|Anticoagulant C₁₈H₁₆O₃, developed.|Thuốc chống đông máu C₁₈H₁₆O₃, được phát triển.|=|435-97-2
+s|1953|Alfred Winterstein||Phenprocoumon|=|Anticoagulant C₁₈H₁₆O₃, developed.|Thuốc chống đông máu C₁₈H₁₆O₃, được phát triển.|=|435-97-2
 s|~1953|||Polyestradiol phosphate|=|Oestrogen, discovered.|Estrogen, được phát hiện.|=|
 s|1953|Abbott Laboratories@US||Pramocaine|=|Local anaesthetic, discovered.|Thuốc tê, được phát hiện.|=|
 s|1953|||Totomycin|=|Sugar, discovered.|Đường, được phát hiện.|=|
@@ -1224,7 +1222,7 @@ s|1960|||Clonazepam|=|Benzodiazepine C₁₅H₁₀ClN₃O₃, patented.|Thuốc
 s|1960|Beecham@GB||Cloxacillin|=|Antibacterial, patented; in medical use since 1965.|Chất kháng khuẩn, có bằng sáng chế; dùng làm thuốc từ 1965.|=|
 s|1960|||Costunolide|=|Terpene, first isolated.|Terpene, được tách riêng lần đầu.|=|
 s|1960|||Cyclic guanosine monophosphate|=|Nucleic-acid building block, synthesised.|Hợp phần của acid nucleic, tổng hợp được.|=|
-s|1960|Sandoz@CH||Demoxytocin|=|Drug, first synthesised.|Thuốc, tổng hợp được lần đầu.|=|
+s|1960|||Demoxytocin|=|Drug, first synthesised.|Thuốc, tổng hợp được lần đầu.|=|
 s|1960|F. Benington||Desoxy (psychedelic)|=|Psychoactive drug, first described.|Chất hướng thần, được mô tả lần đầu.|=|
 s|1960|Leo Sternbach@HR||Diclazepam|=|Benzodiazepine, first synthesised.|Thuốc an thần nhóm benzodiazepine, tổng hợp được lần đầu.|=|
 s|1960|||Etorphine|=|Opioid, first synthesised.|Thuốc giảm đau opioid, tổng hợp được lần đầu.|=|
@@ -1247,7 +1245,7 @@ s|1960|||Nandrolone decanoate|=|Anabolic steroid, first described; in medical us
 s|1960|Peter Doyle; John Naylor||Oxacillin|=|Antibacterial, patented; in medical use since 1962.|Chất kháng khuẩn, có bằng sáng chế; dùng làm thuốc từ 1962.|=|
 s|1960|||Pargyline|=|Drug for high blood pressure C₁₁H₁₃N, first described; in medical use since 1963.|Thuốc trị cao huyết áp C₁₁H₁₃N, được mô tả lần đầu; dùng làm thuốc từ 1963.|=|555-57-7
 s|1960|||Pentagestrone|=|Progestin, described.|Hormone progestin tổng hợp, được mô tả.|=|
-s|1960|Vister||Pentagestrone acetate|=|Progestin, described.|Hormone progestin tổng hợp, được mô tả.|=|
+s|1960|||Pentagestrone acetate|=|Progestin, described.|Hormone progestin tổng hợp, được mô tả.|=|
 s|1960|Sterling Drug@US||Pentazocine|=|Opioid C₁₉H₂₇NO, patented; in medical use since 1964.|Thuốc giảm đau opioid C₁₉H₂₇NO, có bằng sáng chế; dùng làm thuốc từ 1964.|=|359-83-1
 s|1960|||Phemerazole|=|Sedative, described by this year at the latest.|Thuốc an thần, gây ngủ, được mô tả, chậm nhất vào năm này.|=|
 s|1960|||Phosphamidon|=|Insecticide C₁₀H₁₉ClNO₅P, first described.|Thuốc trừ sâu C₁₀H₁₉ClNO₅P, được mô tả lần đầu.|=|13171-21-6
@@ -1282,7 +1280,7 @@ s|1961|Degussa AG@DE||Fenethylline|=|Drug, first synthesised.|Thuốc, tổng h�
 s|1961|||Flucloxacillin|=|Antibacterial, patented.|Chất kháng khuẩn, có bằng sáng chế.|=|
 s|1961|Middleton||Hexafluorothioacetone|=|Organofluorine compound, first synthesised.|Hợp chất hữu cơ chứa fluorine, tổng hợp được lần đầu.|=|
 s|1961|||Indometacin|=|Nonsteroidal anti-inflammatory drug (NSAID) C₁₉H₁₆ClNO₄, patented; in medical use since 1963.|Thuốc chống viêm không steroid (NSAID) C₁₉H₁₆ClNO₄, có bằng sáng chế; dùng làm thuốc từ 1963.|=|53-86-1
-c|1961|A. William Johnson; Elias James Corey@US; Michael Chaykovsky||Johnson–Corey–Chaykovsky reaction|Phản ứng Johnson–Corey–Chaykovsky|Reaction, discovered.|Phản ứng, được phát hiện.|=|
+c|1961|A. William Johnson||Johnson–Corey–Chaykovsky reaction|Phản ứng Johnson–Corey–Chaykovsky|Reaction, discovered.|Phản ứng, được phát hiện.|=|
 s|1961|John D. Corbett@US||Lanthanum diiodide|=|Halide, first synthesised.|Halide, tổng hợp được lần đầu.|=|
 s|1961|||Lormetazepam|=|Drug, patented; in medical use since 1980.|Thuốc, có bằng sáng chế; dùng làm thuốc từ 1980.|=|
 s|1961|||Manganese(IV) fluoride|=|Halide, first synthesised.|Halide, tổng hợp được lần đầu.|=|
@@ -1443,7 +1441,7 @@ s|1964|Y. Inubushi; T. Sano; Y. Tsuda||Serratenediol|=|Terpene, discovered.|Terp
 s|1964||JP|Showdomycin|=|Antibacterial, discovered.|Chất kháng khuẩn, được phát hiện.|=|
 s|1964|||Soterenol|=|Drug for asthma and lung disease, first developed.|Thuốc trị hen và bệnh phổi, được phát triển lần đầu.|=|
 s|1964|||Temazepam|=|Drug for insomnia, synthesised; in medical use since 1981.|Thuốc trị mất ngủ, tổng hợp được; dùng làm thuốc từ 1981.|=|
-s|1964|Roche@CH||Trengestone|=|Progestin, synthesised; in medical use since 1974.|Hormone progestin tổng hợp, tổng hợp được; dùng làm thuốc từ 1974.|=|
+s|1964|||Trengestone|=|Progestin, synthesised; in medical use since 1974.|Hormone progestin tổng hợp, tổng hợp được; dùng làm thuốc từ 1974.|=|
 s|1964|Ciba-Geigy@CH||Triclosan|=|Antibacterial, patented.|Chất kháng khuẩn, có bằng sáng chế.|=|
 s|1964|||Vinervine|=|Alkaloid, first described.|Alkaloid, được mô tả lần đầu.|=|
 s|1964|Jerome Horwitz@US||X-gal|=|Organic compound, synthesised.|Hợp chất hữu cơ, tổng hợp được.|=|
@@ -1607,7 +1605,7 @@ s|1968|||5-MeO-DET|=|Psychoactive drug, described by this year at the latest.|Ch
 s|1968|||Amadinone|=|Progestin, synthesised.|Hormone progestin tổng hợp, tổng hợp được.|=|
 s|1968|Ortho Pharmaceutical@US||Anagestone acetate|=|Progestin, introduced.|Hormone progestin tổng hợp, được đưa ra dùng.|=|
 s|1968|Govind J. Kapadia; Narendra J. Shah; Theodore B. Zalucky||Anhalotine|=|Alkaloid, first isolated.|Alkaloid, được tách riêng lần đầu.|=|
-s|1968|Alexander Shulgin@US; Alexander Shulgin@US||Ariadne|=|Psychoactive drug, first synthesised.|Chất hướng thần, tổng hợp được lần đầu.|Ariadne (drug)|
+s|1968|Alexander Shulgin@US||Ariadne|=|Psychoactive drug, first synthesised.|Chất hướng thần, tổng hợp được lần đầu.|Ariadne (drug)|
 s|1968|Ilse Hagedorn||Asoxime chloride|=|Compound, developed.|Hợp chất, được phát triển.|=|
 s|1968|||Azadirachtin|=|Natural product, first isolated.|Chất tự nhiên, được tách riêng lần đầu.|=|
 s|1968|||BSTFA|=|Organosilicon compound, first described.|Hợp chất hữu cơ chứa silicon, được mô tả lần đầu.|=|
@@ -1618,7 +1616,7 @@ s|1968|||Clobetasol propionate|=|Corticosteroid, patented; in medical use since 
 s|1968|||Constictic acid|=|Compound, first isolated.|Hợp chất, được tách riêng lần đầu.|=|
 s|1968|Janssen Pharmaceutica@BE||Dexetimide|=|Antispasmodic, discovered.|Thuốc chống co thắt, được phát hiện.|=|
 s|1968|||Dimepregnen|=|Hormone blocker, described.|Thuốc kháng hormone, được mô tả.|=|
-c|1968|Wolfgang Kirmse; Michael P. Doyle@US||Doyle–Kirmse reaction|Phản ứng Doyle–Kirmse|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
+c|1968|Wolfgang Kirmse||Doyle–Kirmse reaction|Phản ứng Doyle–Kirmse|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
 s|1968|Alexander Shulgin@US||EEE|=|Psychoactive drug, first described.|Chất hướng thần, được mô tả lần đầu.|EEE (drug)|
 s|1968|Alexander Shulgin@US||EEM|=|Psychoactive drug, first described.|Chất hướng thần, được mô tả lần đầu.|EEM (drug)|
 s|1968|Alexander Shulgin@US||EME|=|Psychoactive drug, first described.|Chất hướng thần, được mô tả lần đầu.|EME (drug)|
@@ -1675,7 +1673,7 @@ s|1969|||Bromantane|=|Anti-anxiety drug, discovered.|Thuốc giảm lo âu, đư
 s|1969|Vollner||Cannabidivarin|=|Cannabinoid, first described.|Chất thuộc nhóm cannabinoid, được mô tả lần đầu.|=|
 s|1969|||Chloro(cyclopentadienyl)bis(triphenylphosphine)ruthenium|=|Organometallic compound, first described.|Hợp chất cơ kim, được mô tả lần đầu.|=|
 s|1969|Laboratoires Delalande@FR||Cinepazide|=|Blood-pressure drug, discovered.|Thuốc hạ huyết áp, giãn mạch, được phát hiện.|=|
-s|1969|Organon@NL||Cingestol|=|Progestin, synthesised.|Hormone progestin tổng hợp, tổng hợp được.|=|
+s|1969|||Cingestol|=|Progestin, synthesised.|Hormone progestin tổng hợp, tổng hợp được.|=|
 s|1969|||Citromycin|=|Compound, discovered.|Hợp chất, được phát hiện.|=|
 s|1969|||Clotrimazole|=|Antifungal C₂₂H₁₇ClN₂, discovered.|Thuốc kháng nấm C₂₂H₁₇ClN₂, được phát hiện.|=|23593-75-1
 s|1969|||Cyclononatetraene|=|Organic compound, first synthesised.|Hợp chất hữu cơ, tổng hợp được lần đầu.|=|
@@ -1829,7 +1827,7 @@ s|1972|Barton K. Bower; Howard G. Tennent||Tetrakis(1-norbornyl)cobalt(IV)|=|Org
 s|1972|||Tinidazole|=|Drug for parasites, developed.|Thuốc trị ký sinh trùng, được phát triển.|=|
 s|1972|Grünenthal GmbH@DE||Tramadol|=|Opioid, patented.|Thuốc giảm đau opioid, có bằng sáng chế.|=|
 s|1972|Imperial Chemical Industries@GB||Viloxazine|=|Drug for ADHD, described by this year at the latest.|Thuốc trị rối loạn tăng động giảm chú ý (ADHD), được mô tả, chậm nhất vào năm này.|=|
-s|1972|Uno; Dainippon Sumitomo Pharma@JP; Élan||Zonisamide|=|Drug for epilepsy, discovered.|Thuốc trị động kinh, được phát hiện.|=|
+s|1972|Uno; Dainippon Sumitomo Pharma@JP||Zonisamide|=|Drug for epilepsy, discovered.|Thuốc trị động kinh, được phát hiện.|=|
 s|1973|Ronald Coutts; Jerry Malicky||2,5-Dimethoxy-4-chloroamphetamine|=|Psychoactive drug, first described.|Chất hướng thần, được mô tả lần đầu.|=|
 s|1973|Ronald Coutts; Jerry Malicky||2,5-Dimethoxy-4-iodoamphetamine|=|Psychoactive drug, first described.|Chất hướng thần, được mô tả lần đầu.|=|
 s|1973|Ronald Coutts; Jerry Malicky||2,5-Dimethoxy-4-nitroamphetamine|=|Psychoactive drug, described by this year at the latest.|Chất hướng thần, được mô tả, chậm nhất vào năm này.|=|
@@ -2070,11 +2068,11 @@ s|1978|||Trifluoromethylphenylpiperazine|=|Drug, first described.|Thuốc, đư�
 s|1978|||Zofenopril|=|Drug for high blood pressure, patented; in medical use since 2000.|Thuốc trị cao huyết áp, có bằng sáng chế; dùng làm thuốc từ 2000.|=|
 s|1978|Lundbeck@DK||Zuclopenthixol|=|Drug for psychosis, introduced.|Thuốc trị loạn thần, được đưa ra dùng.|=|
 s|1978|||Β-Chlornaltrexamine|=|Compound, described by this year at the latest.|Hợp chất, được mô tả, chậm nhất vào năm này.|=|
-s|1979|Alexander Shulgin@US; Richard Glennon@US||1-Methyl-DMT|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
+s|1979|Richard Glennon@US||1-Methyl-DMT|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1979|||16α-Methyl-11-oxoprednisolone|=|Corticosteroid, described.|Thuốc corticosteroid, được mô tả.|=|
 s|1979|||3-MeO-PCP|=|Anaesthetic, first synthesised.|Thuốc mê, tổng hợp được lần đầu.|=|
 s|1979|Richard Glennon@US||5-MeO-DPT|=|Psychoactive drug, described by this year at the latest.|Chất hướng thần, được mô tả, chậm nhất vào năm này.|=|
-s|1979|Sanofi-Synthélabo@FR||Alfuzosin|=|Drug, first patented.|Thuốc, có bằng sáng chế lần đầu.|=|
+s|1979|||Alfuzosin|=|Drug, first patented.|Thuốc, có bằng sáng chế lần đầu.|=|
 s|1979|||Antrafenine|=|Drug, developed.|Thuốc, được phát triển.|=|
 s|1979|Povl Krogsgaard-Larsen@DK||Aza-THIP|=|Compound, described by this year at the latest.|Hợp chất, được mô tả, chậm nhất vào năm này.|=|
 s|1979|||Bactobolin|=|Antibacterial, discovered.|Chất kháng khuẩn, được phát hiện.|=|
@@ -2229,10 +2227,10 @@ s|1983|Daniel Benjamin Dess@US; James Cullen Martin@US||Dess–Martin periodinan
 s|1983|Almirall@ES||Ebastine|=|Antihistamine, patented; in medical use since 1990.|Thuốc kháng histamine, có bằng sáng chế; dùng làm thuốc từ 1990.|=|
 s|1983|Ciba-Geigy@CH||Enefexine|=|Drug, described by this year at the latest.|Thuốc, được mô tả, chậm nhất vào năm này.|=|
 s|1983|||Eplerenone|=|Compound, patented.|Hợp chất, có bằng sáng chế.|=|
-c|1983|Anil K. Saksena; David A. Evans@US||Evans–Saksena reduction|Khử Evans–Saksena|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
+c|1983|Anil K. Saksena||Evans–Saksena reduction|Khử Evans–Saksena|Reaction, first described.|Phản ứng, được mô tả lần đầu.|=|
 s|1983|||Famciclovir|=|Antiviral drug C₁₄H₁₉N₅O₄, patented; in medical use since 1994.|Thuốc kháng virus C₁₄H₁₉N₅O₄, có bằng sáng chế; dùng làm thuốc từ 1994.|=|104227-87-4
 s|1983||IT|Fipexide|=|Drug, developed.|Thuốc, được phát triển.|=|
-s|1983|Kali-Duphar; Solvay Pharmaceuticals@BE; Abbott Laboratories@US|CH|Fluvoxamine|=|Antidepressant, introduced.|Thuốc chống trầm cảm, được đưa ra dùng.|=|
+s|1983|Kali-Duphar; Solvay Pharmaceuticals@BE|CH|Fluvoxamine|=|Antidepressant, introduced.|Thuốc chống trầm cảm, được đưa ra dùng.|=|
 s|1983|||Huperzine A|=|Drug, first isolated.|Thuốc, được tách riêng lần đầu.|=|
 s|1983|Warner-Lambert Company@US||Isoxicam|=|Nonsteroidal anti-inflammatory drug (NSAID), introduced.|Thuốc chống viêm không steroid (NSAID), được đưa ra dùng.|=|
 s|1983|Dorianno Cavallini||Lanthionine ketimine|=|Amino acid, described.|Amino acid, được mô tả.|=|
@@ -2327,7 +2325,7 @@ s|1986|||Dolasetron|=|Cancer drug, patented; in medical use since 2002.|Thuốc 
 s|1986|Vanittanakom||Fengycin|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1986|||Fulvalene|=|Compound, isolated.|Hợp chất, được tách riêng.|=|
 s|1986|||Gatifloxacin|=|Antibacterial, patented; in medical use since 1999.|Chất kháng khuẩn, có bằng sáng chế; dùng làm thuốc từ 1999.|=|
-s|1986|Bristol-Myers Squibb@US; Fabre-Kramer Pharmaceuticals@US||Gepirone|=|Drug for depression, synthesised.|Thuốc trị trầm cảm, tổng hợp được.|=|
+s|1986|Bristol-Myers Squibb@US||Gepirone|=|Drug for depression, synthesised.|Thuốc trị trầm cảm, tổng hợp được.|=|
 s|1986|||Gestrinone|=|Drug, introduced.|Thuốc, được đưa ra dùng.|=|
 s|1986|Hirata; Uemura||Halichondrin B|=|Antibacterial, first isolated.|Chất kháng khuẩn, được tách riêng lần đầu.|=|
 s|1986|Boehringer Mannheim@DE||Ibandronic acid|=|Drug for osteoporosis, patented; in medical use since 1996.|Thuốc trị loãng xương, có bằng sáng chế; dùng làm thuốc từ 1996.|=|
@@ -2344,7 +2342,7 @@ s|1986|||Thiafentanil|=|Opioid, developed.|Thuốc giảm đau opioid, được 
 s|1986|Arvid Carlsson@SE||UH-232|=|Compound, described by this year at the latest.|Hợp chất, được mô tả, chậm nhất vào năm này.|=|
 s|1986|Montplaisir; Godbout||Zimelidine|=|Antidepressant, described.|Thuốc chống trầm cảm, được mô tả.|=|
 s|1986|||Zoledronic acid|=|Drug, patented.|Thuốc, có bằng sáng chế.|=|
-s|1986|Rhône-Poulenc@FR; Sanofi@FR||Zopiclone|=|Benzodiazepine, first developed.|Thuốc an thần nhóm benzodiazepine, được phát triển lần đầu.|=|
+s|1986|Rhône-Poulenc@FR||Zopiclone|=|Benzodiazepine, first developed.|Thuốc an thần nhóm benzodiazepine, được phát triển lần đầu.|=|
 s|1986|||Β-Ethynylserine|=|Amino acid, first isolated.|Amino acid, được tách riêng lần đầu.|=|
 s|1987|Povl Krogsgaard-Larsen@DK||4-PIOL|=|Compound, developed by this year at the latest.|Hợp chất, được phát triển, chậm nhất vào năm này.|=|
 s|1987|||5-MeO-DPAC|=|Compound, described by this year at the latest.|Hợp chất, được mô tả, chậm nhất vào năm này.|=|
@@ -2398,7 +2396,7 @@ s|1988|||SDZ 208-912|=|Antipsychotic, described by this year at the latest.|Thu�
 s|1988|GlaxoSmithKline@GB||SKF-81,297|=|Drug, described by this year at the latest.|Thuốc, được mô tả, chậm nhất vào năm này.|=|
 s|1988|Ethan Will Taylor||SN-22|=|Drug, described by this year at the latest.|Thuốc, được mô tả, chậm nhất vào năm này.|=|
 s|1988|Roche@CH||Saquinavir|=|Antiviral drug, first patented.|Thuốc kháng virus, có bằng sáng chế lần đầu.|=|
-s|1988|Boots@GB; Abbott Laboratories@US||Sibutramine|=|Appetite suppressant, first developed.|Thuốc giảm thèm ăn, được phát triển lần đầu.|=|
+s|1988|Boots@GB||Sibutramine|=|Appetite suppressant, first developed.|Thuốc giảm thèm ăn, được phát triển lần đầu.|=|
 s|1988|Novo@DK|DK|Tiagabine|=|Anticonvulsant, discovered; in medical use since 1997.|Thuốc chống co giật, được phát hiện; dùng làm thuốc từ 1997.|=|
 s|1988||NL|Tibolone|=|Drug for osteoporosis, introduced.|Thuốc trị loãng xương, được đưa ra dùng.|=|
 s|1989|Richard Glennon@US||2,5-Dimethoxy-4-cyanoamphetamine|=|Drug, described by this year at the latest.|Thuốc, được mô tả, chậm nhất vào năm này.|=|
@@ -2603,7 +2601,7 @@ s|1996|||SB-221284|=|Compound, described by this year at the latest.|Hợp chấ
 s|1996|||Sildenafil|=|Drug for high blood pressure, first patented.|Thuốc trị cao huyết áp, có bằng sáng chế lần đầu.|=|
 s|1996|Claude Nofre; Jean-Marie Tinti||Sucrononic acid|=|Sweetener, developed.|Chất tạo ngọt, được phát triển.|=|
 s|1996||JP|Tandospirone|=|Antidepressant, introduced.|Thuốc chống trầm cảm, được đưa ra dùng.|=|
-s|1996|Abbott Laboratories@US; Cornerstone Therapeutics Inc||Zileuton|=|Compound, introduced.|Hợp chất, được đưa ra dùng.|=|
+s|1996|Abbott Laboratories@US||Zileuton|=|Compound, introduced.|Hợp chất, được đưa ra dùng.|=|
 s|1997|Alexander Shulgin@US||5-MeO-2-TMT|=|Psychoactive drug, first synthesised.|Chất hướng thần, tổng hợp được lần đầu.|=|
 s|1997|Alexander Shulgin@US||5-MeO-DBT|=|Compound, first described.|Hợp chất, được mô tả lần đầu.|=|
 s|1997|||8,9-Dehydroestrone|=|Oestrogen, first described.|Estrogen, được mô tả lần đầu.|=|
@@ -2732,7 +2730,7 @@ s|2005|||Armesocarb|=|Compound, described by this year at the latest.|Hợp ch�
 s|2005|||Azagly-nafarelin|=|Hormone drug, introduced by this year at the latest.|Thuốc tác động lên hormone, được đưa ra dùng, chậm nhất vào năm này.|=|
 s|2005|Bristol-Myers Squibb@US||BMS-505130|=|Antidepressant, described by this year at the latest.|Thuốc chống trầm cảm, được mô tả, chậm nhất vào năm này.|=|
 s|2005|Neurocrine Biosciences@US||Elagolix|=|Hormone drug, first described.|Thuốc tác động lên hormone, được mô tả lần đầu.|=|
-s|2005|Boehringer Ingelheim@DE; Eli Lilly and Company@US||Empagliflozin|=|Diabetes drug, developed.|Thuốc trị tiểu đường, được phát triển.|=|
+s|2005|Boehringer Ingelheim@DE||Empagliflozin|=|Diabetes drug, developed.|Thuốc trị tiểu đường, được phát triển.|=|
 s|2005|||Herkinorin|=|Opioid, discovered.|Thuốc giảm đau opioid, được phát hiện.|=|
 s|2005|||L-838,417|=|Anti-anxiety drug, synthesised.|Thuốc giảm lo âu, tổng hợp được.|=|
 s|2005|Monika Suchanek; Anna Radzikowska; Christoph Thiele@DE||L-Photo-leucine|=|Amino acid, first synthesised.|Amino acid, tổng hợp được lần đầu.|=|
@@ -2757,7 +2755,7 @@ s|2006|John W. Huffman@US||JWH-369|=|Cannabinoid, first synthesised.|Chất thu�
 s|2006|John W. Huffman@US||JWH-370|=|Cannabinoid, first synthesised.|Chất thuộc nhóm cannabinoid, tổng hợp được lần đầu.|=|
 s|2006|John W. Huffman@US||JWH-373|=|Cannabinoid, first synthesised.|Chất thuộc nhóm cannabinoid, tổng hợp được lần đầu.|=|
 s|2006|David E. Nichols@US||Jimscaline|=|Drug, described.|Thuốc, được mô tả.|=|
-s|2006|Eli Lilly and Company@US; Eli Lilly@US||Lasmiditan|=|Drug for migraine, discovered.|Thuốc trị đau nửa đầu, được phát hiện.|=|
+s|2006|Eli Lilly and Company@US||Lasmiditan|=|Drug for migraine, discovered.|Thuốc trị đau nửa đầu, được phát hiện.|=|
 s|2006|Bryan Roth||O-4310|=|Compound, patented.|Hợp chất, có bằng sáng chế.|=|
 s|2006|||O-Methyl-AL-34662|=|Psychoactive drug, described by this year at the latest.|Chất hướng thần, được mô tả, chậm nhất vào năm này.|=|
 s|2006|Bayer AG@DE||Penflufen|=|Fungicide, synthesised.|Thuốc trừ nấm, tổng hợp được.|=|
@@ -2904,7 +2902,7 @@ s|2016|||6-(2-Aminopropyl)indole|=|Heterocyclic compound, first described.|Hợp
 s|2016|||Dichloropane|=|Stimulant, first described.|Chất kích thích, được mô tả lần đầu.|=|
 s|2016|||JJC8-091|=|Compound, described by this year at the latest.|Hợp chất, được mô tả, chậm nhất vào năm này.|=|
 s|2016|||Lugdunin|=|Antibacterial, isolated.|Chất kháng khuẩn, được tách riêng.|=|
-s|2016|Laura Bohn||SR-17018|=|Opioid, first patented.|Thuốc giảm đau opioid, có bằng sáng chế lần đầu.|=|
+s|2016|||SR-17018|=|Opioid, first patented.|Thuốc giảm đau opioid, có bằng sáng chế lần đầu.|=|
 s|2016|||Α-PHiP|=|Stimulant, first described.|Chất kích thích, được mô tả lần đầu.|=|
 s|2017|||3,4-Dihydroxymethcathinone|=|Drug, described by this year at the latest.|Thuốc, được mô tả, chậm nhất vào năm này.|=|
 s|2017|||3-Phenylpropanoylfentanyl|=|Opioid, first described.|Thuốc giảm đau opioid, được mô tả lần đầu.|=|
@@ -2958,7 +2956,7 @@ s|2022|||RTI-7470-44|=|Compound, discovered.|Hợp chất, được phát hiện
 s|2023|Matthew J. Baggott; Tactogen@US||1Z2MAP1O|=|Drug, patented.|Thuốc, có bằng sáng chế.|=|
 s|2023||SE|3-Me-PVP|=|Drug, first described.|Thuốc, được mô tả lần đầu.|=|
 s|2023|Matthew Baggott||BK-5Cl-NM-AMT|=|Drug, described by this year at the latest.|Thuốc, được mô tả, chậm nhất vào năm này.|=|
-s|2023|Daniel Trachsel@CH; Gilgamesh Pharmaceuticals@US||CYP-LAD|=|Amide, patented.|Amide, có bằng sáng chế.|=|
+s|2023|Daniel Trachsel@CH||CYP-LAD|=|Amide, patented.|Amide, có bằng sáng chế.|=|
 s|2023|||Etomethazene|=|Heterocyclic compound, first described.|Hợp chất dị vòng, được mô tả lần đầu.|=|
 s|2023|||N-Desethylisotonitazene|=|Opioid, first described.|Thuốc giảm đau opioid, được mô tả lần đầu.|=|
 s|~2023|||N-Isopropylbutylone|=|Drug, first described.|Thuốc, được mô tả lần đầu.|=|

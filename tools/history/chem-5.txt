@@ -1,4 +1,4 @@
-p|1931|Harold Urey|US:New York|Deuterium|=|Heavy hydrogen: the same element with an extra neutron.|Hydrogen nặng: cùng nguyên tố nhưng thêm một neutron.|Deuterium
+k|1931|Harold Urey|US:New York|Deuterium|=|Heavy hydrogen: the same element with an extra neutron.|Hydrogen nặng: cùng nguyên tố nhưng thêm một neutron.|Deuterium
 l|1931|Erich Hückel|DE|Hückel's rule|Quy tắc Hückel|Flat rings with 4n+2 shared electrons are extra stable.|Vòng phẳng có 4n+2 electron dùng chung thì rất bền.|Hückel's rule
 u|1931|Samuel Stephens Kistler|US|Aerogel|=|A solid that is almost all air.|Chất rắn gần như toàn không khí.|Aerogel
 g|1931|Ernst Ruska;Max Knoll|DE:Berlin|Electron microscope|Kính hiển vi điện tử|Electrons see far smaller things than light can.|Electron nhìn được vật nhỏ hơn nhiều so với ánh sáng.|Electron microscope
@@ -37,7 +37,7 @@ s|1939|Paul Hermann Müller|CH:Basel|DDT kills insects|DDT diệt côn trùng|It
 s|1939|Edward Adelbert Doisy|US:St. Louis|Vitamin K structure|Cấu trúc vitamin K|The vitamin that lets blood clot; Henrik Dam found it.|Vitamin giúp máu đông; Henrik Dam là người tìm ra nó.|Vitamin K
 m|1939|Linus Pauling|US|The Nature of the Chemical Bond|=|A book that taught chemists to think in orbitals and shapes.|Cuốn sách dạy nhà hoá học nghĩ bằng orbital và hình dạng.|Y
 s|1939|René Dubos@FR|US:New York|Gramicidin|=|A soil germ yielded the first antibiotic used in clinics.|Vi khuẩn đất cho kháng sinh đầu tiên dùng trong điều trị.|René Dubos
-s|1940|Martin Kamen@CA;Sam Ruben|US:Berkeley|Carbon-14|=|The isotope that dates old bones and wood.|Đồng vị giúp tính tuổi xương và gỗ cổ.|Carbon-14
+k|1940|Martin Kamen@CA;Sam Ruben|US:Berkeley|Carbon-14|=|The isotope that dates old bones and wood.|Đồng vị giúp tính tuổi xương và gỗ cổ.|Carbon-14
 s|1940|Howard Florey@AU;Ernst Chain@DE;Norman Heatley|GB:Oxford|Penicillin as a drug|Penicillin thành thuốc|Purified mould juice cured infected mice.|Nước nấm mốc tinh chế chữa khỏi chuột nhiễm trùng.|Howard Florey
 s|1940|Selman Waksman;H. Boyd Woodruff|US|Actinomycin|=|The first antibiotic from soil bacteria called actinomycetes.|Kháng sinh đầu tiên từ xạ khuẩn trong đất.|Dactinomycin
 u|1941|John Rex Whinfield;James Tennant Dickson|GB:Manchester|PET polyester|Polyester PET|Now in drink bottles and clothes.|Nay có trong chai nước và quần áo.|Polyethylene terephthalate

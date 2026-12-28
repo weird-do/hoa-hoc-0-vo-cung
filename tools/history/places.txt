@@ -178,23 +178,36 @@ country|YE|Yemen|Yemen|15.5|48
 country|ZA|Nam Phi|South Africa|-30.6|22.9
 country|ZM|Zambia|Zambia|-14|28
 country|ZW|Zimbabwe|Zimbabwe|-19|30
+city|AR:Buenos Aires|Buenos Aires|Buenos Aires|-34.61|-58.38
 city|AT:Graz|Graz|Graz|47.07|15.44
+city|AT:Grundlsee|Grundlsee|Grundlsee|47.62|13.83
 city|AT:Innsbruck|Innsbruck|Innsbruck|47.26|11.39
 city|AT:Vienna|Vienna|Vienna|48.21|16.37
+city|AU:Canberra|Canberra|Canberra|-35.28|149.13
 city|AU:Gabarnmung|Gabarnmung|Gabarnmung|-13.2|133.4
 city|AU:Melbourne|Melbourne|Melbourne|-37.81|144.96
 city|BE:Ghent|Ghent|Ghent|51.05|3.72
+city|BE:Leuven|Leuven|Leuven|50.88|4.7
+city|BE:Louvain-la-Neuve|Louvain-la-Neuve|Louvain-la-Neuve|50.67|4.61
+city|BE:Mol|Mol|Mol|51.19|5.12
 city|BG:Varna|Varna|Varna|43.22|27.91
+city|BR:São Paulo|São Paulo|São Paulo|-23.55|-46.63
+city|CA:Burnaby|Burnaby|Burnaby|49.27|-122.95
+city|CA:Chalk River|Chalk River|Chalk River|46.02|-77.45
+city|CA:Hamilton|Hamilton|Hamilton|43.25|-79.85
 city|CA:Montreal|Montréal|Montréal|45.51|-73.59
+city|CA:Saskatoon|Saskatoon|Saskatoon|52.12|-106.63
 city|CA:Toronto|Toronto|Toronto|43.65|-79.38
 city|CA:Vancouver|Vancouver|Vancouver|49.25|-123.12
 city|CH:Basel|Basel|Basel|47.56|7.57
 city|CH:Bern|Bern|Bern|46.95|7.45
 city|CH:Geneva|Geneva|Geneva|46.2|6.15
 city|CH:Lausanne|Lausanne|Lausanne|46.52|6.63
+city|CH:Villigen|Villigen|Villigen|47.53|8.21
 city|CH:Zürich|Zürich|Zürich|47.37|8.55
 city|CN:Beijing|Bắc Kinh|Beijing|39.91|116.4
 city|CN:Jiahu|Jiahu|Jiahu|33.44|113.61
+city|CN:Lanzhou|Lan Châu|Lanzhou|36.06|103.79
 city|CN:Nanjing|Nam Kinh|Nanjing|32.06|118.78
 city|CN:Shanghai|Thượng Hải|Shanghai|31.22|121.46
 city|CN:Xianrendong|hang Xianrendong|Xianrendong Cave|28.45|117.94
@@ -204,6 +217,7 @@ city|DE:Bonn|Bonn|Bonn|50.73|7.1
 city|DE:Cologne|Cologne|Cologne|50.93|6.95
 city|DE:Darmstadt|Darmstadt|Darmstadt|49.87|8.65
 city|DE:Dresden|Dresden|Dresden|51.05|13.74
+city|DE:Erlangen|Erlangen|Erlangen|49.59|11.01
 city|DE:Frankfurt|Frankfurt|Frankfurt|50.12|8.68
 city|DE:Freiberg|Freiberg|Freiberg|50.91|13.34
 city|DE:Freiburg|Freiburg|Freiburg|48|7.85
@@ -213,6 +227,7 @@ city|DE:Halle|Halle|Halle|51.48|11.98
 city|DE:Hamburg|Hamburg|Hamburg|53.55|9.99
 city|DE:Heidelberg|Heidelberg|Heidelberg|49.41|8.69
 city|DE:Jena|Jena|Jena|50.93|11.59
+city|DE:Jülich|Jülich|Jülich|50.92|6.36
 city|DE:Karlsruhe|Karlsruhe|Karlsruhe|49.01|8.4
 city|DE:Kiel|Kiel|Kiel|54.32|10.13
 city|DE:Leipzig|Leipzig|Leipzig|51.34|12.37
@@ -226,28 +241,38 @@ city|DE:Schweinfurt|Schweinfurt|Schweinfurt|50.05|10.22
 city|DE:Tübingen|Tübingen|Tübingen|48.52|9.05
 city|DE:Wuppertal|Wuppertal|Wuppertal|51.26|7.15
 city|DE:Würzburg|Würzburg|Würzburg|49.79|9.95
+city|DK:Aarhus|Aarhus|Aarhus|56.16|10.21
 city|DK:Copenhagen|Copenhagen|Copenhagen|55.68|12.57
+city|DK:Roskilde|Roskilde|Roskilde|55.64|12.08
 city|EC:Esmeraldas|Esmeraldas|Esmeraldas|0.96|-79.65
 city|EE:Tartu|Tartu|Tartu|58.38|26.73
 city|ES:Bergara|Bergara|Bergara|43.12|-2.42
 city|FI:Helsinki|Helsinki|Helsinki|60.17|24.94
+city|FI:Jyväskylä|Jyväskylä|Jyväskylä|62.24|25.72
 city|FI:Turku|Turku|Turku|60.45|22.27
+city|FR:Caen|Caen|Caen|49.19|-0.36
 city|FR:Grenoble|Grenoble|Grenoble|45.18|5.71
 city|FR:Lille|Lille|Lille|50.63|3.06
 city|FR:Lyon|Lyon|Lyon|45.75|4.85
 city|FR:Montpellier|Montpellier|Montpellier|43.61|3.88
 city|FR:Nancy|Nancy|Nancy|48.68|6.18
+city|FR:Orsay|Orsay|Orsay|48.7|2.19
 city|FR:Paris|Paris|Paris|48.85|2.35
+city|FR:Saclay|Saclay|Saclay|48.73|2.17
 city|FR:Strasbourg|Strasbourg|Strasbourg|48.58|7.75
 city|FR:Toulouse|Toulouse|Toulouse|43.6|1.44
+city|GB:Aldermaston|Aldermaston|Aldermaston|51.38|-1.15
 city|GB:Birmingham|Birmingham|Birmingham|52.48|-1.9
 city|GB:Bristol|Bristol|Bristol|51.46|-2.6
 city|GB:Cambridge|Cambridge|Cambridge|52.2|0.12
 city|GB:Coalbrookdale|Coalbrookdale|Coalbrookdale|52.64|-2.49
 city|GB:Cornwall|Cornwall|Cornwall|50.27|-5.05
+city|GB:Daresbury|Daresbury|Daresbury|53.34|-2.63
 city|GB:Edinburgh|Edinburgh, Scotland|Edinburgh, Scotland|55.95|-3.2
 city|GB:Glasgow|Glasgow, Scotland|Glasgow, Scotland|55.87|-4.26
+city|GB:Harwell|Harwell|Harwell|51.6|-1.29
 city|GB:Leeds|Leeds|Leeds|53.8|-1.55
+city|GB:Liverpool|Liverpool|Liverpool|53.41|-2.98
 city|GB:London|London|London|51.51|-0.13
 city|GB:Manchester|Manchester|Manchester|53.48|-2.24
 city|GB:Northwich|Northwich|Northwich|53.26|-2.52
@@ -256,9 +281,13 @@ city|GB:Oxford|Oxford|Oxford|51.75|-1.26
 city|GB:Sheffield|Sheffield|Sheffield|53.38|-1.47
 city|GB:Stockton-on-Tees|Stockton-on-Tees|Stockton-on-Tees|54.57|-1.32
 city|GB:Wiltshire|Wiltshire|Wiltshire|51.44|-2.01
+city|HU:Debrecen|Debrecen|Debrecen|47.53|21.63
 city|HU:Szeged|Szeged|Szeged|46.25|20.15
 city|ID:Jakarta|Jakarta|Jakarta|-6.21|106.85
 city|IE:Dublin|Dublin|Dublin|53.33|-6.25
+city|IL:Jerusalem|Jerusalem|Jerusalem|31.77|35.22
+city|IL:Yavne|Yavne|Yavne|31.88|34.74
+city|IN:Bengaluru|Bengaluru|Bengaluru|12.97|77.59
 city|IN:Guntur|Guntur|Guntur|16.3|80.46
 city|IN:Kolkata|Kolkata|Kolkata|22.56|88.36
 city|IN:Zawar|Zawar|Zawar|24.35|73.72
@@ -267,75 +296,109 @@ city|IQ:Baghdad|Baghdad|Baghdad|33.34|44.4
 city|IQ:Telloh|Telloh|Telloh|31.41|46.17
 city|IT:Agrigento|Agrigento|Agrigento|37.31|13.58
 city|IT:Bologna|Bologna|Bologna|44.49|11.34
+city|IT:Legnaro|Legnaro|Legnaro|45.34|11.96
 city|IT:Milan|Milan|Milan|45.46|9.19
 city|IT:Murano|Murano|Murano|45.46|12.36
 city|IT:Palermo|Palermo|Palermo|38.12|13.36
+city|IT:Rome|Rome|Rome|41.89|12.51
 city|IT:Turin|Turin|Turin|45.07|7.69
 city|JO:Ain Ghazal|Ain Ghazal|Ain Ghazal|31.99|35.98
+city|JP:Fukuoka|Fukuoka|Fukuoka|33.58|130.4
+city|JP:Kawasaki|Kawasaki|Kawasaki|35.52|139.72
 city|JP:Kyoto|Kyoto|Kyoto|35.02|135.75
 city|JP:Osaka|Osaka|Osaka|34.69|135.5
 city|JP:Sapporo|Sapporo|Sapporo|43.07|141.35
+city|JP:Sendai|Sendai|Sendai|38.27|140.87
 city|JP:Tokyo|Tokyo|Tokyo|35.69|139.69
 city|JP:Tsukuba|Tsukuba|Tsukuba|36.08|140.12
+city|JP:Tōkai|Tōkai|Tōkai|36.47|140.57
 city|JP:Wakō|Wakō|Wakō|35.79|139.62
+city|KZ:Almaty|Almaty|Almaty|43.25|76.95
 city|LV:Riga|Riga|Riga|56.95|24.11
 city|MX:Mexico City|Mexico City|Mexico City|19.43|-99.13
 city|MX:Pachuca|Pachuca|Pachuca|20.12|-98.73
 city|NL:Amsterdam|Amsterdam|Amsterdam|52.37|4.89
+city|NL:Eindhoven|Eindhoven|Eindhoven|51.44|5.48
 city|NL:Groningen|Groningen|Groningen|53.22|6.57
 city|NL:Leiden|Leiden|Leiden|52.16|4.49
 city|NO:Oslo|Oslo|Oslo|59.91|10.75
+city|NZ:Wellington|Wellington|Wellington|-41.29|174.78
 city|PE:Huaca Prieta|Huaca Prieta|Huaca Prieta|-7.92|-79.31
 city|PE:Machu Picchu|Machu Picchu|Machu Picchu|-13.16|-72.55
 city|PL:Gdańsk|Gdańsk|Gdańsk|54.35|18.65
 city|PL:Kraków|Kraków|Kraków|50.06|19.94
 city|PL:Warsaw|Warsaw|Warsaw|52.23|21.01
+city|PR:Mayagüez|Mayagüez|Mayagüez|18.2|-67.14
 city|RO:Sibiu|Sibiu|Sibiu|45.8|24.15
 city|RS:Belovode|Belovode|Belovode|44.3|21.4
+city|RU:Dimitrovgrad|Dimitrovgrad|Dimitrovgrad|54.21|49.62
 city|RU:Dubna|Dubna|Dubna|56.74|37.19
 city|RU:Kazan|Kazan|Kazan|55.79|49.12
 city|RU:Moscow|Moscow|Moscow|55.75|37.62
 city|RU:Saint Petersburg|Saint Petersburg|Saint Petersburg|59.94|30.31
+city|SE:Gothenburg|Gothenburg|Gothenburg|57.71|11.97
+city|SE:Nyköping|Nyköping|Nyköping|58.75|17.01
 city|SE:Stockholm|Stockholm|Stockholm|59.33|18.07
 city|SE:Uppsala|Uppsala|Uppsala|59.86|17.64
 city|TR:Istanbul|Istanbul|Istanbul|41.01|28.95
+city|US:Aiken|Aiken, South Carolina|Aiken, South Carolina|33.56|-81.72
 city|US:Akron|Akron, Ohio|Akron, Ohio|41.08|-81.52
 city|US:Albany|Albany, New York|Albany, New York|42.65|-73.76
+city|US:Ames|Ames, Iowa|Ames, Iowa|42.03|-93.62
 city|US:Ann Arbor|Ann Arbor, Michigan|Ann Arbor, Michigan|42.28|-83.74
+city|US:Argonne|Argonne, Illinois|Argonne, Illinois|41.71|-87.98
 city|US:Austin|Austin, Texas|Austin, Texas|30.27|-97.74
 city|US:Baltimore|Baltimore|Baltimore|39.29|-76.61
 city|US:Bartlesville|Bartlesville, Oklahoma|Bartlesville, Oklahoma|36.75|-95.98
 city|US:Berkeley|Berkeley, California|Berkeley, California|37.87|-122.27
+city|US:Bloomington|Bloomington, Indiana|Bloomington, Indiana|39.17|-86.53
 city|US:Boston|Boston|Boston|42.36|-71.06
 city|US:Boulder|Boulder, Colorado|Boulder, Colorado|40.01|-105.27
 city|US:Cambridge|Cambridge, Massachusetts|Cambridge, Massachusetts|42.38|-71.11
 city|US:Chicago|Chicago|Chicago|41.85|-87.65
+city|US:College Park|College Park, Maryland|College Park, Maryland|38.98|-76.94
+city|US:College Station|College Station, Texas|College Station, Texas|30.63|-96.33
 city|US:Columbus|Columbus, Ohio|Columbus, Ohio|39.96|-83
 city|US:Corning|Corning, New York|Corning, New York|42.14|-77.05
 city|US:Dayton|Dayton, Ohio|Dayton, Ohio|39.76|-84.19
 city|US:Detroit|Detroit|Detroit|42.33|-83.05
 city|US:Durham|Durham, New Hampshire|Durham, New Hampshire|43.13|-70.93
+city|US:East Lansing|East Lansing, Michigan|East Lansing, Michigan|42.74|-84.48
+city|US:Fayetteville|Fayetteville, Arkansas|Fayetteville, Arkansas|36.06|-94.16
 city|US:Honolulu|Honolulu|Honolulu|21.31|-157.86
 city|US:Houston|Houston|Houston|29.76|-95.36
+city|US:Idaho Falls|Idaho Falls, Idaho|Idaho Falls, Idaho|43.49|-112.04
 city|US:Irvine|Irvine, California|Irvine, California|33.67|-117.82
 city|US:Ithaca|Ithaca, New York|Ithaca, New York|42.44|-76.5
+city|US:Livermore|Livermore, California|Livermore, California|37.68|-121.77
+city|US:Los Alamos|Los Alamos, New Mexico|Los Alamos, New Mexico|35.89|-106.31
+city|US:Los Angeles|Los Angeles|Los Angeles|34.05|-118.24
 city|US:Madison|Madison, Wisconsin|Madison, Wisconsin|43.07|-89.4
 city|US:Malibu|Malibu, California|Malibu, California|34.03|-118.78
 city|US:Miamisburg|Miamisburg, Ohio|Miamisburg, Ohio|39.64|-84.29
+city|US:Middletown|Middletown, Connecticut|Middletown, Connecticut|41.56|-72.65
+city|US:Minneapolis|Minneapolis|Minneapolis|44.98|-93.26
 city|US:New Haven|New Haven, Connecticut|New Haven, Connecticut|41.31|-72.93
 city|US:New York|New York City|New York City|40.71|-74.01
 city|US:Oak Ridge|Oak Ridge, Tennessee|Oak Ridge, Tennessee|36.01|-84.27
 city|US:Oberlin|Oberlin, Ohio|Oberlin, Ohio|41.29|-82.22
+city|US:Palo Alto|Palo Alto, California|Palo Alto, California|37.44|-122.14
 city|US:Pasadena|Pasadena, California|Pasadena, California|34.15|-118.14
 city|US:Philadelphia|Philadelphia|Philadelphia|39.95|-75.16
 city|US:Pittsburgh|Pittsburgh|Pittsburgh|40.44|-80.0
 city|US:Princeton|Princeton, New Jersey|Princeton, New Jersey|40.35|-74.66
+city|US:Pullman|Pullman, Washington|Pullman, Washington|46.73|-117.18
 city|US:Rochester|Rochester, New York|Rochester, New York|43.15|-77.62
 city|US:San Diego|San Diego|San Diego|32.72|-117.16
+city|US:San Francisco|San Francisco|San Francisco|37.77|-122.42
 city|US:Schenectady|Schenectady, New York|Schenectady, New York|42.81|-73.94
 city|US:St. Louis|St. Louis|St. Louis|38.63|-90.2
 city|US:Stony Brook|Stony Brook, New York|Stony Brook, New York|40.93|-73.14
+city|US:Swarthmore|Swarthmore, Pennsylvania|Swarthmore, Pennsylvania|39.9|-75.35
 city|US:Troy|Troy, New York|Troy, New York|42.73|-73.69
+city|US:Upton|Upton, New York|Upton, New York|40.87|-72.89
+city|US:Urbana|Urbana, Illinois|Urbana, Illinois|40.11|-88.21
+city|US:Washington|Washington, D.C.|Washington, D.C.|38.9|-77.04
 city|US:West Lafayette|West Lafayette, Indiana|West Lafayette, Indiana|40.43|-86.91
 city|US:Wilmington|Wilmington, Delaware|Wilmington, Delaware|39.75|-75.55
 city|US:Yonkers|Yonkers, New York|Yonkers, New York|40.93|-73.9
@@ -378,6 +441,7 @@ then|DE:Halle|1701|1870|Vương quốc Phổ|the Kingdom of Prussia
 then|DE:Hamburg|1189|1806|thành phố tự do trong Đế quốc La Mã Thần thánh|a free city of the Holy Roman Empire
 then|DE:Heidelberg|1806|1870|Đại công quốc Baden|the Grand Duchy of Baden
 then|DE:Jena|1815|1870|Đại công quốc Sachsen-Weimar-Eisenach|the Grand Duchy of Saxe-Weimar-Eisenach
+then|DE:Jena|1949|1990|Đông Đức|East Germany
 then|DE:Karlsruhe|1806|1870|Đại công quốc Baden|the Grand Duchy of Baden
 then|DE:Marburg|1803|1866|Tuyển hầu quốc Hessen|the Electorate of Hesse
 then|DE:Schweinfurt|1814|1870|Vương quốc Bayern|the Kingdom of Bavaria
@@ -449,6 +513,7 @@ then|PK|1858|1946|Ấn Độ thuộc Anh|British India
 then|PL:Gdańsk|1920|1939|Thành phố Tự do Danzig|the Free City of Danzig
 then|PL:Kraków|1867|1918|Đế quốc Áo – Hung|Austria-Hungary
 then|PL:Warsaw|1815|1914|Đế quốc Nga|the Russian Empire
+then|PR|1899|1951|lãnh thổ của Hoa Kỳ|a territory of the United States
 then|RO:Sibiu|1711|1866|Transylvania, thuộc Quân chủ Habsburg|Transylvania, under the Habsburg monarchy
 then|RS|1929|1991|Nam Tư|Yugoslavia
 then|RU|1721|1917|Đế quốc Nga|the Russian Empire
