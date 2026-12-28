@@ -92,7 +92,7 @@ async function controls(br) {
   await box.fill("1999"); await settle(page, "1999"); await box.fill(String(gap[0])); ok(await settle(page, String(gap[0])), "empty year is explained");
   ok(await page.locator(".hy-card").count() === 0 && await page.locator(".hy-clear").count() === 2, "empty year offers the two nearest years");
   await page.locator(".hy-clear").first().click(); ok(await settle(page, String(gap[1])), "nearest year button");
-  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"], ["Lidocaine", "Nils Löfgren"], ["Albert Hofmann", "Psilocin"], ["thuốc trầm cảm", "Moclobemide"], ["barium-114", "Chu kì bán rã: 460 ms"], ["Pb-208", "Đồng vị này bền"], ["chì-208", "Lead-208"], ["Hotchkis", "Zirconium-104"], ["GSI", "Darmstadt"], ["đồng vị Aston", "Neon-22"], ["Cinnamaldehyde", "Péligot"]]) {
+  for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"], ["Lidocaine", "Nils Löfgren"], ["Albert Hofmann", "Psilocin"], ["thuốc trầm cảm", "Moclobemide"], ["barium-114", "Chu kì bán rã: 460 ms"], ["Pb-208", "Đồng vị này bền"], ["chì-208", "Lead-208"], ["Hotchkis", "Zirconium-104"], ["GSI", "Darmstadt"], ["đồng vị Aston", "Neon-22"], ["Cinnamaldehyde", "Péligot"], ["Hammett", "Phương trình Hammett"], ["Lund", "PIXE"], ["Venice", "Plictho"], ["Mu-metal", "Willoughby"], ["Karl Fischer", "Chuẩn độ"], ["TILLING", "Luca Comai"]]) {
     await box.fill(q); await settle(page, q); await page.waitForTimeout(100);
     while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
     ok((await page.locator(".hy-cards").innerText()).includes(want), "search " + q + " finds " + want);
@@ -101,8 +101,8 @@ async function controls(br) {
   await box.fill("Chiozza"); await settle(page, "Chiozza"); await page.waitForTimeout(100); ok(await page.locator(".hy-card").count() === 0, "Chiozza is not credited with the 1834 isolation");
   await box.fill("zzzz"); await page.waitForTimeout(450); ok(await page.locator(".hy-card").count() === 0 && (await page.locator(".hy-head").innerText()).includes("Chưa thấy"), "empty search says so");
   await box.fill(""); ok(await settle(page, String(gap[1])), "clearing the box returns to the year");
-  const all = await page.locator(".hy-chip").count(), short = await page.locator(".hy-chip:visible").count();
-  ok(short === 24 && all > 100, "countries are folded: " + short + " of " + all);
+  const all = await page.locator(".hy-chip").count(), short = await page.locator(".hy-chip:visible").count(), extra = await page.locator(".hy-chip.on:nth-child(n + 25)").count();
+  ok(short === 24 + extra && all > 100, "countries are folded: " + short + " of " + all);
   await page.locator(".hy-all").click(); ok(await page.locator(".hy-chip:visible").count() === all && await page.locator(".hy-all").count() === 0, "all countries can be shown");
   const chip = page.locator('.hy-chip[data-c="FR"]'), n = +(await chip.locator("b").innerText());
   await chip.click(); ok(await settle(page, "Pháp"), "country button");

@@ -302,6 +302,7 @@ city|IT:Murano|Murano|Murano|45.46|12.36
 city|IT:Palermo|Palermo|Palermo|38.12|13.36
 city|IT:Rome|Rome|Rome|41.89|12.51
 city|IT:Turin|Turin|Turin|45.07|7.69
+city|IT:Venice|Venice|Venice|45.44|12.33
 city|JO:Ain Ghazal|Ain Ghazal|Ain Ghazal|31.99|35.98
 city|JP:Fukuoka|Fukuoka|Fukuoka|33.58|130.4
 city|JP:Kawasaki|Kawasaki|Kawasaki|35.52|139.72
@@ -337,6 +338,8 @@ city|RU:Kazan|Kazan|Kazan|55.79|49.12
 city|RU:Moscow|Moscow|Moscow|55.75|37.62
 city|RU:Saint Petersburg|Saint Petersburg|Saint Petersburg|59.94|30.31
 city|SE:Gothenburg|Gothenburg|Gothenburg|57.71|11.97
+city|SE:Linköping|Linköping|Linköping|58.41|15.62
+city|SE:Lund|Lund|Lund|55.7|13.19
 city|SE:Nyköping|Nyköping|Nyköping|58.75|17.01
 city|SE:Stockholm|Stockholm|Stockholm|59.33|18.07
 city|SE:Uppsala|Uppsala|Uppsala|59.86|17.64

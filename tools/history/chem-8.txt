@@ -1,0 +1,863 @@
+# kind | year | who; who (@CC = home country) | country:city | name en | name vi | en | vi | article
+# Each row was read by hand in the article named last. Descriptions are our own words.
+u|1505|Liu Wentai|CN|Dental amalgam (recipe)|Amalgam trám răng|A Ming book gives a recipe of mercury, silver and tin to fill teeth.|Sách đời Minh ghi công thức thuỷ ngân, bạc và thiếc để trám răng.|Amalgam (dentistry)
+m|1548|Gioanventura Rosetti|IT:Venice|Plictho (dyers' manual)|Plictho|A printed manual on dyeing and tanning from Venice.|Sách in dạy nhuộm vải và thuộc da, xuất bản ở Venice.|Plictho of Gioanventura Rosetti
+g|~1593|Galileo Galilei|IT|Thermoscope|Nhiệt nghiệm|Warm air pushes a water column; probably built by Galileo, it led to the thermometer.|Không khí nở ra đẩy cột nước lên xuống; có lẽ do Galileo làm ra, tổ tiên của nhiệt kế.|Thermoscope
+h|1614|William Ellyot;Mathias Meysey|GB|Cementation process (patent)|Thép xementit hoá|Iron bars baked in charcoal soak up carbon.|Ủ thanh sắt trong than cho carbon thấm vào.|Cementation process
+g|1650|Otto von Guericke@DE||Dasymeter|=|A glass ball weighed in a gas shows how dense the gas is.|Quả cầu thuỷ tinh cân trong khí cho biết khí nặng hay nhẹ.|Dasymeter
+g|1650|Otto von Guericke@DE||Vacuum pump|Bơm chân không|It draws the air out of a closed vessel.|Rút không khí ra khỏi bình kín.|Vacuum pump
+g|1679|Denis Papin@FR||Steam digester|Nồi hấp Papin|The first pressure cooker, with a safety valve.|Nồi áp suất đầu tiên, có van an toàn.|Steam digester
+u|1696|Claes Tilly|NL|Haarlem oil|Dầu Haarlem|An old remedy of sulfur, herbs and tree-resin oil, once sold as a cure-all.|Bài thuốc cổ từ lưu huỳnh, thảo mộc và dầu nhựa cây, được rao là chữa bách bệnh.|Haarlem oil
+h|1725|Jacob Christoph Le Blon@DE||Three-colour printing|In màu ba bản|Three inks printed over each other make every colour.|In chồng ba màu gốc để ra mọi màu.|RYB color model
+g|1742|Benjamin Franklin|US|Franklin stove|Lò sưởi Franklin|An iron fireplace that gives more heat from less wood.|Lò gang toả nhiều nhiệt hơn mà tốn ít củi.|Fireplace insert
+u|1751|Jean-Jacques Bachelier@FR||Biscuit porcelain|Sứ mộc (biscuit)|Unglazed white porcelain that looks like marble.|Sứ trắng không men, trông như đá cẩm thạch.|Biscuit porcelain
+l|1754|Guillaume-François Rouelle@FR||The idea of a base|Base trong hoá học|He used “base” for anything that forms a salt with an acid.|Ông gọi chất tạo muối với acid là “base”.|Acid–base reaction
+g|1757|Alexander Wilson|GB:Glasgow|Hydrostatic bubbles|Hạt đo tỉ trọng|A set of glass beads; the one that floats level tells the density.|Bộ hạt thuỷ tinh, hạt nào lơ lửng thì cho biết tỉ trọng.|Hydrostatic bubbles
+h|1761|Charles Wood;John Wood|GB|Potting and stamping|Luyện sắt trong nồi (potting)|Pig iron heated in closed pots became wrought iron with coal.|Nung gang trong nồi kín để làm sắt dẻo bằng than đá.|Potting and stamping
+u|1769||GB|Britannia metal|Kim loại Britannia|A tin alloy that shines like silver, for tableware.|Hợp kim thiếc sáng như bạc làm đồ ăn.|Britannia metal
+u|~1770|Eleanor Coade|GB|Coade stone|Đá Coade|An artificial stone of fired clay that stands up to weather.|Đá nhân tạo nung từ đất sét, rất bền với mưa gió.|Coade stone
+s|1771|Carl Wilhelm Scheele@SE||Hydrofluoric acid|=|An acid that eats glass.|Acid ăn mòn được thuỷ tinh.|Hydrofluoric acid
+s|1776|Alessandro Volta|IT|Marsh gas (methane)|Khí đầm lầy (methane)|Gas bubbling from marsh mud can burn.|Khí sủi lên từ bùn đầm lầy cháy được.|Anaerobic digestion
+s|1780|Sven Rinman|SE|Cobalt green (Rinman's green)|Xanh cobalt lục|A green pigment from cobalt and zinc.|Bột màu xanh lục từ cobalt và zinc.|Cobalt green
+g|1780|James Six|GB|Six's thermometer|Nhiệt kế Six|It records the day's highest and lowest temperature.|Ghi lại nhiệt độ cao nhất và thấp nhất trong ngày.|Six's thermometer
+h|1782|William Watts|GB:Bristol|Shot tower process|Tháp đúc đạn chì|Molten lead falling from a height turns into round pellets.|Chì lỏng rơi từ trên cao tự tròn lại thành viên.|Shot (pellet)
+l|1785|Charles-Augustin de Coulomb@FR||Coulomb's law|Định luật Coulomb|The force between two charges falls with the square of the distance.|Lực giữa hai điện tích giảm theo bình phương khoảng cách.|Coulomb's law
+g|1787|Abraham Bennet|GB|Electroscope|Điện nghiệm lá vàng|Two gold leaves spread apart when charged.|Hai lá vàng xoè ra khi nhiễm điện.|Electroscope
+p|1790|Marc-Auguste Pictet|CH|Pictet's experiment|Thí nghiệm Pictet|Two mirrors chill a thermometer across a room from a flask of ice.|Hai gương làm nhiệt kế lạnh đi từ xa khi đặt cạnh nước đá.|Pictet's experiment
+l|1791|Jeremias Benjamin Richter@PL||Law of reciprocal proportions|Định luật tỉ lệ tương hỗ|If two substances each react with a third, the same amounts fit each other.|Lượng hai chất cùng phản ứng với chất thứ ba cũng là tỉ lệ khi chúng phản ứng với nhau.|Law of reciprocal proportions
+h|1796|Alois Senefelder@CZ||Lithography|In thạch bản|Printing that relies on oil and water repelling each other on stone.|In bằng cách để dầu và nước đẩy nhau trên mặt đá.|Lithography
+h|1796|James Watt;John Southern|GB|Pressure–volume diagram|Giản đồ áp suất–thể tích|A steam engine draws its own pressure against volume.|Máy hơi nước tự vẽ áp suất theo thể tích của nó.|Pressure–volume diagram
+p|1800|Alessandro Volta@IT;William Henry@GB||Mercury beating heart|Trái tim thuỷ ngân|A drop of mercury beats like a heart when an iron nail touches it.|Giọt thuỷ ngân co bóp như tim khi chạm đinh sắt.|Mercury beating heart
+g|1800|William Cruickshank@GB||Trough battery|Pin máng|Metal plates in a trough gave current once liquid was poured in.|Các tấm kim loại xếp trong máng, đổ dung dịch là có điện.|Trough battery
+p|1802|John Gough|GB|Gough–Joule effect|Hiệu ứng Gough–Joule|A stretched rubber band shrinks when heated.|Dây cao su đang căng co lại khi bị nung nóng.|Gough–Joule effect
+g|1806|William Hyde Wollaston|GB|Camera lucida|=|A prism that helps draw what a microscope shows.|Lăng kính giúp vẽ lại đúng thứ nhìn qua kính hiển vi.|Camera lucida
+s|1808|Thomas Johann Seebeck@DE||Ammonium amalgam|Amalgam ammonium|A spongy, metal-like mass from mercury and ammonium salts.|Khối xốp như kim loại sinh ra từ thuỷ ngân và muối ammonium.|Amalgam (chemistry)
+s|1810|Humphry Davy|GB|Clathrate hydrates|Hydrate chlorine|Ice that cages chlorine gas in water.|Băng nhốt phân tử khí chlorine trong lồng nước.|Clathrate hydrate
+h|1812|Jöns Jacob Berzelius@SE||Bead test|Thử hạt borax|The colour of a borax glass bead tells which metal it holds.|Hạt thuỷ tinh borax đổi màu cho biết kim loại bên trong.|Bead test
+g|1812|Giuseppe Zamboni|IT|Zamboni pile|Pin Zamboni|Thousands of metal-coated paper discs in a stack give a high voltage but a tiny current.|Hàng nghìn đĩa giấy tráng kim loại xếp chồng, cho điện áp cao mà dòng rất nhỏ.|Zamboni pile
+g|1813|William Hyde Wollaston@GB||Cryophorus|=|Water freezes at one end as its vapour condenses at the other.|Nước đóng băng ở đầu này vì hơi ngưng tụ ở đầu kia.|Cryophorus
+p|1814|Robert Porrett|GB|Electro-osmosis|Điện thẩm|A voltage pushes water through a porous material.|Điện áp đẩy nước chảy qua vật xốp.|Electro-osmosis
+h|1814|Jean-Jacques Colin@FR;Henri-François Gaultier de Claubry@FR;Friedrich Stromeyer@DE||Iodine–starch test|Thử iodine với tinh bột|Starch turns blue-black with iodine.|Tinh bột gặp iodine thì hoá xanh đen.|Iodine–starch test
+p|1817|Humphry Davy|GB|Flameless combustion|Cháy không ngọn lửa|Hot platinum wire glows in gas with no flame.|Dây platinum nóng đỏ trong khí gas mà không có lửa.|Flame
+m|1817|Leopold Gmelin|DE|Gmelin's Handbook|Sổ tay Gmelin|A handbook that gathered every known inorganic compound.|Bộ sách gom mọi hợp chất vô cơ đã biết.|Gmelin database
+l|1817|Theodor Grotthuss@DE||Grotthuss–Draper law|Định luật Grotthuss–Draper|Only light that is absorbed can cause a reaction.|Chỉ ánh sáng bị hấp thụ mới gây được phản ứng.|Photoelectrochemical process
+h|1821|Michael Faraday@GB||Cooling by sorption|Làm lạnh bằng hấp phụ|Silver chloride takes up and frees ammonia to make cold.|Silver chloride hút rồi nhả ammonia để tạo lạnh.|Adsorption refrigeration
+p|1822|Charles Cagniard de la Tour@FR||Critical point|Điểm tới hạn|Heated in a sealed tube, liquid and gas become one.|Đun chất lỏng trong ống kín đến lúc không còn phân biệt lỏng và khí.|Critical point (thermodynamics)
+u|1822|William Weston Young|GB|Fire brick|Gạch chịu lửa|Silica bricks that survive metal furnaces.|Gạch silica chịu được lò nấu kim loại.|Fire brick
+l|1822|Joseph Fourier@FR||Heat equation|Phương trình truyền nhiệt|It tells how heat spreads through a body over time.|Cho biết nhiệt lan trong vật thế nào theo thời gian.|Heat equation
+h|1822|Nicéphore Niépce|FR|Heliography|=|The first lasting photographs, made with tar that hardens in sunlight.|Ảnh chụp đầu tiên bền với thời gian, nhờ nhựa đường cứng lại dưới nắng.|Heliography
+h|1824|Humphry Davy|GB:London|Cathodic protection|Bảo vệ cathode|A more reactive metal is attached and corrodes instead.|Gắn kim loại hoạt động hơn để nó bị ăn mòn thay.|Cathodic protection
+u|1825||US|Rosendale cement|Xi măng Rosendale|The natural cement in the Brooklyn Bridge and the Statue of Liberty.|Xi măng tự nhiên xây cầu Brooklyn và tượng Nữ thần Tự do.|Rosendale cement
+h|1826|||Red iron–thiocyanate test|Màu đỏ iron–thiocyanate|A blood-red colour shows iron(III) in water.|Màu đỏ máu cho biết có iron(III) trong nước.|Transition metal complexes of thiocyanate
+h|1828|James Beaumont Neilson|GB|Hot blast|Gió nóng cho lò cao|Preheated air lets a blast furnace burn far less fuel.|Thổi không khí nung nóng trước giúp lò tốn ít than hơn nhiều.|Hot blast
+g|1828|William Nicol|GB:Edinburgh|Nicol prism|Lăng kính Nicol|A calcite crystal that lets through polarised light.|Tinh thể calcite tách ra ánh sáng phân cực.|Nicol prism
+u|1828||GB|Water gas|Khí than ướt|Steam blown through hot coke gives carbon monoxide and hydrogen.|Thổi hơi nước qua than nóng được hỗn hợp carbon monoxide và hydrogen.|Water gas
+s|1829|Jean Guillaume Auguste Lugol@FR||Lugol's iodine|Dung dịch Lugol|Potassium iodide lets iodine dissolve in water; used as an antiseptic.|Iodine tan trong nước nhờ potassium iodide, dùng sát trùng.|Lugol's iodine
+h|1829|Hugh Lee Pattinson@GB||Pattinson's process|Quy trình Pattinson|As lead cools, the silver stays in the liquid part.|Chì nguội dần để lại phần lỏng giàu bạc.|Pattinson's process
+m|1830|Gustav Fechner;Leopold Voß|DE:Leipzig|Chemisches Zentralblatt|=|The first journal of abstracts in chemistry.|Tạp chí tóm tắt đầu tiên của ngành hoá học.|Chemisches Zentralblatt
+l|~1830|Justus von Liebig@DE;Friedrich Wöhler@DE;Auguste Laurent@FR||Radical theory|Thuyết gốc|It saw organic compounds as groups of atoms that travel together.|Coi hợp chất hữu cơ là những nhóm nguyên tử đi cùng nhau.|Radical theory
+s|1831|Nikolaus Wolfgang Fischer@DE||Aureolin|=|A yellow cobalt pigment for painters.|Bột màu vàng chứa cobalt cho hoạ sĩ.|Aureolin
+u|1831|William Bickford|GB|Safety fuse|Dây cháy chậm|It burns at a steady speed, giving miners time to get away.|Dây cháy với tốc độ đều giúp thợ mỏ kịp chạy xa.|Safety fuse
+p|1832|Friedrich Wöhler@DE;Justus von Liebig@DE||Crystal polymorphism|Đa hình tinh thể|One substance can crystallise in more than one form.|Cùng một chất kết tinh thành nhiều dạng khác nhau.|Crystal polymorphism
+h|1833|||Biuret test (first seen)|Phản ứng biuret (lần đầu thấy)|A copper solution turns violet with peptide bonds.|Dung dịch copper hoá tím khi gặp liên kết peptide.|Biuret test
+m|1833|Jöns Jacob Berzelius@SE||The word “polymer”|Từ “polymer”|He coined the word, though with another meaning than today.|Ông đặt từ này, tuy nghĩa khi đó khác ngày nay.|Polymer
+m|1834|Michael Faraday@GB;William Whewell@GB||The word “ion”|Từ “ion”|A name for what travels between electrodes in a solution.|Tên cho hạt đi từ điện cực này sang điện cực kia trong dung dịch.|Ion
+s|1835|Adrien-Jean-Pierre Thilorier|FR|Dry ice|Đá khô|Solid carbon dioxide that vanishes without melting.|Carbon dioxide rắn, bay hơi mà không chảy.|Dry ice
+p|1836||FR|Self-healing of concrete|Bê tông tự liền vết nứt|Cracks in cement pipes filled themselves with calcium carbonate.|Vết nứt trong ống xi măng được calcium carbonate trám lại.|Self-healing material
+s|1838|Karl Ernst Claus@EE||Copper(II) thiocyanate|=|A black solid whose structure was solved only in 2018.|Chất rắn đen; đến 2018 mới biết cấu trúc.|Copper(II) thiocyanate
+s|1838|Pannetier;Binet|FR:Paris|Viridian|=|A clear green pigment of hydrated chromium oxide.|Bột màu chromium oxide ngậm nước, xanh lục trong.|Viridian
+p|1839|Mungo Ponton@GB||Light-sensitive dichromate|Dichromate nhạy sáng|Paper soaked in dichromate darkens in the sun.|Giấy tẩm dichromate sẫm lại dưới nắng.|Gum printing
+l|1839|William Hallowes Miller@GB||Miller index|Chỉ số Miller|Three numbers that name a plane in a crystal.|Ba số gọi tên một mặt phẳng trong tinh thể.|Miller index
+l|1839|Guillaume Piobert@FR||Piobert's law|Định luật Piobert|Gunpowder grains burn in parallel layers.|Thuốc súng cháy theo từng lớp song song.|Piobert's law
+h|1841||GB|Lime softening|Làm mềm nước bằng vôi|Lime drops calcium and magnesium out of hard water.|Vôi làm kết tủa calcium và magnesium trong nước cứng.|Lime softening
+s|1844|Eugène-Melchior Péligot@FR||Chromium(II) acetate (first quadruple bond)|Chromium(II) acetate|A red compound with the first quadruple bond, though no one knew it then.|Hợp chất đỏ đầu tiên có liên kết bốn, dù khi đó chưa ai biết.|Quadruple bond
+h|1844|John Mercer|GB|Mercerisation|Kiềm bóng sợi bông|Strong lye makes cotton shiny and quick to take dye.|Kiềm đặc làm sợi bông bóng và dễ ăn màu.|Mercerisation
+p|1844|Augustin-Pierre Dubrunfaut@FR||Mutarotation|Đổi góc quay|A fresh sugar solution slowly changes how it turns light.|Dung dịch đường mới pha đổi dần góc quay ánh sáng.|Mutarotation
+u|1847|John Parker Maynard|US|Collodion as a dressing|Collodion băng vết thương|Nitrocellulose in ether dries to a film over the skin.|Nitrocellulose tan trong ether khô thành màng che da.|Collodion
+p|1847|John William Draper|US|Draper point|Điểm Draper|Nearly all solids begin to glow red at the same heat, 525 °C.|Gần như mọi chất rắn bắt đầu đỏ lên ở cùng một nhiệt độ, 525 °C.|Draper point
+h|1847|Maximilian de Beauharnais, 3rd Duke of Leuchtenberg@DE||Electrorefining of copper|Tinh luyện đồng bằng điện|A current turns raw copper into very pure copper.|Dòng điện chuyển đồng thô thành đồng rất sạch.|Electrowinning
+h|~1847|James Hartley|GB|Rolled plate glass|Kính cán|Molten glass rolled into thick sheets for station roofs.|Thuỷ tinh lỏng cán thành tấm dày cho mái nhà ga.|Rolled plate glass
+g|1850|J. Lawrence Smith|US|Inverted microscope|Kính hiển vi soi ngược|It looks up at the sample from below.|Nhìn mẫu từ dưới lên, tiện cho phản ứng trong đĩa.|Inverted microscope
+h|1850|John Mercer|GB|Parchmentising|Giấy da hoá vải bông|Sulfuric acid makes cotton clear and stiff like parchment.|Sulfuric acid làm bông trong và cứng như giấy da.|Parchmentising
+h|1850|Alexander Parkes@GB||Parkes process|Quy trình Parkes|Zinc pulls silver out of molten lead.|Zinc hút bạc ra khỏi chì nóng chảy.|Parkes process
+h|1851|Hugh Burgess@GB;Charles Watt@GB||Soda pulping|Nấu bột giấy bằng xút|Hot sodium hydroxide frees paper fibres from wood.|Sodium hydroxide nóng tách sợi giấy khỏi gỗ.|Soda pulping
+p|1852|James Prescott Joule;Lord Kelvin|GB|Joule–Thomson effect|Hiệu ứng Joule–Thomson|Gas squeezed through a valve cools, which makes liquid air possible.|Khí nén thoát qua van thì lạnh đi; nhờ vậy hoá lỏng được không khí.|Joule–Thomson effect
+c|1853|Robert Bunsen@DE||Bunsen reaction|Phản ứng Bunsen|Iodine, sulfur dioxide and water give two acids at once.|Iodine, sulfur dioxide và nước cho hai acid cùng lúc.|Bunsen reaction
+h|1853|Louis Pasteur@FR||Chiral resolution|Tách hai dạng gương bằng muối|A one-handed base splits tartaric acid into its two mirror forms.|Dùng một chất có sẵn chiều để tách acid tartaric thành hai dạng.|Chiral resolution
+p|1854|Wilhelm Karl Ritter von Haidinger@AT||Pleochroism (named)|Đa sắc của tinh thể|A crystal changes colour when seen from another side.|Tinh thể đổi màu khi nhìn từ hướng khác.|Pleochroism
+l|1854|Hans Peter Jørgen Julius Thomsen@DK||Thomsen–Berthelot principle|Nguyên lí Thomsen–Berthelot|It held that all natural reactions give off heat; later shown wrong.|Từng cho rằng mọi phản ứng tự xảy ra đều toả nhiệt; sau này biết là sai.|Thomsen–Berthelot principle
+p|1855|Friedlieb Ferdinand Runge@DE||Liesegang rings (first seen)|Vòng Liesegang (lần đầu thấy)|A precipitate forms spaced rings in gel or paper.|Kết tủa hiện thành các vòng cách nhau trong gel hoặc giấy.|Liesegang rings
+h|1856|Robert Forester Mushet|GB|Manganese in steelmaking|Manganese trong thép|Manganese-rich iron cures Bessemer steel of brittleness.|Thêm gang giàu manganese làm thép Bessemer hết giòn.|Manganese
+g|1857|Heinrich Geißler@DE||Geissler tube|Ống Geissler|Thin gas in a glass tube glows when electricity passes through.|Khí loãng trong ống thuỷ tinh phát sáng khi có điện chạy qua.|Geissler tube
+l|1857|Lambert Heinrich von Babo@DE||Von Babo's law|Định luật von Babo|A solute lowers the solvent's vapour pressure in fixed proportion.|Chất tan làm áp suất hơi của dung môi giảm theo cùng tỉ lệ.|Von Babo's law
+h|1858|Peter Griess@DE||Griess test|Thử Griess|A pink colour shows nitrite in water.|Màu hồng cho biết nước có nitrite.|Griess test
+p|1859|Georg Hermann Quincke@DE||Streaming potential|Thế chảy|Water forced through fine tubes makes a voltage.|Nước chảy qua ống mao quản tạo ra điện áp.|Streaming current
+c|1860|Wilhelm Rudolph Fittig@DE||Pinacol rearrangement|Chuyển vị pinacol|Acid takes water from a diol and a group hops to the next carbon.|Acid làm diol mất nước và một nhóm nhảy sang carbon bên cạnh.|Pinacol rearrangement
+u|1860|Barnabas Wood|US|Wood's metal|Hợp kim Wood|An alloy that melts in hot water.|Hợp kim chảy ra trong nước nóng.|Wood's metal
+c|1863|Antoine Béchamp@FR||Bechamp reaction|Phản ứng Béchamp|It puts arsenic on an aromatic ring, the road to arsenic drugs.|Đưa arsenic vào vòng thơm, mở đường cho thuốc arsenic.|Bechamp reaction
+s|1866|Théodore Sidot@FR||Glowing zinc sulfide|Zinc sulfide phát quang|The crystals he grew glow in the dark, the first of the zinc sulfide phosphors.|Tinh thể ông nuôi được sáng trong tối, thành chất lân quang đầu tiên của loại này.|Physical crystallography before X-rays
+h|1866|Walter Weldon|GB|Weldon process|Quy trình Weldon|It recovers manganese dioxide so it can make chlorine again.|Thu lại manganese dioxide để làm chlorine lần nữa.|Weldon process
+u|1867|Stanislas Sorel|FR|Sorel cement|Xi măng Sorel|Magnesium oxide and chloride set into a very hard cement.|Magnesium oxide và chloride đông thành khối rất cứng.|Sorel cement
+u|1869|Lieutenant Dittmar@DE||Dualin|=|An explosive of nitroglycerin soaked into nitrated sawdust.|Thuốc nổ gồm nitroglycerin thấm vào mùn cưa đã nitrate hoá.|Dualin
+l|1869|François Massieu|FR|Massieu function|Hàm Massieu|The first characteristic function, a relative of free energy.|Hàm đặc trưng đầu tiên, gần gũi với năng lượng tự do.|Massieu function
+p|1872|Louis Dufour|CH|Dufour effect|Hiệu ứng Dufour|Two gases mixing make a small temperature difference.|Hai khí hoà vào nhau tạo ra chênh lệch nhiệt độ.|Dufour effect
+h|1873|Camillo Golgi|IT|Golgi's silver stain|Nhuộm bạc Golgi|Silver blackens a few nerve cells and shows every branch.|Bạc nhuộm đen vài tế bào thần kinh, hiện rõ cả nhánh.|Golgi's method
+g|1873|Frederick Ransome@GB||Rotary kiln|Lò quay|A long tilted drum that turns slowly, used to burn cement.|Ống dài nghiêng quay chậm, dùng nung xi măng.|Rotary kiln
+u|1874|Samuel Joseph Mackie@GB;Camille Alphonse Faure@FR;George French@GB||Tonite|=|An explosive of guncotton and barium nitrate.|Thuốc nổ từ bông nitrate hoá và barium nitrate.|Tonite (explosive)
+h|1874|François Barthélemy Alfred Royer de la Bastie@FR|GB|Toughened glass process|Thuỷ tinh tôi trong dầu|Quick cooling makes glass many times stronger.|Làm nguội nhanh khiến thuỷ tinh cứng gấp nhiều lần.|Prince Rupert's drop
+h|1874|Emil Wohlwill@DE||Wohlwill process|Quy trình Wohlwill|Electrolysis refines gold to 99.999%.|Điện phân cho vàng sạch đến 99,999%.|Wohlwill process
+g|1875|Louis Orsat@FR||Orsat gas analyser|Máy phân tích khí Orsat|It measures CO₂, O₂ and CO in furnace gas.|Đo CO₂, O₂ và CO trong khói lò.|Orsat gas analyser
+c|1876|Alexander Zaytsev@RU||Carbonyl allylation|Allyl hoá carbonyl|Zinc adds an allyl chain to a C=O group.|Gắn mạch allyl vào nhóm C=O nhờ zinc.|Carbonyl allylation
+s|1876|Franz Christian Boll@DE||Rhodopsin|=|The red pigment of the eye that fades in light.|Chất đỏ trong mắt nhạt đi khi gặp ánh sáng.|Rhodopsin
+h|1877|Löwenthal||Löwenthal tannin method|Phép đo tannin của Löwenthal|Permanganate and indigo measure tannin.|Thuốc tím và chàm cho biết lượng tannin.|Tannin
+g|1878|Samuel Langley@US||Bolometer|=|It reads heat rays from the changing resistance of thin metal.|Đo nhiệt bức xạ qua sự đổi điện trở của kim loại mỏng.|Bolometer
+l|1878|Josiah Willard Gibbs@US||Gibbs–Donnan effect|Hiệu ứng Gibbs–Donnan|Large ions held by a membrane leave small ions unevenly shared.|Ion lớn bị màng giữ lại làm ion nhỏ chia lệch hai bên.|Gibbs–Donnan effect
+p|1879|Friedrich Ernst Dorn@PL||Sedimentation potential|Thế sa lắng|Particles sinking in water make a small voltage.|Hạt rơi trong nước tạo ra một điện áp nhỏ.|Sedimentation potential
+c|1880|Adolf von Baeyer@DE;Viggo Drewsen@DK||Baeyer–Drewsen indigo synthesis|Tổng hợp indigo Baeyer–Drewsen|Acetone and nitrobenzaldehyde give artificial indigo.|Acetone và nitrobenzaldehyde cho màu chàm nhân tạo.|Baeyer–Drewsen indigo synthesis
+u|1880|G. W. A. Kahlbaum||First acrylic polymer|Polymer acrylic đầu tiên|Acrylates joined up into a clear plastic.|Acrylate tự nối thành khối nhựa trong.|Acrylate polymer
+h|1880|Pierre Manhès;Paul David|FR|Manhès–David process|Quy trình Manhès–David|Air blown through molten copper matte burns off the sulfur.|Thổi không khí qua đồng thô nóng chảy để đốt bỏ sulfur.|Manhès–David process
+p|1880|Alexander Graham Bell|US|Photoacoustic effect|Hiệu ứng quang âm|Flickering light makes a material give off sound.|Ánh sáng nhấp nháy làm vật phát ra âm thanh.|Photoacoustic effect
+p|1881|Marcellin Berthelot;Paul Vieille;Ernest-François Mallard;Henry Louis Le Chatelier|FR|Detonation wave|Sóng kích nổ|In a tube of gas a flame can outrun sound.|Trong ống khí, ngọn lửa có thể chạy nhanh hơn âm thanh.|Detonation
+c|1881|Josef Herzig@AT||Jacobsen rearrangement (first seen)|Chuyển vị Jacobsen (lần đầu thấy)|Alkyl groups move round a benzene ring in sulfuric acid.|Nhóm alkyl dời chỗ trên vòng benzene khi có sulfuric acid.|Jacobsen rearrangement
+l|1882|Boris Sreznevsky@RU||D-square law|Định luật d²|A drying droplet's surface shrinks at a steady rate.|Diện tích giọt chất lỏng nhỏ đi đều theo thời gian khi bay hơi.|D-square law
+p|1882|Adolf Ledebur|DE:Freiberg|Ledeburite|=|The iron–carbon mix that sets at 4.3% carbon.|Hỗn hợp sắt–carbon đông lại ở 4,3% carbon.|Ledeburite
+u|1882|Robert Hadfield|GB|Mangalloy (Hadfield steel)|Thép Hadfield|A manganese steel that hardens the more it is hit.|Thép manganese càng bị đập càng cứng.|Mangalloy
+g|1882|Nicolae Teclu@RO||Teclu burner|Đèn Teclu|A gas burner with fine control of gas and air, hotter than a Bunsen burner.|Đèn khí chỉnh được cả gas lẫn không khí, nóng hơn đèn Bunsen.|Teclu burner
+s|1882|C. F. W. Krukenberg@DE||Turacoverdin|=|A truly green feather pigment of turacos, holding copper.|Màu xanh lục thật sự trong lông chim turaco, có chứa đồng.|Turacoverdin
+h|1884|A. V. Hübl@AT||Iodine value|Chỉ số iodine|The iodine taken up shows how many double bonds a fat has.|Lượng iodine bị hấp thụ cho biết dầu mỡ có bao nhiêu nối đôi.|Iodine value
+u|1884|T. Petry;O. Fallenstein||Kinetite|=|An explosive of thickened nitrobenzene and an oxidiser.|Thuốc nổ từ nitrobenzene làm đặc với chất oxi hoá.|Kinetite
+l|1884|Svante Arrhenius@SE||Self-ionization of water|Nước tự ion hoá|A few water molecules split into H⁺ and OH⁻.|Một ít phân tử nước tự tách thành H⁺ và OH⁻.|Self-ionization of water
+l|1884|Ludwig Boltzmann@AT||Stefan–Boltzmann law (derived)|Định luật Stefan–Boltzmann (chứng minh)|Twice as hot means sixteen times as much radiation.|Vật nóng gấp đôi thì toả sáng gấp mười sáu lần.|History of thermodynamics
+m|1884|Frederick Guthrie|GB|The word “eutectic”|Từ “eutectic”|A mix that melts at a lower temperature than any of its parts.|Hỗn hợp nóng chảy ở nhiệt độ thấp hơn mọi thành phần.|Eutectic system
+l|1884|Jacobus Henricus van 't Hoff@NL||Van 't Hoff equation|Phương trình van 't Hoff|It tells how an equilibrium shifts with temperature.|Cho biết cân bằng dời thế nào khi đổi nhiệt độ.|Van 't Hoff equation
+c|1885|Eduard Buchner@DE;Theodor Curtius@DE||Buchner ring expansion|Mở rộng vòng Buchner|A six-membered benzene ring grows to seven.|Vòng benzene sáu cạnh thành vòng bảy cạnh.|Buchner ring expansion
+u|1885|Mount Washington Glass Company|US|Burmese glass|Thuỷ tinh Burma|Gold and uranium make glass that shades from yellow to pink.|Vàng và uranium cho thuỷ tinh chuyển từ vàng sang hồng.|Burmese glass
+c|1885|Eduard Buchner@DE;Theodor Curtius@DE||Büchner–Curtius–Schlotterbeck reaction|Phản ứng Büchner–Curtius–Schlotterbeck|A diazo compound turns an aldehyde into a ketone.|Hợp chất diazo biến aldehyde thành ketone.|Büchner–Curtius–Schlotterbeck reaction
+h|1885|Isidor Trauzl@AT||Trauzl lead block test|Thử khối chì Trauzl|The hollow blown in a lead block compares explosives.|So sánh sức nổ bằng lỗ khoét trong khối chì.|Trauzl lead block test
+l|1886|Loránd Eötvös@HU||Eötvös rule|Quy tắc Eötvös|Surface tension falls steadily as a liquid warms.|Sức căng mặt ngoài giảm đều khi chất lỏng nóng lên.|Eötvös rule
+u|1887|Alfred Nobel@SE||Ballistite|=|A smokeless propellant from nitrocellulose and nitroglycerin.|Thuốc phóng không khói từ nitrocellulose và nitroglycerin.|Ballistite
+h|1888|Amos Herbert Hobson||Alkaline hydrolysis (patent)|Thuỷ phân kiềm xác|Hot lye breaks down animal remains into fertiliser.|Kiềm nóng phân huỷ xác động vật thành phân bón.|Water cremation
+u|1888|John Northwood@GB||Moss agate glass|Thuỷ tinh Moss Agate|Art glass with mossy cracks from Stevens & Williams.|Thuỷ tinh rạn vân như rêu, làm ở lò Stevens & Williams.|Moss agate glass
+p|1888|Charles Edward Munroe|US|Munroe effect|Hiệu ứng Munroe|A hollow in an explosive focuses its blast on one spot.|Khối thuốc nổ khoét rỗng dồn sức nổ vào một điểm.|Shaped charge
+l|1888|Peter Guthrie Tait@GB||Tait equation|Phương trình Tait|How much denser water gets under pressure.|Nước đặc thêm bao nhiêu khi bị nén.|Tait equation
+c|1889|René Bohn||Bohn–Schmidt reaction|Phản ứng Bohn–Schmidt|It adds OH groups to anthraquinone dyes.|Thêm nhóm OH vào phẩm anthraquinone.|Bohn–Schmidt reaction
+l|1889|Friedrich Paschen@DE||Paschen's law|Định luật Paschen|It tells the voltage at which a gas sparks.|Cho biết điện áp nào thì không khí phóng tia lửa.|Paschen's law
+u|1890|||Cuprammonium rayon|Tơ đồng–ammonia|Cotton dissolves in copper and ammonia and is spun into silk-like thread.|Bông tan trong dung dịch copper và ammonia rồi kéo thành tơ.|Cuprammonium rayon
+c|1890|Rudolf Leuckart@DE||Leuckart thiophenol reaction|Phản ứng thiophenol Leuckart|A diazonium salt and a xanthate give thiophenols.|Muối diazonium và xanthate cho thiophenol.|Leuckart thiophenol reaction
+h|1890|Ludwig Mond@DE||Mond process|Quy trình Mond|Carbon monoxide carries nickel off as a gas and drops it pure.|Carbon monoxide mang nickel đi dưới dạng khí rồi nhả ra tinh khiết.|Mond process
+g|1891|Wilhelm Berkefeld|DE|Berkefeld filter|Lọc Berkefeld|A core of diatom earth filters germs from water.|Lõi đất tảo cát lọc vi khuẩn khỏi nước.|Berkefeld filter
+s|1891|Antoine Villiers|FR|Cyclodextrins|Cyclodextrin|Sugar rings with a hollow that holds scents and drugs.|Vòng đường có lỗ rỗng giữ được mùi hương và thuốc.|Cyclodextrin
+h|1891|Niklaus Gerber|CH|Gerber method|Phương pháp Gerber|Sulfuric acid and spinning show how much fat is in milk.|Sulfuric acid và máy li tâm cho biết sữa có bao nhiêu chất béo.|Gerber method
+h|1891|Gabriel Lippmann|FR|Lippmann plate|Tấm ảnh Lippmann|It records colour by interfering light waves, with no dyes.|Ghi màu bằng sóng ánh sáng giao thoa, không cần phẩm màu.|Lippmann plate
+u|1891||DE|Rodinal|=|The oldest film developer still on sale.|Thuốc hiện phim lâu đời nhất vẫn còn bán.|Rodinal
+m|1891|George Johnstone Stoney@IE||The word “electron”|Từ “electron”|A name for the basic unit of charge, before the particle was found.|Tên đặt cho đơn vị điện tích nhỏ nhất, trước khi tìm ra hạt.|Electron
+c|1892|Eugen Bamberger@DE||Bamberger triazine synthesis|Tổng hợp triazine Bamberger|It closes a six-membered ring with three nitrogen atoms.|Khép vòng sáu cạnh có ba nguyên tử nitrogen.|Bamberger triazine synthesis
+p|1892|Louis Dufour@CH||Electrofreezing|Đóng băng bằng điện|An electric field makes supercooled water freeze sooner.|Điện trường làm nước quá lạnh đông lại sớm hơn.|Electrofreezing
+p|1892|Philipp Lenard@DE||Lenard effect|Hiệu ứng Lenard|Splashing drops charge the air, as at the foot of a waterfall.|Giọt nước vỡ ra làm không khí nhiễm điện, như ở chân thác.|Lenard effect
+u|1892|Edward Weston@GB|US|Manganin|=|A copper alloy whose resistance hardly changes with heat.|Hợp kim đồng có điện trở gần như không đổi khi nóng lên.|Manganin
+h|1892|Allen Hazen|US|Platinum–cobalt colour scale|Thang màu platinum–cobalt|It rates how yellow water is against a standard.|So nước với dung dịch chuẩn để đo độ vàng.|Pt/Co scale
+p|1893|Carl Barus@US||Barus effect (die swell)|Hiệu ứng Barus|Molten polymer swells as it leaves a nozzle.|Polymer lỏng phình ra khi vừa ra khỏi lỗ ép.|Die swell
+m|1893|Lord Kelvin@GB||The word “chirality”|Từ “chirality”|The word for things that differ from their mirror image, like hands.|Tên gọi cho vật không trùng với ảnh gương của nó, như bàn tay.|Chirality
+u|1894|John Stevenson|IE|Seccotine (adhesive)|Seccotine|Refined fish glue sold in a tube.|Keo cá tinh chế đựng trong ống.|Seccotine (adhesive)
+p|1895|Aimé Cotton|FR|Cotton effect|Hiệu ứng Cotton|Handed solutions turn light oddly near the colours they absorb.|Dung dịch có chiều quay ánh sáng rất khác nhau quanh vạch hấp thụ.|Cotton effect
+l|1895|Max Margules@AT||Margules activity model|Mô hình Margules|It describes how liquid mixtures stray from the ideal.|Mô tả hỗn hợp lỏng lệch khỏi lí tưởng.|Margules activity model
+h|1896|Edward Goodrich Acheson@US||Acheson process|Quy trình Acheson|An electric furnace turns sand and coke into very hard silicon carbide.|Lò điện nung cát với than thành silicon carbide rất cứng.|Acheson process
+h|1896|Eduard Marquis||Marquis reagent|Thuốc thử Marquis|One drop changes colour with opiates and other drugs.|Một giọt đổi màu cho biết có thuốc phiện hay ma tuý khác.|Marquis reagent
+g|1896|Thomas Turner|GB|Sclerometer (scratch hardness)|Máy đo độ cứng Turner|A diamond point scratches a surface to test its hardness.|Mũi kim cương vạch lên bề mặt để đo độ cứng.|Sclerometer
+p|1896|Pieter Zeeman@NL||Zeeman effect|Hiệu ứng Zeeman|A magnetic field splits spectral lines.|Từ trường tách vạch quang phổ thành nhiều vạch.|Zeeman effect
+u|1897|E. A. G. Street|FR|Cheddite|=|An explosive of chlorate salts mixed with oil.|Thuốc nổ từ muối chlorate trộn dầu.|Cheddite
+h|1897|Oskar Schultze@DE||Diaphonization|Làm trong mẫu vật|Tissue turns clear and only the dyed bones show.|Mô hoá trong suốt, chỉ còn xương nhuộm màu.|Diaphonization
+s|1897|Georges Friedel@FR||Friedel's salt|Muối Friedel|A cement mineral that locks up chloride from sea water.|Khoáng trong xi măng giữ chặt chloride từ nước biển.|Friedel's salt
+p|~1897|J. S. E. Townsend|GB:Cambridge|Townsend discharge|Phóng điện Townsend|One fast electron frees more, so current in a gas grows.|Một electron nhanh làm bật thêm electron, dòng điện trong khí lớn dần.|Townsend discharge
+h|1898|Georges Denigès|FR|Denigès' reagent|Thuốc thử Denigès|A mercury reagent that picks out certain alkenes and alcohols.|Muối thuỷ ngân nhận ra alkene và rượu bậc ba.|Denigés' reagent
+g|1898|Herbert Durham|GB|Durham tube|Ống Durham|A small upturned tube traps gas made by bacteria.|Ống nhỏ úp ngược giữ khí do vi khuẩn sinh ra.|Durham tube
+h|1898|Daniel Wilhelm Otto Voges;Bernhard Proskauer@PL|DE|Voges–Proskauer test|Thử Voges–Proskauer|A red colour shows a germ makes acetoin.|Màu đỏ cho biết vi khuẩn tạo ra acetoin.|Voges–Proskauer test
+g|1898|Wilhelm Wien@DE||Wien filter|Bộ lọc Wien|Electric and magnetic fields let only one speed through.|Điện trường và từ trường chỉ cho hạt có đúng tốc độ đi qua.|Wien filter
+h|1899|Willy Marckwald@PL;Alexander McKenzie@GB||Kinetic resolution|Tách động học|One mirror form reacts faster than the other, so they part.|Một dạng gương phản ứng nhanh hơn dạng kia nên tách ra được.|Kinetic resolution
+c|1899|John Ulric Nef||Nef synthesis|Tổng hợp Nef|An acetylide adds to an aldehyde, giving an alcohol with a triple bond.|Acetylide cộng vào aldehyde cho alcohol có nối ba.|Nef synthesis
+p|1900|Frédéric Diénert@FR||Catabolite repression|Ức chế dị hoá|Yeast and bacteria use up glucose before other sugars.|Nấm men và vi khuẩn dùng hết glucose rồi mới ăn đường khác.|Catabolite repression
+u|1900|Josef Wilhelm Rausch|CH|Liquid shampoo|Dầu gội dạng lỏng|A liquid shampoo to replace bar soap.|Dầu gội lỏng thay cho xà phòng bánh.|Shampoo
+h|1900|Frank B. Mallory|US|Mallory's trichrome stain|Nhuộm ba màu Mallory|Collagen turns blue and muscle red under the microscope.|Collagen hiện xanh, cơ hiện đỏ dưới kính hiển vi.|Heidenhain's AZAN trichrome stain
+p|1900|Olmstead;Hamlin|US|Microbial corrosion|Vi khuẩn ăn mòn|Bacteria ate into a brick sewer in Los Angeles.|Vi khuẩn làm hỏng cống gạch ở Los Angeles.|Microbial corrosion
+h|1901|Anson Gardner Betts@US||Betts electrolytic process|Quy trình Betts|Electrolysis purifies lead and recovers its gold and silver.|Điện phân để làm sạch chì và lấy lại vàng, bạc.|Betts electrolytic process
+h|1901|Richard Adolf Zsigmondy@AT||Gold number|Chỉ số vàng|Red colloidal gold tests how well a substance protects colloids.|Đo khả năng bảo vệ của keo bằng vàng keo đỏ.|Gold number
+h|1901|Frederick Gowland Hopkins@GB;Sydney W. Cole@GB||Hopkins–Cole reaction|Phản ứng Hopkins–Cole|A violet ring appears when a protein holds tryptophan.|Vòng tím hiện ra khi protein có tryptophan.|Hopkins–Cole reaction
+h|1901|Wilhelm Normann|DE|Hydrogenation of fats|Hydrogen hoá chất béo|It turns liquid oils into solid fat.|Biến dầu lỏng thành mỡ rắn.|Wilhelm Normann
+h|1901|Paul Uhlenhuth@DE||Uhlenhuth test|Phản ứng Uhlenhuth|It tells human blood from animal blood.|Phân biệt máu người với máu động vật.|Uhlenhuth test
+c|1901|Fritz Ullmann@CH;Jean Bielecki||Ullmann reaction|Phản ứng Ullmann|Copper joins two aromatic rings.|Copper nối hai vòng thơm với nhau.|Ullmann reaction
+l|1902|Julius Bredt@DE||Bredt's rule|Quy tắc Bredt|Small bridged rings cannot hold a double bond at the bridge.|Vòng có cầu nối nhỏ không thể có nối đôi ở đầu cầu.|Bredt's rule
+l|1902|Gilbert N. Lewis@US||Cubical atom|Mô hình nguyên tử lập phương|Electrons at the eight corners of a cube explained bonding.|Đặt electron ở tám góc khối lập phương để giải thích liên kết.|Cubical atom
+u|1902|Aleksandr Loran@MD|RU|Firefighting foam|Bọt chữa cháy|Foam covers burning oil and shuts out air.|Bọt phủ kín dầu đang cháy, chặn không khí.|Firefighting foam
+h|1902|Fred Neufeld@DE||Quellung reaction|Phản ứng Quellung|A bacterium's coat swells when the right antibody binds.|Vỏ vi khuẩn phồng lên khi gặp đúng kháng thể.|Quellung reaction
+u|1902|Edgar Purnell Hooley@GB||Tarmacadam|Nhựa đường trộn đá (tarmac)|Crushed stone mixed with tar made dust-free roads.|Đá dăm trộn hắc ín làm mặt đường không bụi.|Tarmacadam
+g|1902|Richard Adolf Zsigmondy@AT;Henry Siedentopf@DE||Ultramicroscope|Kính siêu hiển vi|Side light turns tiny colloid particles into bright dots.|Hạt keo nhỏ hiện thành chấm sáng nhờ đèn chiếu ngang.|Ultramicroscope
+u|1903|Alfred Wilm|DE|Age-hardening aluminium (Duralumin)|Duralumin (hoá cứng theo thời gian)|Aluminium with copper hardens by itself over a few days.|Nhôm pha đồng tự cứng lên sau vài ngày.|Aluminium–copper alloys
+h|1903|Auguste and Louis Lumière|FR|Autochrome|=|Colour photos through potato starch grains dyed in three colours.|Ảnh màu qua lớp hạt tinh bột khoai tây nhuộm ba màu.|Autochrome Lumière
+h|1903|Kristian Birkeland;Sam Eyde|NO|Birkeland–Eyde process|Quy trình Birkeland–Eyde|An electric arc fixed nitrogen from air for fertiliser.|Hồ quang điện bắt nitrogen trong không khí làm phân bón.|Birkeland–Eyde process
+l|1903|Frederick Gardner Cottrell@US||Cottrell equation|Phương trình Cottrell|Current falls as ions near an electrode run out.|Dòng điện giảm dần khi ion quanh điện cực cạn đi.|Cottrell equation
+l|1903|Ernst Bessel Hagen;Heinrich Rubens|DE|Hagen–Rubens relation|Hệ thức Hagen–Rubens|The better a metal conducts, the better it reflects infrared.|Kim loại dẫn điện càng tốt càng phản xạ tia hồng ngoại.|Hagen–Rubens relation
+g|1903|Howard Lane|GB|Lane hydrogen producer|Lò hydrogen Lane|Red-hot iron takes oxygen from steam and frees hydrogen.|Sắt nóng đỏ lấy oxygen của hơi nước, nhả hydrogen.|Lane hydrogen producer
+u|1903|Robert W. Wood@US||Wood's glass|Thuỷ tinh Wood|It blocks visible light and passes ultraviolet: the black light.|Chặn ánh sáng thường, chỉ cho tia tử ngoại qua (đèn soi tiền).|Wood's glass
+u|1904|Thomas Parker|GB|Coalite|=|Coal baked gently so it burns without smoke.|Than nung nhẹ cháy không khói.|Coalite
+c|1904|Francis Robert Japp@GB;William Maitland@GB||Japp–Maitland condensation|Ngưng tụ Japp–Maitland|A ketone and an aldehyde close into a ring with oxygen.|Ketone và aldehyde khép vòng có oxygen.|Japp–Maitland condensation
+l|1904|Richard Mollier@AT|DE|Mollier chart (enthalpy–entropy)|Giản đồ Mollier|A chart of steam's heat and entropy for engineers.|Biểu đồ nhiệt và entropy của hơi nước cho kĩ sư.|Enthalpy–entropy chart
+h|1904|G. E. H. Rawlins@GB||Oil print process|In dầu|Gelatin that has seen light holds oily ink.|Gelatin gặp sáng thì giữ mực dầu.|Oil print process
+l|1904|J. J. Thomson@GB||Plum pudding model|Mô hình “bánh pudding mận”|Electrons sit in positive charge like plums in a pudding.|Electron nằm rải trong khối điện dương như mứt trong bánh.|Plum pudding model
+g|1904|Henri Vigreux@FR||Vigreux column|Cột Vigreux|Glass fingers inside the column make distillation cleaner.|Cột có gai thuỷ tinh giúp chưng cất tách sạch hơn.|Condenser (laboratory)
+u|1905|Robert Crooks Stanley|US|Monel|=|A nickel–copper alloy that stands up to sea water.|Hợp kim nickel–đồng chịu được nước biển.|Monel
+c|1905|||Thiol-ene reaction|Phản ứng thiol–ene|An S–H group adds to a double bond, fast and clean.|Nhóm S–H cộng vào nối đôi, nhanh và sạch.|Thiol-ene reaction
+c|1906|Guido Bargellini@IT||Bargellini reaction|Phản ứng Bargellini|Acetone, chloroform and a phenol combine into an acid.|Acetone, chloroform và phenol cùng ghép thành acid.|Bargellini reaction
+g|1906|Voege||Thermocouple vacuum gauge|Áp kế cặp nhiệt điện|How far a hot wire cools shows how thin a gas is.|Dây nóng nguội đi bao nhiêu cho biết khí loãng đến đâu.|Thermocouple
+h|1907|Hermann von Tappeiner@IT||Eosin light treatment|Trị liệu quang động (eosin)|Eosin and light killed skin tumours.|Eosin và ánh sáng diệt tế bào ung thư da.|Photosensitizer
+c|1907|Hermann Staudinger@DE||Staudinger synthesis|Tổng hợp Staudinger|An imine and a ketene close the lactam ring found in penicillin.|Imine và ketene khép vòng lactam như trong penicillin.|Staudinger synthesis
+c|1908|Karl von Auwers@DE||Auwers synthesis|Tổng hợp Auwers|A series of steps to flavonols, a group of plant pigments.|Chuỗi phản ứng tạo flavonol, nhóm chất màu ở cây.|Auwers synthesis
+g|1908|Hans Geiger@DE||Geiger counter (principle)|Bộ đếm Geiger (nguyên lí)|Each radioactive particle makes an electric pulse to count.|Mỗi hạt phóng xạ tạo một xung điện đếm được.|Geiger–Müller tube
+l|1908|Walther Ritz@CH||Rydberg–Ritz combination principle|Nguyên lí tổ hợp Ritz|Adding or subtracting known spectral lines predicts new ones.|Cộng trừ các vạch phổ đã biết để đoán vạch mới.|Rydberg–Ritz combination principle
+h|1908|Felix Mendel|DE|Tuberculin skin test|Thử lao trên da|A little tuberculin under the skin shows contact with tuberculosis.|Tiêm chút tuberculin vào da xem có sưng không.|Mantoux test
+l|1909|Charles Barkla@GB||K and L X-rays|Hai loại tia X của nguyên tố|Rays “A” and “B”, later K and L, hinted at electron shells.|Tia “A” và “B” (sau là K và L) hé lộ các lớp electron.|Electron shell
+h|1909|Adolph Frank@DE||Linde–Frank–Caro process|Quy trình Linde–Frank–Caro|Hydrogen is won by chilling water gas.|Làm lạnh khí than ướt để lấy hydrogen.|Linde–Frank–Caro process
+l|1910|Frederick Lindemann@GB||Lindemann melting rule|Chỉ số Lindemann|A solid melts once its atoms shake too far.|Nguyên tử rung quá mức thì chất rắn chảy ra.|Lindemann index
+u|~1910|George Westinghouse@US||Micarta|=|Paper or cloth pressed with phenolic resin into a hard sheet.|Giấy hoặc vải ép với nhựa phenolic thành tấm cứng.|Micarta
+c|1910|Rudolf Adrian Weerman@NL||Weerman degradation|Phân cắt Weerman|It shortens a sugar chain by one carbon.|Rút ngắn mạch đường đi một carbon.|Weerman degradation
+c|1911|Auguste Georges Darzens@FR||Darzens halogenation|Halogen hoá Darzens|Thionyl chloride swaps an OH group for chlorine.|Thionyl chloride đổi nhóm OH thành chlorine.|Darzens halogenation
+h|1911|F. E. Wright|US|Dispersion staining|Nhuộm bằng tán sắc|Colourless grains show colours in a liquid with a matching refractive index.|Hạt không màu hiện màu trong chất lỏng có chiết suất phù hợp.|Dispersion staining
+p|1911|Vladimir Arkadiev|RU|Ferromagnetic resonance|Cộng hưởng sắt từ|Magnetic metals absorb radio waves at a set frequency.|Vật liệu sắt từ hút sóng vô tuyến ở một tần số nhất định.|Ferromagnetic resonance
+u|1911|Walter Gerber;Fritz Stettler|CH|Processed cheese|Phô mai chế biến|Emulsifying salts keep the cheese smooth and long-lasting.|Muối nhũ hoá giữ cho phô mai chảy đều và để được lâu.|Processed cheese
+m|1911|John Wade@GB;Richard William Merriman@GB||The word “azeotrope”|Từ “azeotrope”|A mix that boils without changing, such as 96% alcohol.|Hỗn hợp sôi mà thành phần không đổi, như cồn 96%.|Azeotrope
+h|1912|Rudolf Fischer|DE|Chromogenic colour development|Ảnh màu tạo phẩm ngay trong phim|The developer couples into dyes inside the film.|Chất hiện hình ghép thành phẩm màu trong nhũ tương.|Chromogenic print
+p|1912|||Contact guidance|Dẫn đường bằng tiếp xúc|Cells crawl along tiny grooves in a surface.|Tế bào bò theo rãnh nhỏ trên bề mặt.|Contact guidance
+l|1912|Richard Gans@DE||Gans theory|Thuyết Gans|It explains the colour of oval gold particles.|Giải thích màu của hạt vàng hình bầu dục.|Gans theory
+u|~1912|Willy Henker|DE|Lavinite|=|Sand and metal powder bound with molten sulfur.|Cát và bột kim loại kết lại bằng lưu huỳnh nóng chảy.|Lavinite
+h|1912|G. S. Whitfield|GB|Paget process|Quy trình Paget|Colour photos through a fine three-colour screen.|Ảnh màu qua lưới ba màu nhỏ li ti.|Paget process
+c|1913|J. Martinet||Martinet dioxindole synthesis|Tổng hợp dioxindole Martinet|An aniline and an oxomalonate ester close a dioxindole ring.|Aniline và ester oxomalonate khép vòng dioxindole.|Martinet dioxindole synthesis
+u|1913|Alfons Hellström|FI|Mäntysuopa|=|A soap from pine tall oil, a by-product of paper.|Xà phòng từ dầu nhựa thông, sản phẩm phụ của giấy.|Mäntysuopa
+s|1913|||Protocyanin|=|The blue of cornflowers, kin to the red of roses.|Chất xanh của hoa thanh cúc, họ hàng với chất đỏ của hoa hồng.|Protocyanin
+l|1913|Frederick Soddy@GB;Kazimierz Fajans@PL||Radioactive displacement law|Định luật dịch chuyển phóng xạ|Alpha decay moves an element back two places, beta forward one.|Phát hạt alpha thì lùi hai ô, beta thì tiến một ô trong bảng.|Radioactive displacement law of Fajans and Soddy
+p|1913|Johannes Stark@DE||Stark effect|Hiệu ứng Stark|An electric field splits spectral lines.|Điện trường tách vạch quang phổ thành nhiều vạch.|Stark effect
+s|1914|||Black phosphorus|Phosphorus đen|White phosphorus squeezed at 12,000 atmospheres turns into a graphite-like solid.|Ép phosphorus trắng ở 12.000 atmosphere thì thành chất đen giống than chì.|Allotropes of phosphorus
+l|1914|Giuseppe Oddo@IT||Oddo–Harkins rule|Quy tắc Oddo–Harkins|Even-numbered elements are more common than their odd neighbours.|Nguyên tố số chẵn nhiều hơn nguyên tố số lẻ bên cạnh.|Oddo–Harkins rule
+h|1915|Charles L. Weil||Alberger process|Quy trình Alberger|Fast-boiling brine gives hollow pyramids of salt.|Nước muối bay hơi nhanh cho hạt muối hình chóp rỗng.|Alberger process
+l|1915|Beesley;Jocelyn Field Thorpe@GB;Christopher Kelk Ingold@GB||Thorpe–Ingold effect|Hiệu ứng Thorpe–Ingold|Bulky groups push chain ends together, so rings close easily.|Nhóm cồng kềnh đẩy hai đầu mạch lại gần, nên vòng dễ khép.|Thorpe–Ingold effect
+l|1916|Max Trautz@DE||Collision theory|Thuyết va chạm|Molecules react when they hit hard enough and the right way.|Phản ứng xảy ra khi phân tử va đủ mạnh và đúng hướng.|Collision theory
+l|1916|Arnold Sommerfeld@DE||Fine-structure constant|Hằng số cấu trúc tinh tế|A number near 1/137 that sets how strong electromagnetism is.|Con số khoảng 1/137 cho biết lực điện từ mạnh đến đâu.|Fine-structure constant
+p|1916|Friedrich Paschen|DE|Hollow cathode effect|Hiệu ứng cathode rỗng|A tube-shaped cathode glows far more than a flat one.|Cathode hình ống phát sáng mạnh hơn cathode phẳng nhiều.|Hollow cathode effect
+g|1916|James McIntosh;Paul Fildes;William Bulloch|GB|McIntosh and Fildes' anaerobic jar|Bình kị khí McIntosh–Fildes|Palladium removes the oxygen so germs that hate air can grow.|Palladium nóng lấy hết oxygen để nuôi vi khuẩn sợ không khí.|McIntosh and Fildes' anaerobic jar
+u|~1917||US|Expanded clay (LECA)|Sỏi nhẹ đất sét nung (LECA)|Clay pellets puff up in a kiln and make light concrete.|Hạt đất sét phồng lên trong lò, làm bê tông nhẹ.|Expanded clay aggregate
+u|1917|Kotaro Honda|JP|KS steel|Thép KS|A magnet steel that holds its magnetism far better than tungsten steel.|Thép nam châm giữ từ tốt hơn hẳn thép tungsten.|KS Steel
+h|1917|G. G. Grower||Surface coulometry|Đo điện lượng lớp phủ|The charge needed to dissolve a tin coat tells its thickness.|Đếm điện tích cần để hoà tan lớp thiếc cho biết nó dày bao nhiêu.|Coulometry
+l|1917|W. M. Thornton||Thornton's rule|Quy tắc Thornton|Using up a kilogram of oxygen always gives about the same heat.|Cháy hết một kg oxygen luôn toả lượng nhiệt gần như nhau.|Cone calorimeter
+h|1917||DE|Vacuum induction melting|Nấu chảy cảm ứng chân không|Metal melts by induced currents away from air.|Kim loại chảy nhờ dòng điện xoáy, không chạm không khí.|Vacuum induction melting
+h|1918|Henri Baljet||Baljet reaction|Phản ứng Baljet|A colour test for heart drugs from foxglove.|Thử màu nhận ra thuốc trợ tim từ cây mao địa hoàng.|Baljet reaction
+h|1918|Arthur Jeffrey Dempster@CA|US|Electron ionization|Ion hoá bằng electron|Electrons hit a vapour and turn it into ions.|Bắn electron vào hơi chất để tạo ion.|Electron ionization
+l|1918|G. E. Gibson;W. L. Argo||Solvated electron|Electron solvat hoá|The blue of sodium in ammonia comes from free electrons.|Màu xanh của sodium trong ammonia là do electron tự do.|Solvated electron
+l|1919|Max Born@GB;Fritz Haber@PL|DE|Born–Haber cycle|Chu trình Born–Haber|Adding up energy steps gives the strength of a salt.|Cộng các bước năng lượng để tính độ bền của muối.|Born–Haber cycle
+p|1920|Joseph Valasek|US|Ferroelectricity|Sắt điện|Rochelle salt holds electric charge the way a magnet holds magnetism.|Muối Rochelle giữ được điện như nam châm giữ từ.|Ferroelectricity
+p|1920|Michael Polanyi@HU||Harpoon reaction|Phản ứng “lao móc”|An electron jumps first and pulls the two molecules together.|Một electron nhảy sang trước, kéo hai phân tử lại với nhau.|Harpoon reaction
+l|1920|Gustav F. Hüttig||Radius ratio rule|Quy tắc tỉ lệ bán kính|The sizes of ions decide how they pack in a crystal.|Ion to nhỏ khác nhau quyết định cách xếp trong tinh thể.|Cation-anion radius ratio
+h|1920|Aldred Scott Warthin;Allen Chronister Starry|US|Warthin–Starry stain|Nhuộm Warthin–Starry|Silver salt shows up spiral bacteria.|Muối bạc làm hiện vi khuẩn xoắn.|Warthin–Starry stain
+l|1921|Irving Langmuir@US||18-electron rule|Quy tắc 18 electron|Metal complexes are stable when the metal has 18 outer electrons.|Phức kim loại bền khi kim loại có 18 electron ngoài.|18-electron rule
+c|1921|Karl von Auwers@DE;Karl Ziegler@DE||Dienone–phenol rearrangement|Chuyển vị dienone–phenol|In acid a ring with two double bonds turns into a phenol.|Vòng có hai nối đôi tự đổi thành phenol trong acid.|Dienone–phenol rearrangement
+h|1921|Paul Peter Ewald@DE||Ewald summation|Tổng Ewald|It adds up electric forces in an endless crystal.|Cộng lực điện trong tinh thể vô hạn mà vẫn ra kết quả.|Ewald summation
+l|1921|Gilbert N. Lewis@US;Merle Randall@US||Ionic strength|Lực ion|One number that tells how much charge a solution carries.|Một con số cho biết dung dịch có bao nhiêu điện tích.|Ionic strength
+p|1922|Lise Meitner@AT||Auger effect|Hiệu ứng Auger|An excited atom throws out a second electron.|Nguyên tử bị kích thích bắn thêm một electron ra.|Auger electron spectroscopy
+h|1923|||Anodizing (first industrial use)|Anode hoá nhôm|A current thickens the oxide layer that protects aluminium.|Dòng điện làm dày lớp oxide che chở cho nhôm.|Anodizing
+p|1923|Arthur Compton@US||Compton scattering|Tán xạ Compton|X-rays bounce off electrons and lose some energy.|Tia X bật khỏi electron và mất bớt năng lượng.|Compton scattering
+g|1923|James Cloyd Downs@US||Downs cell|Bình điện phân Downs|Molten table salt is split into sodium and chlorine.|Điện phân muối ăn nóng chảy lấy sodium và chlorine.|Downs cell
+u|1923|Willoughby S. Smith;Henry J. Garnett|GB|Mu-metal|=|A nickel–iron alloy that shields against magnetic fields.|Hợp kim nickel–sắt che chắn từ trường.|Mu-metal
+h|1923|Krupp Grusonwerk|DE|Waelz process|Quy trình Waelz|A turning kiln wins zinc back from furnace dust.|Lò quay lấy lại zinc từ bụi lò luyện thép.|Waelz process
+c|1924|Pierre Bruylants@BE||Bruylants reaction|Phản ứng Bruylants|A Grignard reagent swaps a nitrile for a carbon chain.|Chất Grignard thay nhóm nitrile bằng mạch carbon.|Bruylants reaction
+c|1924|Aleksei Chichibabin@FR||Chichibabin pyridine synthesis|Tổng hợp pyridine Chichibabin|Aldehydes and ammonia join into a pyridine ring.|Aldehyde và ammonia ghép thành vòng pyridine.|Chichibabin pyridine synthesis
+g|1924|G. M. B. Dobson|GB|Dobson ozone spectrophotometer|Máy đo ozone Dobson|It measures the ozone overhead by the Sun's ultraviolet.|Đo lượng ozone trên đầu bằng tia tử ngoại của Mặt Trời.|Dobson ozone spectrophotometer
+h|1924|Gustaf Henning Flodin|SE|Flodin process|Quy trình Flodin|It turns iron ore straight into iron and steel.|Khử quặng sắt trực tiếp thành sắt và thép.|Flodin process
+h|1924|Václav Melzer@CZ||Melzer's reagent|Thuốc thử Melzer|Iodine colours fungus spores so they can be told apart.|Iodine làm bào tử nấm đổi màu để phân loại.|Melzer's reagent
+u|1924|DuPont|US|Radite|=|A cellulose plastic for light, colourful fountain pens.|Nhựa cellulose làm bút máy nhẹ và nhiều màu.|Radite
+c|1924|Karl Friedrich Schmidt@DE||Schmidt reaction|Phản ứng Schmidt|Hydrazoic acid turns ketones into amides.|Hydrazoic acid biến ketone thành amide.|Schmidt reaction
+h|1925|Pierre Lecomte du Noüy@FR||Du Noüy ring method|Phương pháp vòng du Noüy|Pulling a platinum ring off a liquid measures its surface tension.|Kéo vòng platinum khỏi mặt nước để đo sức căng mặt ngoài.|Du Noüy ring method
+g|1925|Phyllis Margaret Tookey Kerridge|GB|Glass electrode for blood|Điện cực thuỷ tinh cho máu|It measured the acidity of blood without spoiling the sample.|Đo độ acid của máu mà không làm hỏng mẫu.|Glass electrode
+h|1925|William Hoopes@US||Hoopes process|Quy trình Hoopes|Three liquid layers and a current give ultra-pure aluminium.|Điện phân ba lớp lỏng cho nhôm siêu tinh khiết.|Hoopes process
+l|1925|Otto Laporte@DE;William Frederick Meggers@US||Laporte rule|Quy tắc Laporte|It explains why many metal complexes are only faintly coloured.|Cho biết vì sao nhiều phức kim loại chỉ có màu nhạt.|Laporte rule
+h|1925|Warren L. McCabe;Ernest Thiele|US|McCabe–Thiele method|Phương pháp McCabe–Thiele|Steps drawn on a graph design a distillation column.|Vẽ bậc thang trên đồ thị để thiết kế cột chưng cất.|McCabe–Thiele method
+h|1925|Shoyo Sakaguchi@JP||Sakaguchi test|Thử Sakaguchi|A red colour shows arginine in a protein.|Màu đỏ cho biết protein có arginine.|Sakaguchi test
+h|1925|Anton Eduard van Arkel;Jan Hendrik de Boer|NL|Van Arkel–de Boer process|Quy trình van Arkel–de Boer|Iodine carries titanium and drops it as very pure crystals.|Iodine chở titanium đi rồi nhả thành tinh thể rất sạch.|Van Arkel–de Boer process
+l|1926|Max Born@GB||Born rule|Quy tắc Born|The wave function gives the chance of finding a particle at each spot.|Hàm sóng cho biết xác suất tìm thấy hạt ở từng chỗ.|Born rule
+h|1926|Spyro Kyropoulos@GR||Kyropoulos method|Phương pháp Kyropoulos|Slow cooling grows large crystals, now used for sapphire.|Nuôi tinh thể lớn bằng cách hạ nhiệt từ từ, nay làm sapphire.|Kyropoulos method
+u|1926|Meller|FR|Metal foam|Bọt kim loại|Aluminium full of gas bubbles, light yet stiff.|Nhôm đầy bọt khí, nhẹ mà cứng.|Metal foam
+u|1926|Murray Raney|US|Raney nickel|Nickel Raney|Spongy nickel that helps hydrogen add to oils.|Nickel xốp như bọt biển giúp hydrogen gắn vào dầu.|Raney nickel
+p|1926|Ilya Chernyaev|RU|Trans effect|Hiệu ứng trans|One ligand loosens the ligand opposite to it.|Phối tử này làm phối tử đối diện dễ rời đi.|Trans effect
+l|1926|Rainer Ludwig Claisen@DE||Vinylogy|Nguyên lí vinylogy|A group's effect is passed on along double bonds.|Ảnh hưởng của một nhóm truyền dọc qua nối đôi.|Vinylogy
+u|1927|Schweizer & Fehrenbach|DE|Alusil|=|Silicon-rich aluminium for engine cylinders without liners.|Nhôm nhiều silicon, làm xi lanh động cơ không cần lót.|Alusil
+l|1927|Max Born@GB;J. Robert Oppenheimer@US||Born–Oppenheimer approximation|Gần đúng Born–Oppenheimer|Heavy nuclei are treated as still while electrons are worked out.|Hạt nhân nặng coi như đứng yên khi tính electron.|Born–Oppenheimer approximation
+u|1927|Catalin Corporation|US|Catalin|=|A clear phenolic plastic in bright colours for radios and jewellery.|Nhựa phenolic trong, nhiều màu rực, làm vỏ radio và trang sức.|Catalin
+p|1927|Frans Michel Penning@NL||Penning ionisation|Ion hoá Penning|An excited atom knocks an electron off another gas.|Nguyên tử neon mang năng lượng lấy electron của khí khác.|Penning ionization
+l|1927|Oscar Knefler Rice@US;Herman Carl Ramsperger@US||RRK theory (later RRKM)|Thuyết RRKM|It gives the rate at which a hot molecule falls apart by itself.|Tính tốc độ một phân tử nóng tự vỡ ra.|RRKM theory
+l|1927|Joel Henry Hildebrand|US|Regular solution|Dung dịch chính quy|A model of mixtures that mix at random yet take up heat.|Mô hình cho hỗn hợp có nhiệt trộn nhưng trộn đều ngẫu nhiên.|Regular solution
+l|1928|Carl H. Hermann@DE||Hermann–Mauguin notation|Kí hiệu Hermann–Mauguin|A short code for the symmetry of crystals.|Cách viết ngắn cho sự đối xứng của tinh thể.|Hermann–Mauguin notation
+p|1928|Seishi Kikuchi|JP|Kikuchi lines|Đường Kikuchi|Pairs of bright and dark lines show how a crystal is turned.|Cặp vạch sáng tối cho biết hướng của tinh thể.|Electron diffraction
+l|1928|Oskar Klein@SE;Yoshio Nishina@JP||Klein–Nishina formula|Công thức Klein–Nishina|How X-rays scatter off electrons at each angle.|Tia X tán xạ trên electron theo góc nào.|Klein–Nishina formula
+h|1928|Nicholas Kovács@HU||Kovács reagent|Thuốc thử Kovács|A red layer appears when bacteria make indole.|Lớp đỏ hiện ra khi vi khuẩn tạo indole.|Kovács reagent
+c|1928|Léon Malaprade@FR||Malaprade reaction|Phản ứng Malaprade|Periodic acid cuts the bond between two neighbouring OH groups.|Periodic acid cắt mạch giữa hai nhóm OH cạnh nhau.|Malaprade reaction
+u|1928|General Electric Company|GB|Polyester|=|Chains held by ester links, later spun into cloth.|Nhựa có mạch nối bằng nhóm ester, về sau thành sợi vải.|Polyester
+p|1928|Pyotr Rehbinder@RU||Rehbinder effect|Hiệu ứng Rehbinder|A surface-active film makes metals softer and easier to break.|Chất hoạt động bề mặt làm kim loại mềm và dễ gãy hơn.|Rehbinder effect
+p|1928|Schurecht||Swelling of fired clay|Gốm nở ra theo thời gian|Fired clay slowly takes back water, later used to date pottery.|Gốm nung hút lại nước rất chậm, sau này dùng để tính tuổi.|Rehydroxylation dating
+u|1929|||Ag–O–Cs photocathode|Photocathode Ag–O–Cs|A layer of silver, oxygen and caesium gives off electrons in light.|Lớp silver, oxygen và cesium nhả electron khi gặp ánh sáng.|Photocathode
+u|1929|Birmid Group|GB|Birmabright|=|A rust-proof aluminium–magnesium alloy used for Land Rovers.|Hợp kim nhôm–magnesium chống gỉ, làm vỏ xe Land Rover.|Birmabright
+u|1929|DuPont|US|Cordura|=|A tough fibre for tyres and backpacks.|Sợi bền dùng cho ba lô và lốp xe.|Cordura
+h|1929|Standard Oil of Indiana|US|Delayed coking|Cốc hoá chậm|Heavy oil is heated until it splits into fuels and coke.|Dầu nặng nung nóng tách thành xăng dầu và than cốc.|Delayed coker
+u|1929|||Durium|=|A tough synthetic resin used for cheap records.|Nhựa tổng hợp rất bền, dùng làm đĩa hát giá rẻ.|Durium
+l|1929|Charles Janet@FR||Madelung rule (first stated)|Quy tắc Madelung (lần đầu nêu)|The order in which electrons fill orbitals.|Thứ tự electron lấp vào các orbital.|Electron configuration
+l|1929|Philip M. Morse@US||Morse potential|Thế Morse|The energy curve of a bond as it is stretched.|Đường cong năng lượng của liên kết khi bị kéo dài.|Morse/Long-range potential
+u|1929|Gustav Elmen|US|Permendur|=|A cobalt–iron alloy that carries very strong magnetism.|Hợp kim cobalt–sắt chịu từ trường rất mạnh.|Permendur
+l|1929|John C. Slater@US||Slater determinant|Định thức Slater|A way to write the wave function so no two electrons are alike.|Cách viết hàm sóng để không có hai electron giống hệt nhau.|Slater determinant
+p|1930|Hugh Stott Taylor@GB;William H. Jones||Chain transfer|Chuyển mạch|A growing chain hands its radical to another molecule and stops.|Mạch polymer đang lớn trao gốc cho phân tử khác rồi dừng.|Chain transfer
+l|1930|Lev Landau@AZ||Landau levels|Mức Landau|Electrons in a magnetic field take only certain energy levels.|Electron trong từ trường chỉ nhận một số mức năng lượng.|Landau levels
+h|1930|Howard Lucas@US||Lucas' reagent|Thuốc thử Lucas|How fast it turns cloudy tells the type of alcohol.|Độ đục nhanh hay chậm cho biết loại alcohol.|Lucas' reagent
+u|1930|Chrysler|US|Oilite|=|Porous bronze bearings that hold oil and grease themselves.|Ổ trục đồng xốp ngậm dầu, tự bôi trơn.|Oilite
+h|1930||US|Reid vapor pressure|Áp suất hơi Reid|It measures how easily petrol evaporates at 37.8 °C.|Đo xăng dễ bay hơi đến đâu ở 37,8 °C.|Reid vapor pressure
+p|1930|||Spin crossover|Chuyển spin|Iron complexes switch their magnetism with temperature.|Phức iron đổi từ tính khi nóng lên hay lạnh đi.|Spin transition
+s|1931|Hartmann||Beta-tungsten|=|Another crystal form of tungsten, common in thin films.|Dạng tinh thể khác của tungsten, hay gặp trong màng mỏng.|Beta-tungsten
+u|1931|Tokushichi Mishima|JP|MKM steel|Thép MKM|A nickel–aluminium magnet, a relative of Alnico.|Nam châm nickel–nhôm, cùng họ với Alnico.|MKM steel
+s|1931|BASF|DE|Polyisobutylene|=|A gas-tight polymer that later led to butyl rubber for inner tubes.|Polymer dẻo kín khí, sau thành cao su butyl cho ruột xe.|Butyl rubber
+h|1931|Douglas Arthur Spencer|GB|Vivex|=|Three colour negatives printed one over another.|Ba bản phim màu in chồng lên nhau.|Vivex
+g|1931|Georges J. Ranque|FR|Vortex tube|Ống xoáy Ranque|Compressed gas enters and leaves hot at one end, cold at the other.|Thổi khí nén vào ống thì một đầu ra khí nóng, đầu kia khí lạnh.|Vortex tube
+p|1932|Peter Debye@NL;Francis Sears@US||Debye–Sears effect|Nhiễu xạ ánh sáng bởi siêu âm|Sound waves in a liquid split light like a grating.|Sóng âm trong chất lỏng tách ánh sáng như cách tử.|Ultrasonic grating
+l|1932|Merrell Fenske|US|Fenske equation|Phương trình Fenske|It gives the fewest stages a distillation column needs.|Tính số tầng ít nhất mà cột chưng cất cần.|Fenske equation
+c|1932|Robert Downs Haworth@GB||Haworth synthesis|Tổng hợp Haworth|It builds molecules with several fused aromatic rings.|Ghép vòng thơm này sang vòng thơm khác để làm hợp chất nhiều vòng.|Haworth synthesis
+c|1932|R. Quelet@FR||Quelet reaction|Phản ứng Quelet|A phenol ether joins an aldehyde with hydrogen chloride.|Ether phenol và aldehyde ghép nhờ hydrogen chloride.|Quelet reaction
+c|1932|Harry Lister Riley@GB||Riley oxidation|Oxi hoá Riley|Selenium dioxide turns a CH₂ beside a ketone into C=O.|Selenium dioxide biến CH₂ cạnh ketone thành C=O.|Riley oxidation
+m|1932|Werner Fischer;Wilhelm Biltz|DE|The word “chalcogen”|Từ “chalcogen”|A family name for oxygen, sulfur and their kin.|Tên chung cho họ oxygen và sulfur.|Chalcogen
+u|1932|Albert W. Merrick||Vitallium|=|A cobalt alloy the body does not corrode, for teeth and joints.|Hợp kim cobalt không bị cơ thể ăn mòn, làm răng và khớp.|Vitallium
+h|1933|New Jersey Zinc Company|US|Cronak process|Quy trình Cronak|Zinc is dipped in chromate to stop white rust.|Nhúng kẽm vào dung dịch chromate để chống gỉ trắng.|Cronak process
+p|1933|Peter Debye@NL||Ion vibration current (predicted)|Dòng dao động ion (dự đoán)|Sound passing through salt water makes an electric signal.|Âm thanh đi qua dung dịch muối tạo ra tín hiệu điện.|Ion vibration current
+l|1933|Aleksander Jabłoński@PL||Jablonski diagram|Giản đồ Jabłoński|A ladder drawing of how a molecule takes in and gives out light.|Sơ đồ bậc thang cho thấy phân tử nhận và nhả ánh sáng.|Jablonski diagram
+p|1933|Paul Dirac@GB;Pyotr Kapitsa@RU||Kapitsa–Dirac effect (predicted)|Hiệu ứng Kapitsa–Dirac (dự đoán)|Light can act as a grating for electrons.|Ánh sáng có thể làm nhiễu xạ dòng electron.|Kapitsa–Dirac effect
+u|1933|Reinhard Straumann|CH|Nivarox|=|A watch-spring alloy that keeps time in heat and cold.|Hợp kim làm lò xo đồng hồ ít bị nhiệt độ làm sai giờ.|Nivarox
+h|1933||CH|Water decaffeination|Khử caffeine bằng nước|Only water and carbon filters take caffeine out of coffee beans.|Chỉ dùng nước và than lọc để rút caffeine khỏi hạt cà phê.|Decaffeination
+u|1933|U.S. Steel|US|Weathering steel|Thép chịu thời tiết|A tight layer of rust protects the steel beneath.|Lớp gỉ mỏng bám chặt che chở cho thép bên trong.|Weathering steel
+g|1934|J. H. Jeffree@GB||Jeffree cell|Tế bào Jeffree|Ultrasound in a liquid controls a beam of light.|Sóng siêu âm trong chất lỏng điều khiển ánh sáng.|Jeffree cell
+l|1934|Tjalling Koopmans@NL||Koopmans' theorem|Định lí Koopmans|The highest orbital's energy gives the ionisation energy.|Năng lượng orbital cao nhất cho biết năng lượng ion hoá.|Koopmans' theorem
+u|1934|Harold J. Osterhof|US|Pliofilm|=|A clear wrap made from rubber for food.|Màng bọc trong suốt từ cao su, bọc thực phẩm.|Pliofilm
+h|1934|Hans Hellmann@DE||Pseudopotential|Giả thế|The atom's core is replaced by a simple potential to save work.|Thay lõi nguyên tử bằng thế đơn giản để tính nhanh hơn.|Pseudopotential
+l|1935|Carl Eckart@US||Eckart conditions|Điều kiện Eckart|It separates a molecule's turning from its vibrating.|Tách chuyển động quay khỏi dao động của phân tử.|Molecular Hamiltonian
+u|1935||US|Ednatol|=|A military explosive mixed with TNT, used in place of Composition B.|Thuốc nổ quân sự trộn TNT, dùng khi thiếu RDX.|Ednatol
+l|1935|V. Pletz@RU||Explosophore|Nhóm gây nổ|Certain groups of atoms make a molecule explosive.|Một số nhóm nguyên tử làm phân tử dễ nổ.|Explosophore
+l|1935|Henry Eyring@US;Meredith Gwynne Evans@GB;Michael Polanyi@HU||Eyring equation|Phương trình Eyring|It gives a reaction's speed from the height of its transition state.|Tính tốc độ phản ứng từ độ cao của trạng thái chuyển tiếp.|Eyring equation
+h|1935|Percy Williams Bridgman@US||High-pressure torsion|Xoắn dưới áp suất cao|Squeezing and twisting makes metal grains finer and harder.|Ép và xoắn làm hạt kim loại nhỏ đi và cứng hơn.|High-pressure torsion
+h|1935|Karl Fischer|DE|Karl Fischer titration|Chuẩn độ Karl Fischer|It measures tiny amounts of water in drugs, oils or sweets.|Đo lượng nước rất nhỏ trong thuốc, dầu hay kẹo.|Karl Fischer titration
+l|1935|Eugene Wigner@HU;Hillard Bell Huntington@US||Metallic hydrogen (prediction)|Hydrogen kim loại (dự đoán)|Squeezed hard enough, hydrogen should conduct like a metal.|Ép đủ mạnh, hydrogen sẽ dẫn điện như kim loại.|Metallic hydrogen
+l|1935|Arthur Lindo Patterson@NZ||Patterson function|Hàm Patterson|A map of the distances between atoms from X-ray data.|Bản đồ khoảng cách giữa các nguyên tử từ dữ liệu tia X.|Patterson function
+l|1935|Carl Friedrich von Weizsäcker@DE||Semi-empirical mass formula|Công thức khối lượng bán thực nghiệm|It estimates a nucleus's mass from its protons and neutrons.|Ước tính khối lượng hạt nhân từ số proton và neutron.|Semi-empirical mass formula
+l|1936|Charles Frank@GB||Cyclol model of proteins|Mô hình cyclol|A wrong idea about proteins that spurred the search for the real structure.|Thuyết sai về protein, nhưng thúc đẩy người ta tìm ra cấu trúc thật.|Cyclol
+g|1936|Erwin Wilhelm Müller@DE||Field-emission microscope|Kính hiển vi phát xạ trường|A strong field pulls electrons off a metal tip and maps its surface.|Điện trường mạnh kéo electron khỏi mũi kim loại, vẽ ra bề mặt của nó.|Field-emission microscopy
+l|1936|Hilding Köhler|SE|Köhler theory|Thuyết Köhler|It explains how cloud drops grow on specks of salt.|Giải thích hạt nước trong mây lớn lên từ hạt bụi muối.|Köhler theory
+h|1936|George de Hevesy@HU;Hilde Levi@DE||Neutron activation analysis|Phân tích kích hoạt neutron|Neutrons make a sample radioactive, and its rays name the elements.|Chiếu neutron cho mẫu phóng xạ rồi đọc tên nguyên tố.|Neutron activation analysis
+p|1936|Bachmann;Wiselogle||Persistent radical effect|Hiệu ứng gốc bền|A long-lived radical steers a reaction to almost one product.|Gốc sống lâu khiến phản ứng gốc cho gần như một sản phẩm.|Persistent radical effect
+u|1936|Ensign-Bickford Company@US||Primacord|=|A cord with a PETN core that sets off many charges at once.|Dây nổ lõi PETN để kích nhiều quả mìn cùng lúc.|Primacord
+h|1936|John H. Lawrence|US:Berkeley|Radioactive phosphorus in medicine|Chữa bệnh bằng phosphorus phóng xạ|Radioactive phosphorus was used to treat people.|Dùng phosphorus phóng xạ điều trị cho người.|Radioligand
+c|1936|Paul Rothemund||Rothemund reaction|Phản ứng Rothemund|Four pyrroles and four aldehydes close into a porphyrin ring.|Bốn pyrrole và bốn aldehyde khép thành vòng porphyrin.|Rothemund reaction
+p|1937|Luis Walter Alvarez@US||Electron capture (observed)|Bắt electron|A nucleus swallows one of its own atom's electrons.|Hạt nhân nuốt một electron của chính nguyên tử.|Electron capture
+l|1937|Louis Plack Hammett|US|Hammett equation|Phương trình Hammett|It tells how a group on a benzene ring speeds or slows a reaction.|Nhóm gắn trên vòng benzene làm phản ứng nhanh hay chậm bao nhiêu.|Hammett equation
+p|1937|George Kistiakowsky|US|Hyperconjugation (heat measurements)|Siêu liên hợp|Neighbouring C–H bonds steady a double bond.|Liên kết C–H bên cạnh giúp nối đôi bền hơn.|Hyperconjugation
+l|1937|Hermann Arthur Jahn@GB;Edward Teller@HU||Jahn–Teller effect|Hiệu ứng Jahn–Teller|A too-symmetrical molecule distorts to lower its energy.|Phân tử quá đối xứng sẽ tự méo đi để giảm năng lượng.|Jahn–Teller effect
+u|1937|S. Donald Stookey|US|Photosensitive glass|Thuỷ tinh cảm quang|Light can print a picture inside the glass.|Ánh sáng in được ảnh vào bên trong thuỷ tinh.|Photosensitive glass
+l|1937|Cowdrey||SNi mechanism|Cơ chế SNi|A substitution that keeps the molecule's handedness.|Phản ứng thế mà phân tử vẫn giữ nguyên chiều không gian.|SNi
+h|1937|Hans Hohn@DE||Standard addition|Thêm chuẩn|Adding a known amount to the sample makes a measurement truer.|Thêm lượng đã biết vào mẫu để đo chính xác hơn.|Standard addition
+p|1937|Pyotr Kapitsa@RU;John F. Allen@CA;Don Misener@CA||Superfluidity|Siêu chảy|Very cold liquid helium flows with no friction at all.|Helium lỏng rất lạnh chảy mà không hề có ma sát.|Superfluidity
+l|1938|Cecil W. Davies@GB||Davies equation|Phương trình Davies|It stretches Debye–Hückel theory to stronger solutions.|Mở rộng thuyết Debye–Hückel cho dung dịch đặc hơn.|Davies equation
+c|1938|Otto Roelen@DE||Hydroformylation|Hydroformyl hoá|Alkenes take up carbon monoxide and hydrogen to become aldehydes.|Alkene cộng carbon monoxide và hydrogen thành aldehyde.|Hydroformylation
+h|1938|Miles;Misra;Irwin|GB|Miles and Misra method|Đếm giọt Miles–Misra|Drops on a plate count living bacteria.|Nhỏ giọt lên đĩa thạch để đếm vi khuẩn sống.|Miles and Misra method
+l|1938|Ryutaro Tsuchida@JP||Spectrochemical series|Dãy quang phổ hoá học|It ranks ligands by how they change a metal complex's colour.|Xếp phối tử theo mức chúng đổi màu của phức kim loại.|Spectrochemical series
+l|1938|Yakov Zeldovich@BY;David A. Frank-Kamenetskii@LT||Zeldovich number|Số Zeldovich|It tells how sensitive burning is to temperature.|Cho biết tốc độ cháy nhạy với nhiệt độ đến đâu.|Zeldovich number
+u|1939|Hakaru Masumoto;Hideo Saito|JP|Alperm|=|An iron–aluminium alloy that is very easy to magnetise.|Hợp kim sắt–nhôm rất dễ nhiễm từ.|Alperm
+l|1939|David R. Inglis@US;Edward Teller@HU||Inglis–Teller equation|Phương trình Inglis–Teller|It reads the electron density of a plasma from its spectral lines.|Đọc mật độ electron của plasma từ vạch quang phổ.|Inglis–Teller equation
+c|1939|Hans Meerwein@DE||Meerwein arylation|Aryl hoá Meerwein|With copper, a diazonium salt adds an aromatic ring to an alkene.|Muối diazonium gắn vòng thơm vào alkene nhờ copper.|Meerwein arylation
+u|1939|Nathalie D. Rozenblum@RU;Igor Petryanov-Sokolov@RU||Petryanov filter|Lọc Petryanov|Ultra-fine fibres spun by electricity to filter very fine dust from air.|Vải sợi siêu mảnh kéo bằng điện, lọc được bụi rất mịn trong không khí.|Petryanov filter
+h|1939|||Salt spray test|Thử phun muối|A salt fog tests how long a coating resists rust.|Sương muối thử lớp phủ chống gỉ được bao lâu.|Salt spray test
+l|1939|Ernest Thiele@US||Thiele modulus|Môđun Thiele|It tells how deep reactants reach into a catalyst grain.|Cho biết chất phản ứng vào sâu trong hạt xúc tác đến đâu.|Thiele modulus
+p|1939|Evert Verwey@NL||Verwey transition|Sắp xếp điện tích trong magnetite|When cold, magnetite's electrons fall into order and current slows.|Khi lạnh, electron trong magnetite xếp thành trật tự và điện khó đi qua.|Charge ordering
+u|1939|Ichirō Sakurada;Ri Sung-gi@KP;H. Kawakami|JP|Vinylon|=|A fibre from polyvinyl alcohol, which can start from limestone and coal.|Sợi làm từ polyvinyl alcohol, tức là gốc từ đá vôi và than.|Vinylon
+h|1940|Francis Simon@DE;Nicholas Kurti@HU|GB:Oxford|Gaseous diffusion for uranium|Khuếch tán khí uranium|Lighter uranium-235 gas slips through a porous wall slightly faster.|Uranium-235 nhẹ hơn nên lọt qua màng xốp nhanh hơn chút.|Gaseous diffusion
+h|1940|Ralph D. Lillie|US|Lillie's trichrome|Nhuộm ba màu Lillie|Another three-dye recipe for tissue.|Một công thức nhuộm mô ba màu khác.|Lillie's trichrome
+p|1940||US|Photofission|Phân hạch bằng tia gamma|Gamma rays split uranium.|Tia gamma làm uranium tách đôi.|Photofission
+u|1941|John B. Alsever;R. B. Ainslie|US|Alsever's solution|Dung dịch Alsever|Citrate and sugar keep blood from clotting.|Muối citrate và đường giữ máu không đông.|Alsever's solution
+l|1941|Paul Flory@US;Maurice Loyal Huggins@US||Flory–Huggins solution theory|Thuyết Flory–Huggins|It tells when a polymer dissolves in a solvent.|Tính khi nào polymer tan trong dung môi.|Flory–Huggins solution theory
+u|1941|Leonard Bessemer Pfeil|GB|Nimonic|=|A heat-proof nickel alloy for jet engines.|Hợp kim nickel chịu nóng cho động cơ phản lực.|Nimonic
+p|1941|Lev Landau@AZ||Second sound (predicted)|Âm thứ hai|In superfluid helium, heat travels as a wave.|Trong helium siêu chảy, nhiệt lan đi như sóng.|Second sound
+u|1941|Henry Ford|US|Soybean car|Ô tô vỏ nhựa đậu nành|A car body made of farm-grown plastic.|Thân xe làm từ nhựa có nguồn gốc cây trồng.|Soybean car
+h|1942|Rūdolfs Ūdris;Pyotr Sergeyev|RU|Cumene process|Quy trình cumene|Benzene and propylene give phenol and acetone together.|Từ benzene và propylene ra cùng lúc phenol và acetone.|Cumene process
+c|1942|Ralph Mozingo@US||Mozingo reduction|Khử Mozingo|Spongy nickel strips out sulfur, turning C=O into CH₂.|Nickel xốp gỡ sulfur khỏi phân tử, thay C=O bằng CH₂.|Mozingo reduction
+h|1942|Georgios Papanikolaou@GR||Papanicolaou stain|Nhuộm Papanicolaou (Pap)|Several dyes make early cancer cells visible.|Nhuộm nhiều màu giúp thấy sớm tế bào ung thư.|Papanicolaou stain
+p|1943|Snow;Frey||Ceiling temperature|Nhiệt độ trần|Above this temperature a polymer falls back into monomers.|Trên nhiệt độ này polymer tự tách lại thành monomer.|Ceiling temperature
+u|1943|Keith Millis|US|Ductile iron|Gang cầu|A little magnesium rounds the graphite, so iron bends instead of snapping.|Một ít magnesium làm than chì trong gang cuộn tròn, gang hết giòn.|Ductile iron
+h|1943|Karl-Hermann Geib@DE;Jerome S. Spevack@US||Girdler sulfide process|Quy trình sulfide Girdler|Hydrogen sulfide at two temperatures separates heavy water.|Tách nước nặng nhờ hydrogen sulfide ở hai nhiệt độ.|Girdler sulfide process
+l|1944|Glenn T. Seaborg@US||Actinide concept|Khái niệm actinide|It moved a whole row of elements below the periodic table.|Đưa một hàng nguyên tố xuống dưới bảng tuần hoàn.|Actinide concept
+h|1944|Yevgeny Zavoisky@UA|RU:Kazan|Electron paramagnetic resonance (EPR)|Cộng hưởng thuận từ electron (EPR)|Microwaves and a magnet find molecules with unpaired electrons.|Nhận ra chất có electron lẻ bằng vi sóng và nam châm.|Electron paramagnetic resonance
+l|1944|Francis D. Murnaghan@IE||Murnaghan equation of state|Phương trình trạng thái Murnaghan|How much a solid shrinks under very high pressure.|Chất rắn nén lại bao nhiêu dưới áp suất rất lớn.|Murnaghan equation of state
+c|1944|Günther Otto Schenck@DE||Schenck ene reaction|Phản ứng ene Schenck|Oxygen excited by light adds to an alkene.|Oxygen được ánh sáng kích thích gắn vào alkene.|Schenck ene reaction
+h|1945|Robin Coombs;Arthur Mourant;Robert Russell Race|GB:Cambridge|Coombs test|Thử Coombs|It finds antibodies stuck to red cells before a transfusion.|Tìm kháng thể bám trên hồng cầu trước khi truyền máu.|Coombs test
+l|1945|Mortimer Louis Anson@US||Two-state protein folding|Protein gập kiểu “tất cả hoặc không”|Small proteins are either folded or unfolded, with nothing between.|Protein nhỏ hoặc gập hẳn, hoặc duỗi hẳn, không ở giữa.|Equilibrium unfolding
+u|1946||CH|Araldite|=|A two-part epoxy glue that even bonds metal.|Keo epoxy hai thành phần dán được cả kim loại.|Araldite
+u|1946|Miles V. Sullivan|US|Drinking bird|Chim uống nước|A toy that runs on a liquid boiling and condensing.|Món đồ chơi chạy nhờ chất lỏng bay hơi rồi ngưng tụ.|Drinking bird
+h|1946|William E. Stephens|US|Time-of-flight mass spectrometry (idea)|Khối phổ thời gian bay (ý tưởng)|Light ions fly faster, so flight time gives their mass.|Ion nhẹ bay nhanh hơn, đo thời gian bay là ra khối lượng.|Time-of-flight mass spectrometry
+m|1946|F. T. Peirce;W. H. Rees|GB:Manchester|Tog (warmth unit)|Tog|A unit for how warm a quilt or coat is.|Đơn vị đo chăn áo ấm đến đâu.|Tog (unit)
+l|1946|Yakov Zeldovich@BY||Zeldovich mechanism|Cơ chế Zeldovich|It explains why hot flames make NOx gases.|Giải thích vì sao lửa nóng tạo ra khí NOx.|Zeldovich mechanism
+h|1947|Stanolind|US|Fracking|Bẻ gãy thuỷ lực|High-pressure fluid cracks rock to release oil and gas.|Bơm chất lỏng áp suất cao làm nứt đá để lấy dầu khí.|Fracking
+g|1947|Marcel J. E. Golay@CH||Golay cell|Tế bào Golay|Infrared warms a gas that pushes a tiny mirror film.|Tia hồng ngoại làm khí nở và đẩy một màng gương nhỏ.|Golay cell
+l|1947|Turner Alfrey@US;Charles C. Price@US||Q–e scheme|Thang Q–e|It predicts how two monomers mix in one chain.|Đoán hai monomer sẽ xen vào nhau ra sao trong mạch.|Radical polymerization
+u|1947|Audley Bowdler Williamson|GB|Swarfega|=|A gel that lifts grease from mechanics' hands.|Kem rửa sạch dầu mỡ trên tay thợ máy.|Swarfega
+l|1947|Harold Urey@US;Jacob Bigeleisen@US;Maria Goeppert Mayer@DE||Urey–Bigeleisen–Mayer equation|Phương trình Urey–Bigeleisen–Mayer|It tells how isotopes share out between two substances.|Tính đồng vị chia nhau thế nào giữa hai chất.|Urey–Bigeleisen–Mayer equation
+h|1948|Robert Durrer@CH||Basic oxygen steelmaking|Luyện thép bằng oxygen (BOS)|Oxygen blown into liquid iron burns off extra carbon.|Thổi oxygen vào gang lỏng để đốt bớt carbon.|Basic oxygen steelmaking
+u|1948|Edwin H. Land@US;Polaroid Corporation@US||Instant film|Phim chụp lấy ngay|A film that develops itself with chemicals sealed inside.|Tấm phim tự hiện hình bằng hoá chất bên trong.|Instant film
+h|1948|Örjan Ouchterlony|SE|Ouchterlony double diffusion|Khuếch tán kép Ouchterlony|Antigen and antibody meet as a white line in gel.|Kháng nguyên và kháng thể gặp nhau tạo vạch trắng trong thạch.|Ouchterlony double immunodiffusion
+l|1948|Linus Pauling@US||Pauling's principle of electroneutrality|Nguyên lí trung hoà điện|Each atom in a stable molecule carries almost no charge.|Mỗi nguyên tử trong phân tử bền có điện tích gần bằng không.|Pauling's principle of electroneutrality
+c|1948|John J. Ritter@US||Ritter reaction|Phản ứng Ritter|Strong acid turns nitriles into amides.|Biến nitrile thành amide bằng acid mạnh.|Ritter reaction
+p|1948|M. Williams||Streaming vibration current|Dòng dao động chảy|Sound in a wet porous body makes a current.|Âm thanh đi qua vật xốp ngậm nước tạo ra điện.|Streaming vibration current
+l|1948|Yakov Zeldovich@BY||Zeldovich–Liñán–Dold model|Mô hình Zeldovich–Liñán–Dold|It treats burning as two steps through a radical.|Coi sự cháy là hai bước nối tiếp qua một gốc tự do.|Zeldovich–Liñán–Dold model
+h|1949|H. A. Benesi;Joel Henry Hildebrand@US||Benesi–Hildebrand method|Phương pháp Benesi–Hildebrand|It finds how strongly two molecules bind from the depth of colour.|Tính độ bền của phức hai phân tử từ độ đậm màu.|Benesi–Hildebrand method
+h|1949|Manfred Eigen@DE;Ronald George Wreyford Norrish@GB;George Porter@GB||Flash photolysis|Quang phân chớp|A flash of light makes short-lived species that can be measured.|Chớp sáng tạo ra chất sống cực ngắn để kịp đo.|Flash photolysis
+h|1949|Outokumpu|FI|Flash smelting|Nấu luyện chớp|Powdered ore burns in a stream of oxygen-rich gas.|Quặng nghiền mịn cháy ngay trong luồng khí giàu oxygen.|Flash smelting
+l|1949|Otto Redlich@AT;Joseph Neng Shun Kwong@CN||Redlich–Kwong equation of state|Phương trình Redlich–Kwong|A gas equation that works at higher pressure.|Sửa phương trình khí cho áp suất cao.|Redlich–Kwong equation of state
+c|1949|||Thiol-yne reaction|Phản ứng thiol–yne|An S–H group adds to a triple bond.|Nhóm S–H cộng vào nối ba.|Thiol-yne reaction
+l|1950|Paul Flory;Thomas G. Fox|US|Flory–Fox equation|Phương trình Flory–Fox|The longer the chains, the hotter a plastic must be to soften.|Mạch càng dài thì nhựa càng khó mềm.|Flory–Fox equation
+h|1950|Gunnar Gran@SE||Gran plot|Đồ thị Gran|A straight line gives a truer end point in a titration.|Đường thẳng cho điểm tương đương chính xác hơn trong chuẩn độ.|Gran plot
+h|1950|George Gömöri|US|Gömöri trichrome stain|Nhuộm ba màu Gömöri|Three colours show muscle and the tissue around it.|Hiện rõ sợi cơ và mô liên kết bằng ba màu.|Gömöri trichrome stain
+l|1950|Michael Kasha@US||Kasha's rule|Quy tắc Kasha|Molecules give off light from their lowest excited state.|Phân tử phát sáng từ mức kích thích thấp nhất.|Kasha's rule
+p|1950|F. J. Morin|US|Morin transition|Chuyển pha Morin|Hematite changes its magnetism when cooled.|Hematite đổi kiểu từ tính khi bị làm lạnh.|Morin transition
+c|1950|Charles D. Hurd@US;Strong||Nitro-Mannich reaction|Phản ứng nitro-Mannich|A nitroalkane adds to an imine, joining two carbon chains.|Nitroalkane cộng vào imine để nối hai mạch carbon.|Nitro-Mannich reaction
+g|1951|Erwin Wilhelm Müller@DE||Field ion microscope|Kính hiển vi ion trường|The first microscope to show single atoms on a metal tip.|Kính đầu tiên cho thấy từng nguyên tử trên mũi kim loại.|Field ion microscope
+l|1951|Arthur Atwater Frost@US||Frost diagram|Giản đồ Frost|A graph that shows which oxidation state is most stable.|Đồ thị cho thấy trạng thái oxi hoá nào bền nhất.|Frost diagram
+c|1951|George I. Fujimoto@US;Bernard Belleau@CA||Fujimoto–Belleau reaction|Phản ứng Fujimoto–Belleau|A Grignard reagent and a lactone give a cyclic ketone.|Chất Grignard và lactone cho ketone vòng.|Fujimoto–Belleau reaction
+h|1951|Wilhelm Kesternich@DE||Kesternich test|Thử Kesternich|Damp sulfur dioxide mimics acid rain to test rust protection.|Hơi sulfur dioxide ẩm giả lập mưa acid để thử chống gỉ.|Kesternich test
+h|1951|Oliver H. Lowry@US||Lowry protein assay|Đo protein Lowry|A blue colour tells the protein content; the most cited paper ever.|Màu xanh cho biết lượng protein; bài báo được trích dẫn nhiều nhất.|Lowry protein assay
+u|1951|John Leonard Attenborough||Megallium|=|A cobalt–chromium alloy for dentures.|Hợp kim cobalt–chromium cho răng giả.|Megallium
+m|1951|Martin Deutsch|US|Positronium|=|An electron and a positron circle each other before they vanish.|Electron và positron quay quanh nhau trước khi cùng biến mất.|Positronium
+c|1951|Randolph Riemschneider@DE||Riemschneider thiocarbamate synthesis|Tổng hợp thiocarbamate Riemschneider|It turns a thiocyanate into a thiocarbamate.|Biến nhóm thiocyanate thành thiocarbamate.|Riemschneider thiocarbamate synthesis
+l|1951|Clemens C. J. Roothaan@NL;George G. Hall@GB||Roothaan equations|Phương trình Roothaan|It turns molecular orbitals into matrices a computer can solve.|Biến bài toán orbital phân tử thành ma trận cho máy tính.|Roothaan equations
+h|1951|H.A. Stiff||Stiff diagram|Biểu đồ Stiff|A polygon that shows the ions in water.|Hình đa giác cho thấy thành phần ion của nước.|Stiff diagram
+l|1951|George C. Pimentel@US||Three-center four-electron bond|Liên kết ba tâm–bốn electron|It explains bonding in molecules such as xenon difluoride.|Giải thích liên kết trong các chất như xenon difluoride.|Three-center four-electron bond
+p|1952|Semen Altshuler@BY;Alfred Kastler@FR||Acoustic paramagnetic resonance (predicted)|Cộng hưởng thuận từ âm (dự đoán)|Sound can flip electron spins.|Âm thanh có thể lật spin của electron.|Acoustic paramagnetic resonance
+g|1952|Jun-ichi Nishizawa|JP|Avalanche photodiode|Diode quang thác|One bit of light sets off an avalanche of electrons.|Một hạt sáng gây ra cả trận “tuyết lở” electron.|Avalanche photodiode
+l|1952|Niels Bjerrum@DK||Bjerrum defect|Khuyết tật Bjerrum|Wrongly turned hydrogens in ice help it carry charge.|Chỗ sai hướng của hydrogen trong băng giúp băng dẫn điện.|Bjerrum defect
+u|1952|Philips|NL|Ferrite magnet (Ferroxdure)|Nam châm ferrite (Ferroxdure)|Cheap magnets of iron and barium oxide.|Nam châm rẻ từ oxide sắt và barium.|Ferrite (magnet)
+u|1952|Herbert Lindlar@GB||Lindlar catalyst|Xúc tác Lindlar|Palladium poisoned with lead stops at the double bond.|Palladium “đầu độc” bằng chì dừng ở nối đôi, không đi tiếp.|Lindlar catalyst
+l|1952|Melvin Spencer Newman|US|Newman projection|Hình chiếu Newman|It draws a molecule seen straight down one bond.|Vẽ phân tử nhìn dọc theo một liên kết.|Newman projection
+p|1952|David Pines@US;David Bohm@US||Plasmon|=|Electrons in a metal swing together like a wave.|Các electron trong kim loại cùng dao động như sóng.|Plasmon
+u|1952|Los Alamos National Laboratory|US|Polymer-bonded explosive|Thuốc nổ trộn polymer (PBX)|Explosive powder held in plastic, safer to shape.|Bột thuốc nổ giữ trong nhựa nên an toàn khi gia công.|Polymer-bonded explosive
+h|1952|Esther Lederberg;Joshua Lederberg|US|Replica plating|Nhân bản đĩa|Velvet stamps colonies onto new plates in the same spots.|Vải nhung in các khuẩn lạc sang đĩa khác theo đúng vị trí.|Replica plating
+l|1952|David Sayre@US||Sayre equation|Phương trình Sayre|It estimates X-ray phases so structures can be solved directly.|Đoán pha của tia X để giải cấu trúc trực tiếp.|Sayre equation
+l|1952|Robert W. Taft|US|Taft equation|Phương trình Taft|It adds bulkiness to the Hammett equation.|Thêm độ cồng kềnh vào phương trình Hammett.|Taft equation
+u|1953|Wolfgang Barthel|DE|Duroplast|=|Resin with cotton fibres, used for Trabant car bodies.|Nhựa trộn sợi bông làm thân xe Trabant.|Duroplast
+h|1953|Chen-Hui Liu|TW|Liu's stain|Nhuộm Liu|It stains blood cells fast.|Nhuộm tế bào máu trong khoảng ba phút.|Liu's stain
+h|1953|Heinrich Klüver@DE;Elizabeth Barrera|US|Luxol fast blue stain|Nhuộm Luxol xanh|It turns the myelin coat of nerves blue.|Nhuộm xanh lớp vỏ myelin của dây thần kinh.|Luxol fast blue stain
+h|1953|Rudolph Hugh@US;Einar Leifson@US||Oxidation–fermentation test|Thử oxi hoá–lên men|A colour change shows whether a germ needs oxygen to use sugar.|Màu đổi cho biết vi khuẩn dùng đường có cần oxygen không.|Oxidative/fermentation glucose test
+u|1953|Vernon K. Krieble|US|Thread-locking compound (Loctite)|Keo khoá ren (Loctite)|A liquid that hardens only where screw threads shut out air.|Keo lỏng chỉ cứng khi hết không khí giữa các ren ốc.|Thread-locking compound
+u|1954|Joseph Bancroft & Sons|US|Ban-Lon|=|Crimped nylon yarn for stretchy clothes.|Sợi nylon uốn quăn làm áo co giãn.|Ban-Lon
+c|1954|Virgil Boekelheide@US||Boekelheide reaction|Phản ứng Boekelheide|It puts an alcohol group beside a pyridine ring.|Gắn nhóm rượu vào cạnh vòng pyridine.|Boekelheide reaction
+l|1954|John O. Edwards@US||Edwards equation|Phương trình Edwards|It predicts how fast a nucleophile reacts.|Đoán một nucleophile phản ứng nhanh đến đâu.|Edwards equation
+u|1954|||Flashe paint|Flashe|A water-based vinyl paint that dries flat matte.|Sơn vinyl gốc nước, khô rất lì.|Flashe
+c|1954|Arthur;Pratt||Hydrocyanation|Hydrocyan hoá|It adds hydrogen cyanide to alkenes, a step toward nylon.|Gắn hydrogen cyanide vào alkene, một bước để làm nylon.|Hydrocyanation
+l|1954|MacKenzie L. Keith;Rustum Roy@IN||Structure field map|Bản đồ trường cấu trúc|Ion sizes show which crystal type an oxide takes.|Bán kính ion cho biết oxide sẽ có kiểu tinh thể nào.|Structure field map
+l|1955|Kenneth Pitzer@US||Acentric factor|Hệ số acentric|A number for how far a molecule is from a sphere.|Con số cho biết phân tử lệch khỏi hình cầu.|Acentric factor
+p|1955|J. T. Edward@CA||Anomeric effect|Hiệu ứng anomer|A group on a sugar ring prefers to stand upright.|Nhóm thế trên vòng đường lại thích đứng dọc.|Anomeric effect
+u|1955|Procter & Gamble|US|Cascade dishwasher detergent|Bột rửa chén bằng máy (Cascade)|A low-foam detergent made for dishwashers.|Chất tẩy ít bọt làm riêng cho máy rửa chén.|Cascade (brand)
+h|1955|Theodore Puck;Philip I. Marcus|US|Clonogenic assay|Thử tạo khuẩn lạc tế bào|It counts cells that can still grow after drugs or radiation.|Đếm tế bào còn sinh sôi sau khi dùng thuốc hay tia xạ.|Clonogenic assay
+h|1955|H.B. Sargent;R.M. Poorman;H. Lamprey|US|Detonation spraying|Phun phủ bằng nổ|Small explosions shoot molten powder onto a metal surface.|Tiếng nổ nhỏ bắn bột nóng chảy bám lên bề mặt kim loại.|Detonation spraying
+s|1955|Ernst Chain@DE;Tonolo;Carilli||Ferroverdin|=|A green iron complex made by soil bacteria.|Phức iron màu lục do vi khuẩn đất tạo ra.|Ferroverdin
+h|1955|Henry Theurer|US|Float-zone silicon|Silicon vùng nổi|A molten zone moves along a silicon rod without touching a crucible.|Vùng nóng chảy chạy dọc thanh silicon, không chạm nồi.|Float-zone silicon
+h|1955|Aksel Lydersen@NO||Lydersen method|Phương pháp Lydersen|It estimates critical temperature and pressure from structure.|Đoán nhiệt độ, áp suất tới hạn từ cấu tạo phân tử.|Lydersen method
+h|1955|Grant Henry Lathe;Colin R. Ruthven|GB:London|Size-exclusion chromatography|Sắc kí loại trừ kích thước|Large molecules run through the gel column before small ones.|Phân tử lớn chạy qua cột gel trước phân tử nhỏ.|Size-exclusion chromatography
+u|1955|Bakelite Company|US|Syntactic foam|Bọt cú pháp (syntactic foam)|Hollow beads in resin make a light material that resists pressure.|Trộn hạt cầu rỗng vào nhựa cho vật liệu nhẹ mà chịu ép.|Syntactic foam
+l|1956|Anatoli Kapustinskii@UA||Kapustinskii equation|Phương trình Kapustinskii|It estimates the lattice energy of ionic salts.|Ước tính năng lượng mạng của muối ion.|Kapustinskii equation
+p|1956|G. Segré;A. Silberberg@IL||Tubular pinch effect|Hiệu ứng thắt ống|Particles in a flowing tube drift into a ring away from the wall.|Hạt trong dòng chảy tự dạt vào một vòng cách thành ống.|Tubular pinch effect
+l|1957|Huzihiro Araki@JP;Joseph Sucher@US||Araki–Sucher correction|Hiệu chỉnh Araki–Sucher|It fine-tunes the energy levels of helium.|Sửa mức năng lượng của helium cho thật chính xác.|Araki–Sucher correction
+g|1957|Leonard Skeggs|US|AutoAnalyzer|=|The first machine to test blood samples one after another in a tube.|Máy đầu tiên tự động đo mẫu máu nối tiếp trong ống.|AutoAnalyzer
+g|1957|Marvin Minsky|US|Confocal microscope|Kính hiển vi đồng tiêu|A pinhole blocks out-of-focus light for a sharp image.|Lỗ nhỏ chặn ánh sáng ngoài tiêu điểm nên ảnh rất nét.|Microscope
+g|1957|James Lovelock|GB|Electron capture detector|Đầu dò bắt electron|It finds tiny traces of pesticides and CFCs.|Phát hiện vết thuốc trừ sâu và CFC cực nhỏ.|Electron capture detector
+p|1957|Hans Kornberg@DE;Hans Krebs@DE|GB:Oxford|Glyoxylate cycle|Chu trình glyoxylate|It lets plants and bacteria turn fat into sugar.|Giúp cây và vi khuẩn biến chất béo thành đường.|Glyoxylate cycle
+h|1957|Hylsa|MX|HYL direct reduction|Khử trực tiếp quặng sắt (HyL)|Gas strips oxygen from iron ore without melting it.|Khí than ướt lấy oxygen khỏi quặng mà không cần nấu chảy.|Direct reduction
+p|1957|Heinrich Waelsch|US|Histaminylation|Histaminyl hoá|Histamine attaches straight to a protein.|Histamine gắn thẳng vào protein.|Histaminylation
+u|1957|A. P. Boyarinova|RU|KhN70Yu|Hợp kim KhN70Yu|A heat-proof nickel alloy for heating wires.|Hợp kim nickel chịu nóng cho dây điện trở.|KhN70Yu
+h|1957|Enno Kleihauer@DE;Klaus Betke@DE||Kleihauer–Betke test|Xét nghiệm Kleihauer–Betke|Acid reveals fetal blood cells mixed into the mother's blood.|Acid giúp nhận ra máu thai nhi lẫn trong máu mẹ.|Kleihauer–Betke test
+g|1957|Büchi|CH|Rotary evaporator (first sold)|Máy cô quay|A flask spinning under vacuum boils off solvent gently.|Bình quay trong chân không làm bay dung môi nhanh và nhẹ.|Rotary evaporator
+p|1957||US|Ternary fission|Phân hạch ba mảnh|Now and then a nucleus breaks into three, not two.|Đôi khi hạt nhân vỡ thành ba thay vì hai.|Ternary fission
+l|1958|Georg Wittig@DE||Ate complex|Phức “ate”|A salt formed when a metal takes on one more group.|Muối hình thành khi kim loại nhận thêm một nhóm.|Ate complex
+h|1958|Marsden Blois@US||DPPH antioxidant test|Thử DPPH|A purple colour fades as antioxidants act.|Màu tím nhạt đi cho biết chất chống oxi hoá mạnh đến đâu.|DPPH radical scavenging assay
+h|1958|William S. Hummers@US;Richard E. Offeman@US||Hummers' method|Phương pháp Hummers|A safer way to turn graphite into graphite oxide.|Cách an toàn hơn để biến than chì thành graphite oxide.|Hummers' method
+p|1958|||Isomeric shift|Độ dịch isomer|Gamma lines shift slightly because nuclei differ in size.|Vạch gamma lệch nhẹ vì hạt nhân to nhỏ khác nhau.|Isomeric shift
+c|1958|Morris S. Kharasch@US;George Sosnovsky||Kharasch–Sosnovsky reaction|Phản ứng Kharasch–Sosnovsky|Copper helps put oxygen next to a double bond.|Copper giúp gắn oxygen cạnh nối đôi.|Kharasch–Sosnovsky reaction
+s|1958|Bogdan Baranowski|PL|Nickel hydride|=|Nickel takes up hydrogen under very high pressure.|Nickel hút hydrogen dưới áp suất rất cao.|Nickel hydride
+h|1958|UOP LLC|US|Penex|Quy trình Penex|It bends straight petrol molecules into branched ones for a higher octane number.|Uốn mạch thẳng trong xăng thành mạch nhánh để tăng chỉ số octane.|Penex
+g|1958|John W. Severinghaus;A. Freeman Bradley|US|Severinghaus electrode|Điện cực Severinghaus|It measures carbon dioxide in blood.|Đo carbon dioxide trong máu.|Severinghaus electrode
+s|1958|||Sodium maleonitriledithiolate|=|A sulfur ligand that grips many metals.|Phối tử lưu huỳnh bám được vào nhiều kim loại.|Sodium maleonitriledithiolate
+u|1959||GB|Crimplene|=|A crease-free polyester fabric popular in the 1960s.|Vải polyester không nhăn, rất thịnh hành thập niên 1960.|Crimplene
+p|1959|Eugene S. Machlin||Electroplasticity|Dẻo vì điện|An electric field makes salt crystals softer and easier to bend.|Điện trường làm tinh thể muối mềm và dễ uốn hơn.|Electroplasticity
+u|1959|Ross Lowell@US||Gaffer tape|Băng keo gaffer|Cloth tape that sticks hard and peels off without residue.|Băng vải dính chắc, bóc ra không để lại keo.|Gaffer tape
+h|1959|Emerson L. Wittbecker@US;Paul W. Morgan@US||Interfacial polymerization|Trùng hợp ở mặt phân cách|A polymer thread is pulled from where two liquids meet.|Sợi polymer kéo ra được từ chỗ hai chất lỏng gặp nhau.|Interfacial polymerization
+u|1959|Jerker Porath;Per Flodin;Pharmacia|SE|Sephadex|=|Beads of dextran gel that sort molecules by size.|Hạt gel dextran lọc phân tử theo kích thước.|Sephadex
+g|1959|Simon Foner|US|Vibrating-sample magnetometer|Từ kế mẫu rung|Shaking a sample in a magnet measures its magnetism.|Rung mẫu trong nam châm để đo từ tính.|Vibrating-sample magnetometer
+l|1959|Yasuhide Yukawa;Yuho Tsuno|JP|Yukawa–Tsuno equation|Phương trình Yukawa–Tsuno|It corrects the Hammett equation when charge spreads into the ring.|Sửa phương trình Hammett khi điện tích lan vào vòng.|Yukawa–Tsuno equation
+h|1960|BASF|DE|Acetic acid from methanol|Làm acetic acid từ methanol|Methanol joins carbon monoxide to make acetic acid.|Methanol ghép với carbon monoxide thành acetic acid.|Monsanto process
+p|1960|William Jencks;Joan Carriuolo|US|Alpha effect|Hiệu ứng alpha|Atoms next to a lone pair react unusually fast.|Nguyên tử có cặp electron bên cạnh phản ứng nhanh khác thường.|Alpha effect
+u|1960|Klement;Willens;Pol Duwez|US|Amorphous metal|Kim loại vô định hình|A gold–silicon alloy cooled too fast to form crystals.|Hợp kim vàng–silicon nguội nhanh đến mức không kịp kết tinh.|Amorphous metal
+l|1960|R. Stephen Berry@US||Berry mechanism|Cơ chế Berry|How a five-armed molecule such as PF₅ swaps its atoms.|Phân tử năm nhánh như PF₅ tự đổi chỗ các nguyên tử.|Berry mechanism
+s|1960|Tom Mabry@US|CH:Zürich|Betalains|Betalain|The red and yellow of beets, unlike the red of roses.|Màu đỏ và vàng của củ dền, khác hẳn màu hoa hồng.|Betalain
+g|1960|Bramblett;Ewing;Tom W. Bonner|US|Bonner sphere|Quả cầu Bonner|Plastic balls of many sizes slow neutrons to measure their energy.|Quả cầu nhựa đủ cỡ làm chậm neutron để đo năng lượng.|Bonner sphere
+u|1960|Sidney Loeb;Srinivasa Sourirajan|US|Loeb–Sourirajan membrane (patent)|Màng thẩm thấu ngược|A thin skin that filters salt from sea water.|Màng mỏng lọc muối khỏi nước biển.|Thin-film composite membrane
+m|1960|Vernon W. Hughes@US||Muonium|=|An odd atom made of an antimuon and an electron.|Nguyên tử lạ gồm antimuon và electron.|Muonium
+c|1960|Alfred Rieche@DE||Rieche formylation|Formyl hoá Rieche|It puts a CHO group on an aromatic ring.|Gắn nhóm CHO vào vòng thơm.|Rieche formylation
+s|1960|Seybolt||Yttrium boride YB₆₆|=|A crystal with over 1,500 boron atoms in one cell.|Tinh thể có hơn 1.500 nguyên tử boron trong một ô.|Crystal structure of boron-rich metal borides
+h|1961||AU|Becher process|Quy trình Becher|It gets titanium dioxide from ilmenite ore.|Lấy titanium dioxide từ quặng ilmenite.|Becher process
+p|1961|Leonard Lerman@US||DNA intercalation|Chèn vào giữa DNA|Flat molecules slip between the rungs of DNA.|Phân tử dẹt chui vào giữa các bậc thang của DNA.|Intercalation (biochemistry)
+l|1961|Ugo Fano@IT|US|Fano resonance|Cộng hưởng Fano|It explains lopsided spectral lines.|Giải thích vạch phổ lệch một bên.|Fano resonance
+l|1961|William Moffitt@DE;Robert Burns Woodward@US;Albert Moscowitz;William Klyne@GB;Carl Djerassi@AT||Octant rule|Quy tắc octant|It predicts the 3D shape of ketones from polarised light.|Đoán cấu hình không gian của ketone từ ánh sáng phân cực.|Ultraviolet–visible spectroscopy of stereoisomers
+g|1961|Sandia National Laboratories|US|Optoelectric nuclear battery|Pin hạt nhân quang điện|Radioactivity makes light, and the light makes electricity.|Phóng xạ tạo ánh sáng, ánh sáng tạo ra điện.|Optoelectric nuclear battery
+h|1961|Feodor Ivanovich Vilesov|RU|Photoelectron spectroscopy of gases|Quang phổ quang electron của khí|Ultraviolet light knocks electrons out of gases to weigh their energy.|Ánh sáng tử ngoại đánh bật electron để đo năng lượng của nó.|Photoemission spectroscopy
+p|1961|Wolfgang Kaiser@DE||Two-photon absorption (observed)|Hấp thụ hai photon|Two red photons at once do the work of one blue.|Hai hạt ánh sáng đỏ cùng lúc thay cho một hạt xanh.|Two-photon excitation microscopy
+h|1962|E. S. Watson@US;M. J. O'Neill@US||Differential scanning calorimetry (DSC)|Nhiệt lượng quét vi sai (DSC)|It measures heat as a material melts or changes phase.|Đo nhiệt khi vật liệu chảy hay đổi pha.|Differential scanning calorimetry
+u|1962|Raychem|US|Heat-shrink tubing|Ống co nhiệt|A plastic tube that shrinks with heat to seal wires.|Ống nhựa co lại khi hơ nóng, bọc kín dây điện.|Heat-shrink tubing
+s|1962|Rowland Pettit@US||Homotropylium cation (homoaromaticity)|Cation homotropylium|A ring that stays aromatic despite one carbon in the way.|Vòng thơm dù có một carbon chen ngang.|Homoaromaticity
+l|1962|Brian R. Judd;George S. Ofelt|US|Judd–Ofelt theory|Thuyết Judd–Ofelt|It explains how bright the spectral lines of rare earths are.|Giải thích độ sáng vạch quang phổ của đất hiếm.|Judd–Ofelt theory
+g|1962|Ernst G. Bauer@DE||Low-energy electron microscope|Kính hiển vi electron năng lượng thấp|Slow electrons film a surface as it changes.|Electron chậm cho phim quay bề mặt đang thay đổi.|Low-energy electron microscopy
+u|1962|Toshio Murashige@JP;Folke K. Skoog@SE||Murashige and Skoog medium|Môi trường Murashige–Skoog|A mix of mineral salts that grows plants in a tube.|Hỗn hợp muối khoáng nuôi cây trong ống nghiệm.|Murashige and Skoog medium
+u|1962|John Charnley|GB|Polyethylene hip joint|Khớp háng nhân tạo bằng polyethylene|Slippery, tough UHMWPE plastic lines the new joint.|Nhựa UHMWPE trơn và bền làm ổ khớp thay thế.|Ultra-high-molecular-weight polyethylene
+u|1962|Stanley Brooke Speck|US|Qiana|=|A nylon fibre as smooth as silk.|Sợi nylon bóng mượt như tơ tằm.|Qiana
+s|1962|Ernst Otto Fischer@DE||Tetrakis(cyclopentadienyl)uranium(IV)|Uranium tetracyclopentadienyl|One uranium atom held among four five-sided rings.|Một nguyên tử uranium kẹp giữa bốn vòng năm cạnh.|Tetrakis(cyclopentadienyl)uranium(IV)
+u|1962|A. M. Gessler;W. H. Haslett||Thermoplastic vulcanizates|Cao su nhiệt dẻo lưu hoá (TPV)|Stretchy like rubber but moulded again like plastic.|Dẻo như cao su nhưng đúc lại được như nhựa.|Thermoplastic vulcanizates
+h|1963|||Analytical band centrifugation|Li tâm phân tích theo dải|Molecules separate into bands in a very fast centrifuge.|Phân tử tách thành dải trong máy li tâm rất nhanh.|Analytical band centrifugation
+c|1963|Charles E. Castro;R. D. Stephens||Castro–Stephens coupling|Ghép nối Castro–Stephens|A copper acetylide joins an aromatic ring that carries a halogen.|Copper acetylide nối với vòng thơm mang halogen.|Castro–Stephens coupling
+h|1963|Fulvio Cacace|IT:Rome|Decay technique|Kĩ thuật phân rã|Decaying tritium leaves behind a positive carbon ion.|Tritium phân rã để lại ion carbon mang điện dương.|Decay technique
+l|1963|John Hubbard@GB||Hubbard model|Mô hình Hubbard|It explains why some would-be conductors insulate.|Giải thích vì sao có chất lẽ ra dẫn điện lại cách điện.|Hubbard model
+h|1963|Edward Kendrick@US||Kendrick mass|Khối lượng Kendrick|A mass scale based on CH₂ that shows families of oil molecules.|Đổi thang khối lượng theo CH₂ để dễ thấy các họ chất trong dầu mỏ.|Kendrick mass
+p|1963|Erasto B. Mpemba|TZ|Mpemba effect|Hiệu ứng Mpemba|Sometimes hot water freezes faster than cold; the cause is still argued over.|Có lúc nước nóng đông đá nhanh hơn nước lạnh; nguyên nhân còn tranh luận.|Mpemba effect
+c|1963|John G. Moffatt;K. E. Pfitzner||Pfitzner–Moffatt oxidation|Oxi hoá Pfitzner–Moffatt|DMSO and a carbodiimide oxidise alcohols to aldehydes.|DMSO và carbodiimide oxi hoá alcohol thành aldehyde.|Pfitzner–Moffatt oxidation
+p|1963|Yasuharu Yoneda@JP||Yoneda peak|Đỉnh Yoneda|X-rays brighten at one grazing angle off a flat surface.|Tia X sáng lên khi lướt mặt phẳng ở một góc nhất định.|Yoneda peak
+m|1964|||Enzyme unit|Đơn vị enzyme (U)|The amount of enzyme that handles one micromole a minute.|Lượng enzyme xử lí một micromol chất mỗi phút.|Enzyme unit
+h|1964|Fuller||Gas chromatography–olfactometry|Sắc kí khí có người ngửi|A person sniffs each compound as it leaves the machine.|Người ngửi từng chất khi nó ra khỏi máy sắc kí.|Gas chromatography-olfactometry
+l|1964|Dean McCumber@US||McCumber relation|Hệ thức McCumber|It links how well a material absorbs light and how well it emits it.|Nối khả năng hấp thụ với khả năng phát sáng của một chất.|McCumber relation
+g|1964|United States Bureau of Mines|US|Perchloric acid fume hood|Tủ hút acid có vòi rửa|It washes away perchloric acid fumes to prevent explosions.|Rửa hơi perchloric acid để tránh nổ.|Fume hood
+u|1964||CZ|Semtex|=|A plastic explosive of RDX and PETN.|Thuốc nổ dẻo trộn RDX và PETN.|Semtex
+p|1964|||Silicon–germanium thermoelectrics|Nhiệt điện silicon–germanium|An alloy that turns heat at 1,000 °C into electricity, later used in spacecraft.|Hợp kim biến nhiệt ở 1.000 °C thành điện, sau dùng cho tàu vũ trụ.|Silicon–germanium
+l|1964|Christian Klixbüll Jørgensen@DK||Symbiosis (in complexes)|Sự cộng sinh (hoá học)|Hard ligands on a metal invite more hard ligands.|Phối tử cứng trên kim loại kéo thêm phối tử cứng.|Symbiosis (chemical)
+c|1965|J. Donald Albright@US;Leon Goldman@US||Albright–Goldman oxidation|Oxi hoá Albright–Goldman|DMSO and acetic anhydride gently oxidise alcohols.|DMSO và acetic anhydride oxi hoá alcohol nhẹ nhàng.|Albright–Goldman oxidation
+p|1965|Francis Johnson;Malhotra||Allylic strain|Sức căng allyl|Groups crowd round a double bond and twist the molecule.|Các nhóm chen nhau quanh nối đôi làm phân tử vặn đi.|Allylic strain
+l|1965|Bruce Deal;Andrew Grove@HU|US|Deal–Grove model|Mô hình Deal–Grove|It tells how fast oxide grows on silicon.|Cho biết lớp oxide trên silicon dày lên nhanh thế nào.|Deal–Grove model
+l|1965|Alexandre Favre@FR||Favre averaging|Trung bình Favre|Averaging by density makes turbulent burning easier to compute.|Lấy trung bình theo khối lượng riêng để tính khí cháy rối.|Favre averaging
+c|1965|||Graham reaction|Phản ứng Graham|Bleach turns amidines into diazirines.|Biến amidine thành diazirine bằng nước tẩy.|Graham reaction
+u|1965|Rohm and Haas|US|Kydex|=|Tough plastic sheet for aircraft cabins.|Tấm nhựa cứng cho khoang máy bay.|Kydex
+l|1965|John Pople@GB||Pople diagram|Giản đồ Pople|It ranks chemical calculations by accuracy and cost.|Xếp các phép tính hoá học theo độ chính xác và chi phí.|Pople diagram
+p|1965|||Singlet fission|Phân đôi singlet|One particle of light makes two excited states.|Một hạt ánh sáng tạo ra hai trạng thái kích thích.|Singlet fission
+h|1965|Welton Taylor|US|XLD agar|Thạch XLD|A plate on which Salmonella shows red with a black heart.|Đĩa thạch làm Salmonella hiện màu đỏ lõi đen.|XLD agar
+g|1966|Joseph T. Kummer;Neill Weber|US|Alkali-metal heat-to-electricity converter|AMTEC|Hot sodium passing through a ceramic makes electricity with no moving parts.|Sodium nóng đi qua gốm và sinh điện, không có bộ phận chuyển động.|Alkali-metal thermal to electric converter
+h|1966|Burnaby Munson;Frank H. Field|US|Chemical ionization|Ion hoá hoá học|A go-between gas passes protons, so molecules stay whole.|Khí trung gian trao proton nên phân tử ít bị vỡ.|Chemical ionization
+h|1966|Odekerken||Composite nickel plating|Mạ composite|Hard grains are plated together with nickel for a tough coat.|Hạt cứng được mạ chung với nickel cho lớp phủ bền.|Electroless nickel-phosphorus plating
+h|1966|Yoichiro Ito@JP||Countercurrent chromatography|Sắc kí ngược dòng|A spinning coil separates substances between two liquids that do not mix.|Tách chất giữa hai chất lỏng không trộn nhau trong ống xoắn quay.|Countercurrent chromatography
+g|1966|Watson||Cytocentrifuge|Máy li tâm phết tế bào|Spinning gathers cells onto a glass slide.|Li tâm dồn tế bào lên lam kính để soi.|Cytocentrifuge
+h|1966|||Denaturation mapping|Lập bản đồ biến tính|An electron microscope shows where DNA strands part most easily.|Kính hiển vi điện tử cho thấy chỗ DNA tách sợi dễ nhất.|Denaturation mapping
+h|1966|Exxon|US|Exxon donor solvent process|Hoá lỏng than EDS|A solvent hands hydrogen to coal and turns it to oil.|Dung môi trao hydrogen cho than để thành dầu.|Exxon donor solvent process
+h|1966|J. Calvin Giddings@US||Field flow fractionation|Phân tách dòng trường (FFF)|A flow and a force field sort particles by size.|Dòng chảy và một trường lực tách hạt theo kích thước.|Field flow fractionation
+u|1966|NASA|US|Memory foam|Mút hoạt tính|A polyurethane foam that softens with warmth and slowly springs back.|Mút polyurethane mềm ra vì hơi ấm rồi từ từ trở lại hình cũ.|Memory foam
+h|1966|Heinz Maier-Leibnitz|DE|Neutron backscattering|Tán xạ ngược neutron|Neutrons measure very slow motions of molecules.|Đo chuyển động rất chậm của phân tử bằng neutron.|Neutron backscattering
+u|1966|Richard C. Anderson|US|Yttralox|=|One of the first see-through ceramics.|Một trong những loại gốm trong suốt đầu tiên.|Yttralox
+g|1967|Erwin Wilhelm Müller@DE;John A. Panitz@US||Atom probe|Đầu dò nguyên tử|It pulls single atoms off a tip and weighs each one.|Gỡ từng nguyên tử khỏi mũi nhọn và cân nó.|Atom probe
+p|1967|Joachim Bargon@DE;Hanns Fischer;Harold R. Ward;Ronald G. Lawler||CIDNP (NMR)|CIDNP|Odd NMR signals show that a reaction goes through radicals.|Tín hiệu NMR lạ cho thấy phản ứng đi qua gốc tự do.|CIDNP
+s|1967|Walter Knoth|US|Carborane anion (HCB₁₁)|Carborane anion CB₁₁H₁₂⁻|A boron–carbon ball, the root of the strongest acids.|Khối cầu boron–carbon, gốc của acid mạnh nhất.|Carborane acid
+c|1967|Yuzo Fujiwara@JP;Ichiro Moritani@JP||Fujiwara–Moritani reaction|Phản ứng Fujiwara–Moritani|Palladium joins an aromatic C–H bond straight to an alkene.|Palladium nối thẳng liên kết C–H của vòng thơm với alkene.|Fujiwara–Moritani reaction
+h|1967|Harold M. Manasevit|US|Metal-organic vapour deposition (MOCVD)|MOCVD|Metal-organic vapours build crystal layers for LEDs and lasers.|Hơi hợp chất cơ kim dựng lớp tinh thể cho đèn LED và laser.|Metalorganic vapour-phase epitaxy
+u|1967|Mahle GmbH|DE|Nikasil|=|A nickel coating with silicon carbide for engine cylinders.|Lớp mạ nickel lẫn silicon carbide cho xi lanh động cơ.|Nikasil
+s|1967|Chuji Aso;Sanae Tagami|JP|Poly(phthalaldehyde)|=|A polymer that falls apart with heat or acid.|Polymer tự tan rã khi gặp nóng hay acid.|Poly(phthalaldehyde)
+l|1967|Yukio Mizuno@JP;Yoshihiro Ohmura@JP||X-ray Raman scattering|Tán xạ Raman tia X|Hard X-rays reveal the spectra of light elements such as carbon.|Tia X cứng cho biết phổ của nguyên tố nhẹ như carbon.|X-ray Raman scattering
+u|1968|||Dry water|Nước khô|Water drops coated in silica: it pours like powder but is mostly water.|Giọt nước bọc bột silica, trông như bột mà 95% là nước.|Dry water
+l|1968|Elizabeth Edmond;Alexander George Ogston@IN||Edmond–Ogston model|Mô hình Edmond–Ogston|It explains why two dissolved polymers separate into layers.|Giải thích vì sao hai polymer cùng tan lại tách lớp.|Edmond–Ogston model
+h|1968|Buras;Giessen;Gordon||Energy-dispersive X-ray diffraction|Nhiễu xạ tia X tán sắc năng lượng|It reads structures with many X-ray energies at one fixed angle.|Đọc cấu trúc bằng tia X nhiều màu và góc cố định.|Energy-dispersive X-ray diffraction
+c|1968|Marcel Fétizon@FR||Fétizon oxidation|Oxi hoá Fétizon|Silver carbonate on celite turns alcohols into aldehydes or ketones.|Silver carbonate trên bột celite biến alcohol thành aldehyde hoặc ketone.|Fétizon oxidation
+h|1968|Werner Grimm|DE|Glow-discharge optical emission spectroscopy|Quang phổ phóng điện khí (GDOES)|A glowing plasma peels a metal layer by layer and reads its elements.|Plasma bào kim loại từng lớp và đọc nguyên tố trong đó.|Glow-discharge optical emission spectroscopy
+h|1968|H. D. Johnston|US|Isothermal titration calorimetry (ITC)|Nhiệt lượng kế chuẩn độ (ITC)|It measures the heat as two molecules bind.|Đo nhiệt khi hai phân tử bám nhau.|Isothermal titration calorimetry
+g|1968|Georges Charpak@FR|CH|Multiwire chamber|Buồng dây|A grid of charged wires quickly shows a particle's path.|Lưới dây mang điện báo nhanh đường bay của hạt.|Wire chamber
+h|1968|Theodor Kleinert||Organosolv|Quy trình Organosolv|An organic solvent dissolves lignin to free wood pulp.|Dung môi hữu cơ hoà tan lignin để tách bột giấy từ gỗ.|Organosolv
+h|1968|Shell|US|Shell higher olefin process|Quy trình SHOP|It links ethylene into long alkenes for detergents.|Nối ethylene thành các alkene mạch dài để làm chất tẩy rửa.|Shell higher olefin process
+h|1968|Werner Stöber@DE||Stöber process|Quy trình Stöber|It makes round silica particles all of one tiny size.|Làm hạt silica tròn đều cỡ nano.|Stöber process
+l|1968|C. Gardner Swain;Elmer C. Lupton Jr|US|Swain–Lupton equation|Phương trình Swain–Lupton|It splits a group's effect into field and resonance parts.|Tách ảnh hưởng của nhóm thế thành hai phần: trường và cộng hưởng.|Swain–Lupton equation
+u|1969|Rohm and Haas|US|Anidex|=|A stretchy fibre made from acrylates.|Sợi co giãn làm từ acrylate.|Anidex
+u|1969||GB|Blu Tack|=|Putty that holds posters and peels off again.|Cục dẻo dán tranh lên tường rồi gỡ ra được.|Blu Tack
+h|1969|Hans-Dieter Beckey@DE||Field desorption|Giải hấp trường|A strong field lifts fragile molecules off as ions.|Điện trường mạnh nhấc phân tử dễ vỡ lên thành ion.|Field desorption
+b|1969|Shozo Ino@JP||Five-fold twinned nanoparticles explained|Hạt nano năm phần|Tiny gold particles made of five crystals round one axis.|Hạt vàng nhỏ gồm năm tinh thể ghép quanh một trục.|Fiveling
+u|1969|Henkel|DE|Glue stick (Pritt)|Keo khô dạng thỏi (Pritt)|Glue in a tube that twists up like lipstick.|Keo trong ống vặn lên như son môi.|Pritt
+p|1969|Hart-Davis;Roger Mawby||Indenyl effect|Hiệu ứng indenyl|Complexes with an indenyl ring swap ligands much faster.|Phức có vòng indenyl đổi phối tử nhanh hơn nhiều.|Transition metal indenyl complex
+p|1969|||Metal-induced crystallization|Kết tinh nhờ kim loại|Touching a metal lets amorphous silicon or germanium crystallise at lower heat.|Chạm vào kim loại, silicon vô định hình kết tinh ở nhiệt độ thấp hơn.|Metal-induced crystallization
+l|1970|H. B. Bartell||Bartell mechanism|Cơ chế Bartell|How a molecule with seven arms swaps its atoms around.|Phân tử bảy nhánh hoán đổi vị trí các nguyên tử.|Bartell mechanism
+h|1970|Tanimura;John J. Pisano;Yoichiro Ito@JP;Robert L. Bowman@US||Droplet countercurrent chromatography|Sắc kí ngược dòng giọt|Drops of solvent pass through a column of liquid to separate substances.|Giọt dung môi đi qua cột chất lỏng để tách chất.|Droplet countercurrent chromatography
+h|~1970|William Andrew Goddard III@US||Generalized valence bond|Liên kết hoá trị tổng quát (GVB)|Flexible orbitals describe even a breaking bond.|Orbital linh hoạt mô tả cả lúc liên kết đứt.|Generalized valence bond
+g|1970|Piet Bergveld@NL||ISFET|=|A chip that measures pH instead of a glass electrode.|Con chip đo pH, thay cho điện cực thuỷ tinh.|ISFET
+h|1970|Sven Johansson|SE:Lund|Particle-induced X-ray emission (PIXE)|PIXE|Protons hit a sample and its X-rays name the elements.|Bắn proton vào mẫu để đọc nguyên tố qua tia X.|Particle-induced X-ray emission
+c|~1970|Boris Trofimov@RU||Trofimov reaction|Phản ứng Trofimov|Ketoximes and acetylene close into pyrrole rings.|Ketoxime và acetylene khép thành vòng pyrrole.|Trofimov reaction
+c|1971|Manfred T. Reetz@DE||Dyotropic reaction|Phản ứng dyotropic|Two groups on neighbouring atoms swap places at once.|Hai nhóm trên hai nguyên tử đổi chỗ cho nhau cùng lúc.|Dyotropic reaction
+m|1971|Elias James Corey|US|LHASA|=|A computer program that suggests how to make a molecule.|Chương trình máy tính gợi ý cách tổng hợp một phân tử.|LHASA
+c|1971|Francesco Minisci@IT||Minisci reaction|Phản ứng Minisci|A free radical adds a carbon chain to a nitrogen ring.|Gốc tự do gắn mạch carbon vào vòng có nitrogen.|Minisci reaction
+h|1971|Los Alamos National Laboratory|US|Molecular laser isotope separation|Tách đồng vị bằng laser phân tử|A laser excites only the molecules that hold uranium-235.|Laser chỉ kích thích phân tử chứa uranium-235.|Molecular laser isotope separation
+p|1971|Tien;Copley||Rafting in superalloys|Kết tủa dẹt trong siêu hợp kim|Hard particles in turbine blades flatten under hot stress.|Hạt cứng trong cánh tuabin dẹt lại dưới sức kéo nóng.|Rafting (metallurgy)
+h|1971||RU|Resonance ionization|Ion hoá cộng hưởng|A laser of just the right colour ionises only one element.|Laser chỉnh đúng màu chỉ ion hoá một nguyên tố.|Resonance ionization
+m|1971||FR|The mole joins the SI|Mol thành đơn vị SI|The mole became the seventh base unit of the SI.|Mol trở thành đơn vị cơ bản thứ bảy của hệ đo quốc tế.|Mole (unit)
+h|1972|Kodak|US|C-41 film process|Quy trình C-41|The way colour film is developed all over the world.|Cách tráng phim màu dùng khắp thế giới.|Color print film
+l|1972|Erich Clar@DE||Clar's rule|Quy tắc Clar|The more full benzene rings you can draw, the steadier the molecule.|Vẽ được càng nhiều vòng benzene thì phân tử càng bền.|Clar's rule
+h|1972|Richard F. Fenske@US;Michael B. Hall@US||Fenske–Hall method|Phương pháp Fenske–Hall|It computes orbitals of metal complexes without fitted numbers.|Tính orbital của phức kim loại mà không cần tham số.|Fenske–Hall method
+u|1972|Toray Industries@JP||Polystyrene-core plastic optical fibre|Sợi quang nhựa lõi polystyrene|A plastic fibre that carries light and bends more easily than glass.|Sợi nhựa dẫn ánh sáng, dễ uốn hơn sợi thuỷ tinh.|Plastic optical fiber
+h|1972|Paul Berg|US|Viral vector|Vector virus|A foreign gene is put in a virus that carries it into cells.|Ghép gene lạ vào virus để đưa vào tế bào.|Viral vector
+l|1973|Leroy A. Bromley||Bromley equation|Phương trình Bromley|It gives the activity of salts in strong brine.|Tính hoạt độ của muối trong nước mặn đậm đặc.|Bromley equation
+h|1973|Edward Mills Purcell;Carlton R. Pennypacker|US|Discrete dipole approximation|Gần đúng lưỡng cực rời rạc|It cuts a grain into tiny dipoles to compute how it scatters light.|Chia hạt thành nhiều lưỡng cực nhỏ để tính tán xạ ánh sáng.|Discrete dipole approximation
+m|1973||US|HITRAN|=|A database of the absorption lines of gases in the air.|Kho dữ liệu vạch hấp thụ của các khí trong khí quyển.|HITRAN
+h|1973|John H. Beynon@GB;R. Graham Cooks;J. W. Amy;W. E. Baitinger;T. Y. Ridley|US|MIKES (mass spectrometry)|MIKES|A mass spectrometry method that measures ion energy after break-up.|Khối phổ đo năng lượng của ion sau khi vỡ.|Mass-analyzed ion-kinetic-energy spectrometry
+h|1973|Andrew Oddy|GB|Oddy test|Thử Oddy|It checks whether display materials would harm museum objects.|Xem vật liệu trưng bày có làm hỏng hiện vật bảo tàng không.|Oddy test
+p|1973|Philip W. Anderson@US||Quantum spin liquid (predicted)|Chất lỏng spin lượng tử (dự đoán)|Spins that never line up, however cold it gets.|Các spin không chịu xếp hàng dù lạnh đến đâu.|Quantum spin liquid
+g|1973|Per-Anders Persson|SE|Shock tube detonator (Nonel)|Kíp nổ ống sốc|A plastic tube carries the signal instead of wires, safer in mines.|Truyền tín hiệu nổ qua ống nhựa thay cho dây điện, an toàn hơn cho mỏ.|Shock tube detonator
+h|1974|Tuomo Suntola|FI|Atomic layer deposition (ALD)|Phủ từng lớp nguyên tử (ALD)|Two gases take turns to build a film one atomic layer at a time.|Hai khí thay phiên nhau dựng màng dày từng lớp nguyên tử.|Atomic layer epitaxy
+h|1974|Jaromír Růžička;Elo Harald Hansen|DK|Flow injection analysis|Phân tích tiêm dòng (FIA)|A sample is injected into a flowing reagent and measured.|Tiêm mẫu vào dòng thuốc thử chảy liên tục rồi đo.|Flow injection analysis
+l|1974|Amable Liñán@ES||Liñán's equation|Phương trình Liñán|It describes the inside of a diffusion flame.|Mô tả bên trong ngọn lửa khuếch tán.|Liñán's equation
+l|1974|Arieh Aviram;Mark Ratner|US|Molecular rectifier (idea)|Diode một phân tử (ý tưởng)|A single molecule could pass current one way only.|Một phân tử có thể chỉ cho dòng điện đi một chiều.|Unimolecular rectifier
+c|1974|Shun-Ichi Murahashi@JP||Murahashi coupling|Ghép nối Murahashi|Organolithium compounds join aromatic rings with palladium.|Chất hữu cơ chứa lithium nối với vòng thơm nhờ palladium.|Murahashi coupling
+s|1974|||Proteinase K|=|A fungal enzyme that chops proteins when DNA is extracted.|Enzyme từ nấm cắt protein, dùng khi lấy DNA.|Proteinase K
+h|1974|Lionel Jaffe@US;Richard Nuccitelli@US||Scanning vibrating electrode technique|Điện cực rung quét (SVET)|A vibrating probe maps currents round cells or rust spots.|Đầu dò rung vẽ bản đồ dòng điện quanh tế bào hay vết gỉ.|Scanning vibrating electrode technique
+h|1975|David J. Wineland;Hans Georg Dehmelt@DE;Theodor W. Hänsch@DE;Arthur Leonard Schawlow|US|Doppler cooling (idea)|Làm lạnh Doppler (ý tưởng)|Laser light slows atoms down, which cools them.|Ánh sáng laser làm nguyên tử chậm lại, tức là lạnh đi.|Doppler cooling
+h|1975|Robert Hoffman@US||Hoffman modulation contrast microscopy|Tương phản điều biến Hoffman|Unstained cells stand out as if in 3D.|Tế bào không nhuộm hiện nổi như ba chiều.|Hoffman modulation contrast microscopy
+p|1975|Tam;Moe;William Happer@US||Laser snow|Tuyết laser|A laser in gas makes solid grains fall like snow.|Laser chiếu vào khí làm rơi hạt rắn như tuyết.|Laser snow
+h|1975|||Metal affinity chromatography (IMAC)|Sắc kí ái lực kim loại (IMAC)|Metal ions on a column hold back the wanted protein.|Ion kim loại trên cột giữ lại protein cần tách.|His-tag
+c|1976|James Babler||Babler oxidation|Oxi hoá Babler|Chromium(VI) shifts and oxidises an alcohol next to a double bond.|Chromium(VI) dời và oxi hoá alcohol cạnh nối đôi.|Babler oxidation
+h|1976|Charles H. Bennett|US|Bennett acceptance ratio|Tỉ số chấp nhận Bennett|It gets the free-energy gap between two simulated systems.|Tính chênh lệch năng lượng tự do giữa hai hệ mô phỏng.|Bennett acceptance ratio
+h|1976|Marion M. Bradford|US|Bradford protein assay|Đo protein Bradford|A blue dye changes colour when it binds protein.|Phẩm xanh Coomassie đổi màu khi bám vào protein.|Bradford protein assay
+l|1976|Viktor Gutmann@AT||Donor number|Số donor|It measures how readily a solvent gives electrons.|Đo khả năng cho electron của dung môi.|Donor number
+h|1976|Kazuo Kitaura@JP;Keiji Morokuma@JP||Energy decomposition analysis|Phân tích phân rã năng lượng|It splits the pull between two molecules into its parts.|Chia lực hút giữa hai phân tử thành từng phần.|Fragment molecular orbital
+h|1976|N. G. Adams;David Smith||Selected ion flow tube (SIFT)|SIFT|A stream of chosen ions measures reactions in gases.|Dòng ion chọn sẵn đo phản ứng ở pha khí.|Selected-ion flow-tube mass spectrometry
+s|1976|Alice Chien Chang@TW||Taq polymerase|=|An enzyme from hot-spring bacteria that survives the heat of PCR.|Enzyme từ vi khuẩn suối nóng, chịu được nhiệt của PCR.|Taq polymerase
+h|1976|Walter P. Aue;Enrico Bartholdi;Richard R. Ernst@CH||Two-dimensional NMR|NMR hai chiều|Spreading the spectrum over two axes shows which atoms are close.|Trải phổ ra hai trục để thấy nguyên tử nào nằm gần nhau.|Two-dimensional nuclear magnetic resonance spectroscopy
+c|1976|V. VanRheenen;R. C. Kelly;D. Y. Cha||Upjohn dihydroxylation|Dihydroxyl hoá Upjohn|A trace of osmium tetroxide adds two OH groups to a double bond.|Chỉ cần chút osmium tetroxide để gắn hai nhóm OH vào nối đôi.|Upjohn dihydroxylation
+h|1977|David J. Galas;Albert Schmitz|CH:Geneva|DNase footprinting assay|Dấu chân DNase|It finds where a protein sits on DNA, since that spot is not cut.|Tìm chỗ protein bám trên DNA, vì chỗ đó không bị cắt.|DNase footprinting assay
+h|1977|Daniel Gillespie|US|Gillespie algorithm|Thuật toán Gillespie|It simulates reactions one random event at a time.|Mô phỏng từng va chạm phản ứng một cách ngẫu nhiên.|Gillespie algorithm
+h|1977|Robert Bruce Merrifield|US|Orthogonal protection|Nhóm bảo vệ trực giao|Each protecting group comes off in its own way.|Mỗi nhóm bảo vệ gỡ ra bằng một cách riêng.|Protecting group
+h|1977|Gunther von Hagens@DE||Plastination|Nhựa hoá mẫu vật|Plastic replaces water and fat so bodies keep for years.|Nhựa thay thế nước và mỡ trong mô để giữ xác lâu dài.|Plastination
+u|1977|||Ti-6Al-7Nb|=|A titanium alloy for artificial hips.|Hợp kim titanium cho khớp háng nhân tạo.|Ti-6Al-7Nb
+h|1977|Glenn Torrie@CA;John Valleau@CA||Umbrella sampling|Lấy mẫu kiểu “ô dù”|It holds a simulation in hard-to-reach regions to get their energy.|Giữ mô phỏng ở vùng khó tới để tính năng lượng.|Umbrella sampling
+l|1978|John Frederick Clarke@GB||Clarke's equation (combustion)|Phương trình Clarke|It describes a gas mixture on the brink of exploding.|Mô tả lúc hỗn hợp khí sắp nổ.|Clarke's equation
+h|1978|Niels K. Hansen;Philip Coppens@US||Multipole density formalism|Mô hình đa cực Hansen–Coppens|It maps the electrons between atoms from X-ray data.|Vẽ bản đồ electron giữa các nguyên tử từ tia X.|Multipole density formalism
+c|1978|Takeo Saegusa@JP;Yoshihiko Ito@JP||Saegusa–Ito oxidation|Oxi hoá Saegusa–Ito|Palladium makes a double bond next to a C=O group.|Palladium tạo nối đôi cạnh nhóm C=O.|Saegusa–Ito oxidation
+c|1978|Wolfgang Steglich@DE||Steglich esterification|Ester hoá Steglich|DCC and DMAP join an acid to an alcohol at room temperature.|Nối acid với alcohol ở nhiệt độ phòng nhờ DCC và DMAP.|Steglich esterification
+p|1979|Pierre Agostini@FR||Above-threshold ionisation|Ion hoá trên ngưỡng|A xenon atom swallows more photons than it needs to lose an electron.|Nguyên tử xenon nuốt nhiều photon hơn mức cần để mất electron.|Above-threshold ionization
+s|1979|Klaus Bechgaard@DK||First organic superconductor|Chất siêu dẫn hữu cơ|The first TMTSF salt to conduct without resistance, near 1 kelvin.|Muối TMTSF đầu tiên dẫn điện không cản trở ở gần 1 kelvin.|Organic superconductor
+l|1979|Emanuel Peled@IL||Solid electrolyte interphase|Lớp SEI trong pin|A thin film on the negative electrode keeps lithium batteries alive.|Lớp màng mỏng trên cực âm giúp pin lithium sống lâu.|Solid electrolyte interphase
+u|1979|3M|US|Thinsulate|=|Very fine fibres trap air, so it is warm yet thin.|Sợi rất mảnh giữ nhiều không khí nên ấm mà mỏng.|Thinsulate
+c|1979|Masaru Yamaguchi@JP||Yamaguchi esterification|Ester hoá Yamaguchi|It closes large ester rings like those in antibiotics.|Khép được vòng ester lớn như trong thuốc kháng sinh.|Yamaguchi esterification
+p|1980|Andrew Wyllie|GB:Edinburgh|DNA laddering|Bậc thang DNA|Dying cells cut their DNA into even pieces.|Tế bào tự chết cắt DNA thành các đoạn đều nhau.|DNA laddering
+h|1980|Michael Barber|GB:Manchester|Fast atom bombardment|Bắn phá nguyên tử nhanh (FAB)|A beam of atoms knocks large molecules into a mass spectrometer.|Chùm nguyên tử hất phân tử lớn vào máy khối phổ.|Fast atom bombardment
+h|1980|Geoffrey Bodenhausen@FR;David J. Ruben||HSQC (NMR)|HSQC|An NMR experiment that pairs each hydrogen with its carbon or nitrogen.|Phổ NMR cho biết hydrogen nào gắn với carbon hay nitrogen nào.|Heteronuclear single quantum coherence spectroscopy
+c|1980|Sebastián Juliá|ES|Juliá–Colonna epoxidation|Epoxi hoá Juliá–Colonna|A chain of amino acids steers the epoxide to one mirror form.|Chuỗi amino acid giúp tạo epoxide chỉ một dạng gương.|Juliá–Colonna epoxidation
+u|1980|Walter Kaminsky@DE;Hansjörg Sinn@DE||Kaminsky catalyst|Xúc tác Kaminsky|A dissolved metal catalyst that makes very uniform plastics.|Xúc tác kim loại hoà tan làm nhựa rất đều.|Kaminsky catalyst
+c|1980|Didier Villemin@FR||Ring-closing metathesis|Metathesis khép vòng|Two double bonds in one chain join to close a ring.|Hai nối đôi trong một mạch nối với nhau thành vòng.|Ring-closing metathesis
+c|1981|Dale L. Boger@US||Boger pyridine synthesis|Tổng hợp pyridine Boger|A cycloaddition that builds pyridine rings.|Phản ứng cộng vòng cho vòng pyridine.|Boger pyridine synthesis
+s|1981|André Collet@FR;Jacqueline Gabard@FR||Cryptophanes|Cryptophane|Cage molecules that can even hold a xenon atom.|Lồng phân tử giữ được cả nguyên tử xenon.|Cryptophane
+s|1981|Holt;David Krogmann@US||Orange carotenoid protein|Protein carotenoid cam (OCP)|A protein that shields cyanobacteria from too much light.|Protein che vi khuẩn lam khỏi ánh sáng quá mạnh.|Orange carotenoid protein
+s|1981|||Phytochelatins|Phytochelatin|Small chains that let yeast and plants lock up heavy metals.|Chuỗi nhỏ giúp nấm men và cây giữ chặt kim loại nặng.|Phytochelatin
+h|1981|Ulrich Schöllkopf@DE||Schöllkopf method|Phương pháp Schöllkopf|It makes amino acids in one mirror form.|Làm amino acid chỉ có một dạng gương.|Schöllkopf method
+g|1981||UZ|Solar furnace of Uzbekistan|Lò mặt trời Uzbekistan|Mirrors gather sunlight to melt materials.|Gương dồn ánh nắng để nấu chảy vật liệu.|Solar furnace of Uzbekistan
+h|1981|Bogumił Jeziorski@PL;Hendrik Monkhorst||State-universal coupled cluster|Coupled cluster đa trạng thái|Accurate results for molecules with several close electron arrangements.|Tính chính xác khi phân tử có nhiều cấu hình electron gần nhau.|State-universal coupled cluster
+h|1982|Pharmacia|SE|Fast protein liquid chromatography|Sắc kí lỏng nhanh cho protein (FPLC)|It purifies proteins without spoiling their shape.|Lọc protein sạch mà vẫn giữ hình dạng của nó.|Fast protein liquid chromatography
+u|1982|Maurice Hiles@GB||Sorbothane|=|A soft plastic that soaks up shocks.|Nhựa dẻo hút chấn động rất tốt.|Sorbothane
+h|1983|Cecil Czerkinsky||ELISpot|=|Each immune cell leaves a coloured spot.|Mỗi tế bào miễn dịch để lại một chấm màu.|ELISpot
+h|1983|Wolfgang Bablok@DE;Heinrich Passing@DE||Passing–Bablok regression|Hồi quy Passing–Bablok|It compares two ways of measuring in a clinical lab.|So sánh hai phương pháp đo trong phòng xét nghiệm.|Passing–Bablok regression
+p|1983|||Self-disproportionation of enantiomers|Tự phân tách dạng gương|The more common mirror form separates itself on an ordinary column.|Dạng gương có nhiều hơn tự tách ra trên cột sắc kí thường.|Enantiomer self-disproportionation
+l|1983|||TIP4P water model|Mô hình nước TIP4P|A four-point model of water for computer simulation.|Mô hình nước bốn điểm cho máy tính mô phỏng.|Water model
+l|1983|Oktay Sinanoğlu@TR||Valency interaction formula|Công thức tương tác hoá trị (VIF)|Pictures replace sums to find a molecule's energy levels.|Vẽ hình thay cho tính toán để biết mức năng lượng phân tử.|Valency interaction formula
+h|1984|Won-Tien Tsang||Chemical beam epitaxy|Epitaxy chùm hoá chất|Beams of gas build semiconductor crystals in a vacuum.|Chùm khí hoá chất dựng tinh thể bán dẫn trong chân không.|Chemical beam epitaxy
+h|1984|Östling;Johansson||Comet assay|Thử nghiệm sao chổi (comet assay)|Broken DNA drifts out of the cell like a comet's tail.|DNA hỏng trôi ra khỏi tế bào thành cái đuôi như sao chổi.|Comet assay
+h|1984|Don Heskett|US|Copper–zinc water filter (KDF)|Lọc nước bằng đồng–kẽm (KDF)|Alloy grains strip chlorine and heavy metals from water.|Hạt hợp kim gỡ chlorine và kim loại nặng khỏi nước.|Copper zinc water filtration
+u|1984|Schott AG@DE||Foturan|=|Glass that can be shaped with light and acid.|Thuỷ tinh khắc được bằng ánh sáng và acid.|Foturan
+h|1984|Kevin G. Joback@US;Robert C. Reid@US||Joback method|Phương pháp Joback|It adds up the share of each group of atoms to predict properties.|Cộng phần góp của từng nhóm nguyên tử để đoán tính chất.|Joback method
+c|1984|Koichi Narasaka@JP||Narasaka–Prasad reduction|Khử Narasaka–Prasad|It reduces a ketone so both OH groups end on the same side.|Khử ketone sao cho hai nhóm OH nằm cùng phía.|Narasaka–Prasad reduction
+u|1984||CA|Salt-concrete|Bê tông muối|Concrete with salt keeps water out of salt mines.|Bê tông trộn muối chặn nước trong mỏ muối.|Salt-concrete
+h|1984|J. Calvin Giddings@US||Two-dimensional gas chromatography (idea)|Sắc kí khí hai chiều (GC×GC)|Two columns in a row separate thousands of compounds in oil.|Hai cột nối tiếp tách được hàng nghìn chất trong dầu mỏ.|Comprehensive two-dimensional gas chromatography
+c|1985|S. L. Abidi|US|Abidi alkyne synthesis|Tổng hợp alkyne Abidi|Sodium nitrite in acid turns an alkene into an alkyne.|Sodium nitrite trong acid biến một alkene thành alkyne.|Abidi alkyne synthesis
+s|1985|Donald J. Cram@US||Carcerand|=|A cage molecule that locks its guest inside.|Phân tử lồng nhốt khách ở trong, không cho ra.|Carcerand
+h|1985|Roberto Car;Michele Parrinello|IT|Car–Parrinello molecular dynamics|Phương pháp Car–Parrinello|Atoms move in a simulation with forces from quantum theory.|Mô phỏng nguyên tử chuyển động với lực tính từ lượng tử.|Car–Parrinello molecular dynamics
+c|1985|||Enyne metathesis|Metathesis enyne|A triple and a double bond swap partners to give a diene.|Nối ba và nối đôi đổi chỗ cho nhau thành diene.|Enyne metathesis
+c|1985|Paul Grieco@US||Grieco three-component condensation|Ngưng tụ ba thành phần Grieco|An aldehyde, an aniline and an alkene join at once into a nitrogen ring.|Aldehyde, aniline và alkene ghép một lần thành vòng có nitrogen.|Grieco three-component condensation
+l|1985|George Brooks|US|Lactate shuttle hypothesis|Con thoi lactate|Lactate is a fuel passed between cells, not waste.|Lactate không phải chất thải mà là nhiên liệu chuyền giữa các tế bào.|Lactate shuttle hypothesis
+l|1985|Norbert Peters@AT||Peters four-step chemistry|Cơ chế bốn bước Peters|It boils methane burning down to four reactions.|Rút gọn sự cháy của methane còn bốn phản ứng.|Peters four-step chemistry
+h|1985|George Smith|US|Phage display|=|Viruses show protein pieces on their coat so the best binder is picked.|Virus mang mảnh protein ra ngoài vỏ để chọn mảnh bám tốt nhất.|Phage display
+h|1985|||Reflectance difference spectroscopy|Quang phổ phản xạ dị hướng|Light follows the atomic layers on a semiconductor surface.|Theo dõi lớp nguyên tử trên mặt bán dẫn bằng ánh sáng.|Reflectance difference spectroscopy
+g|1985||ZA|ZEBRA battery|Pin ZEBRA|A battery of molten salt with sodium and nickel chloride.|Pin chạy bằng muối nóng chảy với sodium và nickel chloride.|Molten-salt battery
+h|1986|Freudl;Charbit||Bacterial display|=|Bacteria show protein pieces on their coat so the best is picked.|Vi khuẩn mang mảnh protein trên vỏ để chọn mảnh tốt nhất.|Bacterial display
+h|1986|Cold Jet@US||Dry-ice blasting (single hose)|Tẩy rửa bằng đá khô|Dry-ice pellets knock off dirt and then vanish.|Hạt đá khô bắn vào bụi bẩn rồi bay hơi hết.|Dry-ice blasting
+p|1986|||Hammerhead ribozyme|Ribozyme đầu búa|A piece of RNA that cuts itself with no protein.|Đoạn RNA tự cắt chính nó mà không cần protein.|Hammerhead ribozyme
+h|1987|||Colloidal gold protein assay|Đo protein bằng vàng keo|Tiny gold particles change colour with a trace of protein.|Hạt vàng nhỏ li ti đổi màu khi có rất ít protein.|Colloidal gold protein assay
+l|1987|Ken A. Dill@US||Folding funnel|Phễu gập protein|A protein slides down an energy funnel into its shape.|Hình dung protein trượt xuống phễu năng lượng để về đúng hình.|Folding funnel
+s|1987|Ray Baughman@US||Graphyne (predicted)|Graphyne (dự đoán)|A flat carbon sheet with added triple bonds.|Tấm carbon phẳng có thêm nối ba.|Graphyne
+h|1987|Piotr Chomczyński@PL;Nicoletta Sacchi@IT||Single-step RNA extraction|Chiết RNA một bước|Guanidinium, phenol and chloroform give clean RNA.|Lấy RNA sạch bằng guanidinium, phenol và chloroform.|Acid guanidinium thiocyanate-phenol-chloroform extraction
+h|1987|Yuen-Ron Shen@US||Sum frequency generation spectroscopy|Quang phổ tổng tần số (SFG)|Two lasers see only the molecules right at a surface.|Hai laser chỉ thấy lớp phân tử ngay trên bề mặt.|Sum frequency generation spectroscopy
+h|1987|Haldor Topsøe|DK|Wet sulfuric acid process|Quy trình WSA|It turns sulfur gases into sulfuric acid without drying them.|Biến khí chứa lưu huỳnh thành sulfuric acid mà không cần sấy khô.|Wet sulfuric acid process
+g|1988|Graeme Jameson|AU|Jameson cell (first used)|Bình tuyển nổi Jameson|Fine bubbles lift tiny ore particles to the top.|Bọt khí mịn kéo hạt quặng nhỏ nổi lên.|Jameson cell
+h|~1988|Armel Le Bail@FR||Le Bail method|Phương pháp Le Bail|It untangles overlapping peaks from crystal powders.|Tách đỉnh nhiễu xạ chồng nhau của bột tinh thể.|Le Bail method
+s|1988|Uwe Rosenthal@DE||Rosenthal's reagent|Thuốc thử Rosenthal|A titanocene that holds an alkyne and lets it go when needed.|Titanocene giữ một alkyne, nhả ra khi cần.|Rosenthal's reagent
+h|1989|Dipen Sinha|US|Acoustic resonance spectroscopy|Quang phổ cộng hưởng âm|Sound passing through a sample tells what it is.|Âm thanh truyền qua mẫu cho biết đó là chất gì.|Acoustic resonance spectroscopy
+c|1989|Klaus Banert@DE||Banert cascade|Chuỗi phản ứng Banert|An azide with a triple bond folds into a triazole ring.|Azide có nối ba tự khép thành vòng triazole.|Banert cascade
+h|1989|Pierce Chemical Company|US|Bicinchoninic acid assay|Đo protein bằng BCA|Protein turns a copper solution purple, darker for more.|Protein làm dung dịch copper chuyển tím, càng đậm càng nhiều.|Bicinchoninic acid assay
+h|1989|||Ligase chain reaction|Phản ứng chuỗi ligase|It copies DNA and spots a single changed letter.|Nhân DNA và phát hiện khác biệt chỉ một chữ.|Ligase chain reaction
+s|1989|Bayer AG|DE|PEDOT|=|A clear plastic that conducts, used in screens and capacitors.|Nhựa trong suốt dẫn điện, dùng trong màn hình và tụ điện.|Poly(3,4-ethylenedioxythiophene)
+c|1989|Eric J. Roskamp@US||Roskamp reaction|Phản ứng Roskamp|A diazoester and an aldehyde give a keto ester.|Diazoester và aldehyde cho keto ester.|Roskamp reaction
+h|1989|Christine Orengo@GB;William R. Taylor@GB||Sequential structure alignment program|SSAP|It compares proteins by shape rather than by sequence.|So hai protein bằng hình dạng thay vì trình tự.|Sequential structure alignment program
+u|1989|Jean-Léon Spehner|FR|Setralit|=|Plant fibres treated with ultrasound to reinforce plastics.|Sợi cây xử lí bằng siêu âm để gia cố nhựa.|Setralit
+h|1989|Stanley Fields@US;Song||Yeast two-hybrid method|Hệ hai lai trong nấm men|Yeast gives a signal when two proteins stick together.|Nấm men báo hiệu khi hai protein bám vào nhau.|Protein–protein interaction
+h|1990|Shan-Rong Shi||Antigen retrieval|Phục hồi kháng nguyên|Heating a tissue slice lets antibodies find its proteins again.|Đun mẫu mô để kháng thể nhận ra protein trở lại.|Antigen retrieval
+u|1990|Annie Sloan@GB||Chalk paint|Sơn phấn|A water-based furniture paint as matte as chalk.|Sơn gốc nước lì như phấn cho đồ gỗ.|Chalk paint
+h|1990|Andrew Alpert@US||Hydrophilic interaction chromatography|Sắc kí tương tác ưa nước (HILIC)|It separates substances that love water.|Tách các chất rất dễ tan trong nước.|Hydrophilic interaction chromatography
+s|1990||JP|Mesoporous silica|Silica mao quản trung bình|Silica full of tiny holes that can hold drugs or catalysts.|Silica đầy lỗ nhỏ, chứa được thuốc hay xúc tác.|Mesoporous silica
+u|1990||JP|Metal clay|Đất sét kim loại|Silver powder in a binder, shaped like clay and fired to silver.|Bột bạc trộn chất dính, nặn như đất rồi nung thành bạc.|Metal clay
+p|1990|Yasuhiro Anraku@JP;Tom Stevens@US||Protein splicing|Protein tự cắt nối|A piece of a protein cuts itself out and the ends rejoin.|Một đoạn protein tự rời ra rồi hai đầu nối lại.|Protein splicing
+h|1990|T. Keith Blackwell@US;Harold M. Weintraub@US||Selection and amplification binding assay|SELEX protein–DNA (SAAB)|It finds the stretch of DNA a protein likes best.|Tìm đoạn DNA mà một protein thích bám nhất.|Selection and amplification binding assay
+l|1990|||Statistical associating fluid theory|Thuyết SAFT|It treats molecules as chains of beads to describe complex fluids.|Coi phân tử là chuỗi hạt để tính chất lỏng phức tạp.|Statistical associating fluid theory
+h|1990|Ad Bax@NL;Mitsuhiko Ikura@JP;Lewis E. Kay@CA||Triple-resonance NMR|NMR ba cộng hưởng|It links the signals of hydrogen, carbon and nitrogen in proteins.|Nối tín hiệu của hydrogen, carbon và nitrogen trong protein.|Triple-resonance nuclear magnetic resonance spectroscopy
+h|1990|John H. Riley||Vectorette PCR|=|It copies DNA when only one end is known.|Sao chép DNA khi chỉ biết trình tự một đầu.|Vectorette PCR
+g|1991|||Brewster angle microscope|Kính hiển vi góc Brewster|It shows an oil film one molecule thick on water.|Thấy lớp dầu dày một phân tử trên mặt nước.|Brewster angle microscope
+h|1991|William Ducker;Hans-Jürgen Butt||Colloidal probe technique|Đầu dò hạt keo|A tiny ball on an atomic force microscope measures forces between particles.|Gắn một hạt cầu lên kính lực nguyên tử để đo lực giữa các hạt.|Colloidal probe technique
+h|1991|||Etest|=|A strip of antibiotic shows the dose that stops a germ.|Dải giấy tẩm kháng sinh cho biết liều đủ diệt vi khuẩn.|Etest
+h|1991|The Welding Institute|GB|Friction stir welding|Hàn ma sát khuấy|A spinning tool softens and stirs two metals together without melting them.|Đầu quay làm mềm và trộn hai tấm kim loại mà không nấu chảy.|Friction stir welding
+h|1991|Katta;Brian T. Chait@ZA||Hydrogen–deuterium exchange by mass spectrometry|Trao đổi hydrogen–deuterium bằng khối phổ|Exposed parts of a protein swap H for D, revealing its shape.|Protein đổi H lấy D ở chỗ hở, nhờ đó biết hình dạng của nó.|Hydrogen–deuterium exchange
+c|1991|Richard C. Larock|US|Larock indole synthesis|Tổng hợp indole Larock|Palladium closes an indole ring from an iodoaniline and an alkyne.|Palladium khép vòng indole từ iodoaniline và alkyne.|Larock indole synthesis
+h|1991|Solas||Light-made DNA arrays|Tổng hợp chip DNA bằng ánh sáng|Light removes blocking groups to build DNA on glass.|Ánh sáng gỡ nhóm bảo vệ để dựng DNA trên mặt kính.|Photolabile protecting group
+u|1991||SE|Nordic gold|Vàng Bắc Âu|A golden copper alloy for coins, now used in euro cents.|Hợp kim đồng màu vàng đúc tiền xu, nay có trong đồng euro.|Nordic gold
+l|1991|Jean-François Palierne@FR||Palierne equation|Phương trình Palierne|It describes how blends of two polymers flow and stretch.|Mô tả độ nhớt đàn hồi của hai polymer trộn nhau.|Palierne equation
+u|1991|Allied Signal@US||R-410A|=|An air-conditioner mix that spares the ozone layer.|Hỗn hợp cho máy lạnh không phá tầng ozone.|R-410A
+h|1991|David Gelfand|US|TaqMan|=|A probe that glows as DNA is copied.|Đầu dò phát sáng dần khi DNA được sao chép.|TaqMan
+s|1991|||UPd₂Al₃|=|A uranium compound that is both magnetic and superconducting.|Hợp kim uranium vừa có từ tính vừa siêu dẫn.|UPd2Al3
+h|1992|Rosenfeld||In-gel digestion|Cắt protein trong gel|An enzyme cuts a protein inside the gel piece before weighing.|Enzyme cắt protein ngay trong miếng gel để đem cân.|In-gel digestion
+h|1992|||Intrinsic low-dimensional manifold|Đa tạp thấp chiều (ILDM)|It trims complex combustion chemistry for computers.|Rút gọn cơ chế cháy phức tạp để máy tính tính được.|Intrinsic low-dimensional manifold
+s|1992|Robert Morrison|US|SEAgel|=|A super-light foam made from seaweed agar.|Bọt siêu nhẹ làm từ agar của rong biển.|SEAgel
+s|1992|Shiro Kobayashi;Shoda|JP|Synthetic cellulose|Cellulose nhân tạo|Cellulose built without any plant.|Dựng cellulose mà không cần cây.|Cellulose fiber
+h|1993|Pieter Vos@NL;Marc Zabeau@BE||AFLP DNA fingerprinting|AFLP|Copying chosen DNA pieces gives a plant's fingerprint.|Nhân chọn lọc các mảnh DNA để lấy “dấu vân tay” của cây.|Amplified fragment length polymorphism
+h|1993|||Albion process|Quy trình Albion|Very fine grinding lets ore dissolve at normal pressure.|Nghiền rất mịn để hoà tan quặng ở áp suất thường.|Albion process
+l|1993|Ellen Arruda@US;Mary Cunningham Boyce||Arruda–Boyce model of rubber|Mô hình Arruda–Boyce|It works out how rubber stretches from its chains.|Tính cao su kéo dài thế nào từ các chuỗi phân tử.|Arruda–Boyce model
+c|1993|Carsten Bingel@DE||Bingel reaction|Phản ứng Bingel|It adds a three-membered ring to a fullerene ball.|Gắn thêm vòng ba cạnh lên quả cầu fullerene.|Bingel reaction
+l|1993|Andreas Görling@DE;Mel Levy@US||Görling–Levy perturbation theory|Thuyết nhiễu loạn Görling–Levy|It sharpens density functional theory.|Làm chính xác hơn thuyết phiếm hàm mật độ.|Görling–Levy perturbation theory
+c|1993|Shinji Murai@JP||Murai reaction|Phản ứng Murai|Ruthenium opens a C–H bond and adds an alkene.|Ruthenium mở liên kết C–H rồi gắn alkene vào.|Murai reaction
+h|1993|||Peptide mass fingerprinting|Dấu vân peptide|Weighing a protein's pieces tells which protein it is.|Cân các mảnh của protein để biết đó là protein nào.|Peptide mass fingerprinting
+h|1994|Taki|JP:Tokyo|Far-eastern blot|=|Lipids move from a thin-layer plate to a membrane for testing.|Chuyển lipid từ bản mỏng sang màng để nhận diện.|Far-eastern blot
+h|1994|Alfonso M. Gañán-Calvo@ES||Flow focusing|Tập trung dòng chảy|A gas stream squeezes a liquid jet into even droplets.|Dòng khí bóp tia chất lỏng thành giọt nhỏ đều.|Flow focusing
+h|1994|Huber;Torda;Wilfred van Gunsteren@NL||Local elevation (simulation method)|Local elevation|It pushes a simulation away from places already visited.|Đẩy mô phỏng ra khỏi chỗ đã đi qua để tìm hình dạng mới.|Local elevation
+h|1994|Paul Whitmore|US|Microfading test|Thử phai màu vi điểm|A tiny bright spot shows how fast a colour fades.|Chùm sáng nhỏ xem màu tranh phai nhanh hay chậm.|Microfadeometry
+h|1994|Stefan Hell@RO;Jan Wichmann@DE||STED microscopy|Hiển vi STED|A second laser switches off the rim for a super-sharp image.|Tia laser thứ hai tắt sáng vùng viền để ảnh siêu nét.|STED microscopy
+h|1994|Avaniss-Aghajani||Terminal restriction fragment length polymorphism|T-RFLP|Cutting DNA lets whole bacterial communities be compared.|Cắt DNA để so sánh các cộng đồng vi khuẩn.|Terminal restriction fragment length polymorphism
+h|1995|||Bresle method|Phương pháp Bresle|It measures salt on steel before painting.|Đo muối bám trên thép trước khi sơn.|Bresle method
+h|1995|Andreas Klamt@DE||COSMO-RS|=|It predicts solubility from a quantum calculation.|Đoán độ tan từ phép tính lượng tử của phân tử.|COSMO-RS
+h|1995|||GSD microscopy (idea)|Hiển vi GSD (ý tưởng)|Switching molecules off shows detail below the usual limit.|Tắt bớt phân tử phát sáng để nhìn chi tiết nhỏ hơn giới hạn.|GSD microscopy
+h|1995||AT|Proton-transfer-reaction mass spectrometry|PTR-MS|It measures smells and organic vapours in air at once.|Đo mùi và hơi hữu cơ trong không khí tức thời.|Proton-transfer-reaction mass spectrometry
+p|1996|Finger||Catch bond (shown in cells)|Liên kết “càng kéo càng chặt”|Some bonds in the body hold longer when pulled.|Một số liên kết trong cơ thể bền hơn khi bị kéo.|Catch bond
+s|1996|Samuel J. Danishefsky@US||Danishefsky Taxol synthesis|Tổng hợp Taxol của Danishefsky|The third full route to this cancer drug.|Con đường thứ ba làm trọn vẹn thuốc trị ung thư này.|Danishefsky Taxol total synthesis
+h|1996|||Single-drop microextraction|Vi chiết bằng một giọt|One drop of solvent gathers the substance to be measured.|Chỉ một giọt dung môi gom chất cần đo ra khỏi mẫu.|Single-drop microextraction
+p|1996|M. C. Diamantini@IT;P. Sodano@IT;C. A. Trugenberger||Superinsulator (predicted)|Chất siêu cách điện (dự đoán)|The opposite of a superconductor: no current at all.|Ngược với siêu dẫn: dòng điện bị chặn hoàn toàn.|Superinsulator
+u|1996|Daniel Jeremy Tanner|US|Tannerite|=|Two parts safe on their own; mixed, they explode when shot.|Hai thành phần an toàn khi để riêng, trộn lại mới nổ khi trúng đạn.|Tannerite
+h|1996||US|Tetramer assay|Thử tetramer|A four-headed tag sticks to just the immune cells to count.|Nhãn bốn đầu bám đúng tế bào miễn dịch cần đếm.|Tetramer assay
+s|1996|Lee||Torreyanic acid|=|A cancer-killing compound from a fungus living inside a tree.|Chất diệt tế bào ung thư từ nấm sống trong cây.|Torreyanic acid
+s|1997|Andrei V. Rode|AU:Canberra|Carbon nanofoam|Bọt nano carbon|Carbon as light as fluff that a magnet attracts.|Carbon nhẹ như bông và bị nam châm hút.|Carbon nanofoam
+l|1997|Ronald Gillespie@GB||LCP theory|Thuyết xếp chặt phối tử (LCP)|Molecular shape comes from outer atoms packing round the centre.|Hình dạng phân tử do các nguyên tử ngoài chen nhau quyết định.|LCP theory
+m|1997|Frank Neese@DE||ORCA (quantum chemistry program)|ORCA|A widely used quantum chemistry program.|Chương trình tính hoá lượng tử được dùng rộng rãi.|ORCA (quantum chemistry program)
+h|1997|Ciphergen Biosystems@US||SELDI (first sold)|SELDI|A treated surface keeps the wanted proteins before the laser fires.|Bề mặt hoá học giữ lại protein cần tìm trước khi bắn laser.|Surface-enhanced laser desorption/ionization
+s|1998|Kyriacos Costa Nicolaou@CY||Brevetoxin A synthesis|Tổng hợp brevetoxin|The red-tide toxin, a chain of fused rings, was built in full.|Ghép được độc tố của thuỷ triều đỏ gồm nhiều vòng nối nhau.|Brevetoxin
+u|1998|Stephen L. Buchwald@US||Buchwald ligands|Phối tử Buchwald|Phosphines that help palladium join carbon to nitrogen.|Phosphine giúp palladium nối carbon với nitrogen.|Dialkylbiaryl phosphine ligands
+h|1998|Rufer||Flow-FISH|=|It measures the chromosome tips of single cells.|Đo độ dài đầu mút nhiễm sắc thể của từng tế bào.|Flow-FISH
+u|1998|Shahinpoor;Yoseph Bar-Cohen@US;Xue;Simpson;Smith||Ionic polymer–metal composites|Vật liệu IPMC|A metal-coated plastic film that bends like muscle with a voltage.|Màng nhựa phủ kim loại, uốn cong như cơ khi có điện.|Ionic polymer–metal composites
+h|1998|Eiken Chemical|JP:Tokyo|Loop-mediated amplification (LAMP)|LAMP|It copies DNA at one temperature without a costly machine.|Nhân DNA ở một nhiệt độ duy nhất, không cần máy đắt tiền.|Loop-mediated isothermal amplification
+h|1998|Ezio Rizzardo@IT||RAFT polymerisation|Trùng hợp RAFT|It keeps all the polymer chains growing evenly.|Giữ mọi mạch polymer lớn đều nhau.|Reversible addition−fragmentation chain-transfer polymerization
+h|1998|K. V. Pervushin;Gerhard Wider;Kurt Wüthrich@CH||ST2-PT (NMR)|ST2-PT|It strengthens NMR signals of large proteins.|Làm tín hiệu NMR của protein lớn mạnh hơn.|ST2-PT
+h|1998|Barry Stipe;Mohammad Rezaei;Wilson Ho@US||Single-molecule vibration spectroscopy (STM-IETS)|Phổ dao động một phân tử (STM-IETS)|A tunnelling microscope senses the vibration of one molecule.|Kính quét đường hầm nghe được dao động của một phân tử.|Inelastic electron tunneling spectroscopy
+h|1998|Stefan Seeger|DE|Supercritical angle fluorescence|Huỳnh quang góc tới hạn (SAF)|It sees only molecules touching the glass.|Chỉ thấy phân tử nằm sát mặt kính.|Supercritical angle fluorescence microscopy
+s|1998|Gero Miesenböck@AT||Synapto-pHluorin|=|A protein that lights up when a nerve cell fires its signal.|Protein sáng lên khi tế bào thần kinh nhả tín hiệu.|Synapto-pHluorin
+s|1998|Boltalina;Street;Taylor||Triumphene|=|A carbon ball carrying fluorine and benzene rings.|Quả bóng carbon có gắn fluorine và ba vòng benzene.|Triumphene
+h|1999|||Armstrong process (titanium)|Quy trình Armstrong|Sodium turns titanium tetrachloride into titanium powder nonstop.|Sodium khử titanium tetrachloride thành bột titanium liên tục.|Armstrong process
+h|1999|Jianwei Miao@CN||Coherent diffraction imaging|Chụp ảnh nhiễu xạ kết hợp|It rebuilds a nano-image from X-rays without a lens.|Dựng ảnh vật cỡ nano từ tia X mà không cần thấu kính.|Coherent diffraction imaging
+h|1999|Gary Siuzdak@US;Jing Wei;Jillian Buriak@CA||Desorption/ionization on silicon|DIOS|Porous silicon helps a laser lift small molecules as ions.|Bề mặt silicon xốp giúp laser nhấc phân tử nhỏ thành ion.|Desorption/ionization on silicon
+g|1999|Michael Roukes;Kamil Ekinci|US|Nanoelectromechanical systems mass spectrometer|Khối phổ kế NEMS|A tiny vibrating bar changes pitch when a molecule lands on it.|Thanh rung cực nhỏ đổi tần số khi một phân tử đậu lên.|Nanoelectromechanical systems mass spectrometer
+u|1999|Andreas Bernkop-Schnürch@AT||Thiomer|=|A polymer with S–H groups that sticks to mucus and delivers drugs.|Polymer có nhóm S–H bám chặt vào niêm mạc để đưa thuốc.|Thiomer
+h|2000|Robb;Covey;Bruins;Syage;Evans;Hanold||Atmospheric-pressure photoionization (APPI)|Ion hoá quang ở áp suất thường (APPI)|Ultraviolet light makes ions for the mass spectrometer.|Ánh sáng tử ngoại tạo ion cho máy khối phổ.|Atmospheric-pressure photoionization
+h|2000|||ChIP-on-chip|=|A chip finds where proteins sit along all the DNA.|Tìm chỗ protein bám trên toàn bộ DNA bằng chip.|ChIP-on-chip
+h|2000|Olivier Smiljanic|CA|Nanotubes by plasma torch|Làm ống nano carbon bằng plasma|A plasma torch makes single-walled nanotubes nonstop.|Ngọn lửa plasma tạo ống nano một vách liên tục.|Synthesis of carbon nanotubes
+u|2000|DuPont|US|Sorona|=|A fibre made partly from corn sugar.|Sợi có một phần làm từ đường ngô.|Sorona
+c|2000|||Staudinger ligation|Ghép nối Staudinger|An azide and a phosphine link molecules even in living cells.|Azide và phosphine nối hai phân tử ngay trong tế bào sống.|Chemical ligation
+h|2000|Luca Comai@IT||TILLING|=|It finds mutations in a chosen plant gene without engineering it.|Tìm đột biến trong một gene của cây mà không biến đổi gene.|TILLING (molecular biology)
+l|2000|||Trilobite Rydberg molecule|Phân tử Rydberg khổng lồ|A predicted giant molecule whose electron cloud looks like a trilobite.|Dự đoán phân tử rất to, electron phân bố như con bọ ba thuỳ.|Rydberg molecule
+h|2001|Sune Svanberg|SE:Lund|GASMAS|Quang phổ khí trong vật xốp (GASMAS)|A laser measures gas in the tiny pores of wood, pills or fruit.|Laser đo khí nằm trong lỗ nhỏ của gỗ, thuốc viên hay trái cây.|Gas in scattering media absorption spectroscopy
+h|2001|Junichi Nakai@JP||GCaMP|=|A protein that lights up when a cell signals with calcium.|Protein phát sáng khi tế bào có tín hiệu calcium.|GCaMP
+p|2001|P. Aussillous;David Quéré@FR||Liquid marbles|Viên bi nước|Drops wrapped in water-repelling powder roll without wetting.|Giọt nước bọc bột kị nước lăn đi mà không làm ướt.|Liquid marbles
+g|2001|||Photon sieve|Rây photon|Thousands of pinholes focus X-rays like a lens.|Hàng nghìn lỗ nhỏ hội tụ tia X như thấu kính.|Photon sieve
+u|2001|Rajagopalan Vasudevan|IN|Plastic road|Đường nhựa tái chế|Waste plastic is mixed into asphalt for roads.|Rác nhựa trộn vào nhựa đường để làm mặt đường.|Plastic road
+h|2001|Lance Liotta;Emanuel Petricoin|US|Reverse-phase protein array|Vi mảng protein pha đảo|Hundreds of cell samples dotted on one slide compare a protein.|Chấm hàng trăm mẫu tế bào lên một lam kính để so protein.|Reverse phase protein lysate microarray
+h|2002|||Bimolecular fluorescence complementation|BiFC|Two halves of a glowing protein join when their partners meet.|Hai mảnh protein phát sáng ghép lại khi hai protein gặp nhau.|Bimolecular fluorescence complementation
+h|2002|Job Dekker|US|Chromosome conformation capture (3C)|Chụp cấu trúc nhiễm sắc thể (3C)|It shows which distant stretches of DNA touch in the nucleus.|Cho biết hai đoạn DNA xa nhau có chạm nhau trong nhân không.|Chromosome conformation capture
+h|~2002|Robert Cody@US;Laramee||DART (mass spectrometry)|DART|Excited helium lifts ions from objects in open air.|Khí helium bị kích thích lấy ion từ vật để ngoài không khí.|Direct analysis in real time
+h|2002|Alessandro Laio@IT;Michele Parrinello@IT||Metadynamics|=|It fills energy wells bit by bit to reveal rare events.|Lấp dần các hố năng lượng để thấy phản ứng hiếm.|Metadynamics
+h|2002|||Multiplex ligation-dependent probe amplification|MLPA|One reaction counts copies of dozens of genes.|Một phản ứng đếm số bản của hàng chục gene cùng lúc.|Multiplex ligation-dependent probe amplification
+m|2002|European Space Agency@FR||SCIAMACHY|=|A satellite instrument that mapped trace gases world-wide.|Vệ tinh vẽ bản đồ khí vết và ô nhiễm toàn cầu.|SCIAMACHY
+u|2002|Yoshio||Silicon–carbon battery anode|Anode silicon–carbon|Silicon mixed with carbon holds more lithium than graphite.|Silicon trộn carbon giữ được nhiều lithium hơn than chì.|Lithium–silicon battery
+u|2002|Michael R. Staker|US|Stakalloy|=|An alloy of depleted uranium with vanadium and niobium.|Hợp kim uranium nghèo với vanadium và niobium.|Stakalloy
+h|2003|Kryndushkin|RU|SDD-AGE|=|It separates large protein clumps such as prions on agarose gel.|Tách các bó protein lớn như prion trên gel agarose.|SDD-AGE
+s|2004|Xu||Carbon quantum dot|Chấm lượng tử carbon|Carbon specks under 10 nanometres that glow in many colours.|Hạt carbon dưới 10 nanomet phát sáng nhiều màu.|Carbon quantum dot
+u|2004|Jien-Wei Yeh|TW|High-entropy alloy|Hợp kim entropy cao|Five or more metals mixed in near-equal amounts.|Trộn từ năm kim loại trở lên với lượng gần bằng nhau.|High-entropy alloy
+s|2004|Fraser Stoddart@GB||Molecular Borromean rings|Vòng Borromeo phân tử|Three linked rings: cut one and all fall apart.|Ba vòng lồng nhau: cắt một vòng thì cả ba rời ra.|Molecular Borromean ring
+s|2004||US|PEDOT-TMA|=|A conducting plastic that dissolves in organic solvents.|Nhựa dẫn điện tan được trong dung môi hữu cơ.|PEDOT-TMA
+u|2004|Naveed A. Zaidi|GB|Plastic magnet|Nam châm nhựa|A magnet made of organic polymer, with no metal.|Nam châm làm từ polymer hữu cơ, không có kim loại.|Plastic magnet
+s|2004|||Rhizostomins|Rhizostomin|The blue protein of the barrel jellyfish.|Protein màu xanh của sứa thùng.|Rhizostomins
+s|2005|||Eos fluorescent protein|Protein Eos|A protein that turns from green to red under violet light.|Protein đổi từ xanh lục sang đỏ khi chiếu tia tím.|Eos (protein)
+h|2005|Weber||Methylated DNA immunoprecipitation|MeDIP|Antibodies pull out just the methylated pieces of DNA.|Kháng thể kéo riêng những đoạn DNA có gắn methyl.|Methylated DNA immunoprecipitation
+h|2005|Nenad Ocelic;Rainer Hillenbrand@DE||Nano-FTIR|=|An infrared spectrum of a spot tens of nanometres wide.|Phổ hồng ngoại của một điểm chỉ vài chục nanomet.|Nano-FTIR
+u|2005|||Nanopin film|Màng nanopin|A nano-spiked surface that water hardly touches.|Mặt gai nano khiến giọt nước gần như không dính.|Nanopin film
+b|2005|||Quintuple bond|Liên kết năm|Two chromium atoms share five pairs of electrons.|Hai nguyên tử chromium dùng chung năm cặp electron.|Quintuple bond
+p|2005|Cristobal Viedma@ES||Viedma ripening|Chín Viedma|Grinding and stirring turn left and right crystals into just one kind.|Nghiền và khuấy biến hỗn hợp tinh thể trái, phải thành chỉ một loại.|Viedma ripening
+s|2006|||Amorphous carbonia|Carbon dioxide vô định hình|Dry ice squeezed very hard becomes a glass-like solid.|Ép đá khô thật mạnh cho một chất rắn giống thuỷ tinh.|Amorphous carbonia
+h|2006|Arriola||Chain shuttling polymerisation|Trùng hợp chuyển chuỗi (chain shuttling)|Two catalysts pass one chain back and forth for soft–hard plastics.|Hai xúc tác chuyền tay nhau một mạch để có nhựa mềm xen cứng.|Chain shuttling polymerization
+h|2006|||MALDESI|=|A laser lifts the sample and an electric spray charges it.|Laser nhấc mẫu lên, tia điện làm nó thành ion.|Matrix-assisted laser desorption electrospray ionization
+h|2006|||MNase-seq|=|An enzyme trims DNA to show where it wraps round proteins.|Enzyme cắt DNA để lộ chỗ DNA quấn quanh protein.|MNase-seq
+h|2006|Randall Nelson@US;Peter Williams;Jennifer Reeve Krone||Mass spectrometric immunoassay|Miễn dịch khối phổ|Antibodies catch a protein and a mass spectrometer weighs it.|Kháng thể bắt protein, khối phổ cân nó.|Mass spectrometric immunoassay
+h|2006||US|Reactive flash volatilization|Bay hơi chớp có phản ứng|Oil or biomass turns to gas in milliseconds on a hot catalyst.|Dầu hoặc sinh khối hoá khí trong vài phần nghìn giây trên xúc tác nóng.|Reactive flash volatilization
+h|2007|Jeff W. Lichtman;Joshua Sanes|US|Brainbow|=|Each nerve cell glows in its own colour.|Mỗi tế bào thần kinh một màu huỳnh quang.|Brainbow
+h|2007||FI:Helsinki|Desorption atmospheric pressure photoionization|DAPPI|A hot solvent jet and a UV lamp lift ions straight off a surface.|Tia dung môi nóng và đèn UV lấy ion ngay từ bề mặt.|Desorption atmospheric pressure photoionization
+s|2007|||Glycoazodyes|Glycoazodye|Dyes joined to sugar so they dissolve in water.|Thuốc nhuộm gắn đường nên tan trong nước mà không cần muối.|Glycoazodyes
+h|2007|Peter Nemes;Akos Vertes@HU|US|Laser ablation electrospray ionization|LAESI|An infrared laser samples wet tissue for mass spectrometry.|Laser hồng ngoại lấy mẫu từ mô còn ướt để đo khối phổ.|Laser ablation electrospray ionization
+g|2007|Sony|JP|Sugar battery|Pin đường|Enzymes draw electricity from sugar.|Enzyme lấy điện từ đường.|Sugar battery
+s|2008|Eric Bachelder;Tristan Beaudette;Kyle Broaders;Jean Fréchet@FR|US|Acetalated dextran|=|A sugar polymer that carries drugs and dissolves where it is acidic.|Đường mạch dài bọc thuốc, tan nhanh trong chỗ chua.|Acetalated dextran
+h|2008|Li;Mike Makrigiorgos|US|COLD-PCR|=|A chosen melting temperature copies rare mutant DNA first.|Nhân riêng bản DNA đột biến hiếm nhờ chọn nhiệt độ tan.|COLD-PCR
+s|2008|Ramesh Jasti;Carolyn Bertozzi|US|Cycloparaphenylenes (nanohoops)|Cycloparaphenylene|Benzene rings joined end to end into a hoop.|Các vòng benzene nối đuôi nhau thành chiếc nhẫn.|Carbon nanohoop
+h|2008||IE|Liquid phase exfoliation|Tách lớp trong chất lỏng|Ultrasound in a solvent splits graphite into graphene.|Siêu âm trong dung môi tách than chì thành graphene.|Liquid phase exfoliation
+u|2008|Jin-Quan Yu|US|MPAA ligands|Phối tử MPAA|Protected amino acids help palladium open C–H bonds.|Amino acid có gắn nhóm bảo vệ giúp palladium mở liên kết C–H.|Mono-N-protected amino acids
+s|2008|George Froudakis|GR|Pillared graphene (predicted)|Graphene có cột chống (dự đoán)|Graphene floors held up by nanotubes, meant to store hydrogen.|Tấm graphene xếp tầng, đỡ bằng ống nano để chứa hydrogen.|Pillared graphene
+m|2008|Jan Kaiser;Thomas Röckmann@DE||The word “isotopocule”|Từ “isotopocule”|Molecules that differ only in their isotopes.|Phân tử chỉ khác nhau ở đồng vị.|Isotopocule
+u|2009|||Curran (carrot fibre)|Curran|A nanofibre from root vegetables for rods and racing wheels.|Sợi nano từ cà rốt làm vật liệu cho cần câu và tay lái xe đua.|Curran (material)
+s|2009|Magauer;Johann Mulzer@DE;Tiefenbacher||Echinopine synthesis|Tổng hợp echinopine|A compound from Echinops roots, built in 21 steps.|Ghép được chất từ rễ cây chi Echinops qua 21 bước.|Echinopine
+h|2010|||Paper spray ionisation|Phun ion từ giấy|A pointed scrap of paper and a drop of blood are enough to test for drugs.|Một mẩu giấy nhọn và một giọt máu đủ để đo thuốc.|Paper spray ionization
+h|2010|Jeffrey Elam;Seth Darling|US|Sequential infiltration synthesis|Thấm hơi tuần tự (SIS)|Vapours soak into a polymer mould and harden into nanostructures.|Khí thấm vào khuôn polymer rồi hoá thành vật liệu nano cứng.|Sequential infiltration synthesis
+h|2010|Celanese|CN|TCX ethanol process|TCX|It makes ethanol from natural gas or coal.|Làm ethanol từ khí thiên nhiên hay than.|TCX Technology
+u|2011|Aquafil|IT|Econyl|=|Nylon recycled from old fishing nets and carpets.|Nylon tái chế từ lưới đánh cá và thảm cũ.|Econyl
+h|2011|Hubert Girault|CH|Electrostatic spray ionisation|ESTASI|Static electricity draws ions from a sample drop without contact.|Điện tĩnh kéo ion từ giọt mẫu mà không cần chạm.|Electrostatic spray ionization
+p|2011|Peng||Lysine malonylation|Malonyl hoá lysine|Cells tag proteins with malonyl groups to control them.|Tế bào gắn nhóm malonyl lên protein để điều chỉnh chúng.|Lysine malonylation
+h|2011|Henry N. Chapman@GB|US|Serial femtosecond crystallography|Tinh thể học femto giây nối tiếp|X-ray flashes picture tiny crystals before they blow apart.|Chụp tinh thể nhỏ bằng tia X trước khi nó kịp vỡ.|Serial femtosecond crystallography
+u|2012||DE|Aerographite|=|A carbon foam weighing 0.2 mg per cubic centimetre.|Bọt carbon rất nhẹ: chỉ 0,2 mg mỗi xăng-ti-mét khối.|Aerographite
+h|2012|Alasdair Steven|US|Bubblegram imaging|Chụp ảnh bong bóng|Radiation makes proteins inside a virus bubble and give themselves away.|Bức xạ làm protein trong virus sủi bọt để lộ chỗ của nó.|Bubblegram imaging
+h|2012|||TOP assay|Thử TOP|Oxidising a sample reveals hidden PFAS chemicals.|Oxi hoá mẫu để lộ ra các chất PFAS ẩn.|TOP Assay
+h|2013|William Greenleaf;Howard Y. Chang|US|ATAC-seq|=|It finds which stretches of DNA lie open in a cell.|Tìm những đoạn DNA đang mở trong tế bào.|ATAC-seq
+s|2013|Gao Chao|CN|Aerographene|=|A graphene foam, the least dense solid.|Bọt graphene có khối lượng riêng thấp nhất trong các chất rắn.|Aerographene
+s|2013||SE:Uppsala|Upsalite (porous magnesium carbonate)|Upsalite|Porous magnesium carbonate with up to 800 square metres of surface in a gram.|Magnesium carbonate xốp có bề mặt bên trong rộng tới 800 mét vuông mỗi gram.|Mesoporous magnesium carbonate
+h|2014|||Micro-spatially offset Raman spectroscopy|Micro-SORS|A laser reads each paint layer without scraping the picture.|Laser đọc thành phần từng lớp sơn mà không cạo tranh.|Micro-spatially offset Raman spectroscopy
+s|2014|||Penta-graphene (predicted)|Penta-graphene (dự đoán)|A carbon sheet made only of five-sided rings.|Tấm carbon chỉ gồm các vòng năm cạnh.|Penta-graphene
+s|2014|||Phosphorene|=|A sheet of black phosphorus one layer thick.|Tấm phosphorus đen chỉ dày một lớp.|Phosphorene
+h|2015|Fei Chen;Paul W. Tillberg;Edward Boyden|US|Expansion microscopy|Hiển vi giãn nở|A sample swells in a gel so an ordinary microscope sees more.|Làm mẫu trương to trong gel để kính thường nhìn được chi tiết nhỏ.|Expansion microscopy
+s|2015|||Phagraphene (predicted)|Phagraphene (dự đoán)|A carbon sheet of five-, six- and seven-sided rings.|Tấm carbon trộn vòng năm, sáu và bảy cạnh.|Phagraphene
+s|2015|Jagdish Narayan@IN;Anagh Bhaumik|US|Q-carbon|=|A new form of carbon made from amorphous carbon with fast laser pulses.|Dạng carbon mới làm từ carbon vô định hình bằng laser rất nhanh.|Amorphous carbon
+s|2016|||Disodium helide (Na₂He)|Disodium helide|A compound of helium that lasts only under huge pressure.|Hợp chất của khí trơ helium, chỉ bền dưới áp suất rất lớn.|Disodium helide
+h|2016||FR|FAST protein tag|Nhãn FAST|A small protein tag that lights up only with its dye.|Protein nhỏ chỉ phát sáng khi gắn với thuốc nhuộm.|Fluorescence-activating and absorption-shifting tag
+p|2016|||Quantum tunnelling of water|Nước xuyên hầm lượng tử|Water in the channels of beryl sits in several places at once.|Phân tử nước trong kênh tinh thể beryl ở nhiều chỗ cùng lúc.|Quantum tunneling of water
+s|2016|Jing Wang||Volleyballene (predicted)|Volleyballene (dự đoán)|A hollow scandium–carbon molecule shaped like a volleyball.|Phân tử rỗng từ scandium và carbon, giống quả bóng chuyền.|Volleyballene
+l|2017|Leroy Cronin|GB:Glasgow|Assembly theory (hypothesis)|Assembly theory|It counts the steps to build a molecule as a hint of life.|Đếm số bước dựng một phân tử để đoán dấu vết sự sống.|Assembly theory
+p|2017|||Virtual breakdown mechanism|Điện phân nước tinh khiết ở khe nano|Gaps under 100 nanometres split pure water without salt.|Khe nhỏ hơn 100 nanomet cho phép điện phân nước không cần muối.|Virtual breakdown mechanism
+p|2018|||Akamptisomerism|Akamptisomer|A new kind of isomer, found in bridged porphyrins.|Một kiểu đồng phân mới, tìm thấy ở porphyrin có cầu nối.|Akamptisomer
+h|2018|Google DeepMind|GB|AlphaFold (first version)|AlphaFold|A computer predicts a protein's shape from its sequence.|Máy tính đoán hình dạng protein từ trình tự.|Protein structure prediction
+m|2019|NASA|US|OCO-3 carbon observatory|OCO-3|An instrument on the space station that measures carbon dioxide.|Máy trên trạm vũ trụ đo carbon dioxide trong khí quyển.|Orbiting Carbon Observatory 3
+s|2019|||Polydiketoenamine (PDK)|Polydiketoenamine|A plastic that can be recycled again and again.|Nhựa tái chế được nhiều lần mà không giảm chất lượng.|Polydiketoenamine
+h|2019|Brian Shoichet;John Irwin;Bryan Roth|US|Ultra-large-scale docking|Sàng lọc thuốc hàng trăm triệu chất|A computer tries huge numbers of molecules against one protein.|Máy tính thử ghép khối lượng khổng lồ phân tử vào một protein.|Ultra-large-scale docking
+u|2020||HK|MAP-1 antimicrobial coating|Lớp phủ MAP-1|A polymer coating that kills viruses and bacteria for 90 days.|Lớp phủ polymer diệt virus và vi khuẩn đến 90 ngày.|Multilevel Antimicrobial Polymer
+s|2020|||Tin(IV) iodate|=|A tin salt made with iodic acid in water at 220 °C.|Muối thiếc nung với iodic acid trong nước ở 220 °C.|Tin(IV) iodate
+h|2021|Vaisvila||Enzymatic methyl-seq|EM-seq|Enzymes replace harsh chemicals to read methylated DNA.|Enzyme thay hoá chất mạnh để đọc DNA có gắn methyl.|Enzymatic methyl-seq
+s|2024|||Chloronitramide anion|Ion chloronitramide|A mystery compound in tap water treated with chloramine.|Chất lạ trong nước máy khử trùng bằng chloramine.|Chloronitramide anion
+s|2024||SE:Linköping|Goldene|=|A sheet of gold just one atom thick.|Tấm vàng chỉ dày một lớp nguyên tử.|Goldene
