@@ -6,7 +6,7 @@ Usage: python3 -I tools/gen_globe_photos.py <meta.json> <raw folder> <crops.json
   crops.json  {key: [left, top, right, bottom] as fractions, or null to leave the picture out}
 Only public domain, CC0, CC BY and CC BY-SA pictures are accepted. They are cropped and scaled, nothing else.
 """
-import glob, hashlib, json, os, re, sys, unicodedata
+import glob, hashlib, html, json, os, re, sys, unicodedata
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -31,7 +31,7 @@ AUTHOR = {
 def author(key, m):
     if key in AUTHOR:
         return AUTHOR[key]
-    a = re.sub(r"\s*\(.*?talk.*?\)|^(Photograph|Photo|Picture) by |derivative work.*$|\[\d\]|https?://\S+", "", m["artist"], flags=re.I).strip(" .,;:")
+    a = re.sub(r"\s*\(.*?talk.*?\)|^(Photograph|Photo|Picture) by |derivative work.*$|\[\d\]|https?://\S+", "", html.unescape(m["artist"]), flags=re.I).strip(" .,;:")
     a = re.sub(r"^(The original uploader was |(de:)?(User|Benutzer):)| at (the )?(English|German) (Wikipedia|Wikibooks).*$| at (en|de)\.wikipedia.*$", "", a).strip(" .,;:")
     if re.match(r"(unknown|anonymous|not known|see )", a, re.I) or not a:
         return ""

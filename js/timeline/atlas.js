@@ -8,7 +8,7 @@
   var MONTHS = "January February March April May June July August September October November December".split(" ");
   var REAL = { Penicillin: "penic", "The periodic table": "mendeltab", Radioactivity: "becqplate", "Bose–Einstein condensate": "bec", Superconductivity: "meissner", Aerogel: "aerogel", "Mass spectrograph": "massspec", "X-ray diffraction by crystals": "xrd", "Ozone hole": "ozone", "Nuclear fission": "fisapp" };
   var SAMPLE = { 1: "htube", 2: "hetube", 3: "lith", 6: "diamond", 10: "netube", 11: "sodium", 16: "sulfur", 17: "chlor", 18: "artube", 19: "potas", 29: "copper", 31: "gallium", 35: "brom", 47: "silver", 53: "iodine", 54: "xetube", 55: "cesium", 78: "platin", 79: "gold", 80: "mercury" };
-  var pics = null, listing = false;
+  var TUBE = /^\w{1,2}Tube\.jpg$/i, pics = null, listing = false;
 
   TL.atlas = function (H) {
     var T = H.T, L = H.L, esc = H.esc, index = null, globe = null, W = 0;
@@ -132,10 +132,10 @@
     function picture(it, box) {
       var z = it.z && it.z.filter(function (n) { return pics && pics.el[n]; })[0], real = it.z ? SAMPLE[it.z.filter(function (n) { return SAMPLE[n]; })[0]] : it.n && REAL[[].concat(it.n).pop()], p = z && pics.el[z], out = [], sceneId = it.m && TL.scenes && TL.scenes[it.m];
       if (p) {
-        box.innerHTML = '<img src="img/g/' + p[0] + '" width="' + p[1] + '" height="' + p[2] + '" alt="' + esc(Chem.elName(Chem.ELEMENTS[z - 1])) + '" decoding="async">'; out.push(credit(p));
+        box.innerHTML = '<img src="img/g/' + p[0] + '" width="' + p[1] + '" height="' + p[2] + '" alt="' + esc(Chem.elName(Chem.ELEMENTS[z - 1])) + '" decoding="async">'; box.classList.toggle("whole", TUBE.test(p[3])); out.push(credit(p));
       } else if (sceneId) scene(box, it.m);
       else if (real && Chem.PHOTOS && Chem.PHOTOS[real]) {
-        var q = Chem.PHOTOS[real]; box.innerHTML = '<img src="img/p/' + real + '.webp" width="' + q.w + '" height="' + q.h + '" alt="' + esc(title(it)) + '" decoding="async">'; out.push(credit([0, 0, 0, q.t, Chem.isEN() ? q.a.replace("(bản sửa)", "(edited)").replace("(Mỹ)", "(US)") : q.a, q.l, q.u]));
+        var q = Chem.PHOTOS[real]; box.classList.toggle("whole", TUBE.test(q.t)); box.innerHTML = '<img src="img/p/' + real + '.webp" width="' + q.w + '" height="' + q.h + '" alt="' + esc(title(it)) + '" decoding="async">'; out.push(credit([0, 0, 0, q.t, Chem.isEN() ? q.a.replace("(bản sửa)", "(edited)").replace("(Mỹ)", "(US)") : q.a, q.l, q.u]));
       } else {
         box.innerHTML = TL.glyph(it); box.classList.add("drawn");
         if (it.c && Chem.compoundRecord) Chem.compoundRecord(it.c).then(function (r) { if (box.isConnected && r && r.c2 && r.z.length > 1) molecule(box, r); }).catch(function () { /* the drawing stays */ });

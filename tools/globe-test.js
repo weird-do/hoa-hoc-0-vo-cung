@@ -81,6 +81,7 @@ async function pictures(br) {
   ok(r.el >= 20, "only " + r.el + " elements and " + r.who + " people have a picture");
   await pick(page, 1898); await page.locator(".gb-more button", { hasText: "Neon" }).click();
   ok(await page.locator(".gb-pic img").evaluate((i) => i.src.includes("element-10") && i.complete && i.naturalWidth > 200), "neon shows its photo");
+  ok(await page.locator(".gb-pic img").evaluate((i) => { const b = i.parentElement; return i.clientHeight <= b.clientHeight && i.clientWidth <= b.clientWidth && getComputedStyle(i).objectFit === "contain"; }), "neon: the glowing letters are shown whole");
   ok(!r.who || await page.locator(".gb-faces img").count() >= 1, "the finders have a portrait");
   ok(/commons\.wikimedia\.org/.test(await page.locator(".gb-text .hy-links").innerHTML()), "photo credit is linked");
   await ctx.close();
