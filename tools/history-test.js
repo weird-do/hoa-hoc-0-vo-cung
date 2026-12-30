@@ -56,7 +56,14 @@ async function data(br) {
       if (chem.length < 2000 || linked.length < 500) bad.push("only " + chem.length + " entries from articles, " + linked.length + " with a compound page");
       linked.forEach((it) => { if (!known.has(it.c)) bad.push(it.n[1] + ": no compound " + it.c); });
       const ore = items.filter((it) => it.k === "o");
-      if (ore.length < 5000) bad.push("only " + ore.length + " minerals");
+      const named = ore.filter((it) => it.w.length), placed = ore.filter((it) => it.p.length);
+      if (ore.length < 6200 || named.length < 5250 || placed.length < 6100) bad.push(ore.length + " minerals, " + named.length + " with a person, " + placed.length + " with a country");
+      ore.forEach((it) => {
+        if (it.j && !/^https:\/\/(cnmnc|ejm|mineralogy|www)/.test(index.news[it.j])) bad.push(it.n + ": newsletter " + it.j);
+        if (it.o && !/^10\.\d{4,}\//.test(it.o)) bad.push(it.n + ": DOI " + it.o);
+        if (it.w.some((w) => /[\ufffd|;]|\bet al\b|\d/.test([].concat(w[0]).pop()))) bad.push(it.n + ": person " + JSON.stringify(it.w));
+        if (/[\ufffd\uf000-\uf8ff]/.test(it.f || "")) bad.push(it.n + ": formula " + it.f);
+      });
       ore.forEach((it) => { if (it.i && Math.abs(+it.i.slice(0, 4) - it.y) > 0) bad.push(it.y + " " + it.n + ": year differs from " + it.i); if (it.y > new Date().getFullYear() || it.y < 1500) bad.push(it.n + ": year " + it.y); });
       const iso = items.filter((it) => it.v), pairs = new Set(iso.map((it) => it.v.join("-")));
       if (iso.length < 3300 || pairs.size !== iso.length) bad.push(iso.length + " isotopes, " + pairs.size + " different");
@@ -65,7 +72,7 @@ async function data(br) {
         if (it.n[1] !== Chem.ELEMENTS[z - 1].name.replace(/^./, (c) => c.toUpperCase()) + "-" + a || !it.t[1].includes(z + " proton") || !it.t[1].includes(a - z + " neutron")) bad.push(it.n[1] + ": wrong text " + it.t[1]);
         if (it.y < 1896 || it.y > new Date().getFullYear() || !it.w.length || !it.p.length) { if (it.n[1] !== "Arsenic-80") bad.push(it.n[1] + ": year, person or place"); }
       });
-      return { bad, text: text.join("\n"), proper: Object.values(index.cities).map((c) => c[1]).concat(ore.map((it) => [].concat(it.n).pop()), items.flatMap((it) => it.w.map((w) => [].concat(w[0]).pop()))) };
+      return { bad, text: text.join("\n"), proper: Object.values(index.cities).map((c) => c[1]).concat(ore.map((it) => it.e || "").filter(Boolean), ore.map((it) => it.x || "").filter(Boolean), ore.map((it) => [].concat(it.n).pop()), items.flatMap((it) => it.w.map((w) => [].concat(w[0]).pop()))) };
     });
     r.bad.forEach((b) => fail.push(lang + " " + b));
     ok(!/undefined|\bNaN\b|\[object/.test(r.text), lang + ": broken text");
@@ -98,6 +105,14 @@ async function controls(br) {
     ok((await page.locator(".hy-cards").innerText()).includes(want), "search " + q + " finds " + want);
   }
   for (const q of ["đồng vị", "dong vi", "isotopes"]) { await box.fill(q); await settle(page, q); await page.waitForTimeout(100); ok((await page.locator(".hy-card .hy-kind").allInnerTexts()).every((k) => k === "Đồng vị") && await page.locator(".hy-card").count() > 0, "typing " + q + " lists that type"); }
+  const ore = async (q) => { await box.fill(q); await settle(page, q); await page.waitForTimeout(100); return page.locator(".hy-card").first(); };
+  let c = await ore("Zhengminghuaite"), text = await c.innerText();
+  ok(/Mô tả bởi/.test(text) && /và 3 người khác/.test(text) && !/Zhanlin Ge/.test(text) && /Bài báo gốc/.test(text), "a long author list is folded: " + text);
+  await c.locator(".hy-rest").click(); text = await c.innerText(); ok(/Zhanlin Ge/.test(text) && !/người khác/.test(text), "all authors can be shown: " + text);
+  ok(/Tác giả đầu\s+Keller|Tác giả đầu\s+Paul Keller/.test(await (await ore("Queitite")).innerText()), "an entry with only a first author says so");
+  ok(/Bản tin IMA số 50/.test(await (await ore("Navrotskyite")).innerText()), "newsletter source");
+  ok(/Mặt Trăng/.test(await (await ore("Tranquillityite")).locator("dl").innerText()), "a Moon mineral names the Moon");
+  ok(/thiên thạch/.test(await (await ore("Seifertite")).innerText()), "a meteorite mineral says so");
   await box.fill("Chiozza"); await settle(page, "Chiozza"); await page.waitForTimeout(100); ok(await page.locator(".hy-card").count() === 0, "Chiozza is not credited with the 1834 isolation");
   await box.fill("zzzz"); await page.waitForTimeout(450); ok(await page.locator(".hy-card").count() === 0 && (await page.locator(".hy-head").innerText()).includes("Chưa thấy"), "empty search says so");
   await box.fill(""); ok(await settle(page, String(gap[1])), "clearing the box returns to the year");

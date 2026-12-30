@@ -101,24 +101,37 @@ def chem_sources(at, text, year):
     return out
 
 
-def minerals(countries, cities, then, native):
+FLAGS = {"old": 1, "meteorite": 2, "moon": 4, "questionable": 8, "first": 16, "unlisted": 32}
+CREDIT = {"doi": "o", "nl": "j", "de": "x", "en": "g"}
+
+
+def newsletters():
+    return {c[0]: c[1] for _, c in rows(os.path.join(SRC, "newsletters.txt"))}
+
+
+def minerals(countries, cities, then, native, news):
     out = []
     for at, c in rows(os.path.join(SRC, "minerals.txt")):
-        if len(c) != 11:
+        if len(c) != 12:
             errors.append("%s: bad row (%d columns)" % (at, len(c)))
             continue
-        name, year, ima, formula, mindat, letter, article, wikidata, who, where, old_use = c
-        it = {"k": "o", "y": int(year), "n": name, "g": letter}
+        name, year, ima, formula, mindat, article, wikidata, who, where, flags, first, credit = c
+        it = {"k": "o", "y": int(year), "n": name}
         if name.lower() in native:
             it["n"] = [name + " tự nhiên", "Native " + name.lower()]
-        if old_use:
-            it["b"] = 1
-        for key, value in (("f", formula), ("i", ima), ("u", name if article == "=" else article)):
+        for flag in flags.split():
+            it["b"] = it.get("b", 0) | FLAGS[flag]
+        for key, value in (("f", formula), ("i", ima), ("u", name if article == "=" else article), ("e", first)):
             if value:
                 it[key] = value
         for key, value in (("d", mindat), ("q", wikidata)):
             if value:
                 it[key] = int(value)
+        if credit:
+            kind, _, value = credit.partition(":")
+            it[CREDIT[kind]] = value
+            if kind == "nl" and value not in news:
+                errors.append("%s: unknown newsletter %s" % (at, value))
         it["w"] = people(at, who, countries)
         it["p"] = []
         for spot in filter(None, (s.strip() for s in where.split(";"))):
@@ -177,7 +190,7 @@ def main():
         by_name.setdefault(name, []).append(cas)
     items = []
     for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
-        if os.path.basename(path) in ("places.txt", "minerals.txt", "isotopes.txt"):
+        if os.path.basename(path) in ("places.txt", "minerals.txt", "isotopes.txt", "newsletters.txt"):
             continue
         chem = os.path.basename(path).startswith("chem-")
         for at, c in rows(path):
@@ -232,7 +245,8 @@ def main():
                 errors.append(at + ": missing text")
             items.append(it)
 
-    items += minerals(countries, cities, then, set(names.values()) | {"urea", "acetamide"})
+    news = newsletters()
+    items += minerals(countries, cities, then, set(names.values()) | {"urea", "acetamide"}, news)
     recorded = {it["n"][1].lower() for it in items if it["k"] == "k"}
     items += isotopes(countries, cities, then, names)
     for it in items:
@@ -290,6 +304,7 @@ def main():
         "countries": {k: v + count.get(k, [0, 0]) for k, v in countries.items() if k in used},
         "cities": {k: v for k, v in cities.items() if k in used},
         "scenes": {it["m"]: it["y"] for it in items if "m" in it},
+        "news": {it["j"]: news[it["j"]] for it in items if "j" in it},
     }
     files["index.json"] = json.dumps(index, ensure_ascii=False, separators=(",", ":"))
     for old in os.listdir(OUT):

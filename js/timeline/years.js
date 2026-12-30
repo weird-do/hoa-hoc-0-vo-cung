@@ -67,15 +67,24 @@
     return items;
   }
   function article(title) { return ["Wikipedia: " + title, "https://en.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_"))]; }
+  var LISTED = "https://cnmnc.units.it/", PAGES = { P: "P–Q", Q: "P–Q", U: "U–V", V: "U–V", W: "W–X", X: "W–X", Y: "Y–Z", Z: "Y–Z" };
   function mineral(it) {
-    var wiki = "https://en.wikipedia.org/wiki/", page = "List_of_minerals_recognized_by_the_International_Mineralogical_Association_(" + it.g + ")";
-    var f = it.f ? [" có công thức " + it.f, " with formula " + it.f] : ["", ""];
-    it.t = it.i ? ["Khoáng vật" + f[0] + ", hồ sơ IMA số " + it.i + ".", "Mineral" + f[1] + ", IMA number " + it.i + "."]
-      : it.b ? ["Khoáng vật" + f[0] + ". Con người dùng từ lâu trước đó; năm ghi là năm có mô tả hoặc tên như ngày nay.", "Mineral" + f[1] + ". In use long before; the year is that of its modern description or name."]
-        : ["Khoáng vật" + f[0] + ". Năm ghi là năm được mô tả hoặc đặt tên.", "Mineral" + f[1] + ". The year is that of its description or naming."];
+    var add = function (vi, en) { it.t[0] += " " + vi; it.t[1] += " " + en; }, first = [].concat(it.n).pop().normalize("NFD").charAt(0).toUpperCase();
+    var f = it.f ? [" có công thức " + it.f, " with formula " + it.f] : ["", ""], b = it.b || 0;
+    it.t = it.i ? ["Khoáng vật" + f[0] + ", hồ sơ IMA số " + it.i + ".", "Mineral" + f[1] + ", IMA number " + it.i + "."] : ["Khoáng vật" + f[0] + ".", "Mineral" + f[1] + "."];
+    if (b & 1) add("Con người dùng từ lâu trước đó; năm ghi là năm có mô tả hoặc tên như ngày nay.", "In use long before; the year is that of its modern description or name.");
+    else if (!it.i) add("Năm ghi là năm được mô tả hoặc đặt tên.", "The year is that of its description or naming.");
+    if (b & 2) add("Tìm thấy trong thiên thạch.", "Found in a meteorite.");
+    if (b & 4) add("Tìm thấy trong mẫu đá Mặt Trăng.", "Found in rock from the Moon.");
+    if (b & 8) add("IMA chưa chắc đây là một loài riêng.", "The IMA lists it as a questionable species.");
+    if (it.e) add("Tài liệu mô tả đầu tiên: " + it.e + ".", "First described in: " + it.e + ".");
     it.s = [];
+    if (it.o) it.s.push([["Bài báo gốc", "Original paper"], "https://doi.org/" + encodeURI(it.o).replace(/#/g, "%23")]);
+    if (it.j) it.s.push([["Bản tin IMA số " + it.j, "IMA newsletter " + it.j], index.news[it.j]]);
+    if (it.x) it.s.push([["Wikipedia tiếng Đức: " + it.x, "German Wikipedia: " + it.x], "https://de.wikipedia.org/wiki/" + encodeURIComponent(it.x.replace(/ /g, "_"))]);
     if (it.u) it.s.push(article(it.u));
-    it.s.push([["Danh mục IMA", "IMA list"], wiki + page]);
+    if (it.g && it.g !== it.u) it.s.push(article(it.g));
+    it.s.push([["Danh mục IMA", "IMA list"], b & 32 ? "https://en.wikipedia.org/wiki/List_of_minerals_recognized_by_the_International_Mineralogical_Association_(" + (PAGES[first] || first) + ")" : LISTED]);
     if (it.q) it.s.push(["Wikidata", "https://www.wikidata.org/wiki/Q" + it.q]);
     if (it.d) it.s.push(["Mindat", "https://www.mindat.org/min-" + it.d + ".html"]);
   }
@@ -112,6 +121,10 @@
   function person(w) {
     return "<b>" + esc(L(w[0])) + "</b>" + (w[1] ? " (" + L(index.countries[w[1]]) + ")" : "");
   }
+  function crowd(list) {
+    if (list.length < 8) return list.map(person).join(", ");
+    return list.slice(0, 6).map(person).join(", ") + ' <button type="button" class="hy-rest">' + T("và " + (list.length - 6) + " người khác", "and " + (list.length - 6) + " others") + "</button><span hidden>, " + list.slice(6).map(person).join(", ") + "</span>";
+  }
   function place(p) {
     var cc = code(p[0]), city = index.cities[p[0]], s = "<b>" + L(index.countries[cc]) + "</b>" + (city ? ", " + L(city) : "");
     return s + (p[1] ? ' <span class="hy-old">(' + T("khi đó: ", "then: ") + L(p[1]) + ")</span>" : "");
@@ -130,11 +143,12 @@
       return '<a class="hy-el" href="#/element/' + z + '" style="--k:' + Chem.CATS[e.cat].color + '" aria-label="' + esc(Chem.elName(e)) + '"><small>' + z + "</small><b>" + e.sym + "</b></a>";
     }).join("") : it.v ? '<a class="hy-el iso" href="#/element/' + it.v[0] + '" aria-label="' + esc(Chem.elName(Chem.ELEMENTS[it.v[0] - 1])) + '"><small>' + it.v[1] + "</small><b>" + Chem.ELEMENTS[it.v[0] - 1].sym + "</b></a>" : "";
     var none = "<i>" + (it.u || it.v || it.k === "o" ? T("chưa ghi", "not recorded yet") : T("không rõ", "unknown")) + "</i>";
-    var who = it.w.length ? it.w.map(person).join(", ") : none;
-    var where = it.p.length ? it.p.map(place).join("; ") + (it.l ? ", " + esc(it.l) : "") : none;
+    var who = it.w.length ? crowd(it.w) : none;
+    var moon = it.k === "o" && it.b & 4;
+    var where = it.p.length ? it.p.map(place).join("; ") + (it.l ? ", " + esc(it.l) : "") : moon ? "<b>" + T("Mặt Trăng", "The Moon") + "</b>" : none;
     var row = function (a, b) { return "<dt>" + a + "</dt><dd>" + b + "</dd>"; };
-    var facts = !it.w.length && !it.p.length ? row(T("Ai, ở đâu", "Who, where"), none)
-      : row(it.v && it.w.length === 1 ? T("Tác giả đầu", "First author") : T("Ai", "Who"), who) + (it.p.length || !it.w.some(function (w) { return w[1]; }) ? row(T("Ở đâu", "Where"), where) : "");
+    var facts = !it.w.length && !it.p.length && !moon ? row(T("Ai, ở đâu", "Who, where"), none)
+      : row(it.v && it.w.length === 1 || it.k === "o" && it.b & 16 ? T("Tác giả đầu", "First author") : it.k === "o" ? T("Mô tả bởi", "Described by") : T("Ai", "Who"), who) + (it.p.length || !it.w.some(function (w) { return w[1]; }) ? row(T("Ở đâu", "Where"), where) : "");
     return h("article.hy-card" + (isNew(it) ? ".new" : it.k === "o" ? ".ore" : it.k === "k" ? ".iso" : ""), { html:
       (tiles ? '<div class="hy-els' + (it.z && it.z.length > 1 ? " many" : "") + '">' + tiles + "</div>" : "") +
       '<div class="hy-tx">' + (dated ? '<button type="button" class="hy-jump" data-y="' + it.y + '">' + yearText(it.y, it.a) + "</button>" : "") +
@@ -297,8 +311,8 @@
         side.appendChild(h("button.hy-all", { type: "button", text: T("Xem cả " + places.length + " nước và vùng lãnh thổ", "Show all " + places.length + " countries and territories"), on: { click: function (e) { chips.classList.remove("short"); e.target.remove(); } } }));
       }
       side.appendChild(h("details.hy-how", {}, [h("summary", { text: T("Số liệu này từ đâu?", "Where does this come from?") }), h("div", { html: "<p>" + T(
-        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Phần lớn các chất do máy rút từ câu có ghi năm trong bài Wikipedia; những câu dễ nhầm và một phần các câu còn lại đã được đọc lại, nên vẫn có thể còn mục sai. Phần lớn phương pháp, vật liệu, dụng cụ và định luật cũng do máy tìm câu có ghi năm, rồi từng mục được đọc lại cùng bài gốc. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Khoáng vật lấy từ danh mục của Hiệp hội Khoáng vật học Quốc tế (IMA) trên Wikipedia. Từ năm 1959, năm ghi theo số hồ sơ IMA; trước đó là năm được mô tả hoặc đặt tên. Công thức và nơi tìm thấy phần lớn lấy từ Wikidata.</p><p>Đồng vị lấy từ loạt bài “Discovery of the isotopes” của Michael Thoennessen và cộng sự trên arXiv, cập nhật đến đầu năm 2024. Mỗi đồng vị ghi tác giả đầu của bài báo có bình duyệt đầu tiên nói rõ đã nhận ra nó, năm bài đó ra và nơi làm thí nghiệm. Đồng vị mới chỉ có trong báo cáo hội nghị thì chưa tính. Chu kì bán rã theo NUBASE2020.</p><p>“Chưa ghi” nghĩa là nguồn có thể có nhưng kho này chưa có. Độ cao cột tăng theo căn bậc hai của số mục, nên hãy nhìn con số trên cột.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc là quê hoặc quốc tịch của người ấy, hay nước của hãng; mục chưa ghi nơi tìm ra thì bản đồ sáng ở nước này. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
-        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. Most substances were read by script from the sentence in the Wikipedia article that gives the year; the doubtful sentences and a sample of the rest were read again by hand, so a few entries may still be wrong. Most methods, materials, instruments and laws were also found by script, and each one was then read next to its article. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>Minerals come from the International Mineralogical Association (IMA) lists on Wikipedia. From 1959 the year is the one in the IMA number; before that, the year of description or naming. Formulas and localities come mostly from Wikidata.</p><p>Isotopes come from the “Discovery of the isotopes” papers by Michael Thoennessen and co-workers on arXiv, updated to early 2024. Each isotope names the first author of the first peer-reviewed paper that clearly identified it, the year of that paper and where the experiment was done. Isotopes known only from conference reports are left out. Half-lives are from NUBASE2020.</p><p>“Not recorded yet” means a source may exist but is not in this list. Bar height grows with the square root of the count, so read the number above the bar.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets is the person’s home country or nationality, or the company’s country; the map uses it when no place is recorded. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
+        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Phần lớn các chất do máy rút từ câu có ghi năm trong bài Wikipedia; những câu dễ nhầm và một phần các câu còn lại đã được đọc lại, nên vẫn có thể còn mục sai. Phần lớn phương pháp, vật liệu, dụng cụ và định luật cũng do máy tìm câu có ghi năm, rồi từng mục được đọc lại cùng bài gốc. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Khoáng vật lấy từ danh mục chính thức của Hiệp hội Khoáng vật học Quốc tế (IMA), bản tháng 11 năm 2026, giấy phép CC BY-SA 3.0: tên, công thức, nước và tài liệu mô tả đầu tiên. Từ năm 1959, năm ghi theo số hồ sơ IMA; trước đó là năm được mô tả hoặc đặt tên. Người mô tả là các tác giả của bài báo đầu tiên (theo Crossref), hoặc lấy từ bản tin của IMA, bài Wikipedia tiếng Anh, tiếng Đức và danh mục trích dẫn của các bài báo khác. Chỗ ghi “Tác giả đầu” là mới biết người đứng tên đầu. Nơi tìm thấy cụ thể phần lớn lấy từ Wikidata.</p><p>Đồng vị lấy từ loạt bài “Discovery of the isotopes” của Michael Thoennessen và cộng sự trên arXiv, cập nhật đến đầu năm 2024. Mỗi đồng vị ghi tác giả đầu của bài báo có bình duyệt đầu tiên nói rõ đã nhận ra nó, năm bài đó ra và nơi làm thí nghiệm. Đồng vị mới chỉ có trong báo cáo hội nghị thì chưa tính. Chu kì bán rã theo NUBASE2020.</p><p>“Chưa ghi” nghĩa là nguồn có thể có nhưng kho này chưa có. Độ cao cột tăng theo căn bậc hai của số mục, nên hãy nhìn con số trên cột.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc là quê hoặc quốc tịch của người ấy, hay nước của hãng; mục chưa ghi nơi tìm ra thì bản đồ sáng ở nước này. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
+        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. Most substances were read by script from the sentence in the Wikipedia article that gives the year; the doubtful sentences and a sample of the rest were read again by hand, so a few entries may still be wrong. Most methods, materials, instruments and laws were also found by script, and each one was then read next to its article. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>Minerals come from the official list of the International Mineralogical Association (IMA), November 2026, licence CC BY-SA 3.0: name, formula, country and first reference. From 1959 the year is the one in the IMA number; before that, the year of description or naming. The describers are the authors of the first paper (from Crossref), or come from the IMA newsletters, English and German Wikipedia articles, and the reference lists of other papers. “First author” means only the first name is known so far. Exact localities come mostly from Wikidata.</p><p>Isotopes come from the “Discovery of the isotopes” papers by Michael Thoennessen and co-workers on arXiv, updated to early 2024. Each isotope names the first author of the first peer-reviewed paper that clearly identified it, the year of that paper and where the experiment was done. Isotopes known only from conference reports are left out. Half-lives are from NUBASE2020.</p><p>“Not recorded yet” means a source may exist but is not in this list. Bar height grows with the square root of the count, so read the number above the bar.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets is the person’s home country or nationality, or the company’s country; the map uses it when no place is recorded. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
     }
 
     function center(smooth) {
@@ -389,6 +403,7 @@
     });
     cards.addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return;
+      if (b.className === "hy-rest") { b.nextSibling.hidden = false; b.remove(); return; }
       if (b.dataset.y) { input.value = ""; go(+b.dataset.y); el.scrollIntoView({ block: "start", behavior: TL.still() ? "auto" : "smooth" }); }
       if (b.dataset.m) { TL.list.some(function (m, i) { if (m.id === b.dataset.m) timeline.go(i); return m.id === b.dataset.m; }); timeline.scrollIntoView({ block: "center", behavior: TL.still() ? "auto" : "smooth" }); }
     });

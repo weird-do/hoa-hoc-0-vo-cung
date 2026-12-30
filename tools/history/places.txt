@@ -55,6 +55,7 @@ country|ER|Eritrea|Eritrea|15.5|38.2
 country|ES|Tây Ban Nha|Spain|40.4|-3.7
 country|ET|Ethiopia|Ethiopia|9|40
 country|FI|Phần Lan|Finland|62|25.7
+country|FO|Quần đảo Faroe|Faroe Islands|62.0|-7.0
 country|FJ|Fiji|Fiji|-18|178
 country|FR|Pháp|France|46.6|2.4
 country|GA|Gabon|Gabon|-0.7|11.5
