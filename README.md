@@ -32,13 +32,13 @@ Tổng cộng **58 chương, 296 bài, 1321 câu hỏi**. Lộ trình nhập mô
 
 ## Opening animation
 
-The first visit to the home page each day starts with a 7-second animation: the Big Bang, dust and rocks colliding, a swirling disk, the Sun lighting up and the young Earth, which fades into the first milestone. A counter runs from 13.8 to 4.54 billion years ago.
+The first visit to the home page each day starts with an animated story of just under 30 seconds, one sentence per scene: the hot dense beginning, the Big Bang, the first hydrogen and helium atoms, the first stars, a giant star that explodes and scatters C, N, O, Si and Fe, dust and rocks colliding and sticking, the swirling disk, the Sun, and the young Earth, which fades into the first milestone. A counter runs from 13.8 to 4.54 billion years ago.
 
-- It is drawn in code with WebGL 2 (`js/intro.js`, `css/intro.css`). There is no video, image or sound, and it works offline.
-- Skip it with the button or the Escape key. Settings has a button to replay it.
+- It is drawn in code with WebGL 2 (`js/intro/`, `css/intro.css`). There is no video, image or sound, and it works offline.
+- The skip button and the Escape key go straight to the list of lessons. Settings has a button to replay it.
 - It does not play on links to other pages, when the device asks for reduced motion, or without WebGL 2.
 - It measures the drawing speed before it starts and lowers the resolution on slow devices.
-- Time is compressed and distances are not to scale.
+- Time is compressed; sizes, distances and colors are not to scale. It uses the usual textbook dates: atoms after 380,000 years, first stars after about 200 million years, solar system 4.6 billion years ago, Earth 4.54 billion years ago.
 - Test: `PORT=8000 node tools/intro-test.js` with a local server running.
 
 ## Home page: a timeline of chemistry
@@ -154,7 +154,7 @@ js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)
 js/content/en/*.js       Bản dịch tiếng Anh của từng bài (cùng tên tệp)
-js/intro.js              Opening animation (WebGL 2 shaders, timing, skip and replay); css/intro.css
+js/intro/                Opening animation: shaders.js, engine.js (scenes, cameras, timing), play.js (captions, skip, replay); css/intro.css
 js/timeline/             Home page timeline: kit.js (SVG drawing helpers), scenes-*.js, data.js, view.js; globe.js, glyph.js, atlas.js (globe of discoveries), years.js (list by year), land.js (world map of the list)
 js/data/history/         Discoveries by year: index.json + h-*.json (built by tools/gen_history.py)
 img/g/                   Pictures on the globe (built by tools/gen_globe_photos.py)

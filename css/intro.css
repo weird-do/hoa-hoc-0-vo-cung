@@ -6,14 +6,18 @@
 .intro.on { opacity: 1; }
 .intro.leaving { opacity: 0; transform: scale(1.06); pointer-events: none; transition: opacity .95s ease, transform .95s ease-in; }
 .intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.intro-age { position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 20px calc(env(safe-area-inset-bottom, 0px) + clamp(26px, 7vh, 72px)); background: linear-gradient(rgba(6, 3, 18, 0), rgba(6, 3, 18, .62)); text-align: center; opacity: 0; transition: opacity .5s ease; text-shadow: 0 2px 18px rgba(4, 2, 16, .9), 0 0 3px rgba(4, 2, 16, .6); }
-.intro.counting .intro-age { opacity: 1; }
-.intro-age div { display: flex; justify-content: center; align-items: baseline; gap: .32em; font-size: clamp(17px, 2.1vw, 28px); font-weight: 600; }
+.intro-age { position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 20px calc(env(safe-area-inset-bottom, 0px) + clamp(10px, 2.6vh, 30px)); background: linear-gradient(rgba(6, 3, 18, 0), rgba(6, 3, 18, .62)); text-align: center; text-shadow: 0 2px 18px rgba(4, 2, 16, .9), 0 0 3px rgba(4, 2, 16, .6); }
+.intro.counting .intro-year { opacity: 1; }
+.intro-year { opacity: 0; transition: opacity .5s ease; display: flex; justify-content: center; align-items: baseline; gap: .32em; font-size: clamp(17px, 2.1vw, 28px); font-weight: 600; }
 .intro-age b { font-size: 2.3em; font-weight: 800; line-height: 1; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
-.intro-age p { margin: 8px 0 0; font-size: clamp(16px, 1.35vw, 21px); font-weight: 600; color: #ffd9b0; }
+.intro-age p { margin: 10px auto 0; max-width: 34em; min-height: 2.6em; font-size: clamp(18px, 1.75vw, 30px); line-height: 1.3; font-weight: 600; color: #ffe2c2; text-wrap: balance; }
 .intro-age p.on { animation: introSay .55s ease both; }
 @keyframes introSay { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.intro-tags span { position: absolute; left: 0; top: 0; opacity: 0; will-change: transform; display: grid; place-items: center; width: clamp(46px, 4.4vw, 74px); height: clamp(46px, 4.4vw, 74px); border-radius: 50%; border: 1.5px solid rgba(190, 236, 255, .75); background: radial-gradient(circle, rgba(8, 20, 48, .72), rgba(8, 20, 48, .28)); box-shadow: 0 0 22px rgba(90, 200, 255, .55), inset 0 0 14px rgba(120, 210, 255, .35); font-size: clamp(20px, 1.9vw, 32px); font-weight: 800; color: #f2fbff; }
+.intro-tags span.atom { width: auto; height: auto; border: 0; background: none; box-shadow: none; white-space: nowrap; font-size: clamp(15px, 1.35vw, 22px); font-weight: 700; text-shadow: 0 1px 10px rgba(3, 4, 18, .95), 0 0 3px rgba(3, 4, 18, .8); }
+.intro-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255, 255, 255, .12); }
+.intro-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ff9a5a, #ffd9b0); transform: scaleX(0); transform-origin: 0 50%; }
 .intro-skip { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 14px); right: calc(env(safe-area-inset-right, 0px) + 14px); min-height: 44px; padding: 0 18px; border: 1px solid rgba(255, 255, 255, .34); border-radius: 22px; background: rgba(10, 8, 26, .55); color: #fff; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
-.intro.leaving .intro-age, .intro.leaving .intro-skip { opacity: 0; transition: opacity .25s ease; }
+.intro.leaving .intro-age, .intro.leaving .intro-bar, .intro.leaving .intro-tags, .intro.leaving .intro-skip { opacity: 0; transition: opacity .25s ease; }
 .intro-skip:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 @media (hover: hover) { .intro-skip:hover { background: rgba(255, 255, 255, .2); } }
