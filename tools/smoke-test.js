@@ -18,6 +18,7 @@ const VI_CHARS = /[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽ�
       const s = JSON.parse(localStorage.getItem("hoahoc.v1") || "{}");
       s.settings = s.settings || { theme: "auto" };
       s.settings.lang = lang;
+      const d = new Date(); s.settings.introDay = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
       localStorage.setItem("hoahoc.v1", JSON.stringify(s));
     } catch (e) {}
   }, LANG);

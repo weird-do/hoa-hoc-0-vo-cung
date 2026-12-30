@@ -4,9 +4,11 @@ const ROOT = "http://localhost:" + (process.env.PORT || 8000) + "/";
 const fail = [], ok = (c, m) => { if (!c) fail.push(m); };
 const VI = /[ăđơưảãạằẳẵắặầẩẫấậẻẽẹềểễếệỉĩịỏõọồổỗốộờởỡớợủũụừửữứựỳỷỹỵ]/i;
 
+const seen = (l) => { const d = new Date(); if (!localStorage.getItem("hoahoc.v1")) localStorage.setItem("hoahoc.v1", JSON.stringify({ settings: { lang: l, introDay: d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate() } })); };
+
 async function open(br, opt, lang) {
   const ctx = await br.newContext({ serviceWorkers: "block", ...opt });
-  await ctx.addInitScript((l) => { if (!localStorage.getItem("hoahoc.v1")) localStorage.setItem("hoahoc.v1", JSON.stringify({ settings: { lang: l } })); }, lang);
+  await ctx.addInitScript(seen, lang);
   const page = await ctx.newPage();
   page.on("pageerror", (e) => fail.push(lang + ": " + e.message));
   page.on("console", (m) => { if (m.type() === "error") fail.push(lang + ": " + m.text()); });
@@ -190,7 +192,7 @@ async function layout(br) {
 }
 
 async function offline(br) {
-  const ctx = await br.newContext(devices["iPhone 13"]), page = await ctx.newPage();
+  const ctx = await br.newContext(devices["iPhone 13"]); await ctx.addInitScript(seen, "vi"); const page = await ctx.newPage();
   await page.goto(ROOT + "index.html");
   await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(1500);
   await ctx.setOffline(true); await page.goto(ROOT + "index.html#/"); await page.reload();
@@ -201,7 +203,7 @@ async function offline(br) {
 }
 
 async function broken(br) {
-  const ctx = await br.newContext({ serviceWorkers: "block" }), page = await ctx.newPage();
+  const ctx = await br.newContext({ serviceWorkers: "block" }); await ctx.addInitScript(seen, "vi"); const page = await ctx.newPage();
   await page.route("**/history/index.json", (r) => r.abort());
   await page.goto(ROOT + "index.html#/"); await page.waitForSelector(".hy-clear");
   ok(await page.locator(".tl-card.on").count() === 1, "timeline still works without the data");

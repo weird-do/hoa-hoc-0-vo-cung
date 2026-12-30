@@ -79,6 +79,7 @@
     function frame(t) {
       raf = 0;
       if (!el.isConnected || !visible) return;
+      if (TL.hold) { prevT = 0; raf = requestAnimationFrame(frame); return; }
       var dt = Math.min(100, t - (prevT || t)); prevT = t;
       if (move) {
         move.t = t > move.end ? 1 : Math.min(1, move.t + dt / MOVE);

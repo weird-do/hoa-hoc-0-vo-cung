@@ -275,6 +275,12 @@
     box.appendChild(ui.seg([["vi", "🇻🇳 Tiếng Việt"], ["en", "🇬🇧 English"]], Chem.lang(), function (v) { if (v !== Chem.lang()) setLang(v); }));
     box.appendChild(h("div", { text: L("Giao diện", "Theme"), style: { fontWeight: "700", margin: "14px 0 6px" } }));
     box.appendChild(ui.seg([["auto", L("Theo máy", "System")], ["light", "☀️ " + L("Sáng", "Light")], ["dark", "🌙 " + L("Tối", "Dark")]], store.setting("theme") || "auto", function (v) { store.setting("theme", v); applyTheme(); }));
+    box.appendChild(h("div", { text: L("Cảnh mở đầu", "Opening scene"), style: { fontWeight: "700", margin: "14px 0 6px" } }));
+    var again = ui.btn("▶ " + L("Xem lại từ Big Bang tới Trái Đất", "Replay from the Big Bang to Earth"), function () {
+      if (Chem.intro.play({ replay: true })) { ui._sheetClose && ui._sheetClose(); if (!/^#?\/?$/.test(location.hash)) location.hash = "#/"; else window.scrollTo(0, 0); }
+      else ui.toast(L("Trình duyệt này không chạy được cảnh mở đầu", "This browser cannot play the opening scene"));
+    });
+    box.appendChild(again);
     if (!Chem.isEN()) {
       box.appendChild(h("div", { text: "Thuật ngữ tiếng Anh song song", style: { fontWeight: "700", margin: "14px 0 6px" } }));
       box.appendChild(ui.seg([["on", "Hiện"], ["off", "Ẩn"]], store.setting("enTerms") === false ? "off" : "on", function (v) { store.setting("enTerms", v === "on"); }));
@@ -328,7 +334,7 @@
     window.scrollTo(0, y && (parts[0] === "" || parts[0] === "chapter" || parts[0] === "lab" || parts[0] === "table" || parts[0] === "search") ? y : 0);
   }
 
-  Chem.VERSION = "4.8.0";
+  Chem.VERSION = "4.9.0";
   Chem.app = { setHeader: function (t, o) { setHeader(t, o); }, setTab: function (t) { setTab(t); }, lessonRow: function (l) { return lessonRow(l); }, levelTag: levelTag, route: function () { route(); } };
   Chem.start = function () {
     Chem.finalizeCurriculum();
@@ -352,5 +358,6 @@
       route();
     });
     route();
+    Chem.intro.start();
   };
 })();

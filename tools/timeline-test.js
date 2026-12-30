@@ -4,9 +4,11 @@ const URL = "http://localhost:" + (process.env.PORT || 8000) + "/index.html#/";
 const fail = [], ok = (c, m) => { if (!c) fail.push(m); };
 const VI = /[ăâđêôơưàảãáạằẳẵắặầẩẫấậèẻẽéẹềểễếệìỉĩíịòỏõóọồổỗốộờởỡớợùủũúụừửữứựỳỷỹýỵ]/i;
 
+const seen = (l) => { const d = new Date(); if (!localStorage.getItem("hoahoc.v1")) localStorage.setItem("hoahoc.v1", JSON.stringify({ settings: { lang: l, introDay: d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate() } })); };
+
 async function open(br, opt, lang) {
   const ctx = await br.newContext({ serviceWorkers: "block", ...opt });
-  await ctx.addInitScript((l) => { if (!localStorage.getItem("hoahoc.v1")) localStorage.setItem("hoahoc.v1", JSON.stringify({ settings: { lang: l } })); }, lang);
+  await ctx.addInitScript(seen, lang);
   const page = await ctx.newPage();
   page.on("pageerror", (e) => fail.push(lang + ": " + e.message));
   page.on("console", (m) => { if (m.type() === "error") fail.push(lang + ": " + m.text()); });
@@ -108,6 +110,24 @@ async function layout(br) {
   }));
 }
 
+async function shortWindow(br) {
+  await Promise.all(["vi", "en"].map(async (lang) => {
+    const { ctx, page } = await open(br, { viewport: { width: 1370, height: 571 }, reducedMotion: "reduce" }, lang);
+    for (const [w, h] of [[1370, 571], [1279, 533], [1100, 600], [960, 500], [1535, 640], [1919, 800], [2560, 1300]]) {
+      await page.setViewportSize({ width: w, height: h }); await page.waitForTimeout(150);
+      const r = await page.evaluate(() => {
+        const el = document.querySelector(".tl"), top = document.querySelector(".tl-view").getBoundingClientRect().top, bad = [];
+        const years = Math.max(...[...document.querySelectorAll(".tl-dot small")].map((e) => e.getBoundingClientRect().bottom)), nav = document.getElementById("tabs").getBoundingClientRect().top;
+        if (years > nav - 6) bad.push("years are under the tab bar by " + Math.round(years - nav) + "px");
+        for (let i = 0; i < 20; i++) { el.go(i, true); if (document.querySelector(".tl-card.on").getBoundingClientRect().top < top + 6) bad.push("card " + i + " is cut off"); }
+        return bad;
+      });
+      r.forEach((x) => fail.push(lang + " " + w + "x" + h + ": " + x));
+    }
+    await ctx.close();
+  }));
+}
+
 async function calm(br) {
   const { ctx, page } = await open(br, { viewport: { width: 1200, height: 800 }, reducedMotion: "reduce" }, "vi");
   await page.locator(".tl-dot").nth(4).click(); await page.waitForTimeout(200);
@@ -121,7 +141,7 @@ async function calm(br) {
 
 (async () => {
   const br = await chromium.launch();
-  await Promise.all([data(br), controls(br), layout(br), calm(br)]);
+  await Promise.all([data(br), controls(br), layout(br), shortWindow(br), calm(br)]);
   await br.close();
   if (fail.length) { console.log("FAILED\n- " + fail.join("\n- ")); process.exit(1); }
   console.log("Timeline: all checks passed");

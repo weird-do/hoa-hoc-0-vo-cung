@@ -30,6 +30,17 @@ Tổng cộng **58 chương, 296 bài, 1321 câu hỏi**. Lộ trình nhập mô
 - Giản đồ năng lượng, phân bố Maxwell – Boltzmann, mô phỏng va chạm, cân bằng & Le Chatelier, ΔG = ΔH − TΔS.
 - Thang pH, tính pH, đường chuẩn độ, khí lí tưởng PV = nRT, pin Galvani, phân rã phóng xạ.
 
+## Opening animation
+
+The first visit to the home page each day starts with a 7-second animation: the Big Bang, dust and rocks colliding, a swirling disk, the Sun lighting up and the young Earth, which fades into the first milestone. A counter runs from 13.8 to 4.54 billion years ago.
+
+- It is drawn in code with WebGL 2 (`js/intro.js`, `css/intro.css`). There is no video, image or sound, and it works offline.
+- Skip it with the button or the Escape key. Settings has a button to replay it.
+- It does not play on links to other pages, when the device asks for reduced motion, or without WebGL 2.
+- It measures the drawing speed before it starts and lowers the resolution on slow devices.
+- Time is compressed and distances are not to scale.
+- Test: `PORT=8000 node tools/intro-test.js` with a local server running.
+
 ## Home page: a timeline of chemistry
 
 The home page opens with 20 milestones in 5 eras, from the forming of Earth to graphene (2004). Each one has its own animated SVG scene, a short text, the main reaction, a link to the closest lesson and a link to the source. Pick a milestone by tapping a dot, with the arrow buttons, the arrow keys or a swipe. Nothing plays by itself, and the scenes stay still when the device asks for reduced motion.
@@ -135,6 +146,7 @@ js/content/curriculum.js Phần, bảng LAYOUT (vị trí chương), cấp độ
 js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ tự động
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)
 js/content/en/*.js       Bản dịch tiếng Anh của từng bài (cùng tên tệp)
+js/intro.js              Opening animation (WebGL 2 shaders, timing, skip and replay); css/intro.css
 js/timeline/             Home page timeline: kit.js (SVG drawing helpers), scenes-*.js, data.js, view.js; years.js (discoveries by year), land.js (world map)
 js/data/history/         Discoveries by year: index.json + h-*.json (built by tools/gen_history.py)
 css/timeline.css         Timeline layout and scene animation
