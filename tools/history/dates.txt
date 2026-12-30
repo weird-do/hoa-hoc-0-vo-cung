@@ -1,0 +1,167 @@
+# Days and months of discoveries. An entry without a row here has no known date: the app says so and never guesses an order.
+# year | entry (atomic number with kind letter, or English name) | MM-DD or MM | place (empty = all places of the entry) | what the date is | sources
+# what: found, made, seen (first identified), told (announced), read (read to a learned society), print (published), sent (paper submitted), file (patent filed), grant (patent granted), sold (on sale)
+# sources: = the entry's own source, Y = Wikipedia "<year> in science", E:Article = Wikipedia article, Name>url
+1755|d12|06||read|Y
+1766|d1|05-29||read|Y
+1772|d7|09-12||print|Encyclopedia.com>https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/rutherford-daniel
+1774|d8|08-01|GB:Wiltshire|found|Y
+1789|d92|09-24||told|E:Martin Heinrich Klaproth
+1800|Voltaic pile|03-20||told|E:Voltaic pile
+1801|d41|11-26||read|Y
+1802|Pictures with silver nitrate|06||print|Y
+1803|d46|04||sold|E:Palladium
+1803|Atomic theory|10-21||read|Y
+1803|Henry's law|01-01||print|Y
+1807|d19|10-06||found|German Wikipedia: Kalium>https://de.wikipedia.org/wiki/Kalium
+1807|d11|11-19||read|German Wikipedia: Natrium>https://de.wikipedia.org/wiki/Natrium
+1808|d20|06-30||read|E:Humphry Davy
+1808|d56|06-30||read|E:Humphry Davy
+1808|i12|06-30||read|E:Humphry Davy
+1808|d5|06-30|GB:London|read|Wikidata>https://www.wikidata.org/wiki/Q618
+1826|d35|07-03|FR:Montpellier|read|Encyclopædia Universalis>https://www.universalis.fr/encyclopedie/antoine-jerome-balard/
+1827|i13|10-22||made|E:Friedrich Wöhler
+1828|Hot blast|01||grant|E:Hot blast
+1831|Safety fuse|09-06||grant|E:William Bickford (1774–1834)
+1838|Electrotyping|10||print|E:Electrotyping
+1839|Daguerreotype|08-19||told|E:Daguerreotype
+1850|Propylene|04-15||told|Y
+1850|Paraffin from coal|10-17||grant|Y
+1851|Wet collodion photography|03||print|Y
+1855|Bunsen burner|05-10||made|Y
+1855|Bessemer process|10||file|E:Bessemer process
+1856|Mauveine|03||found|Y
+1860|d55|05-10||found|American Physical Society>https://www.aps.org/apsnews/2018/05/this-month-in-physics-history
+1860|Karlsruhe Congress|09-03||told|E:Karlsruhe Congress
+1861|d81|03-30|GB:London|print|E:Thallium
+1864|Barbituric acid|11-27||made|Y
+1867|Dynamite|05-07||grant|E:Dynamite
+1868|e2|08-18|IN:Guntur|found|Y
+1868|e2|10-20|GB:London|found|Y
+1869|The periodic table|03-06||read|Y
+1869|Celluloid|06-15||grant|Y
+1869|Margarine|07-15||file|Y
+1875|d31|08-27||found|University of North Texas>https://chemistry.unt.edu/system/files/james-l-marshall-pdfs/gallium.pdf
+1883|Oxygen as a lasting liquid|04-05||made|Y
+1885|d59|06-18||read|E:Carl Auer von Welsbach
+1885|d60|06-18||read|E:Carl Auer von Welsbach
+1886|d32|02-06||found|Y
+1886|d9|06-26||made|Y
+1888|Liquid crystals|05-03||read|E:Liquid crystal
+1889|Cordite|04||file|Y
+1891|Rodinal|01-27||grant|E:Rodinal
+1894|d18|08-13||told|E:William Crookes
+1895|d2|03-26|GB:London|found|Y
+1897|The electron|04-30||told|Y
+1898|d36|05-30||found|E:Discovery of chemical elements
+1898|d10|06-13||found|German Wikipedia: Neon>https://de.wikipedia.org/wiki/Neon
+1898|d54|07-12||found|E:Xenon
+1898|d84|07||told|Y
+1898|d88|12-26||told|Y
+1901|Hydrogenation of fats|02-27||found|E:Wilhelm Normann
+1907|d71|11|FR:Paris|read|German Wikipedia: Lutetium>https://de.wikipedia.org/wiki/Lutetium
+1907|d71|12-19|AT|told|German Wikipedia: Lutetium>https://de.wikipedia.org/wiki/Lutetium
+1910|i88|09||told|E:Radium
+1911|Superconductivity|04-08||found|E:Superconductivity
+1912|MDMA|12-24||file|Y
+1918|r91|03|DE:Berlin|sent|E:Lise Meitner
+1918|r91|06|GB|told|E:Lise Meitner
+1919|The word “covalence”|06-01||print|Y
+1921|Insulin|07-30||found|E:Insulin
+1921|Leaded petrol|12-09||found|Y
+1922|Zyklon B|06-20||file|Y
+1923|d72|01-02||sent|Natural History Museum, Oslo>https://www.nhm.uio.no/english/about/organization/research-collections/people/rtronnes/4/other/hf-100-eng.pdf
+1925|d75|06||seen|RSC Education>https://edu.rsc.org/feature/ida-noddack-and-the-missing-elements/2020167.article
+1925|x43|06||seen|RSC Education>https://edu.rsc.org/feature/ida-noddack-and-the-missing-elements/2020167.article
+1926|Born rule|07||print|E:Born rule
+1928|Freon|12-31||grant|E:Chlorofluorocarbon
+1930|Neoprene|04-17||made|Y
+1931|Deuterium|11-26||found|Y
+1932|Prontosil|12-25||file|E:Prontosil
+1934|pH meter|10||file|E:pH meter
+1935|Nylon|02-28||made|Y
+1935|Testosterone|05||print|E:Testosterone
+1936|Tabun|12-23||found|Y
+1938|Teflon (PTFE)|04-06||found|Y
+1938|LSD|11-16||made|Y
+1939|d87|01-07||found|Y
+1940|Carbon-14|02-27||found|Y
+1940|d93|05-27||print|E:Neptunium
+1940|d85|10-15||print|Cornell University>https://president.cornell.edu/_files/corson/dale-corson-publications.pdf
+1940|d94|12-14||made|Y
+1943|Streptomycin|10-19||found|E:Streptomycin
+1943|i94|11||made|E:Plutonium
+1944|d96|07||made|E:Curium
+1948|Basic oxygen steelmaking|04-03||made|E:Basic oxygen steelmaking
+1949|d97|12||made|E:Berkelium
+1950|d98|02-09||made|Y
+1951|Lowry protein assay|05-28||sent|Y
+1951|Norethisterone|10-15||made|Y
+1952|d99|12||seen|E:Einsteinium
+1953|Vancomycin|06-18||seen|E:Vancomycin
+1954|Wittig reaction|09||print|Y
+1955|d101|02-19||made|Y
+1957|HYL direct reduction|12-05||made|=
+1958|DPPH antioxidant test|04||print|E:DPPH
+1959|Medroxyprogesterone acetate|06-18||sold|E:Medroxyprogesterone acetate
+1961|d103|02-14||made|E:Lawrencium
+1962|Qiana|06-01||file|E:Qiana
+1963|4-AcO-DMT|01-16||grant|E:4-AcO-DMT
+1963|2,5-Dimethoxy-4-methylamphetamine|11-30||made|E:2,5-Dimethoxy-4-methylamphetamine
+1965|Aspartame|12||found|E:Aspartame
+1965|Pople diagram|01||told|E:Pople diagram
+1970|d105|02|RU:Dubna|told|E:Dubnium
+1970|d105|04|US:Berkeley|told|E:Dubnium
+1972|Vitamin B12 synthesis|02||told|E:Vitamin B12 total synthesis
+1976|Bradford protein assay|05||print|Y
+1976|Chlorsulfuron|02||found|E:Chlorsulfuron
+1978|Polyether ether ketone|11||made|E:Polyether ether ketone
+1981|d107|02-24||made|GSI Darmstadt>https://www.gsi.de/en/researchaccelerators/research_an_overview/new_elements
+1982|d109|08-29||made|GSI Darmstadt>https://www.gsi.de/en/researchaccelerators/research_an_overview/new_elements
+1984|d108|03-14||made|GSI Darmstadt>https://www.gsi.de/en/researchaccelerators/research_an_overview/new_elements
+1985|Atorvastatin|08||made|E:Atorvastatin
+1994|Buchwald–Hartwig amination|02||print|E:Buchwald–Hartwig amination
+1994|Microfading test|09-21||found|E:Microfading test
+1994|d110|11-09||made|Y
+1994|d111|12-08||made|Y
+1995|Bose–Einstein condensate|06-05||made|E:Bose–Einstein condensate
+1996|d112|02-09||made|Y
+1999|d114|06||made|E:Flerovium
+2000|d116|07-19||made|E:Livermorium
+2000|Argon fluorohydride|08-24||print|E:Argon fluorohydride
+2001|Emamectin|09-25||grant|E:Emamectin
+2003|d115|08||made|E:Moscovium
+2004|PEDOT-TMA|04-12||told|E:PEDOT-TMA
+2004|d113|07-23||made|E:Nihonium
+2006|Chain shuttling polymerisation|05||print|E:Chain shuttling polymerization
+2009|A molecule seen atom by atom|08||print|E:Pentacene
+2010|d117|04-09||print|E:Tennessine
+2011|MAM-2201|06||seen|E:MAM-2201
+2011|Α-Pyrrolidinobutiophenone|12||seen|E:Α-Pyrrolidinobutiophenone
+2012|Bubblegram imaging|01||made|E:Bubblegram imaging
+2012|APICA (synthetic cannabinoid drug)|03||seen|E:APICA (synthetic cannabinoid drug)
+2012|APINACA|03||seen|E:APINACA
+2012|5-MeO-MET|06||seen|E:5-MeO-MET
+2012|Aerographite|06||print|E:Aerographite
+2012|EAM-2201|07||seen|E:EAM-2201
+2012|Isobutyrylfentanyl|12||seen|E:Isobutyrylfentanyl
+2013|Upsalite (porous magnesium carbonate)|07||print|E:Upsalite
+2014|MMB-2201|01||seen|E:MMB-2201
+2014|Borospherene|07||print|E:Borospherene
+2016|4-Fluoroethylphenidate|03||seen|E:4-Fluoroethylphenidate
+2016|Quantum tunnelling of water|03-18||told|E:Quantum tunnelling of water
+2016|6-(2-Aminopropyl)indole|07||seen|E:6-(2-Aminopropyl)indole
+2016|Α-PHiP|07||seen|E:Α-PHiP
+2017|3-Phenylpropanoylfentanyl|03||seen|E:3-Phenylpropanoylfentanyl
+2019|Isotonitazene|03||seen|E:Isotonitazene
+2019|Helium hydride found in space|04||print|E:Helium hydride ion
+2019|4-PrO-DMT|07||seen|E:4-PrO-DMT
+2019|N-Ethylhexylone|08||seen|E:N-Ethylhexylone
+2020|4-Bromofentanyl|03||seen|E:4-Bromofentanyl
+2020|Brorphine|07||seen|E:Brorphine
+2020|Acetoxymethylketobemidone|10||seen|E:Acetoxymethylketobemidone
+2022|4C-MAR|01||seen|E:4C-MAR
+2023|Etomethazene|01||seen|E:Etomethazene
+2023|3-Me-PVP|06||seen|E:3-Me-PVP
+2024|Delta-8-THCM|06||seen|E:Delta-8-THCM
+2024|ODMA|06||print|E:ODMA

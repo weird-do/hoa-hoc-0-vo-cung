@@ -31,7 +31,7 @@ async function data(br) {
         el.go(i, true);
         const s = document.querySelector(".tl-stage").innerHTML;
         if (/NaN|undefined/.test(s)) bad.push(m.id + ": broken drawing");
-        if (document.querySelectorAll(".tl-scene").length !== 1) bad.push(m.id + ": leftover scene");
+        if (document.querySelectorAll(".tl .tl-scene").length !== 1) bad.push(m.id + ": leftover scene");
         const c = document.querySelector(".tl-card.on"), href = c.querySelector(".tl-go").getAttribute("href");
         if (href !== "#/lesson/" + m.go[en ? 1 : 0]) bad.push(m.id + ": link " + href);
       });
@@ -50,7 +50,7 @@ async function controls(br) {
   await page.waitForTimeout(3500);
   ok(await at(page) === 0, "must not play by itself");
   await page.keyboard.press("ArrowRight"); ok(await at(page) === 1, "right arrow key");
-  await page.waitForFunction(() => document.querySelectorAll(".tl-scene").length === 1, null, { timeout: 4000 }).catch(() => fail.push("old scene removed after the move"));
+  await page.waitForFunction(() => document.querySelectorAll(".tl .tl-scene").length === 1, null, { timeout: 4000 }).catch(() => fail.push("old scene removed after the move"));
   await page.keyboard.press("ArrowLeft"); await page.keyboard.press("ArrowLeft"); ok(await at(page) === 0, "left arrow key stops at the start");
   await page.locator(".tl-arrow").nth(1).click(); ok(await at(page) === 1, "next button");
   await page.locator(".tl-arrow").nth(0).click(); ok(await at(page) === 0, "previous button");
@@ -101,7 +101,7 @@ async function layout(br) {
           if (d.left < t.left - 1 || d.right > t.right + 1) out.push(m.id + ": dot out of view");
           if (b.scrollWidth > b.clientWidth + 1) out.push(m.id + ": card text too wide");
         });
-        [...document.querySelectorAll(".tl-dot, .tl-arrow, .tl-go")].forEach((b) => { const s = b.getBoundingClientRect(); if (s.width < 43.5 || s.height < 43.5) out.push("small target " + b.textContent + " " + s.width + "x" + s.height); });
+        [...document.querySelectorAll(".tl-dot, .tl-arrow, .tl-go")].filter((b) => !b.closest("[hidden]")).forEach((b) => { const s = b.getBoundingClientRect(); if (s.width < 43.5 || s.height < 43.5) out.push("small target " + b.textContent + " " + s.width + "x" + s.height); });
         return [...new Set(out)];
       });
       r.forEach((x) => fail.push(lang + " " + w + "x" + h + ": " + x));
@@ -135,7 +135,7 @@ async function calm(br) {
   const a = await shot(); await page.waitForTimeout(900);
   ok(a === await shot(), "reduced motion: the scene must stay still");
   ok(await page.evaluate(() => document.getAnimations().length === 0), "reduced motion: no CSS animation");
-  ok(await page.locator(".tl-scene").count() === 1, "reduced motion: one scene");
+  ok(await page.locator(".tl .tl-scene").count() === 1, "reduced motion: one scene");
   await ctx.close();
 }
 

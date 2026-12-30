@@ -52,7 +52,15 @@ The home page opens with 20 milestones in 5 eras, from the forming of Earth to g
 
 ### Discoveries by year
 
-Below the scenes, a ruler shows only the years with a recorded discovery. Picking a year (or a milestone) shows how many entries are recorded for it, how many of each type, and lists what was found, by whom, where, and the source. The box jumps to a year or searches by substance, person or country. Type buttons narrow the ruler, the year and any search to one type. A world map lights up the places; tapping a dot or a country filters by it.
+Below the scenes is a flat-drawn Earth seen from space. It turns under the finger or the mouse, and pinch, Ctrl + wheel or the buttons zoom. A list at the top left holds every year with a recorded discovery. Picking one turns the globe to the place, zooms in to the region, marks it with a yellow dot and shows a panel: place, picture, what was found, the day if a source gives it, who found it, and the source.
+
+- **Numbers**: when at least two places of the same year have a known day or month, they are numbered 1, 2, 3… in that order. Places dated to the same month with no day share a number. A place without a date has no number and the panel says "day not known"; the order is never guessed. The dates are in `tools/history/dates.txt` (159 entries so far), each with its source.
+- **Places**: a full dot is a town, laboratory or mine; a ring means that only the country is known, or only the home country of the finder, and the panel says which. Entries without any place are behind the "Place unknown" button.
+- **The Earth changes with the age**: ice sheets in the ice age, villages, sailing ships, steamers, city lights, satellites. This is an illustration, not a reconstruction, and the borders are today's (Natural Earth, public domain).
+- **Pictures**: photographs of elements and portraits from Wikimedia Commons, public domain, CC0, CC BY or CC BY-SA only, with credit in the panel. Entries without a photograph show the structure of the compound, the painted scene or a symbol.
+- Files: `js/timeline/globe.js` (drawing), `js/timeline/atlas.js` (list and panel), `js/timeline/glyph.js` (symbols), `js/data/globe.json` (built by `tools/gen_globe.py`), `img/g/` and `js/data/globe-pics.json` (built by `tools/gen_globe_photos.py`). Test: `PORT=8000 node tools/globe-test.js`.
+
+"Show as a list" opens the earlier view: a ruler shows only the years with a recorded discovery. Picking a year (or a milestone) shows how many entries are recorded for it, how many of each type, and lists what was found, by whom, where, and the source. The box jumps to a year or searches by substance, person or country. Type buttons narrow the ruler, the year and any search to one type. A world map lights up the places; tapping a dot or a country filters by it.
 
 What it holds now: 14,292 entries from 350 years and 133 countries and territories. 213 are about elements (all 118: 14 known since antiquity, 104 discovered, plus first isolations, early signs, repeated finds and disputed claims). 6,234 are minerals and 3,346 are isotopes. The other 4,499 are substances (most of them medicines, natural compounds and synthetic chemicals), reactions, laws and theories, phenomena, methods, structures, instruments, materials and uses, and other milestones. It is not a complete record of chemistry and keeps growing.
 
@@ -147,8 +155,9 @@ js/content/glossary.js   Từ điển Việt – Anh, chú thích thuật ngữ 
 js/content/p*.js, x*.js  Nội dung bài học và quiz (tiếng Việt)
 js/content/en/*.js       Bản dịch tiếng Anh của từng bài (cùng tên tệp)
 js/intro.js              Opening animation (WebGL 2 shaders, timing, skip and replay); css/intro.css
-js/timeline/             Home page timeline: kit.js (SVG drawing helpers), scenes-*.js, data.js, view.js; years.js (discoveries by year), land.js (world map)
+js/timeline/             Home page timeline: kit.js (SVG drawing helpers), scenes-*.js, data.js, view.js; globe.js, glyph.js, atlas.js (globe of discoveries), years.js (list by year), land.js (world map of the list)
 js/data/history/         Discoveries by year: index.json + h-*.json (built by tools/gen_history.py)
+img/g/                   Pictures on the globe (built by tools/gen_globe_photos.py)
 css/timeline.css         Timeline layout and scene animation
 js/quiz.js               Bộ chạy quiz
 js/search.js             Tra cứu toàn văn + trang hợp chất

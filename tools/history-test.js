@@ -13,6 +13,8 @@ async function open(br, opt, lang) {
   page.on("pageerror", (e) => fail.push(lang + ": " + e.message));
   page.on("console", (m) => { if (m.type() === "error") fail.push(lang + ": " + m.text()); });
   await page.goto(ROOT + "index.html#/");
+  await page.waitForSelector(".hy-card", { state: "attached" });
+  await page.evaluate(() => document.querySelector(".hy").view(true));
   await page.waitForSelector(".hy-card");
   return { ctx, page };
 }
@@ -99,8 +101,8 @@ async function controls(br) {
   await box.fill("1200 TCN"); ok(await settle(page, "1200 TCN"), "typing a BC year");
   await box.fill("1950"); ok(await settle(page, "1950"), "1950");
   await box.fill("1999"); await settle(page, "1999"); await box.fill(String(gap[0])); ok(await settle(page, String(gap[0])), "empty year is explained");
-  ok(await page.locator(".hy-card").count() === 0 && await page.locator(".hy-clear").count() === 2, "empty year offers the two nearest years");
-  await page.locator(".hy-clear").first().click(); ok(await settle(page, String(gap[1])), "nearest year button");
+  ok(await page.locator(".hy-card").count() === 0 && await page.locator(".hy-head .hy-clear").count() === 2, "empty year offers the two nearest years");
+  await page.locator(".hy-head .hy-clear").first().click(); ok(await settle(page, String(gap[1])), "nearest year button");
   for (const [q, want] of [["curie", "Radium"], ["tho nhi ky", "Thổ Nhĩ Kỳ"], ["Nhật Bản", "Morita"], ["Og", "Oganesson"], ["photpho", "Phosphorus"], ["liên xô", "Dubna"], ["klaproth", "Uranium"], ["Berkeley", "Berkelium"], ["vitamin", "Vitamin C"], ["haber", "Ammonia"], ["philippines", "Erythromycin"], ["phản ứng", "Diels"], ["Bohr", "Mô hình"], ["Moissanite", "Henri Moissan"], ["1998-070", "Cleusonite"], ["Tsumeb", "Namibia"], ["Cadmium tự nhiên", "Cadmium tự nhiên"], ["Lidocaine", "Nils Löfgren"], ["Albert Hofmann", "Psilocin"], ["thuốc trầm cảm", "Moclobemide"], ["barium-114", "Chu kì bán rã: 460 ms"], ["Pb-208", "Đồng vị này bền"], ["chì-208", "Lead-208"], ["Hotchkis", "Zirconium-104"], ["GSI", "Darmstadt"], ["đồng vị Aston", "Neon-22"], ["Cinnamaldehyde", "Péligot"], ["Hammett", "Phương trình Hammett"], ["Lund", "PIXE"], ["Venice", "Plictho"], ["Mu-metal", "Willoughby"], ["Karl Fischer", "Chuẩn độ"], ["TILLING", "Luca Comai"]]) {
     await box.fill(q); await settle(page, q); await page.waitForTimeout(100);
     while (await page.locator(".hy-more").isVisible()) await page.locator(".hy-more").click();
@@ -135,10 +137,10 @@ async function controls(br) {
   ok(await page.locator('.hy-chip.on[data-c="DE"]').count() === 1, "a country known only from the person or company is lit");
   await box.fill("");
   await page.waitForTimeout(400); await page.locator(".tl-dot").nth(14).click(); ok(await settle(page, "1869"), "choosing a milestone selects its year");
-  await box.fill("2004"); await settle(page, "2004"); await page.locator(".hy-scene").first().click(); await page.waitForTimeout(300);
+  await box.fill("2004"); await settle(page, "2004"); await page.locator(".hy-list .hy-scene").first().click(); await page.waitForTimeout(300);
   ok(await page.evaluate(() => [...document.querySelectorAll(".tl-dot")].findIndex((d) => d.classList.contains("on"))) === 19, "scene button opens the scene");
   await page.locator(".tl-card.on .tl-year").click(); ok(await settle(page, "2004"), "year button on a milestone");
-  await box.fill("Caffeine"); await settle(page, "Caffeine"); await page.locator(".hy-page").first().click();
+  await box.fill("Caffeine"); await settle(page, "Caffeine"); await page.locator(".hy-list .hy-page").first().click();
   ok(await page.waitForFunction(() => /#\/compound\/58-08-2$/.test(location.href) && document.body.innerText.includes("58-08-2"), null, { timeout: 5000 }).then(() => true, () => false), "substance link opens its page: " + page.url());
   await page.evaluate(() => { location.hash = "#/"; }); await page.waitForSelector(".hy-card"); await box.fill("2004"); await settle(page, "2004");
   await page.evaluate(() => { location.hash = "#/periodic"; }); await page.waitForTimeout(300); await page.evaluate(() => { location.hash = "#/"; });
@@ -196,7 +198,7 @@ async function offline(br) {
   await page.goto(ROOT + "index.html");
   await page.evaluate(() => navigator.serviceWorker.ready); await page.waitForTimeout(1500);
   await ctx.setOffline(true); await page.goto(ROOT + "index.html#/"); await page.reload();
-  await page.waitForSelector(".hy-card", { timeout: 8000 }).catch(() => fail.push("offline: no cards"));
+  await page.waitForSelector(".hy-card", { timeout: 8000, state: "attached" }).catch(() => fail.push("offline: no cards"));
   for (const y of ["1669", "2010"]) { await page.evaluate((v) => document.querySelector(".hy").ask(v, true), y); ok(await settle(page, y), "offline: year " + y); }
   await page.evaluate(() => document.querySelector(".hy").ask("Seaborg")); ok(await settle(page, "Seaborg"), "offline: search");
   await ctx.close();
@@ -205,10 +207,11 @@ async function offline(br) {
 async function broken(br) {
   const ctx = await br.newContext({ serviceWorkers: "block" }); await ctx.addInitScript(seen, "vi"); const page = await ctx.newPage();
   await page.route("**/history/index.json", (r) => r.abort());
-  await page.goto(ROOT + "index.html#/"); await page.waitForSelector(".hy-clear");
+  await page.goto(ROOT + "index.html#/"); await page.waitForSelector(".hy-head .hy-clear");
   ok(await page.locator(".tl-card.on").count() === 1, "timeline still works without the data");
-  await page.unroute("**/history/index.json"); await page.locator(".hy-clear").click();
+  await page.unroute("**/history/index.json"); await page.locator(".hy-head .hy-clear").click();
   ok(await settle(page, "1898"), "try again button");
+  ok(await page.locator(".gb").isVisible() && !await page.locator(".hy-list").isVisible(), "the globe comes back after a retry");
   await ctx.close();
 }
 

@@ -597,4 +597,7 @@
     }
   }
   Chem.drawStructure = drawStructure;
+  Chem.compoundRecord = function (cas) {
+    return loadCompounds().then(function (d) { var it = d.byCas[cas]; return it ? loadShard(Math.floor(it.i / d.shard)).then(function (l) { return l[it.i]; }) : null; });
+  };
 })();

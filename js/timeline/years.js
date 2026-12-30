@@ -249,8 +249,26 @@
     var next = h("button.tl-arrow", { type: "button", "aria-label": T("Năm có phát hiện tiếp theo", "Next year with a discovery"), html: "›", on: { click: function () { step(1); } } });
     var body = h("div.hy-body", {}, [h("div.hy-main", {}, [head, cards, more]), side]);
     var strip = h("div.hy-strip", {}, [prev, track, next]);
-    var el = h("section.hy", { "aria-label": T("Tìm ra theo năm", "Discoveries by year") }, [
-      h("div.hy-top", {}, [h("div", {}, [h("h2", { text: T("Tìm ra theo năm", "Discoveries by year") }), sub]), h("label.hy-find", { for: "hy-q" }, [h("span", { text: T("Tới năm hoặc tìm", "Go to a year or search") }), input])]), types, strip, body]);
+    var flip = h("button.hy-clear.hy-flip", { type: "button", text: T("Về quả địa cầu", "Back to the globe"), on: { click: function () { view(false); } } });
+    var atlas = TL.atlas({
+      T: T, L: L, esc: esc, upper: upper, kinds: KINDS, names: names, crowd: crowd, life: life, yearText: yearText, shortYear: shortYear, recorded: recorded, list: view,
+      step: function (d) { type = null; bars(); step(d); }, beside: function (d) { return index.years[at(cur) + d]; },
+      pick: function (y) { input.value = ""; type = null; bars(); pick(y); }, ask: function (q, sure) { input.value = q; type = null; bars(); ask(q, sure); },
+      scene: function (id) { stageTo(id); }
+    });
+    var old = h("div.hy-list"), fallen = false;
+    var el = h("section.hy", { "aria-label": T("Tìm ra theo năm", "Discoveries by year") }, [atlas, old]);
+    [
+      h("div.hy-top", {}, [h("div", {}, [h("h2", { text: T("Tìm ra theo năm", "Discoveries by year") }), sub]), h("label.hy-find", { for: "hy-q" }, [h("span", { text: T("Tới năm hoặc tìm", "Go to a year or search") }), input])]), flip, types, strip, body].forEach(function (x) { old.appendChild(x); });
+    function view(list, still) {
+      TL.atlas.listing(list); el.classList.toggle("listing", list); old.hidden = !list; atlas.hidden = list;
+      if (still) return;
+      if (list && index) { width = 0; fit(); center(); }
+      else if (!list && input.value !== atlas.input.value) atlas.input.value = input.value;
+      (list ? flip : atlas.input).focus({ preventScroll: true });
+      el.scrollIntoView({ block: "start", behavior: "auto" });
+    }
+    view(TL.atlas.listing(), true);
 
     function wide() { return window.innerWidth >= 820; }
     function at(y) { for (var i = 0; i < index.years.length; i++) if (index.years[i][0] === y) return i; return -1; }
@@ -311,8 +329,8 @@
         side.appendChild(h("button.hy-all", { type: "button", text: T("Xem cả " + places.length + " nước và vùng lãnh thổ", "Show all " + places.length + " countries and territories"), on: { click: function (e) { chips.classList.remove("short"); e.target.remove(); } } }));
       }
       side.appendChild(h("details.hy-how", {}, [h("summary", { text: T("Số liệu này từ đâu?", "Where does this come from?") }), h("div", { html: "<p>" + T(
-        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Phần lớn các chất do máy rút từ câu có ghi năm trong bài Wikipedia; những câu dễ nhầm và một phần các câu còn lại đã được đọc lại, nên vẫn có thể còn mục sai. Phần lớn phương pháp, vật liệu, dụng cụ và định luật cũng do máy tìm câu có ghi năm, rồi từng mục được đọc lại cùng bài gốc. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Khoáng vật lấy từ danh mục chính thức của Hiệp hội Khoáng vật học Quốc tế (IMA), bản tháng 11 năm 2026, giấy phép CC BY-SA 3.0: tên, công thức, nước và tài liệu mô tả đầu tiên. Từ năm 1959, năm ghi theo số hồ sơ IMA; trước đó là năm được mô tả hoặc đặt tên. Người mô tả là các tác giả của bài báo đầu tiên (theo Crossref), hoặc lấy từ bản tin của IMA, bài Wikipedia tiếng Anh, tiếng Đức và danh mục trích dẫn của các bài báo khác. Chỗ ghi “Tác giả đầu” là mới biết người đứng tên đầu. Nơi tìm thấy cụ thể phần lớn lấy từ Wikidata.</p><p>Đồng vị lấy từ loạt bài “Discovery of the isotopes” của Michael Thoennessen và cộng sự trên arXiv, cập nhật đến đầu năm 2024. Mỗi đồng vị ghi tác giả đầu của bài báo có bình duyệt đầu tiên nói rõ đã nhận ra nó, năm bài đó ra và nơi làm thí nghiệm. Đồng vị mới chỉ có trong báo cáo hội nghị thì chưa tính. Chu kì bán rã theo NUBASE2020.</p><p>“Chưa ghi” nghĩa là nguồn có thể có nhưng kho này chưa có. Độ cao cột tăng theo căn bậc hai của số mục, nên hãy nhìn con số trên cột.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc là quê hoặc quốc tịch của người ấy, hay nước của hãng; mục chưa ghi nơi tìm ra thì bản đồ sáng ở nước này. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
-        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. Most substances were read by script from the sentence in the Wikipedia article that gives the year; the doubtful sentences and a sample of the rest were read again by hand, so a few entries may still be wrong. Most methods, materials, instruments and laws were also found by script, and each one was then read next to its article. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>Minerals come from the official list of the International Mineralogical Association (IMA), November 2026, licence CC BY-SA 3.0: name, formula, country and first reference. From 1959 the year is the one in the IMA number; before that, the year of description or naming. The describers are the authors of the first paper (from Crossref), or come from the IMA newsletters, English and German Wikipedia articles, and the reference lists of other papers. “First author” means only the first name is known so far. Exact localities come mostly from Wikidata.</p><p>Isotopes come from the “Discovery of the isotopes” papers by Michael Thoennessen and co-workers on arXiv, updated to early 2024. Each isotope names the first author of the first peer-reviewed paper that clearly identified it, the year of that paper and where the experiment was done. Isotopes known only from conference reports are left out. Half-lives are from NUBASE2020.</p><p>“Not recorded yet” means a source may exist but is not in this list. Bar height grows with the square root of the count, so read the number above the bar.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets is the person’s home country or nationality, or the company’s country; the map uses it when no place is recorded. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
+        "Năm tìm ra nguyên tố lấy theo số đông trong bốn nguồn: Royal Society of Chemistry, Wikipedia, Wikidata và bảng dữ liệu mendeleev. Nếu Royal Society of Chemistry ghi năm khác thì mục đó có nói; ba nguồn kia có thể lệch vài năm.</p><p>Chất, phản ứng, phương pháp và các phát hiện khác lấy phần lớn từ Wikipedia: bài về chính thứ đó, trang của từng năm hoặc các niên biểu. Phần lớn các chất do máy rút từ câu có ghi năm trong bài Wikipedia; những câu dễ nhầm và một phần các câu còn lại đã được đọc lại, nên vẫn có thể còn mục sai. Phần lớn phương pháp, vật liệu, dụng cụ và định luật cũng do máy tìm câu có ghi năm, rồi từng mục được đọc lại cùng bài gốc. Các nguồn khác nhau có khi lệch một hai năm, vì có nơi tính lúc tìm ra, có nơi tính lúc công bố.</p><p>Khoáng vật lấy từ danh mục chính thức của Hiệp hội Khoáng vật học Quốc tế (IMA), bản tháng 11 năm 2026, giấy phép CC BY-SA 3.0: tên, công thức, nước và tài liệu mô tả đầu tiên. Từ năm 1959, năm ghi theo số hồ sơ IMA; trước đó là năm được mô tả hoặc đặt tên. Người mô tả là các tác giả của bài báo đầu tiên (theo Crossref), hoặc lấy từ bản tin của IMA, bài Wikipedia tiếng Anh, tiếng Đức và danh mục trích dẫn của các bài báo khác. Chỗ ghi “Tác giả đầu” là mới biết người đứng tên đầu. Nơi tìm thấy cụ thể phần lớn lấy từ Wikidata.</p><p>Đồng vị lấy từ loạt bài “Discovery of the isotopes” của Michael Thoennessen và cộng sự trên arXiv, cập nhật đến đầu năm 2024. Mỗi đồng vị ghi tác giả đầu của bài báo có bình duyệt đầu tiên nói rõ đã nhận ra nó, năm bài đó ra và nơi làm thí nghiệm. Đồng vị mới chỉ có trong báo cáo hội nghị thì chưa tính. Chu kì bán rã theo NUBASE2020.</p><p>“Chưa ghi” nghĩa là nguồn có thể có nhưng kho này chưa có. Độ cao cột tăng theo căn bậc hai của số mục, nên hãy nhìn con số trên cột.</p><p>Trên quả địa cầu, các nơi được đánh số 1, 2, 3… theo thứ tự tìm ra chỉ khi trong năm đó có ít nhất hai nơi đã biết ngày hoặc tháng; các nơi cùng tháng mà chưa rõ ngày thì chung một số. Nơi chưa rõ ngày thì không có số và bảng chú thích ghi rõ như vậy. Chấm rỗng là chỉ mới biết tên nước. Trái Đất được vẽ minh hoạ theo từng thời đại, biên giới là của ngày nay.</p><p>Danh sách này chưa đủ mọi phát hiện trong lịch sử và còn được bổ sung. Nước trong ngoặc là quê hoặc quốc tịch của người ấy, hay nước của hãng; mục chưa ghi nơi tìm ra thì bản đồ sáng ở nước này. “Không rõ” nghĩa là chưa tìm được nguồn đáng tin. Bản đồ: Natural Earth; toạ độ: GeoNames (CC BY 4.0).",
+        "Years for elements follow the majority of four sources: the Royal Society of Chemistry, Wikipedia, Wikidata and the mendeleev data set. If the Royal Society of Chemistry gives another year, the entry says so; the other three can differ by a few years.</p><p>Substances, reactions, methods and other discoveries come mostly from Wikipedia: the article on the thing itself, the page for that year, or a timeline. Most substances were read by script from the sentence in the Wikipedia article that gives the year; the doubtful sentences and a sample of the rest were read again by hand, so a few entries may still be wrong. Most methods, materials, instruments and laws were also found by script, and each one was then read next to its article. Sources can differ by a year or two, because some count the discovery and others the publication.</p><p>Minerals come from the official list of the International Mineralogical Association (IMA), November 2026, licence CC BY-SA 3.0: name, formula, country and first reference. From 1959 the year is the one in the IMA number; before that, the year of description or naming. The describers are the authors of the first paper (from Crossref), or come from the IMA newsletters, English and German Wikipedia articles, and the reference lists of other papers. “First author” means only the first name is known so far. Exact localities come mostly from Wikidata.</p><p>Isotopes come from the “Discovery of the isotopes” papers by Michael Thoennessen and co-workers on arXiv, updated to early 2024. Each isotope names the first author of the first peer-reviewed paper that clearly identified it, the year of that paper and where the experiment was done. Isotopes known only from conference reports are left out. Half-lives are from NUBASE2020.</p><p>“Not recorded yet” means a source may exist but is not in this list. Bar height grows with the square root of the count, so read the number above the bar.</p><p>On the globe, places are numbered 1, 2, 3… in order of discovery only when at least two of them have a known day or month in that year; places dated to the same month with no day share a number. Places without a date carry no number, and the panel says so. A hollow dot means that only the country is known. The Earth is drawn to suggest each age and its borders are today’s.</p><p>This list does not hold every discovery in history and is still growing. A country in brackets is the person’s home country or nationality, or the company’s country; the map uses it when no place is recorded. “Unknown” means no reliable source was found. Map: Natural Earth; coordinates: GeoNames (CC BY 4.0).") + "</p>" })]));
     }
 
     function center(smooth) {
@@ -320,7 +338,7 @@
       var a = track.getBoundingClientRect(), b = c.getBoundingClientRect(), x = track.scrollLeft + b.left - a.left - (a.width - b.width) / 2;
       if (smooth && !TL.still() && track.scrollTo) track.scrollTo({ left: x, behavior: "smooth" }); else track.scrollLeft = x;
     }
-    function fill(items, title, note, dated) {
+    function fill(items, title, note, dated, near) {
       raw = { items: items, title: title, note: note };
       list = items = keep(items);
       if (note == null) { var c = tally(items); note = !items.length ? T("Không có mục nào thuộc loại này.", "Nothing of this type.") : type ? T("Đã ghi nhận " + breakdown(c), breakdown(c) + " recorded") : countText(c); } shown = 0; cards.innerHTML = ""; cards.classList.toggle("dated", !!dated);
@@ -329,6 +347,9 @@
       el.classList.toggle("finding", !!dated);
       if (dated) head.appendChild(h("button.hy-clear", { type: "button", text: T("Về ", "Back to ") + low(yearText(cur, index.years[at(cur)][4])), on: { click: function () { input.value = ""; pick(cur); } } }));
       grow(wide() ? 12 : dated ? 6 : 4);
+      if (fallen) { fallen = false; view(false, true); }
+      if (!dated) { atlas.input.value = ""; atlas.show(cur, raw.items, index.years[at(cur)]); }
+      else atlas.found(title, items, note, near);
       world.show(spots(items));
       [].forEach.call(chips.children, function (c) { c.classList.toggle("on", items.some(function (it) { return inCountry(it, c.dataset.c); })); c.setAttribute("aria-pressed", String(!!(mode && mode.c === c.dataset.c))); });
     }
@@ -385,11 +406,12 @@
       ticket++; mode = { y: y };
       var before = null, after = null;
       index.years.forEach(function (r) { if (r[0] < y) before = r; else if (!after) after = r; });
-      fill([], yearText(y), T("Kho hiện chưa ghi phát hiện nào trong năm này. Gần nhất:", "No discovery is recorded for this year yet. Nearest:"), true);
+      fill([], yearText(y), T("Kho hiện chưa ghi phát hiện nào trong năm này. Gần nhất:", "No discovery is recorded for this year yet. Nearest:"), true, [before, after].filter(Boolean));
       [before, after].forEach(function (r) { if (r) head.insertBefore(h("button.hy-clear", { type: "button", text: yearText(r[0], r[4]), on: { click: function () { input.value = ""; go(r[0]); } } }), head.lastChild); });
       head.lastChild.remove();
     }
     function broken(again) {
+      if (!TL.atlas.listing()) { fallen = true; view(true, true); }
       head.innerHTML = ""; cards.innerHTML = ""; more.hidden = true;
       head.appendChild(h("p", { text: T("Chưa tải được dữ liệu các năm.", "Could not load the discoveries.") }));
       head.appendChild(h("button.hy-clear", { type: "button", text: T("Thử lại", "Try again"), on: { click: again } }));
@@ -405,8 +427,9 @@
       var b = e.target.closest("button"); if (!b) return;
       if (b.className === "hy-rest") { b.nextSibling.hidden = false; b.remove(); return; }
       if (b.dataset.y) { input.value = ""; go(+b.dataset.y); el.scrollIntoView({ block: "start", behavior: TL.still() ? "auto" : "smooth" }); }
-      if (b.dataset.m) { TL.list.some(function (m, i) { if (m.id === b.dataset.m) timeline.go(i); return m.id === b.dataset.m; }); timeline.scrollIntoView({ block: "center", behavior: TL.still() ? "auto" : "smooth" }); }
+      if (b.dataset.m) stageTo(b.dataset.m);
     });
+    function stageTo(id) { TL.list.some(function (m, i) { if (m.id === id) timeline.go(i); return m.id === id; }); timeline.scrollIntoView({ block: "center", behavior: TL.still() ? "auto" : "smooth" }); }
     function link() {
       var cards = timeline.querySelectorAll(".tl-card");
       TL.list.forEach(function (m, i) {
@@ -422,10 +445,10 @@
     if (window.ResizeObserver) new ResizeObserver(fit).observe(track); else window.addEventListener("resize", fit);
 
     function start() {
-      loadIndex().then(function () { strip.hidden = false; build(); link(); pick(last != null && at(last) >= 0 ? last : 1898, true); requestAnimationFrame(fit); }).catch(function () { strip.hidden = true; broken(start); });
+      loadIndex().then(function () { strip.hidden = false; build(); atlas.start(index); link(); pick(last != null && at(last) >= 0 ? last : 1898, true); requestAnimationFrame(fit); }).catch(function () { strip.hidden = true; broken(start); });
     }
     start();
-    el.pick = pick; el.ask = ask;
+    el.pick = pick; el.ask = ask; el.atlas = atlas; el.view = view;
     return el;
   };
 })();

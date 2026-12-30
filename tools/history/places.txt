@@ -252,6 +252,7 @@ city|FI:Helsinki|Helsinki|Helsinki|60.17|24.94
 city|FI:Jyväskylä|Jyväskylä|Jyväskylä|62.24|25.72
 city|FI:Turku|Turku|Turku|60.45|22.27
 city|FR:Caen|Caen|Caen|49.19|-0.36
+city|FR:Cognac|Cognac|Cognac|45.7|-0.33
 city|FR:Grenoble|Grenoble|Grenoble|45.18|5.71
 city|FR:Lille|Lille|Lille|50.63|3.06
 city|FR:Lyon|Lyon|Lyon|45.75|4.85

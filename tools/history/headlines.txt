@@ -1,0 +1,60 @@
+# Entry shown next to a year in the year list when the automatic pick (elements, timeline scenes, then the first entry) is not the best known one.
+# year | English name
+1800|Voltaic pile
+1822|Critical point
+1849|Fehling's solution
+1853|Cannizzaro reaction
+1854|Deville process
+1858|Carbon atoms link in chains
+1859|Spectral analysis
+1874|Carbon's bonds point to a tetrahedron
+1881|Beilstein's handbook
+1882|Raoult's law
+1884|Ions in solution
+1889|Arrhenius equation
+1892|Dewar flask
+1893|Coordination chemistry
+1902|Ostwald process
+1903|Chromatography
+1904|Plum pudding model
+1906|Third law of thermodynamics
+1909|Ammonia from air
+1912|X-ray diffraction by crystals
+1916|Shared electron pair
+1920|Giant molecules
+1924|Matter waves
+1929|Molecular orbitals from atomic ones
+1931|Deuterium
+1932|Neutron
+1946|Radiocarbon dating
+1947|Gas chromatography
+1954|Synthetic diamond
+1956|Structure of vitamin B12
+1957|Hydroboration
+1958|First protein in 3D: myoglobin
+1959|Structure of haemoglobin
+1960|Chlorophyll synthesis
+1962|First noble gas compound
+1963|Solid-phase peptide synthesis
+1965|Woodward–Hoffmann rules
+1968|Liquid crystal display
+1975|Metal affinity chromatography (IMAC)
+1979|Suzuki coupling
+1983|Polymerase chain reaction
+1988|Femtochemistry
+1990|Jacobsen epoxidation
+1992|Grubbs catalyst
+1993|Bright blue LED
+1997|Lithium iron phosphate battery
+1998|Twelve principles of green chemistry
+2005|Covalent organic frameworks
+2006|Iron-based superconductors
+2008|Cycloparaphenylenes (nanohoops)
+2009|A molecule seen atom by atom
+2011|MXenes
+2015|Hydrogen sulfide superconductor
+2016|Enzyme that joins carbon to silicon
+2018|AlphaFold (first version)
+2020|AlphaFold predicts protein shapes
+2021|Einsteinium bond length measured
+2024|Goldene

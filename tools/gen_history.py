@@ -140,7 +140,7 @@ def minerals(countries, cities, then, native, news):
                 errors.append("%s: unknown country %s" % (at, cc))
                 continue
             old = 0 if cc == "DE" and 1949 <= it["y"] <= 1990 else old_name(then, cc, it["y"])
-            if not rest:
+            if not rest or rest.split(">")[0] in (countries[cc][1], "Czech Republic"):
                 it["p"].append([cc, old] if old else [cc])
                 continue
             site, lat, lon = rest.split(">")
@@ -180,6 +180,44 @@ def isotopes(countries, cities, then, names):
     return out
 
 
+DATES = "found made seen told read print sent file grant sold".split()
+
+
+def date_items(items, names):
+    by = {}
+    for it in items:
+        if it["k"] == "o" or "v" in it:
+            continue
+        for key in [it["k"] + str(z) for z in it["z"]] if "z" in it else [it["n"][1]]:
+            by[(it["y"], key)] = it
+    for at, c in rows(os.path.join(SRC, "dates.txt")):
+        year, key, day, spot, what, src = c
+        it = by.get((int(year), key))
+        if not it or what not in DATES or not re.match(r"(0[1-9]|1[0-2])(-[0-3]\d)?$", day):
+            errors.append("%s: no such entry or bad date: %s" % (at, " ".join(c[:3])))
+            continue
+        where = [i for i, p in enumerate(it["p"]) if p[0] == spot]
+        if spot and not where:
+            errors.append("%s: %s is not a place of this entry" % (at, spot))
+            continue
+        month, _, d = day.partition("-")
+        it.setdefault("h", []).append([int(month) * 100 + int(d or 0), DATES.index(what)] + where)
+        for s in [] if src == "=" else chem_sources(at, src[2:] if src.startswith("E:") else src, it["y"]):
+            title = s[1][len(WIKI):].replace("_", " ") if s[1].startswith(WIKI) else ""
+            if "u" in it:
+                if title.lower() == it["u"].lower():
+                    continue
+                it["s"] = it.get("s") or [["Wikipedia: " + it["u"], WIKI + it["u"].replace(" ", "_")]]
+            if s[1] not in [x[1] for x in it["s"]]:
+                it["s"].append(s)
+
+
+def headline(it, chosen):
+    rank = 0 if it["k"] in "ad" else 1 if "m" in it else 4 if it["k"] in ELEMENT else 7 if "v" in it else 8 if it["k"] == "o" else 6 if "u" in it else 3
+    name = it["n"] if isinstance(it.get("n"), str) else it["n"][1] if "n" in it else ""
+    return -1 if chosen.get(it["y"]) == name and name else rank
+
+
 def main():
     names = elements()
     countries, cities, then = places()
@@ -190,7 +228,7 @@ def main():
         by_name.setdefault(name, []).append(cas)
     items = []
     for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
-        if os.path.basename(path) in ("places.txt", "minerals.txt", "isotopes.txt", "newsletters.txt"):
+        if os.path.basename(path) in ("places.txt", "minerals.txt", "isotopes.txt", "newsletters.txt", "dates.txt", "headlines.txt"):
             continue
         chem = os.path.basename(path).startswith("chem-")
         for at, c in rows(path):
@@ -245,6 +283,7 @@ def main():
                 errors.append(at + ": missing text")
             items.append(it)
 
+    date_items(items, names)
     news = newsletters()
     items += minerals(countries, cities, then, set(names.values()) | {"urea", "acetamide"}, news)
     recorded = {it["n"][1].lower() for it in items if it["k"] == "k"}
@@ -267,6 +306,16 @@ def main():
 
     order = {k: i for i, k in enumerate(KINDS)}
     items.sort(key=lambda it: (it["y"], 0 if it["k"] in ELEMENT else 1 if "m" in it else 5 if it["k"] == "o" else 4 if "v" in it else 3 if "u" in it else 2, 0 if "u" not in it else 2 - bool(it["w"]) - bool(it["p"] or any(len(w) > 1 and w[1] for w in it["w"])), order[it["k"]], it.get("z") or it.get("v") or [999]))
+    chosen, best = {int(c[0]): c[1] for _, c in rows(os.path.join(SRC, "headlines.txt"))}, {}
+    for it in items:
+        r = headline(it, chosen)
+        if it["y"] not in best or r < best[it["y"]][0]:
+            best[it["y"]] = (r, it)
+    for y in chosen:
+        if y not in best or best[y][0] != -1:
+            errors.append("headlines.txt: no entry %s in %d" % (chosen[y], y))
+    if errors:
+        sys.exit("\n".join(errors))
     size = lambda it: len(json.dumps(it, ensure_ascii=False).encode())
     years, chunks, cur, weight = [], [], [], 0
     for it in items:
@@ -274,7 +323,9 @@ def main():
             if weight >= CHUNK:
                 chunks.append(cur)
                 cur, weight = [], 0
-            years.append([it["y"], 0, 0, len(chunks), it.get("a", 0), {}])
+            top = best[it["y"]][1]
+            found = [z for t in items if t["y"] == it["y"] and t["k"] in "ad" for z in t["z"]]
+            years.append([it["y"], 0, 0, len(chunks), it.get("a", 0), {}, found or top.get("z") or top.get("n") or top["v"]])
         n = len(it["z"]) if it["k"] in "ad" else 0
         years[-1][4] &= it.get("a", 0)
         years[-1][1] += n
