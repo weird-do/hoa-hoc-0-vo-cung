@@ -3,10 +3,12 @@
 
 Usage: python3 -I tools/gen_globe_photos.py <meta.json> <raw folder> <crops.json>
   meta.json   {"e:<Z>" or "p:<person>": {title, artist, credit, lic, licurl}} from the Wikimedia Commons API
-  crops.json  {key: [left, top, right, bottom] as fractions, or null to leave the picture out}
+  raw folder  the downloaded pictures and files.json, {title: file name}
+  crops.json  {title: [left, top, right, bottom] as fractions, or null to leave the picture out}
+Pictures already in the app stay unless meta.json has the same key. Keys with the same title share one picture.
 Only public domain, CC0, CC BY and CC BY-SA pictures are accepted. They are cropped and scaled, nothing else.
 """
-import glob, hashlib, html, json, os, re, sys, unicodedata
+import hashlib, html, json, os, re, sys, unicodedata
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,37 +44,37 @@ def main():
     meta, crops = json.load(open(sys.argv[1], encoding="utf-8")), json.load(open(sys.argv[3], encoding="utf-8"))
     out = os.path.join(ROOT, "img", "g")
     os.makedirs(out, exist_ok=True)
-    data, files, size = {"el": {}, "who": {}}, [], 0
-    for key in sorted(meta):
-        raw = [p for p in glob.glob(os.path.join(sys.argv[2], slug(key) + ".*")) if not p.endswith(".part")]
-        if not raw or crops.get(key, 0) is None:
+    old = json.load(open(os.path.join(ROOT, "js", "data", "globe-pics.json"), encoding="utf-8"))
+    raw, made, data = json.load(open(os.path.join(sys.argv[2], "files.json"), encoding="utf-8")), {}, {"el": dict(old["el"]), "who": dict(old["who"])}
+    for key, m in meta.items():
+        title, box = m["title"], crops.get(m["title"], 0)
+        if title not in raw or box is None:
             continue
-        m = meta[key]
         if not OK.match(m["lic"]):
             sys.exit("Licence not accepted: %s, %s" % (key, m["lic"]))
-        im = Image.open(raw[0])
-        if im.mode in ("RGBA", "LA", "P"):
-            im = im.convert("RGBA")
-            im = Image.alpha_composite(Image.new("RGBA", im.size, (255, 255, 255, 255)), im)
-        im = im.convert("RGB")
-        if crops.get(key):
-            im = im.crop([round(c * s) for c, s in zip(crops[key], im.size * 2)])
-        wide = 460 if key[0] == "e" else 200
-        if im.width > wide:
-            im = im.resize((wide, round(im.height * wide / im.width)), Image.LANCZOS)
-        name = slug(key[2:] if key[0] == "p" else "element " + key[2:])
-        tmp = os.path.join(out, name + ".webp")
-        im.save(tmp, "WEBP", quality=70, method=6)
-        name += "-" + hashlib.sha1(open(tmp, "rb").read()).hexdigest()[:6]
-        os.replace(tmp, os.path.join(out, name + ".webp"))
-        size += os.path.getsize(os.path.join(out, name + ".webp"))
-        files.append(name)
-        row = [name + ".webp", im.width, im.height, m["title"], author(key, m), m["lic"]]
-        if m["licurl"]:
-            row.append(m["licurl"].replace("http://", "https://"))
-        data["el" if key[0] == "e" else "who"][key[2:]] = row
-    for old in sorted(set(os.path.splitext(f)[0] for f in os.listdir(out)) - set(files)):
-        print("no longer used:", old)
+        if title not in made:
+            im = Image.open(os.path.join(sys.argv[2], raw[title]))
+            if im.mode in ("RGBA", "LA", "P"):
+                im = im.convert("RGBA")
+                im = Image.alpha_composite(Image.new("RGBA", im.size, (255, 255, 255, 255)), im)
+            im = im.convert("RGB")
+            if box:
+                im = im.crop([round(c * s) for c, s in zip(box, im.size * 2)])
+            wide = 460 if key[0] == "e" else 200
+            if im.width > wide:
+                im = im.resize((wide, round(im.height * wide / im.width)), Image.LANCZOS)
+            name = slug(key[2:] if key[0] == "p" else "element " + key[2:])
+            tmp = os.path.join(out, name + ".webp")
+            im.save(tmp, "WEBP", quality=70, method=6)
+            name += "-" + hashlib.sha1(open(tmp, "rb").read()).hexdigest()[:6] + ".webp"
+            os.replace(tmp, os.path.join(out, name))
+            made[title] = [name, im.width, im.height, title, author(key, m), m["lic"]] + ([m["licurl"].replace("http://", "https://")] if m["licurl"] else [])
+        data["el" if key[0] == "e" else "who"][key[2:]] = made[title]
+    data = {k: dict(sorted(v.items())) for k, v in data.items()}
+    files = sorted({os.path.splitext(r[0])[0] for v in data.values() for r in v.values()})
+    size = sum(os.path.getsize(os.path.join(out, f + ".webp")) for f in files)
+    for gone in sorted(set(os.path.splitext(f)[0] for f in os.listdir(out)) - set(files)):
+        print("no longer used:", gone)
     with open(os.path.join(ROOT, "js", "data", "globe-pics.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
     path = os.path.join(ROOT, "sw.js")

@@ -67,7 +67,7 @@ async function pictures(br) {
   const r = await page.evaluate(async () => {
     const d = await (await fetch("js/data/globe-pics.json")).json(), items = await Chem.Timeline.history.all(), bad = [], names = new Set(items.flatMap((it) => it.w.map((w) => [].concat(w[0]).pop())));
     const sw = await (await fetch("sw.js")).text(), list = JSON.parse(/var GLOBE = (\[.*?\]);/.exec(sw)[1]), all = Object.entries(d.el).concat(Object.entries(d.who));
-    if (list.length !== all.length) bad.push("sw.js lists " + list.length + " of " + all.length);
+    const files = new Set(all.map((e) => e[1][0])); if (list.length !== files.size) bad.push("sw.js lists " + list.length + " of " + files.size);
     await Promise.all(all.map(async ([k, p]) => {
       const im = new Image(); im.src = "img/g/" + p[0]; await im.decode().catch(() => bad.push(k + ": picture missing"));
       if (im.naturalWidth !== p[1] || im.naturalHeight !== p[2]) bad.push(k + ": size");
